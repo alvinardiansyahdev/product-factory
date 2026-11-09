@@ -121,8 +121,10 @@ Targeting about 0.5% of a creator's audience is enough.
   payment:basic:read, member:basic:read, developer:manage_webhook (optional). Never grant
   payout:* or payment:charge; refunds stay manual (no payment:manage). Sandbox key
   verified 2026-11-10 (200 on sandbox-api, 401 on production). `GET /products` without
-  `company_id` returns other sellers' public products, so every call must pass our
-  company id. Creators need a Whop account with KYC to
+  an account filter returns other sellers' public products. The filter is `account_id`
+  (biz_..., env WHOP_COMPANY_ID); with it the new sandbox business lists 0 products.
+  Reading our own products/variants also needs `access_pass:basic:read` and
+  `plan:basic:read`, missing from the first permission list. Creators need a Whop account with KYC to
   withdraw (written into the terms and onboarding). Verified in sandbox in M10.
 - P24 A Partnership is formalised by a one-page terms document (Revenue Share and Commitment
   Tier, FTC disclosure duty, 30-day termination, Edition withdrawal at the end) and the
