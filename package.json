@@ -11,6 +11,7 @@
     "lint:agents": "vitest run src/core/agents.lint.test.ts",
     "agents:readme": "tsx src/core/agents-readme.ts",
     "spike:isolation": "tsx spikes/isolation.ts",
+    "spike:instagram": "tsx spikes/instagram.ts",
     "pf": "tsx src/cli.ts"
   },
   "dependencies": {

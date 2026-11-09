@@ -171,7 +171,9 @@ Findings encoded in code and locked by tests:
 - [ ] Optional: `NCBI_API_KEY` (raises PubMed limit from 3 to 10 requests/s; adapter rate-limits either way)
 - [ ] Upload practitioner PDFs / course notes when Flow S asks
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
-- [ ] Before M9: new Gmail account for outreach only; Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); postal address for email footers
+- [x] Gmail outreach account + OAuth client (Desktop, In production, unverified personal use); homepage/privacy at https://alvinardiansyahdev.github.io/pf-legal/ (2026-11-10)
+- [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Fallback if still blocked at M9: manual Instagram input (P27 reverts to P15).
+- [ ] Before M9: postal address for email footers
 - [ ] Before M10: Whop sandbox account + API key (sandbox.whop.com); Revenue Share floor/ceiling and Commitment Tier defaults
 - [x] Whop seller account, KYC done, payout bank linked (2026-11-10)
 
