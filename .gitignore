@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# secrets: .env and any variant, except the template
+.env
+.env.*
+!.env.example
+
+# run state, eval results, and user-supplied source material (may be copyrighted)
+workspace/
+evals/results/
+docs/sources/uploads/*
+!docs/sources/uploads/.gitkeep
+
+# build and tool output
+dist/
+web/dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# temporary and editor files
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/

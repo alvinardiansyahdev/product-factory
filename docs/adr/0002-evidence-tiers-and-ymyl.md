@@ -1,0 +1,3 @@
+# Evidence tiers decide what may support a claim; YMYL raises the bar
+
+The products are written without a subject-matter expert, so trust comes from the evidence alone. Sources are tiered T1 (official guideline, systematic review, meta-analysis) to T5 (community content); T5 may support Pain Points and buyer language but never a factual claim in a Product, and every Section's research must look for contradicting evidence. YMYL Topics (health, money, legal) are allowed but limited to T1–T2 (T3 only when labelled), get a Safety Check against current guidelines, a disclaimer, and a recommendation for professional review before selling.

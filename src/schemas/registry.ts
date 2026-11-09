@@ -1,0 +1,35 @@
+import type { z } from "zod";
+
+// Output schemas named by agent contracts. `null` means the schema is not designed yet; the
+// milestone that first runs the agent must replace it (flow lint refuses agents with a null
+// schema). Listed by flow so the gap is visible.
+export const OUTPUT_SCHEMAS: Record<string, z.ZodType | null> = {
+  // Flow A — M6
+  WebSignals: null,
+  MarketplaceSignals: null,
+  CommunitySignals: null,
+  PainPointList: null,
+  CandidateTopicList: null,
+  CompetitorMap: null,
+  TopicScores: null,
+  // Flow B — M7
+  Blueprint: null,
+  // Flow C — M8
+  ResearchBrief: null,
+  WebSources: null,
+  ClaimsTable: null,
+  SectionDraft: null,
+  FactCheckReport: null,
+  SafetyReport: null,
+  EditedSection: null,
+  AssetSet: null,
+  // Flow D — M10
+  LaunchKitCopy: null,
+  // Flow S — M5
+  SkillScope: null,
+  SourceCandidates: null,
+  VettedSourcePack: null,
+  KnowledgeItems: null,
+  SkillDraft: null,
+  SkillAudit: null,
+};

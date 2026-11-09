@@ -1,0 +1,26 @@
+{
+  "name": "product-factory",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint:agents": "vitest run src/core/agents.lint.test.ts",
+    "agents:readme": "tsx src/core/agents-readme.ts",
+    "spike:isolation": "tsx spikes/isolation.ts",
+    "pf": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

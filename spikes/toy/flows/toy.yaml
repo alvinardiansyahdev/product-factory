@@ -1,0 +1,35 @@
+name: toy
+description: Runner acceptance flow exercising script, agent, gate, and foreach steps.
+steps:
+  - id: count
+    kind: script
+    script: countWords
+    inputs:
+      text.json: run.input.text
+  - id: summarize
+    kind: agent
+    agent: toy-summarizer
+    task: Summarise the text in text.json.
+    inputs:
+      text.json: run.input.text
+      stats.json: steps.count.output
+    checks: [pointsUnderLimit]
+  - id: approve
+    kind: gate
+    prompt: Approve or edit the summary.
+    show: steps.summarize.output
+  - id: per-point
+    kind: foreach
+    over: steps.approve.output.approved.points
+    steps:
+      - id: measure
+        kind: script
+        script: countWords
+        inputs:
+          text.json: item
+  - id: assemble
+    kind: script
+    script: assemble
+    inputs:
+      summary.json: steps.approve.output.approved
+      measures.json: steps.per-point.output
