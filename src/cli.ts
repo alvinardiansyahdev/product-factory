@@ -5,6 +5,9 @@
 //   pf approve <runId> <stepPath> [--edited <file.json>] [--note <text>]
 //   pf reject <runId> <stepPath> --note <text>
 //   pf rerun <runId> <stepPath>
+//   pf toolbox list | candidates | build-image [--root <dir>]
+//   pf toolbox reject <agent|shared>/<tool>[@vN] --note <text> [--root <dir>]
+//   pf toolbox promote <agent>/<tool>[@vN] [--root <dir>]
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -13,6 +16,7 @@ import { claudeInvoker } from "./core/agent-call.ts";
 import type { Registry } from "./core/registry.ts";
 import { decideGate, rerunFrom, resumeRun, startRun, type RunnerDeps } from "./core/runner.ts";
 import { RunStore } from "./core/state.ts";
+import { buildImage, listTools, promoteTool, promotionCandidates, rejectTool } from "./toolbox/admin.ts";
 
 const repo = fileURLToPath(new URL("..", import.meta.url));
 const workspace = resolve(process.env.PF_WORKSPACE ?? `${repo}/workspace`);
@@ -92,8 +96,21 @@ async function main(): Promise<void> {
       if (!a || !b) throw new Error("usage: pf rerun <runId> <stepPath>");
       console.log(`reset: ${rerunFrom({ workspace }, a, b).join(", ")}\ncontinue with: pf resume ${a}`);
       return;
+    case "toolbox": {
+      const root = resolve(values.root ?? repo);
+      const out =
+        a === "list" ? listTools(root)
+        : a === "candidates" ? promotionCandidates(root)
+        : a === "build-image" ? [buildImage()]
+        : a === "reject" && b && values.note ? [rejectTool(root, b, values.note)]
+        : a === "promote" && b ? [promoteTool(root, b)]
+        : undefined;
+      if (!out) throw new Error("usage: pf toolbox list | candidates | build-image | reject <ref> --note <text> | promote <ref>");
+      console.log(out.join("\n"));
+      return;
+    }
     default:
-      throw new Error("commands: run, resume, status, approve, reject, rerun");
+      throw new Error("commands: run, resume, status, approve, reject, rerun, toolbox");
   }
 }
 

@@ -10,7 +10,18 @@
     "skipLibCheck": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
-    "types": ["node"]
+    "types": [
+      "node"
+    ]
   },
-  "include": ["src", "spikes", "registry.ts"]
+  "include": [
+    "src",
+    "spikes",
+    "registry.ts",
+    "vitest.config.ts"
+  ],
+  "exclude": [
+    "**/toolbox/*/v*/**",
+    "**/toolbox/.staging/**"
+  ]
 }

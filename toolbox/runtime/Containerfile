@@ -1,0 +1,7 @@
+# Tool runtime for agent-made Tools (ADR 0005). Built by `pf toolbox build-image`.
+FROM docker.io/library/node:22-slim
+WORKDIR /opt/rt
+COPY package.json tsconfig.json harness.ts ./
+RUN npm install --no-audit --no-fund && npm cache clean --force
+ENV PATH=/opt/rt/node_modules/.bin:$PATH
+USER node

@@ -1,0 +1,10 @@
+{
+  "name": "pf-tool-runtime",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@types/node": "26.6.6",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

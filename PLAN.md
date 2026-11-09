@@ -15,8 +15,8 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 |---|---|---|---|
 | M0 | Scaffold + isolation spike | – | done |
 | M1 | Runner core | M0 | done |
-| M2 | Toolbox | M1 | todo (next) |
-| M3 | Web UI shell | M1 (parallel with M2) | todo |
+| M2 | Toolbox | M1 | done |
+| M3 | Web UI shell | M1 (parallel with M2) | todo (next) |
 | M4 | Sources | M1 | todo |
 | M5 | Skill Forge (Flow S) | M2, M3, M4 | todo |
 | M6 | Flow A — Opportunity Research | M5 | todo |
@@ -81,14 +81,19 @@ Findings encoded in code and locked by tests:
 - The StructuredOutput tool needs an object at the JSON Schema root; the ok/blocked union is sent flattened (`wireEnvelope`) and re-validated strictly (`parseEnvelope`).
 
 ## M2 — Toolbox
-- [ ] Toolbox MCP server scoped per agent (private + shared)
-- [ ] `toolbox_search`, `toolbox_describe`, `toolbox_run`, `toolbox_propose`
-- [ ] Podman tool image from `node:22-slim` + tsx; step dir mount only; `--network none` by default; limits
-- [ ] Proposals typecheck and pass their tests in the container before registration
-- [ ] Versioning (old versions kept), draft → stable after 3 successful uses
-- [ ] Reuse enforcement: close match + empty `why_not_existing` → rejected
-- [ ] Shared promotion candidates surfaced; user approval
-- [ ] **Acceptance**: spike agent builds a tool; a second call reuses it; a third modifies it into v2
+- [x] Toolbox MCP server scoped per agent (private + shared) — `src/toolbox/mcp-server.ts`, wired into every agent call by `toolboxMcpConfig` (`src/core/agent-call.ts`); toolbox rules in every system prompt
+- [x] `toolbox_search`, `toolbox_describe`, `toolbox_run`, `toolbox_propose` — `src/toolbox/service.ts`; deterministic idf-weighted keyword search with scores in [0, 1] (`search.ts`)
+- [x] Podman tool image from `node:22-slim` + tsx/typescript (`toolbox/runtime/`), tagged by content hash and built on demand; step dir mounted read-only at `/work`, `/out` writable, `--network none` unless the manifest has `network_reason`, read-only root, no capabilities, `--userns keep-id`, 512 MB / 1 CPU / 256 pids / 120 s
+- [x] Proposals typecheck and pass their tests in the container before registration (staged, then renamed into `v<N>`)
+- [x] Versioning (old versions kept, `based_on` recorded), draft → stable after 3 successful runs (exit 0 + input and output valid against the manifest schemas). Step checks are not yet part of the count: a Tool run cannot see whether its step later passed.
+- [x] Reuse enforcement: close match (score ≥ 0.5) + empty `why_not_existing` → rejected with "use or modify X"
+- [x] Shared promotion candidates recorded in `toolbox/promotion-candidates.jsonl` when an agent's search misses but another agent's private Tool matches; `pf toolbox candidates`, `pf toolbox promote <agent>/<tool>[@vN]`, `pf toolbox reject <ref> --note`, `pf toolbox list`
+- [x] Every call logged per step as `toolbox-calls.jsonl` with `tool@version` + content hash; uses appended to `uses.jsonl`, rejection in `rejected.json` (append-only, safe under concurrent calls)
+- [x] **Acceptance** (2026-11-10): `npm run spike:toolbox` 7/7 with real sonnet calls on toy agent `toy-analyst`: call 1 searched, proposed and ran `top-words@v1`; call 2 searched, reused v1, proposed nothing; call 3 proposed `top-words@v2` based on v1 (adds stopwords) and ran it. Reported counts match an independent recount for all three. `npm test` 226/226 (incl. real-Podman sandbox tests: network blocked, `/work` read-only, host home invisible, typecheck/test failures caught by stage).
+
+Findings:
+- The tool runtime belongs to the code, not to an agents root: the first spike run failed because the sandbox looked for `toolbox/runtime` under `spikes/toy`; the agent correctly returned `blocked` with the error.
+- Podman 6 rootless picks its default network itself, so "network allowed" means omitting `--network none` rather than naming a driver.
 
 ## M3 — Web UI shell (parallel with M2)
 - [ ] Hono server: REST + SSE run progress

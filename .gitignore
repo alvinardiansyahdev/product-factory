@@ -25,3 +25,12 @@ coverage/
 .DS_Store
 .idea/
 .vscode/
+
+# Toolbox proposals under test
+agents/*/toolbox/.staging/
+toolbox/shared/.staging/
+
+# Tools built by spike agents
+spikes/toy/agents/*/toolbox/*
+!spikes/toy/agents/*/toolbox/.gitkeep
+spikes/toy/toolbox/promotion-candidates.jsonl
