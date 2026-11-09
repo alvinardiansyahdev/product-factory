@@ -138,7 +138,7 @@ Findings encoded in code and locked by tests:
 - [ ] **Acceptance**: PDF opens; every Section has brief, sources, draft, and fact-check report; references resolve
 
 ## M9 — Flow P1: Creator Outreach
-- [ ] Spike: Instagram Business Discovery through the user's Meta app in development mode reads a third-party Business/Creator account by username
+- [ ] Instagram manual intake (P29): add creator by username + followers, views of recent posts, bio email; creator-supplied posts/captions/brand kit after the Partnership starts. Optional: `npm run spike:instagram` if the Meta hold lifts
 - [ ] Spike: Gmail API send + read from the outreach account (OAuth, token in `.env`-referenced file, gitignored)
 - [ ] Runner: `wait` step kind (until an email reply or a deadline) and a daily trigger (`pf tick`)
 - [ ] YouTube discovery by the Product's industry + keywords; 30-day refresh-or-delete of stored stats
@@ -172,7 +172,7 @@ Findings encoded in code and locked by tests:
 - [ ] Upload practitioner PDFs / course notes when Flow S asks
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
 - [x] Gmail outreach account + OAuth client (Desktop, In production, unverified personal use); homepage/privacy at https://alvinardiansyahdev.github.io/pf-legal/ (2026-11-10)
-- [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Fallback if still blocked at M9: manual Instagram input (P27 reverts to P15).
+- [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Composio checked 2026-11-10: Instagram Login only, no Business Discovery. Decision P29: Instagram v1 is manual input + creator-supplied material; the Meta app is optional later. IG account `gopin_418` is already a Creator account.
 - [ ] Before M9: postal address for email footers
 - [ ] Before M10: Whop sandbox account + API key (sandbox.whop.com); Revenue Share floor/ceiling and Commitment Tier defaults
 - [x] Whop seller account, KYC done, payout bank linked (2026-11-10)

@@ -90,7 +90,14 @@ Targeting about 0.5% of a creator's audience is enough.
   spike proves development mode is enough before building on it.
 - P28 Revenue share mechanics: each Personalized Edition is its own Whop product with the
   creator's rev_share override, so every sale of it is split after Whop fees into the
-  creator's Whop balance; refunds claw back. Creators need a Whop account with KYC to
+  creator's Whop balance; refunds claw back.
+- P29 (2026-11-10, refines P27) Meta blocks Page/app creation from the user's devices for
+  now, and Composio's Instagram connection uses Instagram Login, where `business_discovery`
+  does not exist (tested: "Tried accessing nonexisting field"; its token is rejected on
+  graph.facebook.com). So Instagram in v1 is manual: the user enters followers, views of a
+  few posts, and the bio email when adding a creator; after a Partnership starts, the
+  creator supplies post links, captions, and a brand kit for the Creator Voice. The Meta app
+  (`npm run spike:instagram`) is added later if the hold lifts. Scraping stays out. Creators need a Whop account with KYC to
   withdraw (written into the terms and onboarding). Verified in sandbox in M10.
 - P24 A Partnership is formalised by a one-page terms document (Revenue Share and Commitment
   Tier, FTC disclosure duty, 30-day termination, Edition withdrawal at the end) and the
