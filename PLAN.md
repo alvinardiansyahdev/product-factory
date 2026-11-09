@@ -174,7 +174,7 @@ Findings encoded in code and locked by tests:
 - [x] Gmail outreach account + OAuth client (Desktop, In production, unverified personal use); homepage/privacy at https://alvinardiansyahdev.github.io/pf-legal/ (2026-11-10)
 - [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Composio checked 2026-11-10: Instagram Login only, no Business Discovery. Decision P29: Instagram v1 is manual input + creator-supplied material; the Meta app is optional later. IG account `gopin_418` is already a Creator account.
 - [x] Sender name + postal address for email footers in `.env` (2026-11-10)
-- [ ] Add `access_pass:basic:read` and `plan:basic:read` to the Whop sandbox key (reading our own products/variants)
+- [x] Whop sandbox key read check (2026-11-10): products, variants, affiliates, payments, memberships, experiences, courses all 200 with `account_id`; write permissions are proven in M10
 - [x] Whop sandbox account + API key, custom permissions (2026-11-10)
 - [x] Apify token; Instagram spike PASS on @natgeo and @corespear (2026-11-10)
 - [ ] Before M10: Revenue Share floor/ceiling and Commitment Tier defaults
