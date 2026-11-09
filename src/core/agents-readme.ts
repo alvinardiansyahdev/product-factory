@@ -8,7 +8,8 @@ const FLOW_NAMES: Record<(typeof FLOWS)[number], string> = {
   A: "Flow A — Opportunity Research",
   B: "Flow B — Product Strategist",
   C: "Flow C — Product Build",
-  D: "Flow D — Launch Kit",
+  P1: "Flow P1 — Creator Outreach",
+  P2: "Flow P2 — Partnership",
 };
 
 const cell = (s: string) => s.replaceAll("|", "\\|");

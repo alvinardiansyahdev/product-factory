@@ -64,7 +64,7 @@ The strength of a Source as evidence, from T1 (official guideline, systematic re
 _Avoid_: Quality level, grade
 
 **YMYL**:
-A Topic about health, money, or legal matters, where wrong advice can cause real harm.
+A Topic where wrong advice could physically harm someone, cost them money directly, or have legal consequences, such as medical treatment, child health, investing, debt, tax, or legal advice. YMYL Topics are never built.
 _Avoid_: Sensitive topic, regulated topic
 
 ## Product
@@ -114,8 +114,50 @@ One execution of Product Build for a Blueprint, producing the Product files.
 _Avoid_: Generation, render
 
 **Launch Kit**:
-The upload-ready selling material for a Product: listing text, price suggestion, sales page, promo posts, and images.
+The selling material for a Personalized Edition: listing text, price suggestion, sales page, promo posts, and images.
 _Avoid_: Marketing pack, bonus
+
+## Partnership
+
+**Partner Creator**:
+A content creator invited to sell a Product to their own audience under their name, in exchange for a Revenue Share.
+_Avoid_: Influencer, affiliate, creator (alone)
+
+**Partnership**:
+An agreement with one Partner Creator to sell one Product as a Personalized Edition, including the Revenue Share.
+_Avoid_: Deal, collaboration, collab
+
+**Revenue Share**:
+The split of a Personalized Edition's sales between the system owner and the Partner Creator.
+_Avoid_: Commission, cut, royalty
+
+**Offer**:
+The Revenue Share proposal sent to a Partner Creator: a menu of Commitment Tiers, each with its share.
+_Avoid_: Deal terms, proposal, pitch
+
+**Commitment Tier**:
+A level of promotion a Partner Creator agrees to do, such as one mention or a dedicated video, which sets their share.
+_Avoid_: Package, plan, level
+
+**Creator Voice**:
+A Partner Creator's tone, way of speaking, and branding, as observed in their own content.
+_Avoid_: Persona, brand identity, style
+
+**Personalized Edition**:
+A version of a Product rewritten in one Partner Creator's Creator Voice and published under their name.
+_Avoid_: White label, custom version, variant
+
+**Publish Consent**:
+A Partner Creator's explicit yes to publishing their Personalized Edition. Silence is never consent.
+_Avoid_: Approval, sign-off
+
+**Partner Kit**:
+The guidance given to a Partner Creator for promoting their Personalized Edition, including the revenue-share disclosure they must make.
+_Avoid_: Media kit, brief, Launch Kit
+
+**Do-Not-Contact List**:
+Creators who must never be contacted again, because they asked or declined.
+_Avoid_: Blacklist, blocklist, suppression list
 
 ## Agents
 

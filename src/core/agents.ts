@@ -9,7 +9,7 @@ export const MODEL_IDS = {
   haiku: "claude-haiku-5-5",
 } as const;
 
-export const FLOWS = ["S", "A", "B", "C", "D"] as const;
+export const FLOWS = ["S", "A", "B", "C", "P1", "P2"] as const;
 
 // The only Claude Code tools an agent may be granted. Write, Edit, Bash, Skill, and Agent are
 // never allowed (ADR 0004, 0005); agents run code only through their Toolbox MCP server.

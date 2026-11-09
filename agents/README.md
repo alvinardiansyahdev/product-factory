@@ -42,12 +42,22 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 | evidence-synthesizer | Builds a Section's claims table: each claim with its sources, Evidence Tier, and whether the evidence agrees or conflicts. | Read | evidence-tiers, counter-evidence, source-citation | claude-opus-5-5 | ClaimsTable | stub |
 | fact-checker | Checks every claim in a Section draft against the text of its cited source and the Evidence Tier rules. | Read | evidence-tiers, source-citation, fact-check-protocol | claude-opus-5-5 | FactCheckReport | stub |
 | research-planner | Writes a Section's research brief: questions, scholarly and web queries, tier filters, and counter-evidence queries. | Read | query-design, evidence-tiers, counter-evidence | claude-sonnet-5-5 | ResearchBrief | stub |
-| safety-reviewer | Checks YMYL Section advice against current official guidelines and flags anything that could cause harm. | Read, WebFetch | ymyl-safety, evidence-tiers | claude-opus-5-5 | SafetyReport | stub |
 | section-writer | Writes one Section from its claims table only, in the buyer's terms, as short as the job allows. | Read | dense-writing, buyer-language, source-citation | claude-sonnet-5-5 | SectionDraft | stub |
 | web-researcher | Finds and fetches the web sources a research brief asks for that the scholarly APIs do not cover. | WebSearch, WebFetch | evidence-tiers, source-citation | claude-sonnet-5-5 | WebSources | stub |
 
-## Flow D — Launch Kit
+## Flow P1 — Creator Outreach
 
 | Agent | Job | Tools | Skills | Model | Output | Playbook |
 |---|---|---|---|---|---|---|
+| creator-fit-analyst | Judges how well each filtered creator's audience fits a Product, citing the creator's own recent titles, descriptions, and transcripts. | Read | creator-fit, source-citation | claude-sonnet-5-5 | CreatorFitList | stub |
+| outreach-writer | Writes one personal partnership email or direct message per approved creator, carrying the Offer, the terms link, and every legally required element. | Read | outreach-copy, disclosure-compliance | claude-sonnet-5-5 | OutreachDrafts | stub |
+
+## Flow P2 — Partnership
+
+| Agent | Job | Tools | Skills | Model | Output | Playbook |
+|---|---|---|---|---|---|---|
+| edition-writer | Rewrites a Product's Sections in a Creator Voice while keeping every claim and its citation unchanged. | Read | voice-writing, dense-writing, source-citation | claude-sonnet-5-5 | EditionSection | stub |
 | launch-copywriter | Writes the Launch Kit copy: listing text, price suggestion, sales page, promo posts, and image prompts. | Read | launch-copy, buyer-language, product-promise | claude-sonnet-5-5 | LaunchKitCopy | stub |
+| promo-monitor | Checks a Partner Creator's promotion for the required revenue-share disclosure and for exaggerated or unsupported claims. | Read | disclosure-compliance | claude-haiku-5-5 | PromoCheck | stub |
+| reply-analyst | Classifies each creator reply and, for counter-offers, judges them against the user's limits and drafts an answer for the user to approve. | Read | negotiation, outreach-copy | claude-sonnet-5-5 | ReplyAssessment | stub |
+| voice-analyst | Builds a Creator Voice profile from a creator's transcripts, captions, and channel art, with quoted examples for every trait. | Read | voice-analysis, source-citation | claude-sonnet-5-5 | CreatorVoiceProfile | stub |

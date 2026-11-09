@@ -1,6 +1,6 @@
 ---
 name: launch-copywriter
-flow: D
+flow: P2
 job: "Writes the Launch Kit copy: listing text, price suggestion, sales page,
   promo posts, and image prompts."
 model: sonnet

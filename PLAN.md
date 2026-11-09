@@ -22,17 +22,21 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 | M6 | Flow A — Opportunity Research | M5 | todo |
 | M7 | Flow B — Product Strategist | M6 | todo |
 | M8 | Flow C — Product Build | M7 | todo |
-| M9 | YMYL path | M8 | todo |
-| M10 | Flow D — Launch Kit | M8 | todo |
+| M9 | Flow P1 — Creator Outreach | M8 | todo |
+| M10 | Flow P2 — Partnership + Publish | M9 | todo |
+
+Design of M9–M10: [docs/design/creator-partnership.md](docs/design/creator-partnership.md)
+(decisions P1–P28), ADRs 0006 (YMYL banned) and 0007 (Partnership on Whop).
 
 ## Flows at a glance
 | Flow | Steps | Ends with |
 |---|---|---|
 | S Skill Forge | scope → source discovery → acquisition → vetting → knowledge extraction → synthesis → skill/playbook drafting → audit → eval cases | Gate: user reviews |
-| A Opportunity Research | seed Niches → community/marketplace/web signals → Pain Points → ≥30 Candidate Topics → hard filter → research probe → competitors → scoring → Shortlist | Gate: confirm recommended Topic |
+| A Opportunity Research | seed Niches → community/marketplace/web signals → Pain Points → ≥30 Candidate Topics → hard filter (incl. YMYL ban) → research probe → competitors → scoring → Shortlist | Gate: confirm recommended Topic |
 | B Product Strategist | Point A → Point B, Transformation, First Win → Product Promise & USP → format → Product Charter → outline | Gate: approve Blueprint |
-| C Product Build | per Section: brief → scholarly + web search → synthesis → writer → fact check → (YMYL safety) → editor; assets; references; HTML/PDF | Product package |
-| D Launch Kit | listing, price suggestion, sales page, promo posts, image prompts, cover & mockups | Upload-ready kit |
+| C Product Build | per Section: brief → scholarly + web search → synthesis → writer → fact check → editor; assets; references; HTML/PDF | Product package (base Product) |
+| P1 Creator Outreach | daily per Product: YouTube discovery + Instagram usernames → filters → fit score → Offer → personal drafts + cover mockup → batch gate → send → one follow-up | Interested replies |
+| P2 Partnership | per interested creator: reply analysis → decision gate → terms + "I agree" → Creator Voice → Personalized Edition (claims locked) → Publish Consent (day 3 / day 7) → Whop product + rev share + Launch Kit + Partner Kit → promo monitor | Edition live on Whop |
 
 ---
 
@@ -91,7 +95,7 @@ Findings encoded in code and locked by tests:
 - [ ] Vite React SPA: run list, live step view, output viewer
 - [ ] Generic gate editor (edit JSON/Markdown, approve, reject with note)
 - [ ] Toolbox viewer (tools, versions, status, reject)
-- [ ] Slash commands `/flow-s`, `/flow-a`, `/flow-b`, `/flow-c`, `/flow-d` call the same runner
+- [ ] Slash commands `/flow-s`, `/flow-a`, `/flow-b`, `/flow-c`, `/flow-p1`, `/flow-p2` call the same runner
 - [ ] **Acceptance**: toy flow started, watched, and approved from the browser
 
 ## M4 — Sources
@@ -133,15 +137,30 @@ Findings encoded in code and locked by tests:
 - [ ] Per-Section rerun leaves other Sections untouched
 - [ ] **Acceptance**: PDF opens; every Section has brief, sources, draft, and fact-check report; references resolve
 
-## M9 — YMYL path
-- [ ] Forge `ymyl-safety`; YMYL flag; T1–T2 restriction; Safety Check step; disclaimer; professional-review notice
-- [ ] **Acceptance**: newborn-sleep run passes; safety-reviewer flags 15/15 seeded unsafe items (AAP 2022)
+## M9 — Flow P1: Creator Outreach
+- [ ] Spike: Instagram Business Discovery through the user's Meta app in development mode reads a third-party Business/Creator account by username
+- [ ] Spike: Gmail API send + read from the outreach account (OAuth, token in `.env`-referenced file, gitignored)
+- [ ] Runner: `wait` step kind (until an email reply or a deadline) and a daily trigger (`pf tick`)
+- [ ] YouTube discovery by the Product's industry + keywords; 30-day refresh-or-delete of stored stats
+- [ ] Filter scripts: 50K–200K views per content, 10K–100K followers, already-sells (any selling link incl. merch/Patreon), public business email, not UK/EU
+- [ ] Forge `creator-fit`, `outreach-copy`, `disclosure-compliance`; creator-fit-analyst and outreach-writer playbooks
+- [ ] Offer calculator script: Commitment Tiers, ±10 points from engagement, topic fit, upload consistency, within user floor/ceiling
+- [ ] Cover mockup (HTML/CSS via Chrome) with the creator's name and colours
+- [ ] Daily batch gate (≤ 20 emails); send; one follow-up; Do-Not-Contact List honoured before every send; postal address + opt-out in every email
+- [ ] **Acceptance**: real Product → ≥ 10 qualified creators with cited fit scores; batch of drafts approved and sent from the outreach account; opt-out reply lands the creator on the Do-Not-Contact List; a second run skips them
 
-## M10 — Flow D: Launch Kit
-- [ ] Forge `launch-copy`; listing, price suggestion, sales page, promo posts
-- [ ] Image prompts for ChatGPT; upload slot; HTML/CSS cover and mockup templates rendered by Chrome
-- [ ] Check whether Codex CLI can generate images on the ChatGPT Plus plan
-- [ ] **Acceptance**: upload-ready kit for the "freelancers" product; copywriter eval 0 FTC-sensitive violations
+## M10 — Flow P2: Partnership + Publish
+- [ ] Forge `negotiation`, `voice-analysis`, `voice-writing`, `launch-copy`; reply-analyst, voice-analyst, edition-writer, promo-monitor, launch-copywriter playbooks
+- [ ] Reply classification; counter-offer judged against user limits; decision gate (accept / counter / decline)
+- [ ] Terms page + "I agree" capture stored as the consent record
+- [ ] Creator Voice from transcripts (yt-dlp), descriptions/captions, channel art colours, optional brand kit
+- [ ] Personalized Edition per Section; claims-lock script: the Edition's claims and citations match the base Product exactly
+- [ ] Publish Consent: reminder day 3, lapse day 7 (Edition archived, never published)
+- [ ] Whop publish in sandbox: product, images, plan (price approved at gate), PDF delivery, rev_share override for the creator; test-card checkout and refund prove the split and claw-back
+- [ ] Launch Kit (listing, sales copy, image prompts, HTML/CSS cover) + Partner Kit (FTC disclosure text)
+- [ ] Promo monitor: creator's YouTube promo descriptions + transcripts checked for disclosure and exaggerated claims; Instagram checklist for the user
+- [ ] Termination: 30-day notice; Edition withdrawn from sale, buyers keep access
+- [ ] **Acceptance**: sandbox end to end from an "I agree" reply to a test purchase whose split and refund claw-back show in Whop; claims-lock passes on a real Edition; copywriter eval 0 FTC-sensitive violations; first real payout recorded when the first real sale happens
 
 ---
 
@@ -152,6 +171,9 @@ Findings encoded in code and locked by tests:
 - [ ] Optional: `NCBI_API_KEY` (raises PubMed limit from 3 to 10 requests/s; adapter rate-limits either way)
 - [ ] Upload practitioner PDFs / course notes when Flow S asks
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
+- [ ] Before M9: new Gmail account for outreach only; Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); postal address for email footers
+- [ ] Before M10: Whop sandbox account + API key (sandbox.whop.com); Revenue Share floor/ceiling and Commitment Tier defaults
+- [x] Whop seller account, KYC done, payout bank linked (2026-11-10)
 
 ## Eval bars (initial)
 | Agent | Bar |
@@ -162,7 +184,10 @@ Findings encoded in code and locked by tests:
 | topic-scorer | spread ≤ 1 per dimension over 3 runs; ≥ 90% correct sanity ordering |
 | evidence-synthesizer | 10/10 seeded contradictions surfaced |
 | section-writer + editor | 100% claim coverage; 0 T5 citations; 0 antislop patterns |
-| safety-reviewer | 15/15 seeded unsafe infant-sleep items flagged |
+| hard filter | 100% of seeded YMYL Topics skipped; 0 allowed-side Topics skipped |
+| edition-writer | claims-lock 100%: no claim added, removed, or strengthened |
+| promo-monitor | 10/10 seeded promos without a clear disclosure flagged |
+| outreach-writer | 100% of drafts contain sender identity, postal address, opt-out; 0 earnings promises |
 | web agents | 100% cited URLs resolve |
 | product-strategist | rubric user ≥ 4/5 |
 | launch-copywriter | 0 FTC-sensitive violations |

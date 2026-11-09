@@ -20,10 +20,16 @@ export const OUTPUT_SCHEMAS: Record<string, z.ZodType | null> = {
   ClaimsTable: null,
   SectionDraft: null,
   FactCheckReport: null,
-  SafetyReport: null,
   EditedSection: null,
   AssetSet: null,
-  // Flow D — M10
+  // Flow P1 — M9
+  CreatorFitList: null,
+  OutreachDrafts: null,
+  // Flow P2 — M10
+  ReplyAssessment: null,
+  CreatorVoiceProfile: null,
+  EditionSection: null,
+  PromoCheck: null,
   LaunchKitCopy: null,
   // Flow S — M5
   SkillScope: null,

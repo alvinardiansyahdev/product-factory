@@ -1,10 +1,10 @@
 ---
-agent: safety-reviewer
+agent: outreach-writer
 status: stub
 mandatory_steps: []
 ---
 
-# safety-reviewer playbook
+# outreach-writer playbook
 
 Status: stub. Produced by the Skill Forge from how human professionals do this job, traced like a Skill.
 

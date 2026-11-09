@@ -153,3 +153,35 @@ Do not edit the passages below. Add new material as a new dated section.
 > agent's while working most likely to create a tools to helps them working, every agents must have a toolbox, every tool that created are stored in toolbox, they can reuse or modify so not necessary create new tools unless there's no tool available based on their needs.
 >
 > every agents have its own playbook like how they working, how they doing it's job, how they deliver the jobs, making sure every agent works in any call any turns are the same
+
+## U7 — Creator Partnership (2026-11-10)
+Verbatim user message. Design decisions derived from it: `docs/design/creator-partnership.md`.
+
+> Partnership
+> Filter the creator to be partner with, key is Industry + Keyword:
+> Around 50K - 200K views per content
+> Check Followers, make sure around 10K - 100K Followers (Micro Creator)
+> Find creator who’s not create money from their own product
+> Business email in bio
+>
+> 50-50 or 70-30 Share, just let’s AI Decide, it’s a win-win anyway:
+> the creator don’t need to create product
+> i don’t need to find audience
+> just targeting 0.5% of 50K-200K audience each influencers, creating product that is 99.5% will be ignored is ridiculously easy
+>
+> How to reach out:
+> create Influencer finders using Industry + Keyword based on our products.
+> the influencer must pass all 4 filters.
+> automate to reach out the Influencers using AI
+> filter out every day who is willing to partnership
+> i just decide to accept continue or decline with 50-50 scheme
+> continue to implementation give them the products link and anything that we both got the share.
+>
+> Personalise
+> Create personalized product for the influencer, create a product in:
+> The creator’s tone
+> The creator’s voice
+> The creator’s branding
+>
+> Publish
+> Integrate the store to the Whop to publish and deliver, automate the store page creation, icon, cover etc

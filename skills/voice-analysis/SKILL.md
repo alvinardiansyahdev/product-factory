@@ -1,11 +1,11 @@
 ---
-name: ymyl-safety
+name: voice-analysis
 status: stub
-summary: Safety review of health, money, and legal advice
-source_directions: Search rater guidelines (YMYL); official health and finance bodies; PIF TICK
+summary: Describing a person's voice and brand from their own content
+source_directions: Stylometry and register research; brand voice guideline practice
 ---
 
-# ymyl-safety
+# voice-analysis
 
 Status: stub. No rules yet. Content is built by the Skill Forge from traced Sources, never from model memory.
 
