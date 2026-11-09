@@ -106,7 +106,18 @@ Targeting about 0.5% of a creator's audience is enough.
   Voice. Cost about $0.04 per creator; the free plan ($5/month, no card) covers ~125
   creators a month. The user accepted that this breaks Instagram's terms (Apify carries the
   account risk, not the user). Only creators the user picked are fetched. The public
-  privacy page says data may come from third-party data providers. Creators need a Whop account with KYC to
+  privacy page says data may come from third-party data providers.
+  Spike 2026-11-10 (`npm run spike:instagram-apify -- natgeo --download`): PASS in 20 s for
+  ~$0.03 (1 profile + 10 reels). Returned bio, followers, external URL, business category,
+  reels with videoPlayCount/videoViewCount, likes, captions, videoUrl and audioUrl (audio is
+  enough for Whisper), paidPartnership flag. The "about" add-on returned no country and
+  was not charged, so Instagram region (UK/EU filter) needs another signal or the user's
+  judgement. Our own download of a reel from videoUrl worked (5 MB).
+- P31 Whop: `/plans` is deprecated since 2026-09-24; use `/variants`. API key permissions
+  (from Whop's OpenAPI): access_pass:create/update, plan:create/update,
+  experience:create/attach, courses:update, affiliate:create/update/basic:read,
+  payment:basic:read, member:basic:read, developer:manage_webhook (optional). Never grant
+  payout:* or payment:charge; refunds stay manual (no payment:manage). Creators need a Whop account with KYC to
   withdraw (written into the terms and onboarding). Verified in sandbox in M10.
 - P24 A Partnership is formalised by a one-page terms document (Revenue Share and Commitment
   Tier, FTC disclosure duty, 30-day termination, Edition withdrawal at the end) and the
