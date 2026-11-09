@@ -112,12 +112,17 @@ Targeting about 0.5% of a creator's audience is enough.
   reels with videoPlayCount/videoViewCount, likes, captions, videoUrl and audioUrl (audio is
   enough for Whisper), paidPartnership flag. The "about" add-on returned no country and
   was not charged, so Instagram region (UK/EU filter) needs another signal or the user's
-  judgement. Our own download of a reel from videoUrl worked (5 MB).
+  judgement. Our own download of a reel from videoUrl worked (5 MB). Micro creator check
+  (@corespear, run by the user): PASS, 23,982 followers, 10 reels, median 21,547 views, no
+  bio email; it would fail the 50K–200K views filter, which shows the filter is computable.
 - P31 Whop: `/plans` is deprecated since 2026-09-24; use `/variants`. API key permissions
   (from Whop's OpenAPI): access_pass:create/update, plan:create/update,
   experience:create/attach, courses:update, affiliate:create/update/basic:read,
   payment:basic:read, member:basic:read, developer:manage_webhook (optional). Never grant
-  payout:* or payment:charge; refunds stay manual (no payment:manage). Creators need a Whop account with KYC to
+  payout:* or payment:charge; refunds stay manual (no payment:manage). Sandbox key
+  verified 2026-11-10 (200 on sandbox-api, 401 on production). `GET /products` without
+  `company_id` returns other sellers' public products, so every call must pass our
+  company id. Creators need a Whop account with KYC to
   withdraw (written into the terms and onboarding). Verified in sandbox in M10.
 - P24 A Partnership is formalised by a one-page terms document (Revenue Share and Commitment
   Tier, FTC disclosure duty, 30-day termination, Edition withdrawal at the end) and the
