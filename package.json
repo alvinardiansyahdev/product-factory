@@ -12,6 +12,7 @@
     "agents:readme": "tsx src/core/agents-readme.ts",
     "spike:isolation": "tsx spikes/isolation.ts",
     "spike:instagram": "tsx spikes/instagram.ts",
+    "spike:instagram-apify": "tsx spikes/instagram-apify.ts",
     "pf": "tsx src/cli.ts"
   },
   "dependencies": {

@@ -97,7 +97,16 @@ Targeting about 0.5% of a creator's audience is enough.
   graph.facebook.com). So Instagram in v1 is manual: the user enters followers, views of a
   few posts, and the bio email when adding a creator; after a Partnership starts, the
   creator supplies post links, captions, and a brand kit for the Creator Voice. The Meta app
-  (`npm run spike:instagram`) is added later if the hold lifts. Scraping stays out. Creators need a Whop account with KYC to
+  (`npm run spike:instagram`) is added later if the hold lifts.
+- P30 (2026-11-10, supersedes P29's "scraping stays out") Instagram data comes from Apify
+  (apify/instagram-profile-scraper with the about add-on for country, and
+  apify/instagram-reel-scraper, 10 reels, no paid transcript/video add-ons): bio,
+  followers, external URL, email, country, reels with views and captions, video URLs. We
+  download a few videos ourselves and transcribe them locally (Whisper) for the Creator
+  Voice. Cost about $0.04 per creator; the free plan ($5/month, no card) covers ~125
+  creators a month. The user accepted that this breaks Instagram's terms (Apify carries the
+  account risk, not the user). Only creators the user picked are fetched. The public
+  privacy page says data may come from third-party data providers. Creators need a Whop account with KYC to
   withdraw (written into the terms and onboarding). Verified in sandbox in M10.
 - P24 A Partnership is formalised by a one-page terms document (Revenue Share and Commitment
   Tier, FTC disclosure duty, 30-day termination, Edition withdrawal at the end) and the
