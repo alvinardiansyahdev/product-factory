@@ -7,7 +7,7 @@ import { allPrivateShelves, listVersions, privateShelf, readSource, register, re
 
 // User-side Toolbox management behind `pf toolbox …`.
 
-function find(root: string, toolRef: string): ToolVersion {
+export function findTool(root: string, toolRef: string): ToolVersion {
   const m = /^([a-z][a-z0-9-]*)\/([a-z][a-z0-9-]*)(?:@v(\d+))?$/.exec(toolRef);
   if (!m) throw new Error(`expected <agent|shared>/<tool>[@v<N>], got '${toolRef}'`);
   const [, owner, name, version] = m;
@@ -27,14 +27,14 @@ export function listTools(root: string): string[] {
 }
 
 export function rejectTool(root: string, toolRef: string, note: string): string {
-  const v = find(root, toolRef);
+  const v = findTool(root, toolRef);
   rejectVersion(v, note, new Date().toISOString());
   return `rejected ${ref(v)}; agents now get the previous usable version, if any`;
 }
 
 // Copies a private Tool version to the shared shelf as that shared Tool's next version.
 export function promoteTool(root: string, toolRef: string): string {
-  const v = find(root, toolRef);
+  const v = findTool(root, toolRef);
   if (v.shelf.kind === "shared") throw new Error(`${ref(v)} is already shared`);
   if (v.status === "rejected") throw new Error(`${ref(v)} is rejected`);
   const shared = sharedShelf(root);
@@ -43,9 +43,11 @@ export function promoteTool(root: string, toolRef: string): string {
   return `promoted ${ref(v)} -> ${ref(register(shared, staged, manifest))}`;
 }
 
-export function promotionCandidates(root: string): string[] {
+export type CandidateGroup = { tool: string; wanted_by: string[]; needs: string[] };
+
+export function candidateGroups(root: string): CandidateGroup[] {
   const file = join(root, ...CANDIDATES_FILE);
-  if (!existsSync(file)) return ["(no candidates)"];
+  if (!existsSync(file)) return [];
   const seen = new Map<string, { wanted_by: Set<string>; needs: Set<string> }>();
   for (const line of readFileSync(file, "utf8").split("\n").filter(Boolean)) {
     const c = JSON.parse(line) as { tool: string; wanted_by: string; need: string };
@@ -54,7 +56,13 @@ export function promotionCandidates(root: string): string[] {
     e.needs.add(c.need);
     seen.set(c.tool, e);
   }
-  return [...seen].map(([tool, e]) => `${tool}  wanted by ${[...e.wanted_by].join(", ")}  needs: ${[...e.needs].map((n) => JSON.stringify(n)).join("; ")}\n  approve with: pf toolbox promote ${tool}`);
+  return [...seen].map(([tool, e]) => ({ tool, wanted_by: [...e.wanted_by], needs: [...e.needs] }));
+}
+
+export function promotionCandidates(root: string): string[] {
+  const groups = candidateGroups(root);
+  if (groups.length === 0) return ["(no candidates)"];
+  return groups.map((g) => `${g.tool}  wanted by ${g.wanted_by.join(", ")}  needs: ${g.needs.map((n) => JSON.stringify(n)).join("; ")}\n  approve with: pf toolbox promote ${g.tool}`);
 }
 
 export const buildImage = () => `image ready: ${ensureImage()}`;

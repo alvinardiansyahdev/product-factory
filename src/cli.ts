@@ -1,5 +1,5 @@
 // pf — product-factory runner CLI.
-//   pf run <flow.yaml> --input <file.json | inline JSON> [--root <dir>]
+//   pf run <flow.yaml> --input <file.json | inline JSON> [--root <dir>] [--detach]
 //   pf resume <runId> [--allow-drift]
 //   pf status <runId>
 //   pf approve <runId> <stepPath> [--edited <file.json>] [--note <text>]
@@ -10,10 +10,9 @@
 //   pf toolbox promote <agent>/<tool>[@vN] [--root <dir>]
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
-import { claudeInvoker } from "./core/agent-call.ts";
-import type { Registry } from "./core/registry.ts";
+import { depsFor as loadDeps, spawnDriver } from "./core/driver.ts";
 import { decideGate, rerunFrom, resumeRun, startRun, type RunnerDeps } from "./core/runner.ts";
 import { RunStore } from "./core/state.ts";
 import { buildImage, listTools, promoteTool, promotionCandidates, rejectTool } from "./toolbox/admin.ts";
@@ -21,12 +20,7 @@ import { buildImage, listTools, promoteTool, promotionCandidates, rejectTool } f
 const repo = fileURLToPath(new URL("..", import.meta.url));
 const workspace = resolve(process.env.PF_WORKSPACE ?? `${repo}/workspace`);
 
-async function depsFor(root: string): Promise<RunnerDeps> {
-  const registryPath = resolve(root, "registry.ts");
-  if (!existsSync(registryPath)) throw new Error(`no registry.ts in ${root}`);
-  const mod = (await import(pathToFileURL(registryPath).href)) as { registry: Registry };
-  return { root, workspace, registry: mod.registry, invokeAgent: claudeInvoker };
-}
+const depsFor = (root: string): Promise<RunnerDeps> => loadDeps(root, workspace);
 
 function readJsonArg(value: string): unknown {
   return JSON.parse(existsSync(value) ? readFileSync(value, "utf8") : value);
@@ -53,15 +47,20 @@ async function main(): Promise<void> {
       edited: { type: "string" },
       note: { type: "string" },
       "allow-drift": { type: "boolean" },
+      detach: { type: "boolean" },
     },
   });
   const [command, a, b] = positionals;
   switch (command) {
     case "run": {
-      if (!a || !values.input) throw new Error("usage: pf run <flow.yaml> --input <file|json> [--root dir]");
+      if (!a || !values.input) throw new Error("usage: pf run <flow.yaml> --input <file|json> [--root dir] [--detach]");
       const deps = await depsFor(resolve(values.root ?? repo));
       const runId = startRun(a, readJsonArg(values.input), deps);
       console.log(`started ${runId}`);
+      if (values.detach) {
+        console.log(`driven by process ${spawnDriver(workspace, runId)}; watch it at http://127.0.0.1:${process.env.PF_PORT ?? 4317}/#/runs/${runId} (npm run web)`);
+        return;
+      }
       await resumeRun(runId, deps);
       printStatus(runId);
       return;

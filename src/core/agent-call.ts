@@ -30,7 +30,7 @@ export const TOOLBOX_RULES = [
   "2. If a result fits (score of 0.5 or more and the purpose matches), call `toolbox_run` with it. Use `toolbox_describe` first if you need its input_schema.",
   "3. If one of your Tools almost fits, modify it: `toolbox_describe` it, then `toolbox_propose` under the same name with the changed code and tests.",
   "4. Only if nothing fits, `toolbox_propose` a new Tool, then `toolbox_run` it. Explain in `why_not_existing` why close matches do not fit.",
-  "Tools run in a sandbox with your input files at /work (read-only) and no internet unless the Tool declares `network_reason`.",
+  "Your input files are in your current working directory; read them there by name. Inside a Tool's sandbox the same files appear at /work (read-only), a path that exists only for Tool code. Tools have no internet unless they declare `network_reason`.",
   "A proposal needs passing tests; if it is rejected, read the error, fix the code or tests, and propose again.",
   "",
 ];

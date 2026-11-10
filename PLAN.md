@@ -16,8 +16,8 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 | M0 | Scaffold + isolation spike | – | done |
 | M1 | Runner core | M0 | done |
 | M2 | Toolbox | M1 | done |
-| M3 | Web UI shell | M1 (parallel with M2) | todo (next) |
-| M4 | Sources | M1 | todo |
+| M3 | Web UI shell | M1 (parallel with M2) | done 2026-11-10 |
+| M4 | Sources | M1 | todo (next) |
 | M5 | Skill Forge (Flow S) | M2, M3, M4 | todo |
 | M6 | Flow A — Opportunity Research | M5 | todo |
 | M7 | Flow B — Product Strategist | M6 | todo |
@@ -96,12 +96,16 @@ Findings:
 - Podman 6 rootless picks its default network itself, so "network allowed" means omitting `--network none` rather than naming a driver.
 
 ## M3 — Web UI shell (parallel with M2)
-- [ ] Hono server: REST + SSE run progress
-- [ ] Vite React SPA: run list, live step view, output viewer
-- [ ] Generic gate editor (edit JSON/Markdown, approve, reject with note)
-- [ ] Toolbox viewer (tools, versions, status, reject)
-- [ ] Slash commands `/flow-s`, `/flow-a`, `/flow-b`, `/flow-c`, `/flow-p1`, `/flow-p2` call the same runner
-- [ ] **Acceptance**: toy flow started, watched, and approved from the browser
+- [x] Hono server on 127.0.0.1 (`npm run web`, port 4317): REST + SSE snapshots of the run list and of each run, rebuilt from disk — `src/server/`. Writes require JSON and a loopback Host header (blocks cross-site posts and DNS rebinding); step paths and file names cannot leave the run directory.
+- [x] Runs are driven by detached `pf resume` processes (`src/core/driver.ts`), never inside the server: a run survives a server restart, the run lock is handed to the child at spawn, and the UI shows which process drives a run, or offers Resume when none does. `pf run --detach` uses the same path.
+- [x] Vite React SPA (`web/`): start a run from any flow (input prefilled from `flows/<name>.input.json`), run list, live step tree including foreach iterations, live agent activity (tool calls, text, result) parsed from the growing `raw-attempt-N.jsonl`, output viewer, rejected attempts, playbook trace, Toolbox calls, log, raw files, rerun from a step
+- [x] Generic gate editor: JSON or Markdown content, "Approve with edits", reject only with a note; approval resumes the run on its own
+- [x] Toolbox viewer: all versions with status, runs ok/total, code, tests, recent runs; reject a version with a note; promote to shared; promotion candidates
+- [x] Slash commands `/flow-s`, `/flow-a`, `/flow-b`, `/flow-c`, `/flow-p1`, `/flow-p2` (`.claude/commands/`) start runs with `pf run --detach`; until a flow file exists they name the milestone that builds it
+- [x] **Acceptance** (2026-11-10): `npm run spike:web` 10/10 in headless Chrome against the real pipeline (server → detached driver → real `claude -p`): the toy flow was started from the form, the page showed `summarize` running and its tool calls live, the gate editor opened, the JSON was edited and approved, and the disk shows the edit in the gate output and in `assemble` (`20261110T002657-toy-3b75`, screenshots `web-*.png` in the run dir). `/flow-a` checked with a real `claude -p` (reports M6); `pf run --detach` reached the gate on its own. `npm test` 236/236; both typechecks clean.
+
+Findings:
+- The toolbox rule "input files at /work" led the haiku agent to `Read /work/text.json` before the real path (seen live in the activity view). The rule now says files are in the working directory and `/work` exists only inside Tool code; the next run read the right paths first (one observation).
 
 ## M4 — Sources
 - [ ] YouTube Data API (search, metadata, comments)

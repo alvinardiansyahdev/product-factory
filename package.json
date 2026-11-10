@@ -7,24 +7,37 @@
   },
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web",
     "lint:agents": "vitest run src/core/agents.lint.test.ts",
     "agents:readme": "tsx src/core/agents-readme.ts",
     "spike:isolation": "tsx spikes/isolation.ts",
     "spike:toolbox": "tsx spikes/toolbox.ts",
     "spike:instagram": "tsx spikes/instagram.ts",
     "spike:instagram-apify": "tsx spikes/instagram-apify.ts",
-    "pf": "tsx src/cli.ts"
+    "pf": "tsx src/cli.ts",
+    "web:build": "vite build --config web/vite.config.ts",
+    "web": "npm run web:build && tsx src/server/main.ts",
+    "web:dev": "vite --config web/vite.config.ts",
+    "spike:web": "tsx spikes/web.ts"
   },
   "dependencies": {
+    "@hono/node-server": "2.1.6",
     "ajv": "^8.20.0",
+    "hono": "4.13.17",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "puppeteer-core": "25.16.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
+    "vite": "8.3.7",
     "vitest": "^5.1.0"
   }
 }

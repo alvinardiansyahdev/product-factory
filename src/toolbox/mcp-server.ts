@@ -21,7 +21,7 @@ export const MCP_TOOLS = [
   },
   {
     name: "toolbox_run",
-    description: "Run a Tool in the sandbox. Your input files are at /work (read-only); files the Tool writes to /out are kept. Returns the Tool's JSON output.",
+    description: "Run a Tool in the sandbox. Inside the Tool, your input files are at /work (read-only) and files it writes to /out are kept. Returns the Tool's JSON output.",
     inputSchema: obj({ tool: { type: "string" }, version: { type: "integer", minimum: 1 }, args: { description: "Input matching the Tool's input_schema." } }, ["tool", "args"]),
   },
   {

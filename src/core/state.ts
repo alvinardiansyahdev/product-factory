@@ -33,7 +33,7 @@ export type RunRecord = z.infer<typeof RunRecord>;
 
 const now = () => new Date().toISOString();
 
-function isAlive(pid: number): boolean {
+export function isAlive(pid: number): boolean {
   try {
     process.kill(pid, 0);
     return true;
@@ -77,15 +77,24 @@ export class RunStore {
   // One process drives a run at a time. A lock left by a dead process (e.g. after kill -9)
   // is taken over; a lock held by a live process is refused.
   acquireLock(): () => void {
+    const holder = this.lockHolder();
+    if (holder !== undefined && holder !== process.pid) throw new Error(`run ${this.runId} is being driven by process ${holder}`);
+    this.claimLock(process.pid);
+    return () => rmSync(join(this.dir, "run.lock"), { force: true });
+  }
+
+  // The live process driving this run, if any.
+  lockHolder(): number | undefined {
     const file = join(this.dir, "run.lock");
-    if (existsSync(file)) {
-      const pid = Number(readFileSync(file, "utf8").trim());
-      if (Number.isInteger(pid) && pid > 0 && pid !== process.pid && isAlive(pid)) {
-        throw new Error(`run ${this.runId} is being driven by process ${pid}`);
-      }
-    }
-    writeFileSync(file, `${process.pid}\n`);
-    return () => rmSync(file, { force: true });
+    if (!existsSync(file)) return undefined;
+    const pid = Number(readFileSync(file, "utf8").trim());
+    return Number.isInteger(pid) && pid > 0 && isAlive(pid) ? pid : undefined;
+  }
+
+  // Lets a parent hand the lock to a driver process it just spawned, so nothing else can
+  // start driving the run while that child boots.
+  claimLock(pid: number): void {
+    writeFileSync(join(this.dir, "run.lock"), `${pid}\n`);
   }
 
   run(): RunRecord {
@@ -146,4 +155,14 @@ export class RunStore {
     walk("");
     return out;
   }
+}
+
+export function listRunIds(workspace: string): string[] {
+  const dir = join(workspace, "runs");
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && existsSync(join(dir, d.name, "run.json")))
+    .map((d) => d.name)
+    .sort()
+    .reverse();
 }
