@@ -26,6 +26,7 @@ const app = createApp({
 });
 
 if (!existsSync(join(dist, "index.html"))) console.warn("web/dist is missing; run `npm run web:build` (npm run web does it for you)");
+app.all("/api/*", (c) => c.json({ error: `no API route ${c.req.method} ${c.req.path}; restart the server if the web UI is newer than it` }, 404));
 app.use("/*", serveStatic({ root: dist }));
 app.get("*", serveStatic({ root: dist, path: "index.html" }));
 

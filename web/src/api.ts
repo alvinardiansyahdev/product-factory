@@ -2,7 +2,13 @@ import { useEffect, useState } from "react";
 
 export async function api<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(path, init);
-  const body = (await res.json()) as T & { error?: string };
+  const text = await res.text();
+  let body: T & { error?: string };
+  try {
+    body = JSON.parse(text) as T & { error?: string };
+  } catch {
+    throw new Error(`The server answered ${path} with ${res.status} and no JSON. Restart it with npm run web.`);
+  }
   if (!res.ok) throw new Error(body.error ?? res.statusText);
   return body;
 }
