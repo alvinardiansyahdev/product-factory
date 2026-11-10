@@ -52,6 +52,8 @@ export const PlaybookFront = z.strictObject({
 export const SkillFront = z.strictObject({
   name: slug,
   status: ArtifactStatus,
+  // 0 = built by hand to bootstrap the Forge; 1+ = built by Flow S.
+  generation: z.number().int().min(0).optional(),
   summary: z.string().min(1),
   source_directions: z.string().min(1),
 });

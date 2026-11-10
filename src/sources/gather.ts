@@ -7,6 +7,7 @@ import type { SourceCandidate, TextSegment } from "./model.ts";
 import { pubmedSummaries, SCHOLARLY, unpaywall, type ScholarlyDb, type ScholarlyOptions } from "./scholarly.ts";
 import type { SourceRegistry } from "./store.ts";
 import { parseTrendsCsv, summarizeTimeline } from "./trends.ts";
+import { fetchWebPage, htmlToPage, webCandidate } from "./web.ts";
 import { commentsSource, searchYoutube, youtubeComments } from "./youtube.ts";
 
 export type GatherReport = { ids: string[]; created: number; merged: number; errors: { db: string; error: string }[] };
@@ -195,4 +196,24 @@ export function addTrendsCsv(reg: SourceRegistry, file: string, csv = readFileSy
   });
   reg.save();
   return { id, type: t.type, summary: { top: t.top.slice(0, 10), rising: t.rising.slice(0, 10) } };
+}
+
+export type WebKind = "web_page" | "guideline" | "book";
+
+export async function addWebPage(http: Http, reg: SourceRegistry, url: string, kind: WebKind = "web_page", via = `web:${url}`): Promise<{ id: string; segments: number; title: string }> {
+  const page = await fetchWebPage(http, url);
+  if (!page.segments.length) throw new Error(`no text found at ${url}`);
+  const { id } = reg.add(webCandidate(page, via, kind));
+  reg.saveText({ source_id: id, origin: url, segments: page.segments });
+  reg.save();
+  return { id, segments: page.segments.length, title: page.title };
+}
+
+// For sites that refuse scripted clients: the owner saves the page from a browser and imports it.
+export function addSavedHtml(reg: SourceRegistry, file: string, url: string, kind: WebKind = "web_page"): { id: string; segments: number; title: string } {
+  const page = { url, ...htmlToPage(readFileSync(file, "utf8"), url) };
+  const { id } = reg.add(webCandidate(page, `saved-html:${basename(file)}`, kind));
+  reg.saveText({ source_id: id, origin: `saved copy of ${url}`, segments: page.segments });
+  reg.save();
+  return { id, segments: page.segments.length, title: page.title };
 }

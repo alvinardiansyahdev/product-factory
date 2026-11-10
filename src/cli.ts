@@ -8,7 +8,8 @@
 //   pf toolbox list | candidates | build-image [--root <dir>]
 //   pf toolbox reject <agent|shared>/<tool>[@vN] --note <text> [--root <dir>]
 //   pf toolbox promote <agent>/<tool>[@vN] [--root <dir>]
-//   pf sources search | youtube | transcript | fulltext | pdf | trends | list  (see src/sources/cli.ts)
+//   pf sources search | youtube | transcript | fulltext | pdf | web | html | trends | list  (src/sources/cli.ts)
+//   pf forge grep | quote | vet | lint | trace | verify  (src/forge/cli.ts)
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -16,6 +17,7 @@ import { parseArgs } from "node:util";
 import { depsFor as loadDeps, spawnDriver } from "./core/driver.ts";
 import { decideGate, rerunFrom, resumeRun, startRun, type RunnerDeps } from "./core/runner.ts";
 import { RunStore } from "./core/state.ts";
+import { forgeCli } from "./forge/cli.ts";
 import { sourcesCli } from "./sources/cli.ts";
 import { buildImage, listTools, promoteTool, promotionCandidates, rejectTool } from "./toolbox/admin.ts";
 
@@ -41,7 +43,8 @@ function printStatus(runId: string): void {
 }
 
 async function main(): Promise<void> {
-  if (process.argv[2] === "sources") return sourcesCli(process.argv.slice(3), workspace);
+  if (process.argv[2] === "sources") return sourcesCli(process.argv.slice(3), workspace, repo);
+  if (process.argv[2] === "forge") return forgeCli(process.argv.slice(3), repo, workspace);
   const { values, positionals } = parseArgs({
     allowPositionals: true,
     options: {
@@ -112,7 +115,7 @@ async function main(): Promise<void> {
       return;
     }
     default:
-      throw new Error("commands: run, resume, status, approve, reject, rerun, toolbox, sources");
+      throw new Error("commands: run, resume, status, approve, reject, rerun, toolbox, sources, forge");
   }
 }
 

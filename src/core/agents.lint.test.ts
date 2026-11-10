@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { loadAgents, loadSkills, PLAYBOOK_HEADINGS } from "./agents.ts";
 import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import { renderAgentsReadme } from "./agents-readme.ts";
+import { checkSourcingBar, loadArtifact, renderTrace } from "../forge/lint.ts";
 
 const root = fileURLToPath(new URL("../..", import.meta.url));
 const agents = loadAgents(root);
@@ -56,6 +57,20 @@ describe("skills", () => {
     expect(existsSync(join(skill.dir, "trace.md"))).toBe(true);
     const pack: unknown = JSON.parse(readFileSync(join(skill.dir, "source-pack.json"), "utf8"));
     expect(Array.isArray(pack)).toBe(true);
+  });
+});
+
+describe("sourcing bar (non-stub skills)", () => {
+  const built = [...skills.values()].filter((s) => s.front.status !== "stub");
+  it("a skill with rules is not left marked stub (so the bar applies to it)", () => {
+    const unmarked = [...skills.values()].filter((s) => s.front.status === "stub" && loadArtifact(s).rules.length > 0).map((s) => s.front.name);
+    expect(unmarked).toEqual([]);
+  });
+  it.each(built.map((s) => [s.front.name, s] as const))("%s: meets the bar (pf forge lint)", (_, skill) => {
+    expect(checkSourcingBar(loadArtifact(skill)).problems).toEqual([]);
+  });
+  it.each(built.map((s) => [s.front.name, s] as const))("%s: trace.md is current (pf forge trace)", (_, skill) => {
+    expect(readFileSync(join(skill.dir, "trace.md"), "utf8")).toBe(renderTrace(loadArtifact(skill)));
   });
 });
 

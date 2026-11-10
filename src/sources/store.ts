@@ -5,7 +5,8 @@ import { Source, SourceText, type SourceCandidate, type SourceIds, type TierDeci
 import { classifyTier } from "./tiering.ts";
 
 // Tier decisions made by these deciders survive later merges; rule/heuristic ones are recomputed.
-const KEPT_DECIDERS = new Set(["owner", "vetter"]);
+// "gen0" is the hand vetting done while building generation-0 forge Skills.
+const KEPT_DECIDERS = new Set(["owner", "vetter", "gen0"]);
 
 export function normUrl(u: string): string {
   try {
@@ -56,8 +57,17 @@ export class SourceRegistry {
   private sources: Source[];
   private index = new Map<string, string>();
 
-  constructor(readonly dir: string) {
-    const file = join(dir, "sources.json");
+  private readonly file: string;
+  private readonly textDir: string;
+
+  // A Skill keeps its Source Pack as source-pack.json in git and its full texts outside git.
+  constructor(
+    readonly dir: string,
+    opts: { file?: string; textDir?: string } = {},
+  ) {
+    this.file = join(dir, opts.file ?? "sources.json");
+    this.textDir = opts.textDir ?? join(dir, "text");
+    const file = this.file;
     this.sources = existsSync(file) ? z.array(Source).parse(JSON.parse(readFileSync(file, "utf8"))) : [];
     for (const s of this.sources) this.indexSource(s);
   }
@@ -150,19 +160,19 @@ export class SourceRegistry {
 
   save() {
     mkdirSync(this.dir, { recursive: true });
-    const file = join(this.dir, "sources.json");
+    const file = this.file;
     writeFileSync(`${file}.tmp`, `${JSON.stringify(this.sources, null, 2)}\n`);
     renameSync(`${file}.tmp`, file);
   }
 
   saveText(text: SourceText) {
     this.require(text.source_id);
-    mkdirSync(join(this.dir, "text"), { recursive: true });
-    writeFileSync(join(this.dir, "text", `${text.source_id}.json`), `${JSON.stringify(SourceText.parse(text), null, 2)}\n`);
+    mkdirSync(this.textDir, { recursive: true });
+    writeFileSync(join(this.textDir, `${text.source_id}.json`), `${JSON.stringify(SourceText.parse(text), null, 2)}\n`);
   }
 
   text(id: string): SourceText | undefined {
-    const f = join(this.dir, "text", `${id}.json`);
+    const f = join(this.textDir, `${id}.json`);
     return existsSync(f) ? SourceText.parse(JSON.parse(readFileSync(f, "utf8"))) : undefined;
   }
 }

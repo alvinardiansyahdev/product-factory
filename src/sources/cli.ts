@@ -1,28 +1,31 @@
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { loadSourceKeys, sourceHttp } from "./config.ts";
-import { addPdfUpload, addTranscript, addTrendsCsv, fetchFullText, gatherYoutube, searchScholarly } from "./gather.ts";
+import { addPdfUpload, addSavedHtml, addTranscript, addTrendsCsv, addWebPage, fetchFullText, gatherYoutube, searchScholarly, type WebKind } from "./gather.ts";
 import { SCHOLARLY, type ScholarlyDb } from "./scholarly.ts";
+import { skillRegistry } from "../forge/skillpack.ts";
 import { SourceRegistry } from "./store.ts";
 
-export const SOURCES_USAGE = `pf sources <command> [--into <dir>]   (default dir: workspace/sources)
+export const SOURCES_USAGE = `pf sources <command> [--into <dir> | --skill <skill>]   (default dir: workspace/sources)
   search <query> [--db openalex,pubmed,europepmc,semanticscholar,crossref] [--limit N]
   youtube <query> [--limit N] [--comments N]
   transcript <youtube url or id>
   fulltext <S###>
   pdf <file.pdf> [--title <text>]
+  web <url> [--kind web_page|guideline|book]
+  html <saved-page.html> --url <original url> [--kind ...]   (for sites that block scripts)
   trends <multiTimeline.csv | relatedQueries.csv>
   list`;
 
-export async function sourcesCli(argv: string[], workspace: string): Promise<void> {
+export async function sourcesCli(argv: string[], workspace: string, root: string): Promise<void> {
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { into: { type: "string" }, db: { type: "string" }, limit: { type: "string" }, comments: { type: "string" }, title: { type: "string" } },
+    options: { skill: { type: "string" }, url: { type: "string" }, kind: { type: "string" }, into: { type: "string" }, db: { type: "string" }, limit: { type: "string" }, comments: { type: "string" }, title: { type: "string" } },
   });
   const [command, ...rest] = positionals;
   const arg = rest.join(" ");
-  const reg = new SourceRegistry(resolve(values.into ?? join(workspace, "sources")));
+  const reg = values.skill ? skillRegistry(root, workspace, values.skill) : new SourceRegistry(resolve(values.into ?? join(workspace, "sources")));
   const limit = values.limit ? Number(values.limit) : undefined;
   const need = (what: string) => {
     if (!arg) throw new Error(`usage:\n${SOURCES_USAGE}\nmissing ${what}`);
@@ -66,6 +69,15 @@ export async function sourcesCli(argv: string[], workspace: string): Promise<voi
     case "pdf": {
       const r = await addPdfUpload(reg, resolve(need("file")), values.title ? { title: values.title } : {});
       console.log(`${r.id}: ${r.pages} pages`);
+      return;
+    }
+    case "web":
+    case "html": {
+      const kind = (values.kind ?? "web_page") as WebKind;
+      if (!["web_page", "guideline", "book"].includes(kind)) throw new Error("--kind is web_page, guideline, or book");
+      if (command === "html" && !values.url) throw new Error("html needs --url <original page url>");
+      const r = command === "web" ? await addWebPage(http(), reg, need("url"), kind) : addSavedHtml(reg, resolve(need("file")), values.url!, kind);
+      console.log(`${r.id}: ${r.segments} paragraphs, "${r.title}"`);
       return;
     }
     case "trends": {

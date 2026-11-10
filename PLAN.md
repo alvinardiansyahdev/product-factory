@@ -17,8 +17,8 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 | M1 | Runner core | M0 | done |
 | M2 | Toolbox | M1 | done |
 | M3 | Web UI shell | M1 (parallel with M2) | done 2026-11-10 |
-| M4 | Sources | M1 | done 2026-11-10 (fallback tiering open, see M4) |
-| M5 | Skill Forge (Flow S) | M2, M3, M4 | todo (next) |
+| M4 | Sources | M1 | done 2026-11-10 |
+| M5 | Skill Forge (Flow S) | M2, M3, M4 | in progress |
 | M6 | Flow A — Opportunity Research | M5 | todo |
 | M7 | Flow B — Product Strategist | M6 | todo |
 | M8 | Flow C — Product Build | M7 | todo |
@@ -121,11 +121,12 @@ Findings:
   - Fixture tests: 30 parser/registry/tier tests against recorded real responses (`npm run sources:fixtures` re-records).
   - Live smoke `npm run spike:sources`: all checks pass. OpenAlex, PubMed, Europe PMC, and Crossref return sources. One paper asked everywhere merges into one Source via 4 databases. Every PMID gets PubMed types. An open-access PDF is fetched and split into 10 pages. YouTube returns 5 videos and 21 comments. A yt-dlp transcript merges into the same video Source. No key or email is written to disk.
   - Tiering eval: 358 PubMed records, 12 strata, split dev/test by PMID hash (`evals/tiering/`). On the test split, the production pipeline (OpenAlex record → registry → PubMed types by PMID) tiers **167/167 = 100%**, live.
-  - Without PubMed types (title + abstract + OpenAlex type only, what a non-PubMed paper gets), the fallback scores **82.0% on test** (85.9% dev), below 95%. The misses are mostly letters and editorials with research-like titles and no abstract. 19 of 167 were over-tiered, mostly T4 → T3. Open question for the owner: should heuristic tiers (`tier.by = "heuristic"`) need vetter confirmation before backing a claim (M5/M8)?
+  - Without PubMed types (title + abstract + OpenAlex type only, what a non-PubMed paper gets), the fallback scores **82.0% on test** (85.9% dev), below 95%. The misses are mostly letters and editorials with research-like titles and no abstract. 19 of 167 were over-tiered, mostly T4 → T3. Resolved 2026-11-10: heuristic tiers need vetter or owner confirmation before backing a claim (ADR 0002 amendment).
 
 ## M5 — Skill Forge (Flow S)
 - [ ] Forge agents: skill-architect, source-scout, source-vetter, knowledge-extractor, skill-smith, skill-auditor
-- [ ] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user
+- [ ] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user. Owner decision 2026-11-10: gen-0 meets the full sourcing bar (≥ 10 sources, ≥ 3 types, ≥ 2 quotes per rule), not a lighter one
+- [ ] Heuristic tiers need source-vetter or owner confirmation before backing a claim (ADR 0002 amendment, owner approved 2026-11-10)
 - [ ] `flows/flow-s.yaml`
 - [ ] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`
 - [ ] Eval harness `pf eval <agent>`; results by date, model, and content hashes
