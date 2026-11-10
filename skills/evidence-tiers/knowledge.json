@@ -1,0 +1,326 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S001",
+    "locator": "¶259 (§5.1.1 Study design)",
+    "quote": "randomized trials without important limitations provide high quality evidence",
+    "point": "Trials without important limitations start as high quality",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K002",
+    "source_id": "S001",
+    "locator": "¶260 (§5.1.1 Study design)",
+    "quote": "observational studies without special strengths or important limitations provide low quality evidence",
+    "point": "Observational studies start as low quality",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K003",
+    "source_id": "S001",
+    "locator": "¶229 (§5.1 Factors determining the quality of evidence)",
+    "quote": "The GRADE approach to rating the quality of evidence begins with the study design (trials or observational studies) and then addresses five reasons to possibly rate down the quality of evidence and three to possibly rate up the quality.",
+    "point": "Certainty starts from study design, then five reasons to rate down and three to rate up",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K004",
+    "source_id": "S001",
+    "locator": "¶615 (§5.3. Factors that can increase the quality of the evidence)",
+    "quote": "The decision to rate up should only rarely be made if serious limitations are present in any of these areas.",
+    "point": "Rate down before considering rating up; rating up is rare when limitations exist",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K005",
+    "source_id": "S001",
+    "locator": "¶221 (§5. Quality of evidence)",
+    "quote": "We are very confident that the true effect lies close to that of the estimate of the effect.",
+    "point": "High certainty means the true effect lies close to the estimate",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K006",
+    "source_id": "S001",
+    "locator": "¶227 (§5. Quality of evidence)",
+    "quote": "We have very little confidence in the effect estimate: The true effect is likely to be substantially different from the estimate of effect",
+    "point": "Very low certainty means the true effect is likely substantially different",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K007",
+    "source_id": "S001",
+    "locator": "¶30 (§1. Overview of the GRADE Approach)",
+    "quote": "The GRADE approach is a system for rating the quality of a body of evidence in systematic reviews and other evidence syntheses",
+    "point": "GRADE rates a body of evidence, not a single study",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K008",
+    "source_id": "S001",
+    "locator": "¶252 (§5.1 Factors determining the quality of evidence)",
+    "quote": "grading the quality of evidence involves judgements which are not exclusive. Therefore, GRADE is not a quantitative system for grad",
+    "point": "Grading is judgement, not arithmetic",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K009",
+    "source_id": "S002",
+    "locator": "¶6 (§Key Points:)",
+    "quote": "GRADE assessments of certainty are determined through consideration of five domains: risk of bias, inconsistency, indirectness, imprecision and publication bias. For evidence from non-randomized studies and rarely randomized studies, assessments can then be upgraded through consideration of three further domains.",
+    "point": "Five downgrading domains; upgrading mainly for non-randomized evidence",
+    "stance": "supports",
+    "text_sha": "c33c0023990e4178"
+  },
+  {
+    "id": "K010",
+    "source_id": "S002",
+    "locator": "¶319 (§14.2.1 The GRADE approach)",
+    "quote": "Usually, certainty rating will fall by one level for each factor, up to a maximum of three levels for all factors.",
+    "point": "Usually one level down per serious problem, up to three levels",
+    "stance": "supports",
+    "text_sha": "c33c0023990e4178"
+  },
+  {
+    "id": "K011",
+    "source_id": "S002",
+    "locator": "¶368 (§14.2.2 Domains that can lead to decreasing the certainty level of a body of evid)",
+    "quote": "One could imagine a situation in which randomized trials were available, but all or virtually all of these limitations would be present, and in serious form.",
+    "point": "Even randomized evidence can end very low when limitations are severe",
+    "stance": "supports",
+    "text_sha": "c33c0023990e4178"
+  },
+  {
+    "id": "K012",
+    "source_id": "S003",
+    "locator": "¶113 (§8.3 Bias arising from the randomization process)",
+    "quote": "randomization avoids the influence of either known or unknown prognostic factors (factors that predict the outcome, such as severity of illness or presence of comorbidities) on the assignment of individual participants to intervention groups.",
+    "point": "Randomization balances known and unknown prognostic factors",
+    "stance": "supports",
+    "text_sha": "a0386ab48c32f0f9"
+  },
+  {
+    "id": "K013",
+    "source_id": "S004",
+    "locator": "¶6",
+    "quote": "all of them focused on showing weaker study designs in the bottom (basic science and case series), followed by case-control and cohort studies in the middle, then randomised controlled trials (RCTs), and at the very top, systematic reviews and meta-analysis.",
+    "point": "Classic pyramid order: case series, cohort/case-control, RCTs, then systematic reviews",
+    "stance": "supports",
+    "text_sha": "21560b7e0f6338f2"
+  },
+  {
+    "id": "K014",
+    "source_id": "S004",
+    "locator": "¶10 (§Rationale for modification 1)",
+    "quote": "Study design alone appears to be insufficient on its own as a surrogate for risk of bias.",
+    "point": "Study design alone is an insufficient surrogate for risk of bias",
+    "stance": "supports",
+    "text_sha": "21560b7e0f6338f2"
+  },
+  {
+    "id": "K015",
+    "source_id": "S004",
+    "locator": "¶13 (§Rationale for modification 2)",
+    "quote": "remove systematic reviews from the top of the pyramid and use them as a lens through which other types of studies should be seen (ie, appraised and applied).",
+    "point": "Systematic reviews are a lens for appraising the studies they include",
+    "stance": "supports",
+    "text_sha": "21560b7e0f6338f2"
+  },
+  {
+    "id": "K016",
+    "source_id": "S015",
+    "locator": "¶5",
+    "quote": "The hierarchy basically shows that the best quality evidence we have comes from systematic reviews, followed by trials, then observational studies. Expert opinion is the lowest form of evidence.",
+    "point": "Order: systematic reviews, trials, observational; expert opinion lowest",
+    "stance": "supports",
+    "text_sha": "84fde90cd56580b0"
+  },
+  {
+    "id": "K017",
+    "source_id": "S015",
+    "locator": "¶32 (§Case-series and expert opinion)",
+    "quote": "Whilst they can be very helpful in terms of providing context, they are subjective in nature and so they don't provide a strong form of evidence.",
+    "point": "Expert opinion is subjective and not strong evidence",
+    "stance": "supports",
+    "text_sha": "84fde90cd56580b0"
+  },
+  {
+    "id": "K018",
+    "source_id": "S016",
+    "locator": "¶4 (§Short of time? Read the key takeaways.)",
+    "quote": "Systematic reviews and meta-analyses sit at the top, followed by randomized controlled trials, observational studies, animal studies, mechanistic reasoning, and finally anecdotes, which provide the weakest evidence despite being widely cited.",
+    "point": "Anecdotes are the weakest evidence",
+    "stance": "supports",
+    "text_sha": "b96b4a42155d4031"
+  },
+  {
+    "id": "K019",
+    "source_id": "S016",
+    "locator": "¶5 (§Short of time? Read the key takeaways.)",
+    "quote": "By randomly assigning participants to groups, they ensure that traits (both measured and unmeasured) average out",
+    "point": "Randomization averages out measured and unmeasured traits",
+    "stance": "supports",
+    "text_sha": "b96b4a42155d4031"
+  },
+  {
+    "id": "K020",
+    "source_id": "S016",
+    "locator": "¶6 (§Short of time? Read the key takeaways.)",
+    "quote": "Beta-carotene appeared to prevent lung cancer in observational studies, but later randomized trials showed it actually increased cancer rates",
+    "point": "Confounded observational findings were reversed by trials (beta-carotene)",
+    "stance": "supports",
+    "text_sha": "b96b4a42155d4031"
+  },
+  {
+    "id": "K021",
+    "source_id": "S016",
+    "locator": "¶7 (§Short of time? Read the key takeaways.)",
+    "quote": "Meta-analyses can include low-quality studies, combine incomparable research, or reflect publication bias toward positive results",
+    "point": "Meta-analyses can include low-quality studies or reflect publication bias",
+    "stance": "supports",
+    "text_sha": "b96b4a42155d4031"
+  },
+  {
+    "id": "K022",
+    "source_id": "S019",
+    "locator": "¶2 (§What does it mean?)",
+    "quote": "The hierarchy of evidence is an attempt to rank different types of studies based on the rigour of the research methods used.",
+    "point": "Hierarchy ranks designs by rigour; start with systematic reviews",
+    "stance": "supports",
+    "text_sha": "095959939e7b8cc7"
+  },
+  {
+    "id": "K023",
+    "source_id": "S004",
+    "locator": "¶8",
+    "quote": "heterogeneity (clinical, methodological or statistical) is an inherent limitation of meta-analyses that can be minimised or explained but never eliminated.",
+    "point": "Meta-analyses carry heterogeneity that can never be eliminated",
+    "stance": "qualifies",
+    "text_sha": "21560b7e0f6338f2"
+  },
+  {
+    "id": "K024",
+    "source_id": "S005",
+    "locator": "¶4 (§Abstract)",
+    "quote": "this model is usually inappropriate for the evaluation of safety outcomes of therapeutic interventions in the postmarketing setting.",
+    "point": "A rigid hierarchy is usually inappropriate for post-marketing safety outcomes",
+    "stance": "qualifies",
+    "text_sha": "90a1ba3bec7c0d41"
+  },
+  {
+    "id": "K025",
+    "source_id": "S019",
+    "locator": "¶11 (§What are the implications for teachers?)",
+    "quote": "The hierarchy is not absolute. A well-conducted observational study may provide more compelling evidence about a teaching strategy than a poorly conducted RCT",
+    "point": "A well-conducted observational study can beat a poor RCT",
+    "stance": "qualifies",
+    "text_sha": "095959939e7b8cc7"
+  },
+  {
+    "id": "K026",
+    "source_id": "S020",
+    "locator": "00:01",
+    "quote": "Authors use something called the certainty of evidence to explain how confident they are in the results.",
+    "point": "Certainty of evidence expresses how confident authors are that a result is true",
+    "stance": "supports",
+    "text_sha": "d8204c7daa130bf6"
+  },
+  {
+    "id": "K027",
+    "source_id": "S020",
+    "locator": "00:32",
+    "quote": "Then they look at five different factors that can make them less sure about the truth of the result.",
+    "point": "GRADE starts by assuming the result is true, then checks five factors that lower confidence",
+    "stance": "supports",
+    "text_sha": "d8204c7daa130bf6"
+  },
+  {
+    "id": "K028",
+    "source_id": "S022",
+    "locator": "16:47",
+    "quote": "these single studies are not only assessed for how good they are or risk of bias. They are assessed for all of the great domains",
+    "point": "Certainty is judged per study across all GRADE domains, not only risk of bias",
+    "stance": "supports",
+    "text_sha": "05da8ed1f0b5e4a1"
+  },
+  {
+    "id": "K029",
+    "source_id": "S022",
+    "locator": "25:12",
+    "quote": "very low certainty evidence is interpreted as that the intervention may reduce or increase depending on the direction of the effect the outcome but this um evidence is very uncertain",
+    "point": "Very low certainty is reported as 'may' with the evidence very uncertain",
+    "stance": "supports",
+    "text_sha": "05da8ed1f0b5e4a1"
+  },
+  {
+    "id": "K030",
+    "source_id": "S024",
+    "locator": "02:10",
+    "quote": "provide uh, some guidance that deals with the across a body of evidence, so the review level, um, indirectness rating.",
+    "point": "Indirectness is rated both for single studies and across the body of evidence",
+    "stance": "supports",
+    "text_sha": "a5a60b9659051804"
+  },
+  {
+    "id": "K031",
+    "source_id": "S026",
+    "locator": "01:34",
+    "quote": "Randomize controlled trials, on the other hand, require the most rigorous methodology to eliminate bias",
+    "point": "RCTs need the most rigorous methods to eliminate bias",
+    "stance": "supports",
+    "text_sha": "4b9b1793da354b91"
+  },
+  {
+    "id": "K032",
+    "source_id": "S026",
+    "locator": "03:12",
+    "quote": "If a review is a systematic review or if it is a meta-analysis it will be clearly marked as one. It will state what it is",
+    "point": "A systematic review must say it is one and list its methods; a literature review is not one",
+    "stance": "supports",
+    "text_sha": "4b9b1793da354b91"
+  },
+  {
+    "id": "K033",
+    "source_id": "S026",
+    "locator": "02:06",
+    "quote": "The reasons systematic reviews sit at the top of the pyramid is because they follow rigorous methods when analyzing and assessing original research.",
+    "point": "Systematic reviews top the pyramid because of their rigorous methods",
+    "stance": "supports",
+    "text_sha": "4b9b1793da354b91"
+  },
+  {
+    "id": "K034",
+    "source_id": "S028",
+    "locator": "01:06",
+    "quote": "So even though this would probably be considered a reliable source, it is the lowest level of the Levels of Evidence pyramid, because we don't actually have any evidence.",
+    "point": "An expert's experience-based opinion is the lowest level because it has no evidence",
+    "stance": "supports",
+    "text_sha": "a53a8ddc752d39a9"
+  },
+  {
+    "id": "K035",
+    "source_id": "S015",
+    "locator": "¶32 (§Case-series and expert opinion)",
+    "quote": "expert opinion papers often don't include any analysis.",
+    "point": "Case series and expert opinion sit at the bottom",
+    "stance": "supports",
+    "text_sha": "84fde90cd56580b0"
+  },
+  {
+    "id": "K036",
+    "source_id": "S001",
+    "locator": "¶35 (§1. Overview of the GRADE Approach)",
+    "quote": "A systematic search is preformed to identify all relevant studies",
+    "point": "A systematic review rests on a systematic search for all relevant studies",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  }
+]

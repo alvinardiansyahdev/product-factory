@@ -10,6 +10,7 @@ export const FORGE_USAGE = `pf forge <command>
   grep <skill> <S###> <regex> [--context N]     find passages in a Source's text
   quote <skill> <S###> --point <text> [--stance supports|qualifies|contradicts] -- <verbatim quote>
   vet <skill> <S###> <T1..T5> --reason <text>   set a tier after reading the Source
+  drop <skill> <S###> --reason <text>           exclude an off-topic or unusable Source
   lint [skill]                                  check the sourcing bar
   trace <skill>                                 regenerate trace.md
   verify <skill>                                re-check every quote against the stored texts
@@ -78,6 +79,14 @@ export async function forgeCli(argv: string[], root: string, workspace: string):
       reg.setTier(sourceId, { tier, reason: values.reason, by: "gen0" });
       reg.save();
       console.log(`${sourceId} -> ${tier}`);
+      return;
+    }
+    case "drop": {
+      const reg = skillRegistry(root, workspace, skill().front.name);
+      if (!sourceId || !values.reason) throw new Error("usage: pf forge drop <skill> <S###> --reason <text>");
+      reg.exclude(sourceId, values.reason);
+      reg.save();
+      console.log(`${sourceId} excluded: ${values.reason}`);
       return;
     }
     case "lint": {

@@ -1,1 +1,917 @@
-[]
+[
+  {
+    "kind": "guideline",
+    "title": "GRADE handbook",
+    "ids": {
+      "url": "https://gdt.gradepro.org/app/handbook/handbook.html"
+    },
+    "authors": [],
+    "venue": "gdt.gradepro.org",
+    "signals": {},
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "GRADE Working Group's official handbook: the published methodological standard",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://gdt.gradepro.org/app/handbook/handbook.html"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Chapter 14: Completing ‘Summary of findings’ tables and grading the certainty of the evidence",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-14"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S002",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook chapter: official methodological guidance of Cochrane",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-14"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Chapter 8: Assessing risk of bias in a randomized trial",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-08"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S003",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook chapter: official methodological guidance of Cochrane",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-08"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "New evidence pyramid",
+    "ids": {
+      "doi": "10.1136/ebmed-2016-110401",
+      "pmid": "27339128",
+      "pmcid": "PMC4975798"
+    },
+    "authors": [
+      "Murad MH",
+      "Asi N",
+      "Alsawas M",
+      "Alahdab F"
+    ],
+    "year": 2016,
+    "venue": "Evidence-based medicine",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T4",
+      "reason": "Peer-reviewed methods commentary (BMJ EBM, Murad et al.): expert opinion, no data",
+      "by": "gen0"
+    },
+    "found_via": [
+      "pubmed:new evidence pyramid Murad"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "From a pyramid to an amphitheatre (triangle to circle): embracing the totality of evidence for the postmarketing evaluation of the safety of therapeutic interventions",
+    "ids": {
+      "doi": "10.1136/bmjopen-2025-103538",
+      "pmid": "41248384",
+      "pmcid": "PMC12588021"
+    },
+    "authors": [
+      "Shakir S",
+      "Lane S"
+    ],
+    "year": 2025,
+    "venue": "BMJ open",
+    "abstract": "Objectives To propose a novel approach to evidence-based medicine (EBM) for medication safety. To critically evaluate the appropriateness of the traditional pyramid hierarchy of evidence for pharmacovigilance. Key arguments For over three decades, the traditional pyramid hierarchy of evidence has guided the practice of EBM, primarily in evaluating the efficacy of medications. While the traditional pyramid has a place in evaluating evidence for efficacy outcomes, this model is usually inappropriate for the evaluation of safety outcomes of therapeutic interventions in the postmarketing setting. In the context of pharmacovigilance, a rigid hierarchy fails to accommodate the complexity and diversity of data required for evaluation of medication safety.This article critically evaluates the appropriateness of this traditional hierarchy of evidence for decision-making in pharmacovigilance and argues for using a non-hierarchical approach to how evidence is appraised in this context. It explores the expanding role of real-world data (RWD) and real-world evidence, which increasingly contribute to therapeutic decision-making in the postmarketing setting, noting that clinical trials and real-world studies are complementary rather than competitive. To address the limitations of the traditional EBM model in the context of pharmacovigilance, we propose an 'amphitheatre (circular) approach' which embraces the totality of evidence available for the safety of an intervention with no rigid hierarchy and emphasises the integration of diverse data sources to answer research questions and provide healthcare. Conclusions The amphitheatre of evidence offers a more flexible, inclusive and pragmatic alternative to the traditional pyramid hierarchy for assessing safety outcomes in pharmacovigilance. By embracing the totality of evidence, this model uses a more holistic approach to support clinical decision-making and protection of public health. While this review is focused on pharmacotherapeutic interventions in the postmarketing setting, the proposed novel approach may be generalised to a broader evaluation of therapeutic and diagnostic interventions.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12588021?pdf=render",
+    "metrics": {
+      "citations": 2
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T4",
+      "reason": "Peer-reviewed narrative review (BMJ Open 2025): expert synthesis",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:new evidence pyramid Murad"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Conceptualizing the evidence pyramid for use in clinical practice: a narrative literature review",
+    "ids": {
+      "pmid": "41425288",
+      "pmcid": "PMC12716892"
+    },
+    "authors": [
+      "Nolet PS",
+      "Emary PC",
+      "Murray J",
+      "Harris GH",
+      "Gleberzon B",
+      "Chopra A",
+      "De Ciantis M",
+      "Overton R"
+    ],
+    "year": 2025,
+    "venue": "The Journal of the Canadian Chiropractic Association",
+    "abstract": "Objective To explore contemporary iterations of the evidence pyramid as applied in evidence-based practice. Methods We searched for articles published in PubMed, Web of Science, and Scopus databases between 2016 and 2024 that assessed the evidence pyramid and its application in clinical practice. Title/abstract and full-text screening were conducted by one reviewer to determine eligibility, followed by data extraction and analysis to summarize themes. Results Of 83 full-text articles identified, 28 were included. Extracted information centred on three common themes: (1) use of the evidence pyramid as a guide, not a rigid tool; 2) importance of the clinical question; and (3) necessity of clinical expertise to integrate research findings into clinical decision-making. Conclusion Preliminary findings of our review suggest that, when applying the evidence pyramid in practice, clinicians should consider context (i.e., the clinical question, best available evidence, patient preferences, and clinical circumstances), to optimize clinical decision-making and patient outcomes. Author’s note This paper is one of seven in a series exploring contemporary perspectives on the application of the evidence-based framework in chiropractic care. The Evidence Based Chiropractic Care (EBCC) initiative aims to support chiropractors in their delivery of optimal patient-centred care. We encourage readers to review all papers in the series.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12716892?pdf=render",
+    "metrics": {
+      "citations": 2
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "europepmc:new evidence pyramid Murad"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Alfalfa-Yolo: a boundary-aware lightweight framework for real-time weed detection in alfalfa fields",
+    "ids": {
+      "doi": "10.3389/fpls.2026.1955970",
+      "pmid": "42959195",
+      "pmcid": "PMC13716862"
+    },
+    "authors": [
+      "Wang J",
+      "Li K",
+      "Zhou T",
+      "Xu Y",
+      "Gao Y",
+      "Li C",
+      "Zhao Y"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in plant science",
+    "abstract": "Accurate weed detection in alfalfa fields is hindered by morphological similarity between crops and weeds at the seedling stage, substantial scale variation across weed targets, and degradation of fine spatial information during feature resampling. To address these challenges, Alfalfa-Yolo is proposed as a boundary-aware compact detection framework integrating three complementary components. The Edge-Perception Global Transfer Network (EPGTNet) uses bidirectional Sobel responses and cross-layer transmission to preserve edge-related high-frequency cues in deeper semantic features. The Multi-Scale Adaptive Feature Pyramid Network (MSAFPN) replaces static concatenation with attention-guided aggregation to adaptively regulate multi-scale contributions. The Enhanced Channel Shuffle Upsampling Module (ECSM) combines depthwise convolution, channel shuffle, and spatial shift to enhance local spatial representation after upsampling. On the self-constructed alfalfa-field dataset comprising 1,100 independent original field images, Alfalfa-Yolo achieves 77.6% mAP@0.5 and 55.9% mAP@0.5:0.95 with 2.67 M parameters. Independent-dataset benchmarking on CottonWeedDet12 and ImageWeeds confirms that the architecture remains competitive after target-dataset retraining, while a separate zero-shot cross-dataset protocol directly evaluates transfer without target-domain training. Deployment tests on NVIDIA RTX 4090, NVIDIA Orin NX, and RK3588 further characterize the accuracy-efficiency trade-off under different hardware and quantization settings. These results indicate that Alfalfa-Yolo provides a compact and practically deployable solution for real-time weed localization in alfalfa fields.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13716862?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:new evidence pyramid Murad"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The levels of evidence and their role in evidence-based medicine",
+    "ids": {
+      "doi": "10.1097/prs.0b013e318219c171",
+      "pmid": "21701348",
+      "pmcid": "PMC3124652"
+    },
+    "authors": [
+      "Burns PB",
+      "Rohrich RJ",
+      "Chung KC"
+    ],
+    "year": 2011,
+    "venue": "Plastic and reconstructive surgery",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ]
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:levels of evidence and their role in evidence-based medicine"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Exercise in the treatment of rotator cuff impingement: a systematic review and a synthesized evidence-based rehabilitation protocol",
+    "ids": {
+      "doi": "10.1016/j.jse.2008.06.004",
+      "pmid": "18835532"
+    },
+    "authors": [
+      "Kuhn JE"
+    ],
+    "year": 2009,
+    "venue": "Journal of shoulder and elbow surgery",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "pubmed:levels of evidence and their role in evidence-based medicine"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "GRADE guidelines: 3. Rating the quality of evidence",
+    "ids": {
+      "doi": "10.1016/j.jclinepi.2010.07.015",
+      "pmid": "21208779"
+    },
+    "authors": [
+      "Balshem H",
+      "Helfand M",
+      "Schünemann HJ",
+      "Oxman AD",
+      "Kunz R",
+      "Brozek J",
+      "Vist GE",
+      "Falck-Ytter Y",
+      "Meerpohl J",
+      "Norris S",
+      "Guyatt GH"
+    ],
+    "year": 2011,
+    "venue": "Journal of clinical epidemiology",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:GRADE guidelines rating the quality of evidence"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update",
+    "ids": {
+      "doi": "10.1089/sur.2024.137",
+      "pmid": "38990709"
+    },
+    "authors": [
+      "Huston JM",
+      "Barie PS",
+      "Dellinger EP",
+      "Forrester JD",
+      "Duane TM",
+      "Tessier JM",
+      "Sawyer RG",
+      "Cainzos MA",
+      "Rasa K",
+      "Chipman JG",
+      "Kao LS",
+      "Pieracci FM",
+      "Colling KP",
+      "Heffernan DS",
+      "Lester J",
+      "Therapeutics and Guidelines Committee"
+    ],
+    "year": 2024,
+    "venue": "Surgical infections",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Practice Guideline"
+      ]
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review, Practice Guideline",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "pubmed:GRADE guidelines rating the quality of evidence"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations",
+    "ids": {
+      "doi": "10.1136/bmj.39489.470347.ad",
+      "pmid": "18436948",
+      "pmcid": "PMC2335261"
+    },
+    "authors": [
+      "Guyatt GH",
+      "Oxman AD",
+      "Vist GE",
+      "Kunz R",
+      "Falck-Ytter Y",
+      "Alonso-Coello P",
+      "Schünemann HJ",
+      "GRADE Working Group"
+    ],
+    "year": 2008,
+    "venue": "BMJ (Clinical research ed.)",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:GRADE guidelines rating the quality of evidence"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+    "ids": {
+      "doi": "10.1089/thy.2016.0229",
+      "pmid": "27521067"
+    },
+    "authors": [
+      "Ross DS",
+      "Burch HB",
+      "Cooper DS",
+      "Greenlee MC",
+      "Laurberg P",
+      "Maia AL",
+      "Rivkees SA",
+      "Samuels M",
+      "Sosa JA",
+      "Stan MN",
+      "Walter MA"
+    ],
+    "year": 2016,
+    "venue": "Thyroid : official journal of the American Thyroid Association",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Practice Guideline",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "pubmed:GRADE guidelines rating the quality of evidence"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "GRADE guidelines: 1. Introduction-GRADE evidence profiles and summary of findings tables",
+    "ids": {
+      "doi": "10.1016/j.jclinepi.2010.04.026",
+      "pmid": "21195583"
+    },
+    "authors": [
+      "Guyatt G",
+      "Oxman AD",
+      "Akl EA",
+      "Kunz R",
+      "Vist G",
+      "Brozek J",
+      "Norris S",
+      "Falck-Ytter Y",
+      "Glasziou P",
+      "DeBeer H",
+      "Jaeschke R",
+      "Rind D",
+      "Meerpohl J",
+      "Dahm P",
+      "Schünemann HJ"
+    ],
+    "year": 2011,
+    "venue": "Journal of clinical epidemiology",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:GRADE guidelines rating the quality of evidence"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Types of Study Designs in Health Research: The Evidence Hierarchy",
+    "ids": {
+      "url": "https://www.theanalysisfactor.com/study-designs-health-research-evidence-hierarchy/"
+    },
+    "authors": [
+      "guest contributer"
+    ],
+    "year": 2021,
+    "venue": "The Analysis Factor",
+    "signals": {},
+    "id": "S015",
+    "tier": {
+      "tier": "T4",
+      "reason": "Statistician-authored explainer (The Analysis Factor): practitioner opinion",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.theanalysisfactor.com/study-designs-health-research-evidence-hierarchy/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "How to Tell Strong Evidence from Weak Evidence",
+    "ids": {
+      "url": "https://www.clearerthinking.org/post/how-to-tell-strong-evidence-from-weak-evidence"
+    },
+    "authors": [
+      "Travis M."
+    ],
+    "year": 2026,
+    "venue": "Clearer Thinking",
+    "signals": {},
+    "id": "S016",
+    "tier": {
+      "tier": "T4",
+      "reason": "Clearer Thinking explainer with cited examples: practitioner opinion",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.clearerthinking.org/post/how-to-tell-strong-evidence-from-weak-evidence"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "6 - Fair Tests of Treatments - EN Testing Treatments interactive",
+    "ids": {
+      "url": "https://en.testingtreatments.org/book/6-fair-tests-treatments/"
+    },
+    "authors": [],
+    "venue": "EN Testing Treatments interactive",
+    "signals": {},
+    "id": "S017",
+    "tier": {
+      "tier": "T4",
+      "reason": "book: expert opinion",
+      "by": "rule"
+    },
+    "found_via": [
+      "web:https://en.testingtreatments.org/book/6-fair-tests-treatments/"
+    ]
+  },
+  {
+    "kind": "book",
+    "title": "8 - Assessing all the relevant, reliable evidence - EN Testing Treatments interactive",
+    "ids": {
+      "url": "https://en.testingtreatments.org/book/8-assessing-relevant-reliable-evidence/"
+    },
+    "authors": [],
+    "venue": "EN Testing Treatments interactive",
+    "signals": {},
+    "id": "S018",
+    "tier": {
+      "tier": "T4",
+      "reason": "book: expert opinion",
+      "by": "rule"
+    },
+    "found_via": [
+      "web:https://en.testingtreatments.org/book/8-assessing-relevant-reliable-evidence/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Research-informed practice: The hierarchy of evidence : My College",
+    "ids": {
+      "url": "https://my.chartered.college/?p=3629"
+    },
+    "authors": [
+      "Gary Jones"
+    ],
+    "venue": "My College",
+    "signals": {},
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "Chartered College of Teaching guidance for teachers: professional body explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://my.chartered.college/?p=3629"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Introduction to GRADE",
+    "ids": {
+      "youtube": "HDTrAwEo4KA",
+      "url": "https://www.youtube.com/watch?v=HDTrAwEo4KA"
+    },
+    "authors": [
+      "Cochrane Complementary Medicine"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Learn more about rating the evidence with the GRADE system. This video is part of Cochrane Complementary Medicine's Evidence for Everyone series making evidence-based medicine easier to understand and more accessible.",
+    "signals": {},
+    "metrics": {
+      "views": 4609,
+      "likes": 97,
+      "comments": 0
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T4",
+      "reason": "Cochrane Complementary Medicine explainer video: official body, educational",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:GRADE certainty of evidence explained",
+      "yt-dlp:HDTrAwEo4KA"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "GRADE Insights: Certainty of Evidence",
+    "ids": {
+      "youtube": "_TLPZQwaCgo",
+      "url": "https://www.youtube.com/watch?v=_TLPZQwaCgo"
+    },
+    "authors": [
+      "GRADE Book"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Small steps to understand a big method",
+    "signals": {},
+    "metrics": {
+      "views": 420,
+      "likes": 14,
+      "comments": 0
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:GRADE certainty of evidence explained"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Introduction to assessing the certainty of evidence with GRADE",
+    "ids": {
+      "youtube": "qbog2ARgAe0",
+      "url": "https://www.youtube.com/watch?v=qbog2ARgAe0"
+    },
+    "authors": [
+      "Cochrane Training"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "This is a recording of a Cochrane Learning Live webinar on \"Introduction to assessing the certainty of evidence with GRADE\", held in April 2026.\n\nPresentation: 0:00\nQ&A: 47:34\n\nPresenter:-\nProfessor Holger Schünemann, Chair of the GRADE Working Group and Co-convenor, Cochrane GRADEing methods group.\n\nSign up for more webinars in the Cochrane Learning Live series and view our archive of previous webinar recordings at https://www.cochrane.org/learn/webinars",
+    "signals": {},
+    "metrics": {
+      "views": 1393,
+      "likes": 26
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T4",
+      "reason": "Cochrane Training webinar by GRADE co-chair: expert explanation of the method",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:GRADE certainty of evidence explained",
+      "yt-dlp:qbog2ARgAe0"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Understanding GRADE in Meta-Analysis: How to Judge Quality of Evidence",
+    "ids": {
+      "youtube": "AV1l_br1MCE",
+      "url": "https://www.youtube.com/watch?v=AV1l_br1MCE"
+    },
+    "authors": [
+      "This Is Why with Dr. Busti"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "GRADE is one of the most widely used systems for evaluating the quality and certainty of evidence in systematic reviews and meta-analyses. In this episode of This Is Why with Dr. Busti, you'll learn how the GRADE approach helps clinicians determine how much confidence they should place in published evidence before changing clinical practice. \n\nUsing a real-world example from Cochrane reviews, Dr. Busti demonstrates how evaluating the certainty of evidence can change the interpretation of the same underlying data and why statistical significance alone does not determine whether evidence is strong enough to influence practice.\n\nTopics Covered:\n- What is the GRADE assessment?\n- Quality and certainty of evidence explained\n- High, moderate, low, and very low certainty\n- Risk of bias, inconsistency, indirectness, imprecision, and publication bias\n- GRADE in Cochrane reviews\n- Summary of Findings tables\n- Why evidence quality matters\n- Critical appraisal of systematic reviews and meta-analyses\n- Applying evidence to patient care\n\nIf you found this episode helpful, subscribe for more evidence-based clinical education from This Is Why with Dr. Busti, where we explain the why so you can master the how.\n\n👉 Get more with a free membership at https://www.thisiswhy.health/\n- Access free downloads from our videos \n- Access deep dive content from Dr. Busti\n- Organize content via playlists & collections\n- Join live Q&A\n- Receive member newsletters\n- Coupons & discounts for exam prep resources\n\nChapter Table of Contents\n0:00 - Introduction\n2:44 - What Is the GRADE Assessment?\n4:04 - How GRADE Rates Certainty of Evidence\n5:36 - From Evidence to Clinical Recommendations\n6:48 - Clinical Example: Heparin vs Placebo in ACS\n9:13 - How GRADE Changed the Interpretation\n12:02 - Core Concepts\n\n👍 If this helped you, please like, subscribe, and share it with a classmate or colleague. That will help this new channel continue producing free, high-yield medical education content.\n\n🔔 Don’t forget to turn on notifications so you don’t miss upcoming lectures in pharmacology, medical rounds, and more!\n\n#GRADE #QualityOfEvidence #SystematicReview #EvidenceBasedMedicine #DrBusti\n\nSpeaker:\nAnthony Busti, MD, PharmD, MSc, FAHA, FNLA, is a licensed healthcare professional and medical educator with over 30 years of experience in clinical practice and academic teaching. He has trained and practiced as a nurse, pharmacist, and physician, bringing a uniquely comprehensive perspective to patient care and medical education.\nDr. Busti is dedicated to advancing evidence-based medicine and helping clinicians understand the underlying “why” behind clinical decisions to improve patient outcomes.\n\nAbout This Channel:\nThis content is created by Anthony Busti, MD, PharmD, MSc, FAHA, FNLA, a board-certified physician with training at Johns Hopkins School of Medicine and University of Oxford and a medical educator for healthcare professionals and students. All material is based on current medical literature and evidence-based guidelines that align with principles of evidence-based medicine (EBM) and Evidence-Based Healthcare (EBHC).\n\nDisclaimer:\nThis content is for educational purposes only and is not medical advice. It does not replace individualized evaluation, diagnosis, or treatment. Always seek the advice of a qualified health provider with questions about a medical condition and never delay care because of educational content.",
+    "signals": {},
+    "metrics": {
+      "views": 12751,
+      "likes": 30,
+      "comments": 3
+    },
+    "id": "S023",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:GRADE certainty of evidence explained"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Evaluating indirectness when rating the certainty of evidence using GRADE",
+    "ids": {
+      "youtube": "Qsjl2rqzlow",
+      "url": "https://www.youtube.com/watch?v=Qsjl2rqzlow"
+    },
+    "authors": [
+      "Cochrane Training"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "This is a recording of a Cochrane Learning Live webinar on \"Evaluating indirectness when rating the certainty of evidence using GRADE\", held in September 2026.\n\nPresentation: 0:00\nQ&A: 42:37\n\nPresenter:-\nProfessor Holger Schünemann, Chair of the GRADE Working Group and Co-convenor, Cochrane GRADEing methods group.\n\nSign up for more webinars in the Cochrane Learning Live series and view our archive of previous webinar recordings at https://www.cochrane.org/learn/webinars",
+    "signals": {},
+    "metrics": {
+      "views": 407,
+      "likes": 5
+    },
+    "id": "S024",
+    "tier": {
+      "tier": "T4",
+      "reason": "Cochrane Training webinar by GRADE working group member: expert explanation",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:GRADE certainty of evidence explained",
+      "yt-dlp:Qsjl2rqzlow"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How GRADE rates the certainty of evidence  #evidencebasedmedicine #GRADEapproach #systematicreview",
+    "ids": {
+      "youtube": "ZPAVNrLkA0Q",
+      "url": "https://www.youtube.com/watch?v=ZPAVNrLkA0Q"
+    },
+    "authors": [
+      "Cochrane Training"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Join our free Cochrane Learning Live webinars and view our free webinar archive at:-  \n\nhttps://www.cochrane.org/learn/webinars",
+    "signals": {},
+    "metrics": {
+      "views": 381,
+      "likes": 2
+    },
+    "id": "S025",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:GRADE certainty of evidence explained"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Levels of Evidence",
+    "ids": {
+      "youtube": "_BOABxNC5q4",
+      "url": "https://www.youtube.com/watch?v=_BOABxNC5q4"
+    },
+    "authors": [
+      "Univ. of Louisville Libraries"
+    ],
+    "year": 2018,
+    "venue": "YouTube",
+    "abstract": "RN to BSN class video on Levels of Evidence in research literature.",
+    "signals": {},
+    "metrics": {
+      "views": 108754,
+      "likes": 828,
+      "comments": 25
+    },
+    "id": "S026",
+    "tier": {
+      "tier": "T4",
+      "reason": "University of Louisville Libraries tutorial: librarian explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:hierarchy of evidence explained levels of evidence",
+      "yt-dlp:_BOABxNC5q4"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Study Studies, Explained by a Nutrition Scientist | Hierarchy of Evidence Series Episode 1",
+    "ids": {
+      "youtube": "N6wonheGGY0",
+      "url": "https://www.youtube.com/watch?v=N6wonheGGY0"
+    },
+    "authors": [
+      "Nourishable"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "How the hierarchy of evidence can shed light on whether drinking soda causes diabetes. Subscribe to Nourishable at https://www.youtube.com/@Nourishable\n\n00:00 Intro\n01:42 Exposure and Outcome Definition\n02:12 Hierarchy Overview\n02:45 Animal and Cell Studies\n03:55 Case Studies\n05:07 Cross-sectional Studies\n07:16 Case-Control Studies\n10:00 Prospective Cohort Studies\n13:12 Randomized Controlled Trials\n16:39 Meta-Analyses\n18:26 Recap\n\nBecome a patron and help Nourishable create more evidence-based nutrition science content! https://www.patreon.com/nourishable\n\nCheck out our whole nutrition study design series: https://www.youtube.com/playlist?list=PLK6oS2Cd-6PF-KDeW46VDBPbo0nmkT2Ww\nCross-sectional Studies: https://youtu.be/FdeqaF9FUjs\nCase-Control Studies: https://youtu.be/w1VdC6kQ9Wg\nProspective Cohort Studies: https://youtu.be/fRBI7QLhEOI\nRandomized Controlled Trials: https://youtu.be/rmsnicDN7gg\nMeta-Analyses: https://youtu.be/DqlKx6DLzHk\nBecome a patron and help Nourishable create more evidence-based nutrition science content! https://www.patreon.com/nourishable\n\nFollow Nourishable to stay up to date on all things nutrition. https://twitter.com/nourishable \nfb.me/nourishable.tv  https://www.instagram.com/nourishable/ \n\nHosting, Research, Writing & Post-Production by Lara Hyde, PhD www.youtube.com/@Nourishable \n\nActors: Patrice Nicole Doherty, Don Smith-Weiss\n\nMusic & Video Production by Robbie Hyde https://www.youtube.com/user/chedderc... \n\nOpening Motion Graphics by Jay Purugganan https://www.c9studio.com/WP/ \n\nThe information in this video is not intended or implied to be a substitute for professional medical advice, diagnosis or treatment. All content, including text, graphics, images and information, contained on or available through this video is for general information purposes only. \n\nScript with in-text citations: bit.ly/3HPrOTF\n\nReferences\nCell Study: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9614934/\nAnimal Study: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4872141/\nCase Study: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3139169/\nCross-Sectional Study: https://pubmed.ncbi.nlm.nih.gov/34558625/\nCase-Control Study: https://eje.bioscientifica.com/view/journals/eje/175/6/605.xml\nProspective Cohort Study: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3095502/\nRandomized Controlled Trial: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9030734/\nMeta-Analysis: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8402166/\nCoffee Meta-Analysis: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5696634/\n \nAdditional Footage: Storyblocks storyblocks.com/\nVideo by Aleks BM",
+    "signals": {},
+    "metrics": {
+      "views": 5443,
+      "likes": 183,
+      "comments": 7
+    },
+    "id": "S027",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:hierarchy of evidence explained levels of evidence"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Levels of Evidence",
+    "ids": {
+      "youtube": "OaOzXEWIXY4",
+      "url": "https://www.youtube.com/watch?v=OaOzXEWIXY4"
+    },
+    "authors": [
+      "Morris Library"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 55074
+    },
+    "id": "S028",
+    "tier": {
+      "tier": "T4",
+      "reason": "University library tutorial video: librarian explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:hierarchy of evidence explained levels of evidence",
+      "yt-dlp:OaOzXEWIXY4"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Levels of Evidence Explained",
+    "ids": {
+      "youtube": "i4zs96KUnfI",
+      "url": "https://www.youtube.com/watch?v=i4zs96KUnfI"
+    },
+    "authors": [
+      "Dr. Brandon Beaber"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "This video explains different levels of evidence in medical research. Individual case reports and case control studies can be misleading and give people false confidence in a treatment.  I give some examples in multiple sclerosis research where a weaker form of evidence is later overturned by a randomized controlled trial.\n\nSelected Sources\n\nBenefit Trial: https://touchneurology.com/multiple-sclerosis/journal-articles/treatment-of-multiple-sclerosis-relationship-between-vitamin-d-and-interferon-%CE%B2-1b/?rl=touchneurology.com/multiple-sclerosis/journal-articles/treatment-of-multiple-sclerosis-relationship-between-vitamin-d-and-interferon-%CE%B2-1b/\nInterferon-gamma ameliorates experimental autoimmune encephalomyelitis by inducing homeostatic adaptation of microglia: https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1191838/full\nIntravenous immunoglobulin in relapsing-remitting multiple sclerosis: https://pubmed.ncbi.nlm.nih.gov/18645164/#:~:text=Methods:%20One%20hundred%20twenty%2Dseven,of%20relapsing%2Dremitting%20multiple%20sclerosis.\nIntravenous Immunoglobulin Treatment Following the First Demyelinating Event Suggestive of Multiple SclerosisA Randomized, Double-Blind, Placebo-Controlled Trial: https://jamanetwork.com/journals/jamaneurology/fullarticle/786792\nA randomized crossover study of bee sting therapy for multiple sclerosis: https://pubmed.ncbi.nlm.nih.gov/16221950/\nThe central vein sign and its clinical evaluation for the diagnosis of multiple sclerosis: a consensus statement from the North American Imaging in Multiple Sclerosis Cooperative: https://www.nature.com/articles/nrneurol.2016.166\nEfficacy and Safety of Extracranial Vein Angioplasty in Multiple SclerosisA Randomized Clinical Trial: https://jamanetwork.com/journals/jamaneurology/fullarticle/2664001#google_vignette\nSerum 25-hydroxyvitamin D levels and risk of multiple sclerosis: https://pubmed.ncbi.nlm.nih.gov/17179460/\nEffect of high-dose simvastatin on brain atrophy and disability in secondary progressive multiple sclerosis (MS-STAT): a randomised, placebo-controlled, phase 2 trial: https://pubmed.ncbi.nlm.nih.gov/24655729/\n\n\nComment or ask questions below! I would be happy to answer! \nSubscribe on YouTube for more videos every Wednesday! \nMake video requests in the comments section! \n\nCheck out my book “Resilience in the Face of Multiple Sclerosis” FREE on Amazon: https://amazon.com/dp/B07WP7H5LK It's about 5 people with MS who live incredible lives, the science and psychology of resilience, mindfulness, and ho’oponopono.  Paperback priced to generate $0 royalty.\n \nDr. Brandon Beaber is a board-certified neurologist with subspecialty training in multiple sclerosis and other immunological diseases of the nervous system. He is a partner in the Southern California Permanente Medical Group and practices in Downey, California (South Los Angeles). He has several publications on MS epidemiology and has participated in clinical trials for MS therapeutics. You can follow him on twitter @Brandon_Beaber where he regularly posts about MS news and research. \n\nFollow me on twitter: https://twitter.com/Brandon_Beaber \n\nMusic: INNER GRACE - Copyright 2018 Wilton Vought Source: Really Really Free Music Link: https://youtu.be/wy9FL1-jup4 T\n\nhe video material by Dr. Brandon Beaber is general educational material on health conditions and is not intended to be used by viewers to diagnose or treat any individual's medical condition. Specifically, this material is not a substitute for individualized diagnostic and treatment advice by a qualified medical/health practitioner, licensed in your jurisdiction, who has access to the relevant information available from diagnostic testing, medical interviews, and a physical examination. To the extent that Dr. Beaber endorses any lifestyle change, behavioral intervention, or supplements, the viewer should consult with a qualified healthcare professional to determine the safety and efficacy of the intervention in light of their individualized information.",
+    "signals": {},
+    "metrics": {
+      "views": 3503,
+      "likes": 138,
+      "comments": 33
+    },
+    "id": "S029",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:hierarchy of evidence explained levels of evidence"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Master the Evidence-Based Pyramid: Ultimate Guide to Healthcare Research Hierarchy",
+    "ids": {
+      "youtube": "Qsw8_koySFs",
+      "url": "https://www.youtube.com/watch?v=Qsw8_koySFs"
+    },
+    "authors": [
+      "Pelstat Consulting"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Unlock the secrets of evaluating healthcare research! In this ultimate guide, we break down the Evidence-Based Pyramid, teaching you how to rank research evidence from expert opinions to systematic reviews and meta-analyses. Perfect for healthcare professionals, researchers, and students aiming to strengthen their evidence-based practice. Like, share, and subscribe for more healthcare research insights!",
+    "signals": {},
+    "metrics": {
+      "views": 1314,
+      "likes": 22,
+      "comments": 1
+    },
+    "id": "S030",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "consulting/marketing channel, no identified expertise",
+    "found_via": [
+      "youtube:hierarchy of evidence explained levels of evidence"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Understanding the Evidence Pyramid in Medical Research",
+    "ids": {
+      "youtube": "xeL6d_JedYc",
+      "url": "https://www.youtube.com/watch?v=xeL6d_JedYc"
+    },
+    "authors": [
+      "The DevigusMethod™"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "In this episode, we explore the evidence pyramid in medical research, highlighting the differences between case reports, cross-sectional studies, cohort studies, randomized control trials, systematic reviews, and meta-analyses. Learn why higher levels of evidence provide stronger confidence in clinical decisions and the importance of critical appraisal. Stay tuned for the next episode where we'll discuss how to spot weak research. Don't forget to subscribe!\n\n00:00 Introduction: Understanding Evidence Hierarchy\n00:24 The Evidence Pyramid Explained\n01:06 Critical Appraisal: Why It Matters\n01:33 Conclusion and Next Steps",
+    "signals": {},
+    "metrics": {
+      "views": 638,
+      "likes": 8,
+      "comments": 0
+    },
+    "id": "S031",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "commercial training brand, no identified expertise",
+    "found_via": [
+      "youtube:hierarchy of evidence explained levels of evidence"
+    ]
+  }
+]

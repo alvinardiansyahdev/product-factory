@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { basename } from "node:path";
-import { downloadPdfSegments, fetchTranscript, pdfToSegments, type Transcript } from "./fulltext.ts";
+import { downloadPdfSegments, fetchTranscript, pdfToSegments, pmcSegments, type Transcript } from "./fulltext.ts";
 import type { Http } from "./http.ts";
 import type { SourceCandidate, TextSegment } from "./model.ts";
 import { pubmedSummaries, SCHOLARLY, unpaywall, type ScholarlyDb, type ScholarlyOptions } from "./scholarly.ts";
@@ -64,9 +64,19 @@ export async function fetchFullText(http: Http, reg: SourceRegistry, id: string,
   const s = reg.get(id);
   if (!s) throw new Error(`no source ${id}`);
   const tried: string[] = [];
+  if (s.ids.pmcid) {
+    try {
+      const segments = await pmcSegments(http, s.ids.pmcid);
+      if (segments.length > 3) {
+        reg.saveText({ source_id: id, origin: `Europe PMC full text ${s.ids.pmcid}`, segments });
+        return { origin: `Europe PMC ${s.ids.pmcid}`, pages: segments.length };
+      }
+    } catch (e) {
+      tried.push((e as Error).message);
+    }
+  }
   const candidates: string[] = [];
   if (s.open_access_url) candidates.push(s.open_access_url);
-  if (s.ids.pmcid) candidates.push(`https://europepmc.org/articles/${s.ids.pmcid}?pdf=render`);
   if (s.ids.doi) {
     const oa = await unpaywall(http, s.ids.doi, o);
     if (oa.pdf_url) candidates.push(oa.pdf_url);

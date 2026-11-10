@@ -1,4 +1,5 @@
 import { execFile } from "node:child_process";
+import { createRequire } from "node:module";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { homedir, tmpdir } from "node:os";
 import { join } from "node:path";
@@ -7,6 +8,7 @@ import { redact, type Http } from "./http.ts";
 import type { TextSegment } from "./model.ts";
 
 const run = promisify(execFile);
+const require = createRequire(import.meta.url);
 
 // --- PDF ------------------------------------------------------------------------------
 // pdftotext separates pages with a form feed, so each segment's locator is its page number.
@@ -30,6 +32,33 @@ export async function downloadPdfSegments(http: Http, url: string): Promise<Text
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+}
+
+// --- PMC open-access full text (JATS XML from the Europe PMC REST API) ----------------
+export function jatsToSegments(xml: string): TextSegment[] {
+  // linkedom parses JATS as HTML well enough for <sec>, <title>, and <p>.
+  const { parseHTML } = require("linkedom") as typeof import("linkedom");
+  const { document } = parseHTML(`<html><body>${xml.replace(/<\?xml[^>]*>|<!DOCTYPE[^>]*>/g, "")}</body></html>`);
+  const clean = (t: string) => t.replace(/\s+/g, " ").trim();
+  const out: TextSegment[] = [];
+  let n = 0;
+  for (const p of document.querySelectorAll("abstract p, body p, body list-item, back ack p")) {
+    if (p.closest("table-wrap, fig") && p.tagName !== "P") continue;
+    const text = clean(p.textContent ?? "");
+    if (!text) continue;
+    const sec = p.closest("sec")?.querySelector("title")?.textContent;
+    const where = p.closest("abstract") ? "Abstract" : sec ? clean(sec).slice(0, 80) : "";
+    n++;
+    out.push({ locator: `¶${n}${where ? ` (§${where})` : ""}`, text });
+  }
+  return out;
+}
+
+export async function pmcSegments(http: Http, pmcid: string): Promise<TextSegment[]> {
+  const url = `https://www.ebi.ac.uk/europepmc/webservices/rest/${encodeURIComponent(pmcid)}/fullTextXML`;
+  const r = await http.get(url, { accept: "application/xml" });
+  if (r.status !== 200) throw new Error(`HTTP ${r.status} for ${pmcid} full text (not in the open-access subset?)`);
+  return jatsToSegments(r.body.toString("utf8"));
 }
 
 // --- YouTube transcripts via yt-dlp ---------------------------------------------------
