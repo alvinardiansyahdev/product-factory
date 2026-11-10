@@ -190,6 +190,11 @@ Findings:
 - [ ] Optional: `NCBI_API_KEY` (raises PubMed limit from 3 to 10 requests/s; adapter rate-limits either way)
 - [ ] Upload practitioner PDFs / course notes when Flow S asks
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
+- [ ] Owner tasks queued 2026-11-10 (M5 acceptance waits on these; `npm run web`, then the pages named):
+  - [ ] Evals page, `source-vetter` › `pubmed-abstracts-1`: label the 3 tiers where the agent and PubMed disagree (S004 Practice Guideline: agent T4, PubMed T1; S007 "systematic review and meta-analysis" typed Review: agent T1, PubMed T4; S011 cross-sectional analysis of RCT data: agent T3, PubMed T2)
+  - [ ] Review the 10 gen-0 forge skills (`skills/*/SKILL.md` + `trace.md`); known thin spots: knowledge-extraction has 1 practitioner_written source, skill-scoping research sits at the minimum with one weak study
+  - [ ] Review the 6 forge playbooks (`agents/{skill-architect,source-scout,source-vetter,knowledge-extractor,skill-smith,skill-auditor}/playbook.md`)
+  - [ ] Pilot run `evidence-tiers` (Runs page): approve or edit at the 4 gates, scope → Source Pack → review → publish
 - [x] Gmail outreach account + OAuth client (Desktop, In production, unverified personal use); homepage/privacy at https://alvinardiansyahdev.github.io/pf-legal/ (2026-11-10)
 - [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Composio checked 2026-11-10: Instagram Login only, no Business Discovery. Decision P29: Instagram v1 is manual input + creator-supplied material; the Meta app is optional later. IG account `gopin_418` is already a Creator account.
 - [x] Sender name + postal address for email footers in `.env` (2026-11-10)
