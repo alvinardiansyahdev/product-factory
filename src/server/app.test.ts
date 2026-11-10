@@ -1,12 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { AgentInvoker } from "../core/agent-call.ts";
 import { resumeRun } from "../core/runner.ts";
 import { registry as toyRegistry } from "../../spikes/toy/registry.ts";
-import type { RunSummary, RunView, StepDetail, ToolboxView } from "./api-types.ts";
+import type { AgentEvals, RunSummary, RunView, StepDetail, ToolboxView } from "./api-types.ts";
 import { createApp } from "./app.ts";
 
 const fixture = fileURLToPath(new URL("../../spikes/toy", import.meta.url));
@@ -209,5 +209,30 @@ describe("web api", () => {
       ["shared/top-words@v1", "draft"],
       ["toy-analyst/top-words@v1", "rejected"],
     ]);
+  });
+});
+
+describe("labelling", () => {
+  const cases = (dir: string) => readFileSync(join(dir, "evals", "toy-summarizer", "cases.jsonl"), "utf8");
+  beforeEach(() => {
+    mkdirSync(join(root, "evals", "toy-summarizer", "results"), { recursive: true });
+    const c = { id: "scope", task: "t", inputs: { "text.json": "x", "stats.json": {} }, expect: [{ path: "title", op: "equals", value: "Old", why: "guess" }, { path: "custom", op: "check", value: null, why: "named check" }] };
+    writeFileSync(join(root, "evals", "toy-summarizer", "cases.jsonl"), `${JSON.stringify(c)}\n`);
+    const report = { agent: "toy-summarizer", model: "claude-haiku-5-5", started_at: "2026-11-10T00:00:00.000Z", hashes: {}, cases: 1, pass_rate: 0, stable: {}, runs: [{ case_id: "scope", repeat: 1, pass: false, failures: ['title equals "Old": got "Protect scope"'], steps_done: [], result_keys: [], observed: [["Protect scope"], []] }] };
+    writeFileSync(join(root, "evals", "toy-summarizer", "results", "2026-11-10-x.json"), JSON.stringify(report));
+    mkdirSync(join(root, "evals", "tiering"));
+    writeFileSync(join(root, "evals", "tiering", "cases.jsonl"), '{"pmid":"1","expected":"T1"}\n');
+  });
+
+  it("shows expectations next to what the last eval observed, and saves the owner's label", async () => {
+    const view = await get<AgentEvals[]>("/api/evals");
+    expect(view.body.map((a) => a.agent)).toEqual(["toy-summarizer"]);
+    expect(view.body[0]).toMatchObject({ agent: "toy-summarizer", latest: { pass_rate: 0, runs: 1 }, cases: [{ id: "scope", last_pass: false, expectations: [{ index: 0, value: "Old", observed: ["Protect scope"], failures: ['title equals "Old": got "Protect scope"'] }, { index: 1, op: "check" }] }] });
+
+    expect((await post("/api/evals/label", { agent: "toy-summarizer", case_id: "scope", index: 0, value: "Protect scope", why: "owner read the text" })).status).toBe(200);
+    expect(JSON.parse(cases(root)).expect[0]).toEqual({ path: "title", op: "equals", value: "Protect scope", why: "owner read the text", labelled_by: "owner" });
+
+    expect((await post<{ error: string }>("/api/evals/label", { agent: "toy-summarizer", case_id: "scope", index: 1, value: 1, why: "x" })).body.error).toMatch(/named checks/);
+    expect((await post<{ error: string }>("/api/evals/label", { agent: "../etc", case_id: "scope", index: 0, value: 1, why: "x" })).body.error).toMatch(/invalid agent/);
   });
 });

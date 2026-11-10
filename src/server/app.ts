@@ -4,6 +4,7 @@ import { z } from "zod";
 import { claudeInvoker } from "../core/agent-call.ts";
 import { decideGate, rerunFrom, startRun } from "../core/runner.ts";
 import { RunStore } from "../core/state.ts";
+import { evalsView, setLabel } from "../core/labels.ts";
 import { promoteTool, rejectTool } from "../toolbox/admin.ts";
 import { flowPath, listFlows, listRuns, runView, STEP_PATH, stepDetail, stepFile, toolboxView, toolDetail, type Root } from "./views.ts";
 
@@ -24,6 +25,7 @@ const RejectBody = z.strictObject({ path: StepPathBody, note: z.string().trim().
 const PathBody = z.strictObject({ path: StepPathBody });
 const ToolBody = z.strictObject({ root: z.string(), ref: z.string() });
 const ToolRejectBody = ToolBody.extend({ note: z.string().trim().min(1, "a note is required") });
+const LabelBody = z.strictObject({ agent: z.string(), case_id: z.string(), index: z.number().int().min(0), value: z.unknown(), why: z.string() });
 
 async function body<T>(c: Context, schema: z.ZodType<T>): Promise<T> {
   const parsed = schema.safeParse(await c.req.json().catch(() => undefined));
@@ -81,6 +83,15 @@ export function createApp(deps: AppDeps): Hono {
         await stream.sleep(pollMs);
       }
     });
+
+  // Eval cases and labels live in the main root only.
+  const mainRoot = () => (deps.roots.find((r) => r.name === "main") ?? deps.roots[0]!).dir;
+  app.get("/api/evals", (c) => c.json(evalsView(mainRoot())));
+  app.post("/api/evals/label", async (c) => {
+    const b = await body(c, LabelBody);
+    setLabel(mainRoot(), { agent: b.agent, case_id: b.case_id, index: b.index, value: b.value, why: b.why });
+    return c.json({ ok: true });
+  });
 
   app.get("/api/flows", (c) => c.json(listFlows(deps.roots)));
   app.get("/api/runs", (c) => c.json(listRuns(deps.workspace, deps.roots)));

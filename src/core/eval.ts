@@ -18,6 +18,8 @@ export const Expectation = z.strictObject({
   op: Op,
   value: z.unknown(),
   why: z.string().min(1).describe("Where the expected answer comes from (a Source, a label, a seeded flaw)."),
+  // Set when the owner confirmed or changed this expectation on the labelling screen.
+  labelled_by: z.literal("owner").optional(),
 });
 export const EvalCase = z.strictObject({
   id: z.string().regex(/^[a-z0-9][a-z0-9-]*$/),
@@ -98,7 +100,8 @@ export function checkExpectation(result: unknown, inputs: Record<string, unknown
 }
 
 // --- running ----------------------------------------------------------------------------
-export type CaseRun = { case_id: string; repeat: number; pass: boolean; failures: string[]; steps_done: string[]; result_keys: string[] };
+// `observed` holds what each expectation's path selected, so the owner can label from it.
+export type CaseRun = { case_id: string; repeat: number; pass: boolean; failures: string[]; steps_done: string[]; result_keys: string[]; observed: unknown[][] };
 export type EvalReport = {
   agent: string;
   model: string;
@@ -172,7 +175,7 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
         attempt: 1,
         jsonSchema: toClaudeJsonSchema(wireEnvelope(schema)),
       });
-      const run: CaseRun = { case_id: c.id, repeat: n, pass: false, failures: [], steps_done: [], result_keys: [] };
+      const run: CaseRun = { case_id: c.id, repeat: n, pass: false, failures: [], steps_done: [], result_keys: [], observed: c.expect.map(() => []) };
       if (response.kind !== "ok") run.failures.push(`agent call failed: ${response.message}`);
       else {
         writeFileSync(join(dir, "output.json"), `${JSON.stringify(response.output, null, 2)}\n`);
@@ -185,6 +188,7 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
           run.result_keys = Object.keys((env.result ?? {}) as object).sort();
           run.failures.push(...missingMandatorySteps(env.playbook_trace, agent.playbook.front.mandatory_steps).map((s) => `mandatory step ${s} not done`));
           for (const e of c.expect) run.failures.push(...checkExpectation(env.result, inputs, e, deps.checks));
+          run.observed = c.expect.map((e) => (e.op === "check" ? [] : select(env.result, e.path)));
         }
       }
       run.pass = run.failures.length === 0;

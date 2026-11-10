@@ -13,7 +13,7 @@ export function Markdown({ text }: { text: string }) {
   return <div className="prose" dangerouslySetInnerHTML={{ __html: md.render(text) }} />;
 }
 
-export type IconName = "done" | "running" | "gate" | "failed" | "pending" | "sun" | "moon" | "tool" | "say" | "finish" | "back" | "plus" | "runs";
+export type IconName = "done" | "running" | "gate" | "failed" | "pending" | "sun" | "moon" | "tool" | "say" | "finish" | "back" | "plus" | "runs" | "evals";
 
 const PATHS: Record<IconName, ReactNode> = {
   done: <path d="M4 10.5 8 14.5 16 6" />,
@@ -34,6 +34,7 @@ const PATHS: Record<IconName, ReactNode> = {
   back: <path d="M12 4.5 6.5 10l5.5 5.5" />,
   plus: <path d="M10 4v12M4 10h12" />,
   runs: <path d="M4 5.5h12M4 10h12M4 14.5h8" />,
+  evals: <path d="M5.5 3.5h9v13h-9ZM8 10l1.6 1.6L12.5 8.5" />,
 };
 
 export function Icon({ name, label }: { name: IconName; label?: string }) {

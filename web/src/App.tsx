@@ -3,6 +3,7 @@ import type { FlowEntry, RunSummary } from "../../src/server/api-types.ts";
 import { ago, api, go, post, useHash, useSnapshot } from "./api.ts";
 import { EmptyState, RunPage } from "./RunPage.tsx";
 import { ToolboxPage } from "./ToolboxPage.tsx";
+import { EvalsPage } from "./EvalsPage.tsx";
 import { Icon, StateBadge } from "./ui.tsx";
 
 type Theme = "light" | "dark";
@@ -38,7 +39,7 @@ export function App() {
   const runs = useSnapshot<RunSummary[]>("/api/events");
   const waiting = (runs.data ?? []).filter((r) => r.open_gate);
   const run = /^\/runs\/([^/]+)\/?(.*)$/.exec(hash);
-  const section = hash.startsWith("/toolbox") ? "toolbox" : hash.startsWith("/new") ? "new" : "runs";
+  const section = hash.startsWith("/toolbox") ? "toolbox" : hash.startsWith("/evals") ? "evals" : hash.startsWith("/new") ? "new" : "runs";
   return (
     <div className="shell">
       <aside className="sidebar">
@@ -54,6 +55,9 @@ export function App() {
           </a>
           <a href="#/toolbox" aria-current={section === "toolbox" ? "page" : undefined}>
             <Icon name="tool" /> Toolbox
+          </a>
+          <a href="#/evals" aria-current={section === "evals" ? "page" : undefined}>
+            <Icon name="evals" /> Evals
           </a>
         </nav>
         <div className="side-end">
@@ -75,6 +79,8 @@ export function App() {
           <RunPage key={run[1]} runId={run[1]!} selected={decodeURIComponent(run[2] ?? "")} />
         ) : section === "toolbox" ? (
           <ToolboxPage />
+        ) : section === "evals" ? (
+          <EvalsPage />
         ) : section === "new" ? (
           <StartRun />
         ) : (

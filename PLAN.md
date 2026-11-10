@@ -133,7 +133,7 @@ Findings:
 - [x] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`; T5 Sources never count as backing
 - [x] Playbook trace lint: every Procedure step cites rules of Skills the agent owns, or `[HOUSE]`
 - [x] Eval harness `pf eval <agent> [--case] [--repeat n]`; results in `evals/<agent>/results/<date>-<model>-<hash>.json` with content hashes and per-case stability. Cases for all six forge agents built by `evals/forge-build.ts` from gen-0 Skills and the PubMed tiering set: skill-auditor has 10 seeded flaws (swapped evidence, overstated numbers, hidden qualifying items), source-vetter 24 PubMed-labelled tiers. Not yet run against the real models
-- [ ] Labelling screen for user ground truth
+- [x] Labelling screen for user ground truth: web Evals page lists each agent's cases, shows expected next to what the latest eval observed, and saves the owner's label (marked `labelled_by: owner`) back to `cases.jsonl`
 - [ ] **Acceptance**: pilot skill `evidence-tiers` forged end to end, meets the sourcing bar, its evals pass, user approved
 
 ## M6 — Flow A: Opportunity Research

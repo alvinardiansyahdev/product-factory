@@ -88,3 +88,17 @@ export type ToolDetail = ToolRow & {
   rejected_note?: string;
   uses: { at: string; agent: string; ok: boolean; ms: number; error?: string }[];
 };
+
+// Labelling screen: eval cases with the latest run's observations.
+export type LabelRow = {
+  index: number;
+  path: string;
+  op: string;
+  value: unknown;
+  why: string;
+  labelled_by?: "owner";
+  observed?: unknown[];
+  failures?: string[];
+};
+export type CaseView = { id: string; task: string; inputs: string[]; expectations: LabelRow[]; last_pass?: boolean };
+export type AgentEvals = { agent: string; cases: CaseView[]; latest?: { file: string; model: string; started_at: string; pass_rate: number; runs: number } };
