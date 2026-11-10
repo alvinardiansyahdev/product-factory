@@ -76,9 +76,18 @@ describe("sourcing bar", () => {
     const knowledge = [ki(1, 1), ki(2, 1)];
     const a: SkillArtifact = { skill, rules: [{ id: "R1", title: "t", text: "", evidence: ["K001", "K002"], tags: [] }], knowledge, pack };
     const p = checkSourcingBar(a).problems.join("\n");
-    expect(p).toMatch(/R1: needs >= 2 quotes from >= 2 different sources \(has 2 from 1\)/);
+    expect(p).toMatch(/R1: needs >= 2 quotes from >= 2 different T1-T4 sources \(has 2 from 1\)/);
     expect(p).toMatch(/rules cite 1 sources; the bar is 10/);
     expect(p).toMatch(/no practitioner_written, practitioner_video source/);
+  });
+
+  it("does not count a T5 Source as backing for a rule or toward the source bar", () => {
+    const t5Pack = pack.map((s, i) => (i === 1 ? { ...s, tier: { tier: "T5" as const, reason: "community", by: "gen0" as const } } : s));
+    const knowledge = pack.map((_, i) => ki(i + 1, i + 1));
+    const rules = [{ id: "R1", title: "t", text: "", evidence: ["K001", "K002"], tags: [] as ("USER" | "HOUSE")[] }];
+    const r = checkSourcingBar({ skill, rules, knowledge, pack: t5Pack });
+    expect(r.problems.join("\n")).toMatch(/R1: needs >= 2 quotes from >= 2 different T1-T4 sources \(has 1 from 1\)/);
+    expect(r.cited_sources).toBe(1);
   });
 });
 

@@ -49,7 +49,7 @@ export async function fetchWebPage(http: Http, url: string): Promise<WebPage> {
   return { url, ...htmlToPage(r.body.toString("utf8"), url) };
 }
 
-export function webCandidate(p: WebPage, via: string, kind: "web_page" | "guideline" | "book" = "web_page"): SourceCandidate {
+export function webCandidate(p: WebPage, via: string, kind: SourceCandidate["kind"] = "web_page"): SourceCandidate {
   const year = p.published ? Number(p.published.slice(0, 4)) : undefined;
   return {
     kind,

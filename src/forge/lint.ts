@@ -34,6 +34,7 @@ export function checkSourcingBar(a: SkillArtifact): BarReport {
   const problems: string[] = [];
   const items = new Map(a.knowledge.map((k) => [k.id, k]));
   const sources = new Map(a.pack.map((s) => [s.id, s]));
+  const counts = (sourceId: string) => sources.get(sourceId)?.tier.tier !== "T5";
 
   for (const k of a.knowledge) {
     const s = sources.get(k.source_id);
@@ -47,13 +48,14 @@ export function checkSourcingBar(a: SkillArtifact): BarReport {
     ruleIds.add(r.id);
     for (const id of r.evidence) if (!items.has(id)) problems.push(`${r.id}: cites unknown knowledge item ${id}`);
     if (r.tags.length) continue;
-    const cited = r.evidence.flatMap((id) => items.get(id) ?? []);
+    // T5 (community) Sources may illustrate a rule but never count as its backing (ADR 0002).
+    const cited = r.evidence.flatMap((id) => items.get(id) ?? []).filter((k) => counts(k.source_id));
     const distinct = new Set(cited.map((k) => k.source_id));
     if (cited.length < BAR.quotesPerRule || distinct.size < BAR.sourcesPerRule)
-      problems.push(`${r.id}: needs >= ${BAR.quotesPerRule} quotes from >= ${BAR.sourcesPerRule} different sources (has ${cited.length} from ${distinct.size}), or a [USER]/[HOUSE] tag`);
+      problems.push(`${r.id}: needs >= ${BAR.quotesPerRule} quotes from >= ${BAR.sourcesPerRule} different T1-T4 sources (has ${cited.length} from ${distinct.size}), or a [USER]/[HOUSE] tag`);
   }
 
-  const citedIds = new Set(a.rules.flatMap((r) => r.evidence).flatMap((id) => items.get(id)?.source_id ?? []));
+  const citedIds = new Set(a.rules.flatMap((r) => r.evidence).flatMap((id) => items.get(id)?.source_id ?? []).filter(counts));
   const cited = [...citedIds].flatMap((id) => sources.get(id) ?? []);
   const types: Partial<Record<SourceType, number>> = {};
   for (const s of cited) types[SOURCE_TYPE[s.kind]] = (types[SOURCE_TYPE[s.kind]] ?? 0) + 1;

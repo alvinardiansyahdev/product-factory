@@ -232,5 +232,23 @@
     "point": "Cite in the body and reference sources accurately",
     "stance": "supports",
     "text_sha": "2a380b5bd97d0399"
+  },
+  {
+    "id": "K027",
+    "source_id": "S023",
+    "locator": "¶6 (§Abstract)",
+    "quote": "Among these references, 47% were fabricated, 46% were authentic but inaccurate, and only 7% were authentic and accurate.",
+    "point": "Only 7% of ChatGPT references were authentic and accurate; 47% fabricated",
+    "stance": "supports",
+    "text_sha": "90b501cb7fd26408"
+  },
+  {
+    "id": "K028",
+    "source_id": "S023",
+    "locator": "¶8 (§Abstract)",
+    "quote": "Individuals are advised to verify medical information from reliable sources and avoid relying solely on artificial intelligence-generated content.",
+    "point": "Verify references against databases; do not rely on AI output",
+    "stance": "supports",
+    "text_sha": "90b501cb7fd26408"
   }
 ]

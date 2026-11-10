@@ -1,0 +1,272 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S017",
+    "locator": "¶30 (§3.1. Step 1: Planning)",
+    "quote": "Our framework's first and most central piece is framing a clear key study question or study goal related to the cognitive process(s) or task being studied.",
+    "point": "Start with one clear key question about the task",
+    "stance": "supports",
+    "text_sha": "31cdbd285d9f0454"
+  },
+  {
+    "id": "K002",
+    "source_id": "S017",
+    "locator": "¶31 (§3.1. Step 1: Planning)",
+    "quote": "The key question should be simple, focused, and limited to a particular time and place. The key question should identify the task to be explored and the popul",
+    "point": "Key question: simple, focused, limited to time and place, names task and population",
+    "stance": "supports",
+    "text_sha": "31cdbd285d9f0454"
+  },
+  {
+    "id": "K003",
+    "source_id": "S017",
+    "locator": "¶14 (§1. INTRODUCTION)",
+    "quote": "expert interviews are often incomplete, resulting in biased or incomplete information about the knowledge required to complete the task. 5 Many miss up to 70% of the subtasks",
+    "point": "Expert interviews often incomplete; miss up to 70% of steps",
+    "stance": "supports",
+    "text_sha": "31cdbd285d9f0454"
+  },
+  {
+    "id": "K004",
+    "source_id": "S017",
+    "locator": "¶38 (§3.1. Step 1: Planning)",
+    "quote": "Including at least two data collection methods is unique to our health care-setting adapted CTA framework.",
+    "point": "Use at least two data collection methods",
+    "stance": "supports",
+    "text_sha": "31cdbd285d9f0454"
+  },
+  {
+    "id": "K005",
+    "source_id": "S017",
+    "locator": "¶32 (§3.1. Step 1: Planning)",
+    "quote": "Examples of these methods include literature reviews, observations, interviews, or experimental techniques.",
+    "point": "Methods include literature reviews, observations, interviews",
+    "stance": "supports",
+    "text_sha": "31cdbd285d9f0454"
+  },
+  {
+    "id": "K006",
+    "source_id": "S033",
+    "locator": "¶1 (§Abstract)",
+    "quote": "Cognitive task analysis (CTA) methods are used to elicit, document and transfer tacit knowledge about how experts make decisions.",
+    "point": "CTA elicits tacit knowledge of how experts decide",
+    "stance": "supports",
+    "text_sha": "0c256031f2478496"
+  },
+  {
+    "id": "K007",
+    "source_id": "S033",
+    "locator": "¶4 (§Abstract)",
+    "quote": "the elicitation of expert tacit knowledge using CTA has seen increasing use in clinical specialties working under challenging time pressures, complexity and uncertainty.",
+    "point": "CTA is used where work has time pressure, complexity, uncertainty",
+    "stance": "supports",
+    "text_sha": "0c256031f2478496"
+  },
+  {
+    "id": "K008",
+    "source_id": "S033",
+    "locator": "¶28 (§Data targets and focus of included studies)",
+    "quote": "Articles were predominantly focussed on either an overall job or task (n = 37), such as investigating the clinical knowledge omitted when teaching cricothyrotomy",
+    "point": "Studies focus on a whole task or on specific incidents and cues",
+    "stance": "supports",
+    "text_sha": "0c256031f2478496"
+  },
+  {
+    "id": "K009",
+    "source_id": "S019",
+    "locator": "¶10 (§What does a cognitive task analysis look like?)",
+    "quote": "Background preparation - getting familiar with the domain and population of interest. Reading through any existing manuals, doctrine, and holding informal discussions are common ways to start getting up to speed in the problem area.",
+    "point": "Prepare by reading manuals and existing material first",
+    "stance": "supports",
+    "text_sha": "51c058a1d3c0b187"
+  },
+  {
+    "id": "K010",
+    "source_id": "S019",
+    "locator": "¶12 (§What does a cognitive task analysis look like?)",
+    "quote": "Identifying decisions, cues, goals, strategies, concepts, and other elements of thought.",
+    "point": "Analyse for decisions, cues, goals, strategies, concepts",
+    "stance": "supports",
+    "text_sha": "51c058a1d3c0b187"
+  },
+  {
+    "id": "K011",
+    "source_id": "S019",
+    "locator": "¶17 (§Knowledge Elicitation)",
+    "quote": "the idea of the critical decision method is to get experienced professionals to describe some of the toughest challenges they faced.",
+    "point": "Critical decision method: ask about the toughest challenges",
+    "stance": "supports",
+    "text_sha": "51c058a1d3c0b187"
+  },
+  {
+    "id": "K012",
+    "source_id": "S019",
+    "locator": "¶21 (§Knowledge Elicitation)",
+    "quote": "the interviewer might ask hypothetical, \"what if\" questions to get a sense of anticipated outcomes that were never realized and trade-offs that were made.",
+    "point": "Ask what-if questions about alternatives and trade-offs",
+    "stance": "supports",
+    "text_sha": "51c058a1d3c0b187"
+  },
+  {
+    "id": "K013",
+    "source_id": "S019",
+    "locator": "¶26 (§Cognitive Task Analysis for Instructional Design)",
+    "quote": "One CTA, for example, uncovered the initial cues that experienced paramedics used to identify heart attack victims before they were fully symptomatic.",
+    "point": "Experts' cues (paramedics) became teachable material",
+    "stance": "supports",
+    "text_sha": "51c058a1d3c0b187"
+  },
+  {
+    "id": "K014",
+    "source_id": "S034",
+    "locator": "¶54 (§Critical Decision Method (CDM))",
+    "quote": "Sweep 2 - The expert tells his or her story. Identify the key decision points and when they were made.",
+    "point": "CDM sweep: identify the key decision points",
+    "stance": "supports",
+    "text_sha": "5682ed2fa5f00fb1"
+  },
+  {
+    "id": "K015",
+    "source_id": "S034",
+    "locator": "¶56 (§Critical Decision Method (CDM))",
+    "quote": "Sweep 4 - Finally ask \"What If\" questions, such as \"If the situation had been different what would have happened?\", or \"What if a novice had been in charge?",
+    "point": "CDM sweep: what-if, including what a novice would do",
+    "stance": "supports",
+    "text_sha": "5682ed2fa5f00fb1"
+  },
+  {
+    "id": "K016",
+    "source_id": "S034",
+    "locator": "¶55 (§Critical Decision Method (CDM))",
+    "quote": "Sweep 3 - These is where you \"deepen\" the interview by asking for analogs, mental models, other options, experience or training that was helpful, etc.",
+    "point": "Deepen with analogs, mental models, options",
+    "stance": "supports",
+    "text_sha": "5682ed2fa5f00fb1"
+  },
+  {
+    "id": "K017",
+    "source_id": "S035",
+    "locator": "¶3",
+    "quote": "surgeons who taught medical students tended to describe only what was visible in their actions and to omit key aspects of their decision-making process.",
+    "point": "Surgeons described visible actions and omitted decision-making",
+    "stance": "supports",
+    "text_sha": "bf33756abf987c10"
+  },
+  {
+    "id": "K018",
+    "source_id": "S035",
+    "locator": "¶7",
+    "quote": "Because of the way we learn, much of what we know really well, like walking or driving, is inaccessible to our conscious thought.",
+    "point": "Well-learned knowledge becomes inaccessible to conscious thought",
+    "stance": "supports",
+    "text_sha": "bf33756abf987c10"
+  },
+  {
+    "id": "K019",
+    "source_id": "S036",
+    "locator": "p.1",
+    "quote": "Through meticulous examination of cues, strategies, and the challenges encountered, this study illuminates the cognitive processes",
+    "point": "ACTA examines cues, strategies, and challenges",
+    "stance": "supports",
+    "text_sha": "76f9041767cba8e9"
+  },
+  {
+    "id": "K020",
+    "source_id": "S022",
+    "locator": "01:01",
+    "quote": "as experts continue working and practicing those frequently performed tasks and schemas can become automated",
+    "point": "Automated expert schemas bypass working memory",
+    "stance": "supports",
+    "text_sha": "7edb7e6658630041"
+  },
+  {
+    "id": "K021",
+    "source_id": "S022",
+    "locator": "02:06",
+    "quote": "you need your expert to tell you the sequence of actions necessary the decisions that have to be made to complete each step when the decision must be made what are the alternatives to consider and the criteria used to decide between the",
+    "point": "Elicit actions, decisions, alternatives, criteria for each step",
+    "stance": "supports",
+    "text_sha": "7edb7e6658630041"
+  },
+  {
+    "id": "K022",
+    "source_id": "S022",
+    "locator": "02:38",
+    "quote": "you have to find out the conditions or initiating events necessary to begin this whole procedure in each and every step for that matter you need to know the equipment and materials that are required",
+    "point": "Elicit concepts, conditions, equipment needed",
+    "stance": "supports",
+    "text_sha": "7edb7e6658630041"
+  },
+  {
+    "id": "K023",
+    "source_id": "S022",
+    "locator": "03:09",
+    "quote": "finally you have to know the performance standards how long should this task take how accurate does it have",
+    "point": "Elicit sensory cues and performance standards",
+    "stance": "supports",
+    "text_sha": "7edb7e6658630041"
+  },
+  {
+    "id": "K024",
+    "source_id": "S024",
+    "locator": "01:00",
+    "quote": "Highly skilled experts literally leave out 70% of the critical steps, decisions, and information when they're trying to teach a novice.",
+    "point": "Experts leave out 70% of steps and decisions when teaching",
+    "stance": "supports",
+    "text_sha": "11961937ba210cfc"
+  },
+  {
+    "id": "K025",
+    "source_id": "S024",
+    "locator": "02:34",
+    "quote": "They genuinely unconsciously cannot access their actual methods.",
+    "point": "Experts fill gaps with plausible but fabricated steps",
+    "stance": "supports",
+    "text_sha": "11961937ba210cfc"
+  },
+  {
+    "id": "K026",
+    "source_id": "S024",
+    "locator": "04:36",
+    "quote": "the expert can no longer remember the unconscious how. They substitute it by lecturing on the conscious what.",
+    "point": "Experts lecture the conscious what instead of the how",
+    "stance": "supports",
+    "text_sha": "11961937ba210cfc"
+  },
+  {
+    "id": "K027",
+    "source_id": "S021",
+    "locator": "02:07",
+    "quote": "they were developed in a large part to overcome the analysis bottleneck of tacit knowledge and the unobservable aspects of cognitive performance",
+    "point": "CTA methods exist to overcome tacit, unobservable knowledge",
+    "stance": "supports",
+    "text_sha": "851d40fd189080bd"
+  },
+  {
+    "id": "K028",
+    "source_id": "S023",
+    "locator": "00:30",
+    "quote": "talking to multiple experts for extended periods of time then systematically analyzing the data",
+    "point": "CTA requires multiple experts over extended time",
+    "stance": "supports",
+    "text_sha": "1673c38488ab90e0"
+  },
+  {
+    "id": "K029",
+    "source_id": "S023",
+    "locator": "00:30",
+    "quote": "cognitive task analyses risk de-emphasizing context in zooming in on the individuals own thought processes",
+    "point": "CTA risks de-emphasising context, people, artifacts",
+    "stance": "supports",
+    "text_sha": "1673c38488ab90e0"
+  },
+  {
+    "id": "K030",
+    "source_id": "S027",
+    "locator": "01:38",
+    "quote": "They were using their experience to size up the situation, um basically relying on patterns that they had built up over 10, 15, 20 years.",
+    "point": "Experts size up situations by pattern-matching experience",
+    "stance": "supports",
+    "text_sha": "d87d6f7bf77e2dc1"
+  }
+]

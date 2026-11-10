@@ -208,7 +208,8 @@ export function addTrendsCsv(reg: SourceRegistry, file: string, csv = readFileSy
   return { id, type: t.type, summary: { top: t.top.slice(0, 10), rising: t.rising.slice(0, 10) } };
 }
 
-export type WebKind = "web_page" | "guideline" | "book";
+export const WEB_KINDS = ["web_page", "guideline", "paper", "book"] as const;
+export type WebKind = (typeof WEB_KINDS)[number];
 
 export async function addWebPage(http: Http, reg: SourceRegistry, url: string, kind: WebKind = "web_page", via = `web:${url}`): Promise<{ id: string; segments: number; title: string }> {
   const page = await fetchWebPage(http, url);

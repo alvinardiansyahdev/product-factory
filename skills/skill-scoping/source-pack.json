@@ -1,1 +1,1145 @@
-[]
+[
+  {
+    "kind": "paper",
+    "title": "Using incremental cognitive task analysis to capture expert instruction in expository writing for secondary students",
+    "ids": {
+      "doi": "10.25549/usctheses-c3-544213",
+      "openalex": "W2975536201"
+    },
+    "authors": [
+      "Lim, Nicolas (author)"
+    ],
+    "year": 2015,
+    "venue": "University of Southern California Digital Library",
+    "abstract": "Cognitive Task Analysis (CTA) methods were used to capture the knowledge and skills, represented by action and decision steps, of expert English teachers when they recall and describe how they provide expository writing instruction at the eleventh?grade level. Three semi?structured CTA interviews were conducted to elicit and capture the declarative and procedural knowledge in the form of action and decision steps. The data was then coded, analyzed, and aggregated into a gold standard protocol (GSP) that was verified by a fourth expert. This study also sought to identify and quantify the number and percentage of expert knowledge and skills omissions when expert teachers recall how they teach expository writing. The results confirmed previous studies that suggested experts may omit up to 70% of critical information, and that 3-4 experts are optimal for reversing the 70% omission effect of knowledge automaticity. Lastly, this study along with a concurrent study (Jury, 2015) compared the efficiency of two methods of CTA. Both studies operationalized efficiency in terms of which knowledge elicitation method captures more action and decision steps from the experts for less cost and time. The results of the comparison yielded rich data, however there was no definitive answer as to which method is more efficient. The expert knowledge and skills captured by CTA methods may be used to train pre?service and in-service teachers in performing the complex task of instructing eleventh?grade students to write expository essays.",
+    "signals": {
+      "openalex_type": "dissertation"
+    },
+    "open_access_url": "https://doi.org/10.25549/usctheses-c3-544213",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S001",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: dissertation)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "openalex:cognitive task analysis experts omit knowledge automaticity"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Identifying Characteristics of Expert Elementary School Technology Integration Teachers - A Cognitive Task Analysis",
+    "ids": {
+      "openalex": "W2214802337"
+    },
+    "authors": [
+      "Mark Campoli"
+    ],
+    "year": 2015,
+    "venue": "DigitalCommons - Kennesaw State University (Kennesaw State University)",
+    "abstract": "In all domains, certain individuals consistently perform better than their peers. In ill-structured domains such as education, the identification of experts can be difficult. This is especially true when considering technology integration experts (TIEs). In order to be a TIE, one must be an expert in content knowledge, pedagogy, and instructional technology. Systematically identifying and studying TIEs could provide characteristics consistent with expert performance. Typically, it takes 1,000 hours, or ten years, of practice to acquire expertise. In domains such as education, the acquisition of expertise can happen sooner. Acquiring expertise can be further hastened by deliberate practice. Not all practice improves performance. To improve performance, activities to improve performance should be carefully planned. This study compared the cognitive decisions made by TIEs while planning technology-rich lessons to four novice teachers using a cognitive task analysis (CTA) methodology. This research followed a streamlined version of CTA, applied cognitive task analysis (ACTA). According to this study, the identified characteristics of expert performance were using technology to increase student and teacher collaboration, plan student product prior to technology use, plan each lesson on a macro and micro level, model for students and differentiate instruction. Based on the findings of this study, improvements to teacher preparation programs and professional development could be made. By using the cognitive decisions TIEs make, novice teachers could practice skills they currently lack, thus improving their performance.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://digitalcommons.kennesaw.edu/cgi/viewcontent.cgi?article=1006&context=teachleaddoc_etd",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "openalex:cognitive task analysis experts omit knowledge automaticity"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Applying cognitive task analysis methodology in educational research",
+    "ids": {
+      "doi": "10.9790/7388-04515157",
+      "openalex": "W2315555947"
+    },
+    "authors": [
+      "Yuliya Kartoshkina",
+      "Cheryl Hunter"
+    ],
+    "year": 2014,
+    "venue": "IOSR Journal of Research & Method in Education (IOSRJRME)",
+    "abstract": "Effective teaching is a valuable skill that is hard to learn and understand by just simply observing someone teach.One of the ways to gain better insight into how this skill is being developed is to explore teachers' cognitive processes.Cognitive Task Analysis (CTA) methodology developed to study the cognition of experts performing challenging tasks can be a useful tool to gain this insight.This paper will review the underlying theoretical assumptions of this methodology and suggest how one could apply CTA to educational research.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.9790/7388-04515157",
+    "metrics": {
+      "citations": 11
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "IOSR journal: questionable peer review; not used",
+    "found_via": [
+      "openalex:cognitive task analysis experts omit knowledge automaticity"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Understanding Decision Making In Robotic Surgery: A Knowledge Gap Survey and Cognitive Task Analysis of Robotic Prostatectomy",
+    "ids": {
+      "doi": "10.20381/ruor-26712",
+      "openalex": "W3183290235"
+    },
+    "authors": [
+      "Avril J. Lusty"
+    ],
+    "year": 2021,
+    "venue": "uO Research (University of Ottawa)",
+    "abstract": "Robotic surgery is at the forefront of surgical innovation and presents novel challenges for both postgraduate learners and seasoned specialists. Robotic teaching is underway, often without formalized robotic curricula. Research into robotic surgical steps and surgical decision-making that should be imparted to learners has been neglected. As such, I aimed to determine the knowledge gap of urology residents for a robotic prostatectomy. Further, I also aimed to determine the patterns and cognitive rules used by experienced surgeons to complete a robotic prostatectomy. This master’s thesis included a knowledge gap survey, completed by urology residents, and compared to urologic oncologists, of a robotic prostatectomy and contained both open-ended and rating scale questions. A cognitive task analysis (CTA) was then performed as a series of semi-structured interviews in which incident-probing questions were used to make urologic oncologists explain visual cues and decision-making processes. 42 surveys were administered to urology residents and urologists at The Ottawa Hospital over 10 weeks. There was disagreement between urology resident and urologist responses from the rating scale responses, from the following procedural steps: vesicourethral anastomosis, apical dissection, and seminal vesicle dissection. The open-ended responses found discrepancies between the residents’ and urologists’; understanding of anatomy and surgical decision-making, and of cause-and-consequence cognitive awareness. Subsequently, 16 CTA interviews of four urologic oncologists were completed. After data coding and thematic analysis was performed, CTA grids for each surgeon described a map of a robotic prostatectomy including the steps and goals of the procedure, procedural landmarks, key visual cues for each step, complications and/or error prevention, and management. Specific content not yet described in the literature also includes how the lack of haptic feedback is compensated by robotic surgeons. Additional findings included a gap in urology resident knowledge and understanding of a robotic prostatectomy. The CTA of a robotic prostatectomy documented the surgical decision-making rules, patterns and visual cues urologic oncologists use to avoid errors, and to manage intraoperative surgical complications. This information is key to expanding the understanding of robotic prostatectomy surgical decision-making and training and can be used to produce robust robotic educational curricula.",
+    "signals": {
+      "openalex_type": "dissertation"
+    },
+    "open_access_url": "https://ruor.uottawa.ca/bitstreams/10a47df0-a2e3-4b59-8c77-a0f271dd6a88/download",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: dissertation)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "openalex:cognitive task analysis experts omit knowledge automaticity"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
+    "ids": {
+      "doi": "10.1145/3618295",
+      "openalex": "W4386443326"
+    },
+    "authors": [
+      "Lingfeng Zhong",
+      "Jia Xin Wu",
+      "Qian Li",
+      "Hao Peng",
+      "Xindong Wu"
+    ],
+    "year": 2023,
+    "venue": "ACM Computing Surveys",
+    "abstract": "Automatic knowledge graph construction aims at manufacturing structured human knowledge. To this end, much effort has historically been spent extracting informative fact patterns from different data sources. However, more recently, research interest has shifted to acquiring conceptualized structured knowledge beyond informative data. In addition, researchers have also been exploring new ways of handling sophisticated construction tasks in diversified scenarios. Thus, there is a demand for a systematic review of paradigms to organize knowledge structures beyond data-level mentions. To meet this demand, we comprehensively survey more than 300 methods to summarize the latest developments in knowledge graph construction. A knowledge graph is built in three steps: knowledge acquisition, knowledge refinement, and knowledge evolution. The processes of knowledge acquisition are reviewed in detail, including obtaining entities with fine-grained types and their conceptual linkages to knowledge graphs; resolving coreferences; and extracting entity relationships in complex scenarios. The survey covers models for knowledge refinement, including knowledge graph completion, and knowledge fusion. Methods to handle knowledge evolution are also systematically presented, including condition knowledge acquisition, condition knowledge graph completion, and knowledge dynamic. We present the paradigms to compare the distinction among these methods along the axis of the data environment, motivation, and architecture. Additionally, we also provide briefs on accessible resources that can help readers to develop practical knowledge graph systems. The survey concludes with discussions on the challenges and possible directions for future exploration.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://dl.acm.org/doi/pdf/10.1145/3618295",
+    "metrics": {
+      "citations": 484
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "openalex:cognitive task analysis experts omit knowledge automaticity"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Effects of dual-task training on health-related quality of life and cognitive function in people with Parkinson’s disease: a systematic review and meta-analysis",
+    "ids": {
+      "pmcid": "PMC13654966"
+    },
+    "authors": [
+      "Cerda-Pérez L",
+      "Gutiérrez-Rojas C",
+      "Retamal-Salazar V",
+      "Rodríguez-Faúndez K",
+      "Venegas-Alarcón J",
+      "Hernandez-Martinez J",
+      "Sandoval-Vásquez C",
+      "Valdés-Badilla P",
+      "Vásquez-Carrasco E"
+    ],
+    "venue": "Frontiers in aging neuroscience",
+    "signals": {},
+    "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13654966/pdf/?tool=EBI",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T1",
+      "reason": "title names a systematic review, meta-analysis, or consensus statement",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "europepmc:cognitive task analysis-based training meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Effects of motor-cognitive dual-task training on executive function in older adults with mild cognitive impairment: A multilevel dose-response meta-analysis",
+    "ids": {
+      "doi": "10.1016/j.jesf.2026.200532",
+      "pmid": "42999655",
+      "pmcid": "PMC13744290"
+    },
+    "authors": [
+      "Yin X",
+      "Qin Z",
+      "Dai S",
+      "Zhong X",
+      "Zhang X",
+      "Wang Y",
+      "Qiu P",
+      "Jiang C"
+    ],
+    "year": 2026,
+    "venue": "Journal of exercise science and fitness",
+    "abstract": "Objective To assess the effects of motor-cognitive dual-task training (MCDTT) on inhibitory control, working memory, and cognitive flexibility in older adults with mild cognitive impairment (MCI), and explore potential moderators and dose-response relationships. Methods Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement, we searched PubMed, Web of Science, Embase, the Cochrane Library, and China National Knowledge Infrastructure (CNKI) for eligible randomized controlled trials (RCTs). We pooled Hedges' g-corrected standardized mean differences (SMDs) using three-level random-effects models. Risk of bias and evidence certainty were assessed with the revised Cochrane risk-of-bias tool for randomized trials (RoB 2) and the Grading of Recommendations Assessment, Development and Evaluation (GRADE) approach. Exploratory analyses comprised categorical subgroups, univariable three-level meta-regression, quadratic meta-regression, and Bayesian cumulative-dose modeling. Sensitivity analyses examined restrictions to selected outcome measures, the exclusion of mixed cognitive-risk cohorts, and comparator activity. Results Twenty-one trials reported 1335 participants, including two mixed cognitive-risk cohorts. Pooled effects favored MCDTT for inhibitory control (SMD = 0.33, 95% confidence interval (CI) 0.12 to 0.53; P_effect = 0.002), working memory (SMD = 0.57, 95% CI 0.33 to 0.81; P_effect Conclusions MCDTT shows promise for supporting executive function in older adults with MCI. The findings distinguish domain-specific responses and inform future comparative and dose-ranging trials. Low evidence certainty and exploratory moderator results warrant individualized application rather than a fixed intervention ranking or dose prescription.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13744290?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "europepmc:cognitive task analysis-based training meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Behavioral Improvement and Task-Related Brain Activation Following Cognitive Training in Children/Adolescents and Young Adults: A Three-Level Behavioral and Coordinate-Based Neuroimaging Meta-Analysis",
+    "ids": {
+      "doi": "10.3390/brainsci16080861",
+      "pmid": "42651170",
+      "pmcid": "PMC13511496"
+    },
+    "authors": [
+      "Fan T",
+      "Liu C",
+      "Liu Y",
+      "Li G"
+    ],
+    "year": 2026,
+    "venue": "Brain sciences",
+    "abstract": "Background/objectives Cognitive training provides a framework for examining how repeated practice relates to changes in cognitive performance and task-related brain activation, yet age-stratified patterns of neural effects remain unclear. Methods We conducted a three-level behavioral meta-analysis and a coordinate-based Seed-based Mapping (SDM) meta-analysis of task-based neuroimaging studies to jointly examine behavioral improvement and task-related activation convergence following cognitive training. Results Cognitive training was associated with reliable behavioral improvement at the aggregate level (Hedges' g = 0.546, 95% CI [0.414, 0.678]) and within both children/adolescents and young adults. SDM results indicated that task-related activation changes were spatially heterogeneous and included both increases and decreases across distributed brain regions. In age-stratified analyses, spatial convergence within children/adolescents involved occipital and frontoparietal regions; within young adults, it involved cingulo-insular and posterior midline regions. Exploratory behavioral moderator analyses indicated outcome-dependent variation, with smaller effects for transfer outcomes and larger effects in studies with greater training exposure. Conclusions Behavioral improvements across included designs were observed in both age groups, whereas task-related activation convergence exhibited spatially heterogeneous, age-stratified patterns. These findings suggest that training-related neural effects are better characterized as spatial convergence patterns across studies rather than as a single uniform activation change. The age-stratified maps describe spatial convergence within each age group and should not be interpreted as statistically established developmental differences.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13511496?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "europepmc:cognitive task analysis-based training meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Meta-analysis of task- and mechanism-dependent effects of net sports on N200 and P300 components",
+    "ids": {
+      "pmcid": "PMC13649459"
+    },
+    "authors": [
+      "Dai L",
+      "Hu W",
+      "Gong Y"
+    ],
+    "venue": "Frontiers in psychology",
+    "signals": {},
+    "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13649459/pdf/?tool=EBI",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T1",
+      "reason": "title names a systematic review, meta-analysis, or consensus statement",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "europepmc:cognitive task analysis-based training meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Critical decision method for eliciting knowledge",
+    "ids": {
+      "doi": "10.1109/21.31053",
+      "openalex": "W2080862045"
+    },
+    "authors": [
+      "Gary A. Klein",
+      "Roberta Calderwood",
+      "Donald G. MacGregor"
+    ],
+    "year": 1989,
+    "venue": "IEEE Transactions on Systems Man and Cybernetics",
+    "abstract": "A critical decision method is described for modeling tasks in naturalistic environments characterized by high time pressure, high information content, and changing conditions. The method is a variant of a J.C. Flanagan's (1954) critical incident technique extended to include probes that elicit aspects of expertise such as the basis for making perceptual discriminations, conceptual discriminations, typicality judgments, and critical cues. The method has been used to elicit domain knowledge from experienced personnel such as urban and wildland fireground commanders, tank platoon leaders, structural engineers, design engineers, paramedics, and computer programmers. A model of decision-making derived from these investigations is presented as the theoretical background to the methodology. Instruments and procedures for implementing the approach are described. Applications of the method include developing expert systems, evaluating expert systems' performance, identifying training requirements, and investigating basic decision research issues.>",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 1066
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "openalex:critical decision method eliciting knowledge"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Use of the Critical Decision Method to Elicit Expert Knowledge: A Case Study in the Methodology of Cognitive Task Analysis",
+    "ids": {
+      "doi": "10.1518/001872098779480442",
+      "openalex": "W2070841423"
+    },
+    "authors": [
+      "Robert R. Hoffman",
+      "Beth W. Crandall",
+      "Nigel Shadbolt"
+    ],
+    "year": 1998,
+    "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+    "abstract": "The Critical Decision Method (CDM) is an approach to cognitive task analysis. The method involves multiple-pass event retrospection guided by probe questions. The CDM has been used in the elicitation of expert knowledge in diverse domains and for applications including system development and instructional design. The CDM research illustrates the sorts of knowledge representation products that can arise from cognitive task analysis (e.g., Situation Assessment Records, time lines, decision requirements). The research also shows how one can approach methodological issues surrounding cognitive task analysis, including questions about data quality and method reliability, efficiency, and utility. As cognitive task analysis is used more widely in the elicitation, preservation, and dissemination of expert knowledge and is used more widely as the basis for the design of complex cognitive systems, and as projects move into even more field applications and real-world settings, the issues we discuss become increasingly critical.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 419
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "openalex:critical decision method eliciting knowledge"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A Knowledge Elicitation Technique for Educational Development: The Critical Decision Method.",
+    "ids": {
+      "openalex": "W2733842225"
+    },
+    "authors": [
+      "Jared Freeman"
+    ],
+    "year": 1991,
+    "abstract": "The Critical Decision Method (CDM) is a structured interview method for eliciting expert knowledge. The method was used in a study of computer programmers who were experts at debugging comple7 computer systems. Fifteen programmers who were identified by their supervisors as experts were asked to describe an experience in which their expertise made a difference. The CDM interviewer used a set of questions to elaborate the programmers' responses. Two non-expert programmers were interviewed for craparison. Each subject told the story of a debugging experience four times with varying degrees of intervention by the interviewers. Data were validated by a panel of eight subjects who reviewed the findings of the interviews. The results show that the CDM facilitated the identification and description of expert skills (critical knowledge) as we7l as resources and heuristics for selection and use of skills and resources by the experts. The storJes produced have the potential to enhance training materials for other programmers. A 32-item list of references is included. (SLD) *********************************************************************** Reproductions supplied by EDRS are the best that can be made from the original document. *********************************************************************** A Knowledge Elicitation Technique for Educational Development: The Critical Decision Method Jared Freeman, Teachers College, Columbia University Julian Weitzenfeld, JS. Weitzenfeld Consulting, East Windsor, NJ Gary Klein, Klein Associates, Yellow Springs, CH Tom Riedl, Ried; Consul New York, NY U.& DEPARTMENT OF EDUCATION Office or Erhoc ahem. Researcherto improvement EDUCATIONAL RESOURCES INFORMATION CENTER (ERIC) 14ms document has Dean reptDouceo Is rimmed horn the person or orgentzsbon Orripna Itng r Min Or changes have been made to tmorove teorcduchon oughts Points la We* Op.nion I Stilted in this cloc union! do rlOt necessarlho ropreserrt &kW OE RI Dosmon or Doncv ting, John Musa, AT&T Dell Laboratories, Murray Hill, NJ Paper presented at the annual conference of the American Educational Research Association Chicago, Illinois April 6, 1991 Abstract PERMISSION TO REPRODUCE THIS MATERIAL HAS BEEN GRANTED BY IRAEJ r4EEILI 1171)PERMISSION TO REPRODUCE THIS MATERIAL HAS BEEN GRANTED BY IRAEJ r4EEILI 1171) TO THE EDUCATIONAL RESOURCES INFORMATION CENTER (ERIC). The Critical Decision Method (CDM) is a structured interview method for eliciting expert knowledge. The method was employed in a study of computer programmers who are expert at debugging complex computer systems. The role of the CDM in that study is described and the method is critiqued.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic or narrow",
+    "found_via": [
+      "openalex:critical decision method eliciting knowledge"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Safe delivery of cold light to the endoscope during elective laparoscopic cholecystectomy: assessment of human factors",
+    "ids": {
+      "doi": "10.1186/s12913-026-14597-w",
+      "pmid": "42192433",
+      "pmcid": "PMC13356797"
+    },
+    "authors": [
+      "Prete FP",
+      "Luca GM",
+      "Di Meo G",
+      "Malerba S",
+      "Pasculli A",
+      "Pastoressa V",
+      "Pontrelli A",
+      "Puglisi GR",
+      "Sgaramella LI",
+      "Testini C",
+      "Vittore F",
+      "Covelli M",
+      "Tatullo M",
+      "Testini M"
+    ],
+    "year": 2026,
+    "venue": "BMC health services research",
+    "abstract": "Background Human factors are an important concern in the use-related hazards of medical devices, yet little research has been conducted on factors affecting performance of surgeons using the laparoscopic technology. Elements of a Xenon light chain, commonly used in laparoscopic surgery, may generate extremely high temperatures, capable of causing patient burns and fire ignition. To identify errors potentially compromising patients' safety in minimally invasive surgery, we conducted a proactive error analysis of the process for delivering light from a xenon generator to the tip of the endoscope during laparoscopic cholecystectomy. Methods The process under study was decomposed and re-mapped by means of hierarchical task analysis (HTA), combining complementary methods from the surgeons' and scrub nurses' perspectives. Systematic human error reduction and prediction analysis (SHERPA) was applied to HTA results. Problems and barriers to the performance of tasks, as factors contributing to errors, were examined with work system analysis based on direct procedural observations and face-to-face interviews with personnel. Results SHERPA showed 98 credible errors, two of which bearing potentially severe consequences for the patient. Remedy analysis recommended equipment modification, process redesign, standardization, checklists and training. Distracting noise was identified in the work systems analysis to be a commonly perceived problem during surgeries. Conclusions Relying solely on predictive error analysis may miss critical contextual triggers for failure. Pairing SHERPA with qualitative work system observations may offer a richer picture of safety hazards in the operating theatre, identifying how context increases the probability of surgical errors. This hybrid methodology enables a shift from reactive training toward the design of inherently resilient surgical systems. Institutional Review Board (IRB) protocol n. 5234/17; Trial registration: Researchregistry3668 APPLICATION: To the best of our knowledge, this is the first study to describe a multi-methodological, quantitative and qualitative human factors approach to identifying threats to patient safety in a surgical process. The process design is analysed to identify latent task errors that may imply safety hazards; because organizational factors may influence surgical outcomes, the impact of workplace context factors is also assessed on the process design. The remedy analysis offers actionable solutions to task error solutions. The approach described in this study may provide detail-rich data and useful targets for designing effective safety or quality improvement initiatives.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13356797?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "europepmc:cognitive task analysis surgical procedure experts omit steps"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Artificial intelligence in the surgical management for colorectal cancer: current applications and future directions",
+    "ids": {
+      "pmcid": "PMC13650675"
+    },
+    "authors": [
+      "Cheang W",
+      "Han Z",
+      "Jie J"
+    ],
+    "venue": "Frontiers in oncology",
+    "signals": {},
+    "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13650675/pdf/?tool=EBI",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "europepmc:cognitive task analysis surgical procedure experts omit steps"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Designing for Knowledge Generalization in Medical Device Instructions Among Health Care Professionals: Qualitative Interview and Observation Study",
+    "ids": {
+      "doi": "10.2196/82405",
+      "pmid": "41813152",
+      "pmcid": "PMC12978891"
+    },
+    "authors": [
+      "Xia QN",
+      "Opie J",
+      "Brookshaw T",
+      "Barbarin EE",
+      "Blandford A",
+      "Selden C"
+    ],
+    "year": 2026,
+    "venue": "JMIR human factors",
+    "abstract": "Background Instructional documents are crucial for safely operating medical devices. However, few studies have explicitly considered designing instructions for health care professionals (HCPs). Psychological research suggests that advanced learners with prior expertise in a domain are better able to generalize their existing knowledge to new areas compared to those with little prior expertise, resulting in different informational needs. Objective We aimed to understand how HCPs learn from and use their existing expertise when interacting with instructions for use to familiarize themselves with a novel medical device. This would allow us to explore how instructional documents could be designed to better accommodate HCPs' needs as experienced learners with prior knowledge in the domain. Methods We conducted our studies centered around a novel liver support system, the HepatiCan and its current instructions for use. We conducted 3 user studies, first using semistructured interviews and think-aloud protocols to understand HCPs' expectations for the process of setting up the HepatiCan and how training for the use of medical devices typically takes place. We followed this up with an observational study to understand HCPs' actual experience in practice and corresponding instructional design needs. Results Our results showed that HCPs' prior expertise allowed them to prioritize key areas for attention, but also led them to make assumptions and potentially skim and miss important information. Visual representations and communication were preferred, as well as designs that supported memorization, as this was an essential function of using instruction manuals. Conclusions Developers must be aware of what is considered \"common\" and potentially ignored knowledge within a specific domain in order to clearly emphasize important, safety-relevant information. We also recommend developers focus on using images with attached appendices where possible. This allows advanced users to process information more efficiently without compromising the needs of less familiar users for greater instructional details.",
+    "signals": {
+      "pubmed_types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12978891?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "europepmc:cognitive task analysis surgical procedure experts omit steps"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Embedding mental rehearsal in surgery: a comprehensive review of the evidence",
+    "ids": {
+      "doi": "10.3389/fsurg.2025.1524468",
+      "pmid": "40585483",
+      "pmcid": "PMC12202580"
+    },
+    "authors": [
+      "Walshaw J",
+      "Huo B",
+      "Barach P",
+      "Banks P",
+      "McClean A",
+      "Lebon F",
+      "Mushtaq F",
+      "Jayne D",
+      "Miskovic D",
+      "Yiasemidou M"
+    ],
+    "year": 2025,
+    "venue": "Frontiers in surgery",
+    "abstract": "Background Mental rehearsal (MR), the deliberate practice of skills specific to a procedure, has been successfully used in sports and music training for decades, but has not been adopted in surgery. This narrative review explores MR's role in surgical training and clinical practice, evaluating its effectiveness in motor skill acquisition, technical and non-technical skill development, and real world clinical implementation. Our aim was to assess MR's impact on both surgical education and clinical performance, while identifying the barriers to its routine adoption in surgical training. Methods We searched for relevant studies on the topic and impacts of MR in surgery using the Medline database up to December 2024. A range of studies were included covering mental rehearsal, surgical education, surgical training, and surgical outcomes. The primary outcomes were to provide insights into the mechanisms and implementation of MR in surgery and to assess the potential impact of MR on surgical outcomes. Results The narrative review provides scientific insights into the mechanisms of MR in surgery and describes in detail the implementation methodology. The majority of evidence demonstrates that MR is beneficial when used as an adjunct approach to other forms of training. Moreover, there is evidence to support MR as a low-cost and valuable learning technique. Many questions remain regarding training schedules including the optimal duration and nature of the MR sessions, accommodating the surgeon's prior experience, optimal number of repetitions, and addressing the abilities of the participants to perform mental imagery. Most studies have heterogenous methods, diffuse aims and poor descriptions of the specific intervention components. Several studies applied MR in demanding real-life surgical environments and demonstrated feasibility in surgery. Conclusions The preliminary findings suggest that MR may improve the performance of operators and operating teams as an efficient adjuvant to traditional surgical skills training methods. More work is needed to better understand how MR interventions can best be implemented to improve training, practice, and outcomes in routine surgical practice.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12202580?pdf=render",
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "europepmc:cognitive task analysis surgical procedure experts omit steps"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Applying cognitive task analysis to health services research",
+    "ids": {
+      "doi": "10.1111/1475-6773.14106",
+      "pmid": "36421922",
+      "pmcid": "PMC10012243",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10012243"
+    },
+    "authors": [
+      "Graham LA",
+      "Gray C",
+      "Wagner TH",
+      "Illarmo S",
+      "Hawn MT",
+      "Wren SM",
+      "Iannuzzi J",
+      "Harris AHS"
+    ],
+    "year": 2022,
+    "venue": "PubMed Central (PMC)",
+    "abstract": "Objective Designing practical decision support tools and other health care technology in health services research relies on a clear understanding of the cognitive processes that underlie the use of these tools. Unfortunately, methods to explore cognitive processes are rarely used in health services research. Thus, the objective of this manuscript is to introduce cognitive task analysis (CTA), a family of methods to study cognitive processes involved in completing a task, to a health services research audience. This methods article describes CTA procedures, proposes a framework for their use in health services research studies, and provides an example of its application in a pilot study. Data sources and study setting Observations and interviews of health care providers involved in discharge planning at six hospitals in the Veterans Health Administration. Study design Qualitative study of discharge planning using CTA. Data collection/extraction methods Data were collected from structured observations and semi-structured interviews using the Critical Decision Method and analyzed using thematic analysis. Principal findings We developed an adaptation of CTA that could be used in a clinical environment to describe clinical decision-making and other cognitive processes. The adapted CTA framework guides the user through four steps: (1) Planning, (2) Environmental Analysis, (3) Knowledge Elicitation, and (4) Analyses and Results. This adapted CTA framework provides an iterative and systematic approach to identifying and describing the knowledge, expertise, thought processes, procedures, actors, goals, and mental strategies that underlie completing a clinical task. Conclusions A better understanding of the cognitive processes that underly clinical tasks is key to developing health care technology and decision-support tools that will have a meaningful impact on processes of care and patient outcomes. Our adapted framework offers a more rigorous and detailed method for identifying task-related cognitive processes in implementation studies and quality improvement. Our adaptation of this underutilized qualitative research method may be helpful to other researchers and inform future research in health services research.",
+    "signals": {
+      "pubmed_types": [
+        "methods-article",
+        "Research Support, U.S. Gov't, Non-P.H.S.",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC10012243?pdf=render",
+    "metrics": {
+      "citations": 16
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T4",
+      "reason": "Methods paper describing an adapted CTA framework (Health Serv Res 2022)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://pmc.ncbi.nlm.nih.gov/articles/PMC10012243",
+      "europepmc:cognitive task analysis systematic review clinical health services Swaby"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Examining expertise using interviews and verbal protocols",
+    "ids": {
+      "url": "https://flr.journals.publicknowledgeproject.org/index.php/journal/article/view/257"
+    },
+    "authors": [
+      "Margje van de Wiel Maastricht University"
+    ],
+    "venue": "flr.journals.publicknowledgeproject.org",
+    "signals": {},
+    "id": "S018",
+    "tier": {
+      "tier": "T1",
+      "reason": "official guideline",
+      "by": "rule"
+    },
+    "excluded_reason": "only reference list was extracted",
+    "found_via": [
+      "web:https://flr.journals.publicknowledgeproject.org/index.php/journal/article/view/257"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "What is Cognitive Task Analysis?",
+    "ids": {
+      "url": "https://www.globalcognition.org/cognitive-task-analysis/"
+    },
+    "authors": [
+      "Winston Sieck"
+    ],
+    "year": 2018,
+    "venue": "Global Cognition",
+    "signals": {},
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "Global Cognition: CTA practitioners' explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.globalcognition.org/cognitive-task-analysis/"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Using cognitive work analysis to explore future changes to the work of HFE practitioners- Gemma Read",
+    "ids": {
+      "youtube": "F4xC4CtPkNU",
+      "url": "https://www.youtube.com/watch?v=F4xC4CtPkNU"
+    },
+    "authors": [
+      "Human Factors & Ergonomics Society of Australia"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "Using cognitive work analysis to explore future changes to the work of human factors and ergonomics practitioners, Gemma Read",
+    "signals": {},
+    "metrics": {
+      "views": 990,
+      "likes": 17,
+      "comments": 1
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic, duplicate speaker, or no identified expertise",
+    "found_via": [
+      "youtube:cognitive task analysis expert knowledge"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "An Introduction to Cognitive Task Analysis (Rob Hutton)",
+    "ids": {
+      "youtube": "hJrg-4V0mDk",
+      "url": "https://www.youtube.com/watch?v=hJrg-4V0mDk"
+    },
+    "authors": [
+      "Naturalistic Decision Making Association"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "How can your team improve decision-making and performance in an unpredictable world?\n\nThe field of Naturalistic Decision Making supports organizations in understanding and leveraging expertise. \n\nOver the past 40 years, NDM researchers and practitioners have helped clients achieve higher ROI, improve safety, and increase efficiency.\n\nIn this presentation series captured from our 2022 NDMA Open House, you'll hear directly from leaders of the game-changing NDM field. They'll share a variety of key concepts, case studies, tools, and insights that you can use to improve how your team makes decisions—especially when stakes are high and conditions are uncertain. \n\nLearn more at:\nwww.naturalisticdecisionmaking.org",
+    "signals": {},
+    "metrics": {
+      "views": 2645,
+      "likes": 20,
+      "comments": 0
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T4",
+      "reason": "Naturalistic Decision Making Association talk by Rob Hutton (CTA researcher)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:cognitive task analysis expert knowledge",
+      "yt-dlp:hJrg-4V0mDk"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "[Webinar] Cognitive Task Analysis in Practice: Exploring Methods",
+    "ids": {
+      "youtube": "fCXh94tQ8js",
+      "url": "https://www.youtube.com/watch?v=fCXh94tQ8js"
+    },
+    "authors": [
+      "Radiant Digital"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "With standard interview techniques, experts omit up to 70% of their decision points. In this webinar, Dr. Sheila Mitchell explains how an expert’s knowledge can be more fully captured, allowing organizations to maintain their knowledge base and provide better quality training.",
+    "signals": {},
+    "metrics": {
+      "views": 740,
+      "likes": 7,
+      "comments": 0
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T4",
+      "reason": "Radiant Digital webinar on CTA practice (consultancy)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:cognitive task analysis expert knowledge",
+      "yt-dlp:fCXh94tQ8js"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "2 7  12 Cognitive Task Analysis Strengths and Weaknesses",
+    "ids": {
+      "youtube": "qveCk70fCZ8",
+      "url": "https://www.youtube.com/watch?v=qveCk70fCZ8"
+    },
+    "authors": [
+      "Sotiris Papantonopoulos"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 572,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S023",
+    "tier": {
+      "tier": "T4",
+      "reason": "University lecture on CTA strengths and weaknesses",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:cognitive task analysis expert knowledge",
+      "yt-dlp:qveCk70fCZ8"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Cognitive Task Analysis & The Hidden Mind of the Expert",
+    "ids": {
+      "youtube": "i_4bvc9otOw",
+      "url": "https://www.youtube.com/watch?v=i_4bvc9otOw"
+    },
+    "authors": [
+      "Pursuing Performance via Performance Based L&D"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "A Google Notebook explainer video...\n\nCognitive Task Analysis - Richard E. Clark, EdD and others\n\nThese sources examine Cognitive Task Analysis (CTA) as a superior alternative to traditional behavioral models for teaching complex technical skills, particularly in surgical and industrial environments. \n\nWhile experts possess high levels of automated procedural knowledge, they often struggle to articulate up to 70% of the critical steps and decisions required for a novice to succeed. \n\nCTA techniques, such as structured interviews and observations with multiple experts, allow educators to deconstruct these non-conscious mental models into explicit, measurable instructional protocols. \n\nResearch indicates that CTA-based training significantly accelerates the learning curve, reduces procedural errors, and proves more cost-effective than standard apprenticeship or discovery-based methods. Despite its effectiveness, the primary barriers to adoption remain the significant time investment required for analysis and a lack of individuals trained in these specialized elicitation methods. \n\nConnect with Guy on LinkedIn:\nhttps://www.linkedin.com/in/guywwallace/\n\nSee Guy's Blog Posts:\nhttps://guywwallace2.wordpress.com/\n\nSee Guy's Professional Archive of Free Resources:\nhttps://guywwallace.wordpress.com/\n\nListen to Guy's Pursuing Performance Podcast:\nhttps://tinyurl.com/5n7utju2 \n\nSee Guy's YouTube Videos:\nhttps://tinyurl.com/5xczy5y8\n ###",
+    "signals": {},
+    "metrics": {
+      "views": 206,
+      "likes": 5,
+      "comments": 0
+    },
+    "id": "S024",
+    "tier": {
+      "tier": "T5",
+      "reason": "Learning-and-development channel; AI-narrated summary, expertise unclear",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:cognitive task analysis expert knowledge",
+      "yt-dlp:i_4bvc9otOw"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Cognitive task analysis in corporate training",
+    "ids": {
+      "youtube": "iO0a2BnC9pI",
+      "url": "https://www.youtube.com/watch?v=iO0a2BnC9pI"
+    },
+    "authors": [
+      "Thinking as existence"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 6,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S025",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic, duplicate speaker, or no identified expertise",
+    "found_via": [
+      "youtube:cognitive task analysis expert knowledge"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Ep. 51 The Expert vs. the Algorithm: Gary Klein on Decision-Making in Healthcare",
+    "ids": {
+      "youtube": "UB7nfR5TIms",
+      "url": "https://www.youtube.com/watch?v=UB7nfR5TIms"
+    },
+    "authors": [
+      "The Accad and Koka Report"
+    ],
+    "year": 2018,
+    "venue": "YouTube",
+    "abstract": "Are decision rules, guidelines, and \"evidence-based\" algorithms the right approach for taking care of patients? Our guest on this episode is  Gary Klein, one of the most important figures in cognitive psychology in the world.",
+    "signals": {},
+    "metrics": {
+      "views": 476,
+      "likes": 10,
+      "comments": 1
+    },
+    "id": "S026",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic, duplicate speaker, or no identified expertise",
+    "found_via": [
+      "youtube:critical decision method interview Gary Klein"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Recognition-Primed Decision Model - Gary Klein on  Fresh perspectives",
+    "ids": {
+      "youtube": "_BIMU8zPcrM",
+      "url": "https://www.youtube.com/watch?v=_BIMU8zPcrM"
+    },
+    "authors": [
+      "Lootok"
+    ],
+    "year": 2017,
+    "venue": "YouTube",
+    "abstract": "There are certain challenges that face a crisis management team in the “Golden Hour,” the moment when team members convene to make critical decisions. Research psychologist Gary Klein discusses the need for team members to size up not only the situation, but also each other’s capabilities, roles, and responsibilities at time of event. That’s why it’s key for a crisis management team to regularly practice and train together.",
+    "signals": {},
+    "metrics": {
+      "views": 42275,
+      "comments": 0
+    },
+    "id": "S027",
+    "tier": {
+      "tier": "T4",
+      "reason": "Gary Klein (originator of the RPD model) interview",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:critical decision method interview Gary Klein",
+      "yt-dlp:_BIMU8zPcrM"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How can leaders make good decisions under a crisis? - Gary Klein on Fresh perspectives",
+    "ids": {
+      "youtube": "DzErY5ynXXg",
+      "url": "https://www.youtube.com/watch?v=DzErY5ynXXg"
+    },
+    "authors": [
+      "Lootok"
+    ],
+    "year": 2017,
+    "venue": "YouTube",
+    "abstract": "How can leaders make good decisions under the extreme time constraints of a crisis? To find out, research psychologist Gary Klein studied fire fighters to understand their approach to making crucial, complex decisions so quickly. The Recognition-Primed Decision (RPD) process, as he explains, reveals how these professionals assess the situation: they compare familiar patterns and cues to past experiences to know which actions to take.",
+    "signals": {},
+    "metrics": {
+      "views": 11276,
+      "comments": 0
+    },
+    "id": "S028",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic, duplicate speaker, or no identified expertise",
+    "found_via": [
+      "youtube:critical decision method interview Gary Klein"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Lightbulb Moment | Gary Klein | TEDxDayton",
+    "ids": {
+      "youtube": "n5OO9L67jL4",
+      "url": "https://www.youtube.com/watch?v=n5OO9L67jL4"
+    },
+    "authors": [
+      "TEDx Talks"
+    ],
+    "year": 2015,
+    "venue": "YouTube",
+    "abstract": "Insights are unexpected shifts in the way we understand how something works, and how to make it work better. Gary’s talk examines two mysteries. First, where do insights come from? This talk presents a new account of the nature of insights. Second, how can we trigger more insights? Gary describes a strategy for adopting an insight mindset.\n\nGary Klein, Ph.D., is known for the cognitive models, such as the Recognition- Primed Decision (RPD) model, the Data/Frame model of sensemaking, the Management By Discovery model of planning in complex settings, and the Triple Path model of insight, the methods he developed, including techniques for Cognitive Task Analysis, the PreMortem method of risk assessment, and the ShadowBox training approach, and the movement he helped to found in 1989 — Naturalistic Decision Making. The company he started in 1978, Klein Associates, grew to 37 employees by the time he sold it in 2005. He formed his new company, ShadowBox LLC, in 2014 and is the author of five books.\n\nThis talk was given at a TEDx event using the TED conference format but independently organized by a local community. Learn more at http://ted.com/tedx",
+    "signals": {},
+    "metrics": {
+      "views": 45467,
+      "likes": 633,
+      "comments": 19
+    },
+    "id": "S029",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic, duplicate speaker, or no identified expertise",
+    "found_via": [
+      "youtube:critical decision method interview Gary Klein"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The use of cognitive task analysis to improve instructional descriptions of procedures",
+    "ids": {
+      "doi": "10.1016/j.jss.2011.09.003",
+      "pmid": "22099596"
+    },
+    "authors": [
+      "Clark RE",
+      "Pugh CM",
+      "Yates KA",
+      "Inaba K",
+      "Green DJ",
+      "Sullivan ME"
+    ],
+    "year": 2012,
+    "venue": "The Journal of surgical research",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S030",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "pubmed:cognitive task analysis free recall surgeons omitted steps"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The use of cognitive task analysis to reveal the instructional limitations of experts in the teaching of procedural skills",
+    "ids": {
+      "doi": "10.1097/acm.0000000000000224",
+      "pmid": "24667500"
+    },
+    "authors": [
+      "Sullivan ME",
+      "Yates KA",
+      "Inaba K",
+      "Lam L",
+      "Clark RE"
+    ],
+    "year": 2014,
+    "venue": "Academic medicine : journal of the Association of American Medical Colleges",
+    "signals": {
+      "pubmed_types": [
+        "Comparative Study",
+        "Journal Article"
+      ]
+    },
+    "id": "S031",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Comparative Study",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text or off-topic",
+    "found_via": [
+      "pubmed:cognitive task analysis free recall surgeons omitted steps"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Designing for implementation: a cognitive task analysis of intimate partner violence screening in hospital trauma care in Alberta, Canada",
+    "ids": {
+      "doi": "10.3389/frhs.2026.1743548",
+      "pmid": "41852613",
+      "pmcid": "PMC12992263"
+    },
+    "authors": [
+      "Montesanti S",
+      "Bradley N",
+      "Demedeiros S",
+      "McKay R"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in health services",
+    "abstract": "Background Intimate partner violence (IPV) has serious health consequences, yet routine IPV screening remains inconsistently implemented in hospital trauma centres. Despite evidence supporting screening, implementation challenges persist. This study used Cognitive Task Analysis (CTA) to examine how trauma care providers perceive and enact IPV screening, with attention to cognitive processes, barriers, and facilitators to implementation. Methods We conducted CTA group interviews with nine trauma care providers from two trauma centers in Edmonton, Alberta, Canada. Participants included trauma surgeons, nurse practitioners, social workers, and patient care managers. Using a structured interview guide and concept mapping techniques, we elicited knowledge structures, decision-making processes, and perceived constraints related to IPV screening. We applied an interpretive qualitative approach to uncover underlying themes related to cognitive work and task complexity. Grounded theory techniques, such as open and axial coding, were used in conjunction with CTA to analyze how participants reasoned through clinical scenarios. We paid close attention to how providers assessed cues, coordinated across roles, shifted priorities, and navigated organizational constraints. This hybrid approach allowed us to bridge systems-level implementation science with cognitive insights, drawing conceptually on CFIR and Proctor et al.'s implementation outcomes to generate actionable knowledge for IPV screening interventions in trauma care settings. Results Themes were synthesized into six overarching cognitive domains: trauma care workflow, team collaboration and knowledge, critical situations and decision-making, IPV screening practices and challenges, understanding patient experiences, and institutional support. These were further illustrated through refined concept maps that visually represented participants' mental models, task sequences, and decision-making strategies. Conclusion Trauma care providers are well-positioned to identify IPV, yet screening is constrained by limited institutional support, unclear procedures, and poor integration into trauma workflows. Findings highlight the need for system-level strategies that align IPV screening with the cognitive and organizational realities of trauma care. By applying CTA, this study informs the design and implementation of context-sensitive IPV screening interventions that are more acceptable, appropriate, and feasible in hospital trauma settings. Furthermore, this study informs implementation strategies for integrating IPV screening interventions into trauma care, with particular implications for improving the acceptability, appropriateness, feasibility, and sustainability of evidence-based practices.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12992263?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S032",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "narrow application study",
+    "found_via": [
+      "europepmc:cognitive task analysis systematic review clinical health services Swaby"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The use of cognitive task analysis in clinical and health services research - a systematic review",
+    "ids": {
+      "doi": "10.1186/s40814-022-01002-6",
+      "pmid": "35260195",
+      "pmcid": "PMC8903544"
+    },
+    "authors": [
+      "Swaby L",
+      "Shu P",
+      "Hind D",
+      "Sutherland K"
+    ],
+    "year": 2022,
+    "venue": "Pilot and feasibility studies",
+    "abstract": "Background At times, clinical case complexity and different types of uncertainty present challenges to less experienced clinicians or the naive application of clinical guidelines where this may not be appropriate. Cognitive task analysis (CTA) methods are used to elicit, document and transfer tacit knowledge about how experts make decisions. Methods We conducted a methodological review to describe the use of CTA methods in understanding expert clinical decision-making. We searched MEDLINE, EMBASE and PsycINFO from inception to 2019 for primary research studies which described the use of CTA methods to understand how qualified clinicians made clinical decisions in real-world clinical settings. Results We included 81 articles (80 unique studies) from 13 countries, published from 1993 to 2019, most commonly from surgical and critical care settings. The most common aims were to understand expert decision-making in particular clinical scenarios, using expert decision-making in the development of training programmes, understanding whether decision support tools were warranted and understanding procedural variability and error identification or reduction. Critical decision method (CDM) and CTA interviews were most frequently used, with hierarchical task analysis, task knowledge structures, think-aloud protocols and other methods less commonly used. Studies used interviews, observation, think-aloud exercises, surveys, focus groups and a range of more CTA-specific methodologies such as the systematic human error reduction and prediction approach. Researchers used CTA methods to investigate routine/typical (n = 64), challenging (n = 13) or more uncommon, rare events and anomalies (n = 3). Conclusions In conclusion, the elicitation of expert tacit knowledge using CTA has seen increasing use in clinical specialties working under challenging time pressures, complexity and uncertainty. CTA methods have great potential in the development, refinement, modification or adaptation of complex interventions, clinical protocols and practice guidelines. Registration PROSPERO ID CRD42019128418 .",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC8903544?pdf=render",
+    "metrics": {
+      "citations": 11
+    },
+    "id": "S033",
+    "tier": {
+      "tier": "T1",
+      "reason": "Systematic review of CTA in clinical research (Pilot Feasibility Stud 2022)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:cognitive task analysis systematic review clinical health services Swaby"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Cognitive Task Analysis in Instructional Design",
+    "ids": {
+      "url": "https://www.knowledgejump.com/hrd/isd/cognitive-task-analysis.html"
+    },
+    "authors": [],
+    "venue": "knowledgejump.com",
+    "signals": {},
+    "id": "S034",
+    "tier": {
+      "tier": "T4",
+      "reason": "Big Dog & Little Dog instructional-design reference (Don Clark): practitioner explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.knowledgejump.com/hrd/isd/cognitive-task-analysis.html"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Why the Experts Can’t Explain Themselves",
+    "ids": {
+      "url": "https://mindedge.com/?p=11611"
+    },
+    "authors": [
+      "Heather Morton"
+    ],
+    "year": 2024,
+    "venue": "MindEdge",
+    "signals": {},
+    "id": "S035",
+    "tier": {
+      "tier": "T4",
+      "reason": "MindEdge Learning editor's article summarising expertise research",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://mindedge.com/?p=11611"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "27-Fitriah-Diving-into-Cognitive.pdf",
+    "ids": {
+      "url": "https://ajue.uitm.edu.my/wp-content/uploads/2025/07/27-Fitriah-Diving-into-Cognitive.pdf"
+    },
+    "authors": [],
+    "venue": "ajue.uitm.edu.my",
+    "signals": {},
+    "id": "S036",
+    "tier": {
+      "tier": "T3",
+      "reason": "Small ACTA application study (Asian J Univ Educ 2025); weak, used only for the method's elements",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://ajue.uitm.edu.my/wp-content/uploads/2025/07/27-Fitriah-Diving-into-Cognitive.pdf"
+    ]
+  }
+]

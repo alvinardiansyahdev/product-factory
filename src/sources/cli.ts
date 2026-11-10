@@ -1,7 +1,7 @@
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { loadSourceKeys, sourceHttp } from "./config.ts";
-import { addPdfUpload, addSavedHtml, addTranscript, addTrendsCsv, addWebPage, fetchFullText, gatherYoutube, searchScholarly, type WebKind } from "./gather.ts";
+import { addPdfUpload, addSavedHtml, addTranscript, addTrendsCsv, addWebPage, fetchFullText, gatherYoutube, searchScholarly, WEB_KINDS, type WebKind } from "./gather.ts";
 import { SCHOLARLY, type ScholarlyDb } from "./scholarly.ts";
 import { skillRegistry } from "../forge/skillpack.ts";
 import { SourceRegistry } from "./store.ts";
@@ -12,7 +12,7 @@ export const SOURCES_USAGE = `pf sources <command> [--into <dir> | --skill <skil
   transcript <youtube url or id>
   fulltext <S###>
   pdf <file.pdf> [--title <text>]
-  web <url> [--kind web_page|guideline|book]
+  web <url> [--kind web_page|guideline|paper|book]
   html <saved-page.html> --url <original url> [--kind ...]   (for sites that block scripts)
   trends <multiTimeline.csv | relatedQueries.csv>
   list`;
@@ -74,7 +74,7 @@ export async function sourcesCli(argv: string[], workspace: string, root: string
     case "web":
     case "html": {
       const kind = (values.kind ?? "web_page") as WebKind;
-      if (!["web_page", "guideline", "book"].includes(kind)) throw new Error("--kind is web_page, guideline, or book");
+      if (!WEB_KINDS.includes(kind)) throw new Error(`--kind is one of ${WEB_KINDS.join(", ")}`);
       if (command === "html" && !values.url) throw new Error("html needs --url <original page url>");
       const r = command === "web" ? await addWebPage(http(), reg, need("url"), kind) : addSavedHtml(reg, resolve(need("file")), values.url!, kind);
       console.log(`${r.id}: ${r.segments} paragraphs, "${r.title}"`);
