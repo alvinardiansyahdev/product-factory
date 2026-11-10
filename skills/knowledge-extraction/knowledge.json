@@ -1,0 +1,245 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S001",
+    "locator": "¶290 (§5.4.3 Design of a data collection form)",
+    "quote": "Where a judgement is required, record the raw data (i.e. quote directly from the source document) used to make the judgement. It is also important to record the source of information collected, including where it was found in a report",
+    "point": "Where judgement is needed, quote the source directly and record where it was found",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K002",
+    "source_id": "S001",
+    "locator": "¶295 (§5.5.1 Introduction)",
+    "quote": "However, text searching should not be considered a replacement for reading the report, since information may be presented using variable terminology and presented in multiple formats.",
+    "point": "Text search helps locate but does not replace reading",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K003",
+    "source_id": "S001",
+    "locator": "¶297 (§5.5.2 Who should extract data?)",
+    "quote": "One study observed that independent data extraction by two authors resulted in fewer errors than data extraction by a single author followed by verification by a second",
+    "point": "Independent double extraction gives fewer errors than single plus verification",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K004",
+    "source_id": "S001",
+    "locator": "¶216 (§5.4.1 Rationale for data collection forms)",
+    "quote": "Use a data collection form, which has been piloted.",
+    "point": "Use a piloted data collection form",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K005",
+    "source_id": "S001",
+    "locator": "¶280 (§5.4.3 Design of a data collection form)",
+    "quote": "the key to successful data collection is to construct easy-to-use forms and collect sufficient and unambiguous data that faithfully represent the source in a structured and organized manner",
+    "point": "Forms should faithfully represent the source, unambiguous and structured",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K006",
+    "source_id": "S001",
+    "locator": "¶2 (§Key Points:)",
+    "quote": "Systematic reviews have studies, rather than reports, as the unit of interest, and so multiple reports of the same study need to be identified and linked together before or after data extraction.",
+    "point": "Link multiple reports of the same study; studies are the unit",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K007",
+    "source_id": "S001",
+    "locator": "¶211 (§5.3.6 Results)",
+    "quote": "A basic check is to ensure the same qualitative findings (e.g. direction of effect and statistical significance) between the data as presented in the review and the data as available from the original study.",
+    "point": "Check extracted results match the original's direction and significance",
+    "stance": "supports",
+    "text_sha": "9c2ad96aaa4340cf"
+  },
+  {
+    "id": "K008",
+    "source_id": "S011",
+    "locator": "¶3 (§Abstract)",
+    "quote": "There was a high rate of extraction errors (up to 50%). Errors often had an influence on effect estimates.",
+    "point": "Extraction error rates are high, up to 50%, and change effect estimates",
+    "stance": "supports",
+    "text_sha": "95c9ca881e2850dd"
+  },
+  {
+    "id": "K009",
+    "source_id": "S017",
+    "locator": "¶5 (§Background)",
+    "quote": "research has identified that--understandably--extraction errors are common (20/34 Cochrane systematic reviews [4]).",
+    "point": "Extraction errors are common: 20 of 34 Cochrane reviews",
+    "stance": "supports",
+    "text_sha": "0317db698f603f4d"
+  },
+  {
+    "id": "K010",
+    "source_id": "S017",
+    "locator": "¶5 (§Background)",
+    "quote": "Verifying laboriously extracted data, however, necessitates re-locating the text from which the data were extracted in the original report.",
+    "point": "Verifying data requires re-locating the source text",
+    "stance": "supports",
+    "text_sha": "0317db698f603f4d"
+  },
+  {
+    "id": "K011",
+    "source_id": "S017",
+    "locator": "¶6 (§Background)",
+    "quote": "Tracking extracted data to the original source is valuable for checking quality [4] and to ensure ease of reuse [3].",
+    "point": "Tracking extracted data to source enables quality checks and reuse",
+    "stance": "supports",
+    "text_sha": "0317db698f603f4d"
+  },
+  {
+    "id": "K012",
+    "source_id": "S014",
+    "locator": "¶8 (§Introduction)",
+    "quote": "Such quotation errors undermine the scientific argument and foundation for the research being reported in the article and, moreover, may distort[2] and amplify[2-4] false information throughout the medical literature.",
+    "point": "Quotation errors distort and amplify false information",
+    "stance": "supports",
+    "text_sha": "3e6eb68905f4b3cc"
+  },
+  {
+    "id": "K013",
+    "source_id": "S015",
+    "locator": "p.1",
+    "quote": "The total number of quotation errors was 114 (or 16%), but most (68%) were major (the referenced article contradicted, failed to substantiate, or was unrelated to the authors' assertions).",
+    "point": "16% quotation errors, most of them major (contradicted, unsupported, unrelated)",
+    "stance": "supports",
+    "text_sha": "914cec8e0c88b4d6"
+  },
+  {
+    "id": "K014",
+    "source_id": "S018",
+    "locator": "¶10 (§What are the differences among quoting, paraphrasing, and summarizing?)",
+    "quote": "Quotations must be identical to the original, using a narrow segment of the source. They must match the source document word for word and must be attributed to the original author.",
+    "point": "Quotations must match word for word and be attributed",
+    "stance": "supports",
+    "text_sha": "8324af0852525cc7"
+  },
+  {
+    "id": "K015",
+    "source_id": "S018",
+    "locator": "¶11 (§What are the differences among quoting, paraphrasing, and summarizing?)",
+    "quote": "Paraphrasing involves putting a passage from source material into your own words. A paraphrase must also be attributed to the original source.",
+    "point": "A paraphrase is own words and still attributed",
+    "stance": "supports",
+    "text_sha": "8324af0852525cc7"
+  },
+  {
+    "id": "K016",
+    "source_id": "S018",
+    "locator": "¶12 (§What are the differences among quoting, paraphrasing, and summarizing?)",
+    "quote": "Summarizing involves putting the main idea(s) into your own words, including only the main point(s). Once again, it is necessary to attribute summarized ideas to the original source.",
+    "point": "A summary keeps only the main points, attributed",
+    "stance": "supports",
+    "text_sha": "8324af0852525cc7"
+  },
+  {
+    "id": "K017",
+    "source_id": "S024",
+    "locator": "01:07",
+    "quote": "When the exact wording is needed for accuracy.",
+    "point": "Quote when exact wording is needed for accuracy",
+    "stance": "supports",
+    "text_sha": "41540b01103a62f2"
+  },
+  {
+    "id": "K018",
+    "source_id": "S024",
+    "locator": "00:34",
+    "quote": "Quotation is a word for word reprinting of another person's words. Essentially you are writing down exactly what is written in the original source.",
+    "point": "A quotation is a word-for-word reprinting",
+    "stance": "supports",
+    "text_sha": "41540b01103a62f2"
+  },
+  {
+    "id": "K019",
+    "source_id": "S024",
+    "locator": "01:39",
+    "quote": "When paraphrasing the sentence structure and phrasing must not be the same as the original source. In addition a paraphrase must include an in-text citation to show where the original idea came from.",
+    "point": "Paraphrase must not keep the original structure and still needs citation",
+    "stance": "supports",
+    "text_sha": "41540b01103a62f2"
+  },
+  {
+    "id": "K020",
+    "source_id": "S026",
+    "locator": "00:00",
+    "quote": "all information from a source needs to be documented where it came from",
+    "point": "All information from a source must record where it came from",
+    "stance": "supports",
+    "text_sha": "3e2d3c02b62ae8af"
+  },
+  {
+    "id": "K021",
+    "source_id": "S026",
+    "locator": "02:37",
+    "quote": "summarize the ideas of authors with a description of how the ideas were learned discovered or studied what methods were used what happened",
+    "point": "Summarise how the ideas were learned: methods and results",
+    "stance": "supports",
+    "text_sha": "3e2d3c02b62ae8af"
+  },
+  {
+    "id": "K022",
+    "source_id": "S019",
+    "locator": "01:03",
+    "quote": "the easiest way to do your data extraction is to just set up that table in a Word document and then use those headings along the top and you will just pull out the key information that you need as you go through each paper",
+    "point": "Extract into a table with fixed headings for every paper",
+    "stance": "supports",
+    "text_sha": "fad88962cf648609"
+  },
+  {
+    "id": "K023",
+    "source_id": "S019",
+    "locator": "01:35",
+    "quote": "whatever information is relevant to your question",
+    "point": "Extract only information relevant to the question",
+    "stance": "supports",
+    "text_sha": "fad88962cf648609"
+  },
+  {
+    "id": "K024",
+    "source_id": "S021",
+    "locator": "00:00",
+    "quote": "we choose the most related information to my systematic",
+    "point": "Extract the information most related to the review question; adjust the form as needed",
+    "stance": "supports",
+    "text_sha": "e2be42c24efdd7a2"
+  },
+  {
+    "id": "K025",
+    "source_id": "S021",
+    "locator": "03:08",
+    "quote": "here I'm not recording the results of the of those studies I'm just recording what we call the characteristics of the included studies",
+    "point": "Separate study characteristics from results",
+    "stance": "supports",
+    "text_sha": "e2be42c24efdd7a2"
+  },
+  {
+    "id": "K026",
+    "source_id": "S023",
+    "locator": "02:37",
+    "quote": "you may have noticed that the numbers were really quite different so over in Pas what we have are odds ratios all right in Blanc they're population attributable fractions",
+    "point": "Different papers report different effect measures; record the measure",
+    "stance": "supports",
+    "text_sha": "5f9f7e64deeea47a"
+  },
+  {
+    "id": "K027",
+    "source_id": "S014",
+    "locator": "¶2 (§Abstract)",
+    "quote": "The rate of quotation errors recalculated here is 14.5% (10.5% to 18.6% at a 95% confidence interval). These content errors are predominantly, 64.8% (56.1% to 73.5% at a 95% confidence interval), major errors",
+    "point": "About 14.5% of cited facts in medical articles are inaccurate, most of them major",
+    "stance": "supports",
+    "text_sha": "3e6eb68905f4b3cc"
+  }
+]

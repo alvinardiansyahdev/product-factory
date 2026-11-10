@@ -1,1 +1,911 @@
-[]
+[
+  {
+    "kind": "guideline",
+    "title": "Chapter 5: Collecting data | Cochrane",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-05"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook ch.5: official methodological guidance",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-05"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Folic acid supplementation and malaria susceptibility and severity among people taking antifolate antimalarial drugs in endemic areas",
+    "ids": {
+      "doi": "10.1002/14651858.cd014217",
+      "pmid": "36321557",
+      "pmcid": "PMC8805585"
+    },
+    "authors": [
+      "Crider K",
+      "Williams J",
+      "Qi YP",
+      "Gutman J",
+      "Yeung L",
+      "Mai C",
+      "Finkelstain J",
+      "Mehta S",
+      "Pons-Duran C",
+      "Menéndez C",
+      "Moraleda C",
+      "Rogers L",
+      "Daniels K",
+      "Green P"
+    ],
+    "year": 2022,
+    "venue": "The Cochrane database of systematic reviews",
+    "signals": {
+      "pubmed_types": [
+        "English Abstract",
+        "Meta-Analysis",
+        "Systematic Review",
+        "Research Support, Non-U.S. Gov't",
+        "Journal Article"
+      ]
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis, Systematic Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:single versus double data extraction errors systematic reviews",
+      "pubmed:Single data extraction generated more errors than double data extraction in systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Chinese medicinal herbs for chronic hepatitis B",
+    "ids": {
+      "doi": "10.1002/14651858.cd001940",
+      "pmid": "11279742",
+      "pmcid": "PMC7017971"
+    },
+    "authors": [
+      "Liu JP",
+      "McIntosh H",
+      "Lin H"
+    ],
+    "year": 2001,
+    "venue": "The Cochrane database of systematic reviews",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Systematic Review"
+      ]
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "pubmed:single versus double data extraction errors systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Personal protective equipment for preventing highly infectious diseases due to exposure to contaminated body fluids in healthcare staff",
+    "ids": {
+      "doi": "10.1002/14651858.cd011621.pub2",
+      "pmid": "27093058",
+      "pmcid": "PMC10068873"
+    },
+    "authors": [
+      "Verbeek JH",
+      "Ijaz S",
+      "Mischke C",
+      "Ruotsalainen JH",
+      "Mäkelä E",
+      "Neuvonen K",
+      "Edmond MB",
+      "Sauni R",
+      "Kilinc Balci FS",
+      "Mihalache RC"
+    ],
+    "year": 2016,
+    "venue": "The Cochrane database of systematic reviews",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ]
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "pubmed:single versus double data extraction errors systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Personal protective equipment for preventing highly infectious diseases due to exposure to contaminated body fluids in healthcare staff",
+    "ids": {
+      "doi": "10.1002/14651858.cd011621.pub5",
+      "pmid": "32412096",
+      "pmcid": "PMC8785899"
+    },
+    "authors": [
+      "Verbeek JH",
+      "Rajamaki B",
+      "Ijaz S",
+      "Sauni R",
+      "Toomey E",
+      "Blackwood B",
+      "Tikka C",
+      "Ruotsalainen JH",
+      "Kilinc Balci FS"
+    ],
+    "year": 2020,
+    "venue": "The Cochrane database of systematic reviews",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review",
+        "Meta-Analysis"
+      ]
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review, Meta-Analysis",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "pubmed:single versus double data extraction errors systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Diagnostic challenges in distinguishing oral mucosal membrane pressure injuries from HSV-1-related oral mucosal lesions in intubated people in intensive care units: a scoping review protocol",
+    "ids": {
+      "doi": "10.1136/bmjopen-2026-123374",
+      "pmid": "42816081",
+      "pmcid": "PMC13630061"
+    },
+    "authors": [
+      "Shea H",
+      "Russo P",
+      "Probst S",
+      "Kern JS",
+      "Cook O"
+    ],
+    "year": 2026,
+    "venue": "BMJ open",
+    "abstract": "Introduction Oral mucosal membrane pressure injuries (MMPIs) and herpes simplex virus type 1 (HSV-1)-related oral mucosal lesions can present with overlapping risk factors and clinical features in intubated people in intensive care units (ICUs), making differentiation challenging. Misclassification may lead to inappropriate management, delayed healing, missed infection-prevention measures and increased healthcare costs. These consequences differ depending on the direction of misclassification. International pressure injury guidelines do not recommend routine HSV testing for suspected MMPIs and standardised diagnostic pathways are lacking. This protocol outlines a planned scoping review to map the nature, extent and types of diagnostic challenges encountered when distinguishing oral MMPIs from HSV-1-related oral mucosal lesions in intubated people in the ICU, and to summarise available evidence on the incidence, characteristics, assessment and terminology. Methods and analysis This scoping review protocol follows the Joanna Briggs Institute scoping review methodology using a Population-Concept-Context framework, which will be reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) checklist. The MEDLINE, EMBASE, Cumulative Index to Nursing and Allied Health Literature (CINAHL), Web of Science Core Collection and Scopus databases will be searched. Grey literature and unpublished sources will also be searched. Data will be extracted using a standardised tool, and the results will be presented using descriptive tables, and visual and narrative summaries. Ethics and dissemination Ethical approval is not required as the review uses publicly available literature and does not involve data collection or direct human interaction. The results of the completed review will be disseminated through peer-reviewed publications and conference presentations. This protocol has been registered on the Open Science Framework (https://osf.io/nrkm5/overview). Registration DOI: 10.17605/OSF.IO/82JF9.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13630061?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:data extraction errors in systematic reviews frequency"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Olanzapine for the Prevention and Treatment of ICU Delirium: Protocol for a Systematic Review With Meta‐Analysis",
+    "ids": {
+      "pmcid": "PMC13646475"
+    },
+    "authors": [
+      "Liebetrau B",
+      "Madsen A",
+      "Möller S",
+      "Olsen M",
+      "Wiberg S",
+      "Mølstrøm S"
+    ],
+    "year": 2026,
+    "venue": "Acta anaesthesiologica Scandinavica",
+    "signals": {},
+    "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13646475/pdf/?tool=EBI",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T4",
+      "reason": "study protocol: no results yet",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:data extraction errors in systematic reviews frequency"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Pharmacological cGAS-STING pathway inhibition on neuroinflammation in animal models of traumatic brain injury: A systematic review and meta-analysis protocol",
+    "ids": {
+      "doi": "10.1371/journal.pone.0362397",
+      "pmid": "42993726",
+      "pmcid": "PMC13742951"
+    },
+    "authors": [
+      "Lamamri M",
+      "Sigaut S",
+      "Cwerman-Thibault H",
+      "Faivre V",
+      "Van Steenwinckel J",
+      "Degos V",
+      "Gressens P",
+      "Jacquens A"
+    ],
+    "year": 2026,
+    "venue": "PloS one",
+    "abstract": "Background Traumatic brain injury (TBI) is a major cause of mortality and long-term neurological disability worldwide. Secondary injury mechanisms, particularly neuroinflammation, play a key role in determining neurological outcomes after the initial trauma. The cyclic GMP-AMP synthase stimulator of interferon genes (cGAS-STING) pathway has recently been identified as a mediator of innate immune activation following brain injury. Activation of this pathway promotes microglial activation and the release of pro-inflammatory cytokines, contributing to neuronal damage and impaired recovery. Pharmacological inhibition of the cGAS-STING signaling pathway has therefore emerged as a promising neuroprotective strategy in experimental TBI models. However, the available preclinical evidence has not yet been systematically synthesized. Methods A systematic literature search was performed across MEDLINE, EMBASE and Web of Science without language or publication date restrictions. Titles and abstracts were screened independently by two reviewers, followed by independent full-text eligibility assessment. Data extraction was initiated subsequently and will be completed independently by two reviewers. Eligible studies will include in vivo animal models of TBI investigating direct or indirect pharmacological inhibition of the cGAS-STING pathway administered after injury, compared with vehicle-treated or untreated controls. The primary outcome will be quantitative measures of microglial activation within the first 72 hours post-injury, preferentially assessed using Iba1-positive cell density or percentage-stained area. Secondary outcomes will include astrocytic reactivity, cytokine expression (TNF-α, IL-1β, IL-6), lesion volume and neurological functional recovery. Risk of bias will be assessed using the SYRCLE tool. When appropriate, pooled effect sizes will be calculated using random-effects meta-analysis. Heterogeneity, publication bias and certainty of evidence will also be evaluated. Discussion This systematic review and meta-analysis will help clarify the magnitude and consistency of therapeutic effects and inform the translational potential of this strategy while identifying methodological limitations that may guide future experimental and clinical research. Systematic review registration PROSPERO CRD420261367166.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13742951?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:data extraction errors in systematic reviews frequency"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "GLP-1 receptor agonists in metabolic dysfunction-associated steatohepatitis: protocol for a systematic review and meta-analysis of randomized controlled trials",
+    "ids": {
+      "pmcid": "PMC13654773"
+    },
+    "authors": [
+      "Sun S",
+      "Fang Y",
+      "Liu L",
+      "Li Y",
+      "Min H"
+    ],
+    "venue": "Frontiers in medicine",
+    "signals": {},
+    "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13654773/pdf/?tool=EBI",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T4",
+      "reason": "study protocol: no results yet",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:data extraction errors in systematic reviews frequency"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Medical Errors and Complications in Neurointervention: Underreported and Underestimated? A Systematic Review",
+    "ids": {
+      "doi": "10.3174/ajnr.a9265",
+      "pmid": "41741220"
+    },
+    "authors": [
+      "Bosshart SL",
+      "Ospel JM",
+      "Stebner A",
+      "Fujiwara S",
+      "Lee J",
+      "Berni A",
+      "Goyal M"
+    ],
+    "year": 2026,
+    "venue": "AJNR. American journal of neuroradiology",
+    "abstract": "Background Medical errors and complications (MEAC) in neurointervention have important implications for patient safety and health care costs, with 50% of patient harm due to medical errors being preventable. Despite this, literature on MEAC in the outpatient setting is scarce. Purpose The aim of this systematic review is to summarize current evidence regarding MEAC in neurointervention, focusing on the outpatient setting. Data sources We conducted a systematic review of PubMed/MEDLINE in adherence to Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines and identified studies on neurointerventional complications published from 2004 to 2024. Study selection Eligible studies were original research articles that reported on medical errors or complications, stratified by care phase: prehospital, in-hospital nonprocedural, procedural, and postdischarge. Data analysis Data extraction included demographic characteristics, time points, types of errors and complications, follow-up methods, and reporting practices. Descriptive statistics and unadjusted logistic regression were used to analyze the data. Data synthesis From 174 studies involving 60,812 patients, we observed a total complication rate of 17.2%. Most studies reported on in-hospital procedural complications in their data (83.3%), whereas only 1.7% and 31.6% addressed prehospital and postdischarge complications, respectively. Systematic patient follow-up significantly increased the likelihood of identifying postdischarge complications (OR 2.16; 95% CI, 1.06-4.40). Severe adverse events dominated postdischarge reports, highlighting a possible gap in documenting minor complications and medical errors, particularly in outpatient settings. Limitations Complication assessment and reporting are not standardized in the field of neurointervention, which has likely led to heterogeneity and publication bias in our results. The search strategy did not identify studies that did not overtly mention complications or medical errors in the title or abstract, which may have biased the search to some degree. Complication frequency may change over time with improving techniques, and there is thus a potential for overestimation of complication rates in earlier studies compared with today's everyday neurointerventional practice. Conclusions Neurointerventional literature primarily focuses on in-hospital, procedure-related events, whereas only a few studies on prehospital and postdischarge errors and complications are available. Standardized tools, such as patient-reported outcome measures, and rigorous follow-up protocols are critical for comprehensive complication reporting. Establishing quality standards for complication documentation would facilitate improved patient care and enable systematic comparisons across studies.",
+    "signals": {
+      "pubmed_types": [
+        "Systematic Review",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:data extraction errors in systematic reviews frequency"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Frequency of data extraction errors and methods to increase data extraction quality: a methodological review",
+    "ids": {
+      "doi": "10.1186/s12874-017-0431-4",
+      "pmid": "29179685",
+      "pmcid": "PMC5704562",
+      "openalex": "W2770117783"
+    },
+    "authors": [
+      "Mathes T",
+      "Klaßen P",
+      "Pieper D"
+    ],
+    "year": 2017,
+    "venue": "BMC medical research methodology",
+    "abstract": "BACKGROUND: Our objective was to assess the frequency of data extraction errors and its potential impact on results in systematic reviews. Furthermore, we evaluated the effect of different extraction methods, reviewer characteristics and reviewer training on error rates and results. METHODS: We performed a systematic review of methodological literature in PubMed, Cochrane methodological registry, and by manual searches (12/2016). Studies were selected by two reviewers independently. Data were extracted in standardized tables by one reviewer and verified by a second. RESULTS: The analysis included six studies; four studies on extraction error frequency, one study comparing different reviewer extraction methods and two studies comparing different reviewer characteristics. We did not find a study on reviewer training. There was a high rate of extraction errors (up to 50%). Errors often had an influence on effect estimates. Different data extraction methods and reviewer characteristics had moderate effect on extraction error rates and effect estimates. CONCLUSION: The evidence base for established standards of data extraction seems weak despite the high prevalence of extraction errors. More comparative studies are needed to get deeper insights into the influence of different extraction methods.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://bmcmedresmethodol.biomedcentral.com/track/pdf/10.1186/s12874-017-0431-4",
+    "metrics": {
+      "citations": 238
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T1",
+      "reason": "Methodological systematic review (Mathes 2017, BMC Med Res Methodol)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:Frequency of data extraction errors and methods to increase data extraction quality: a methodological review",
+      "openalex:Buscemi single data extraction double data extraction"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Effects of Spiritual and Religious Practices on Burnout and Academic Stress Among Undergraduate Medical Students: Protocol for a Scoping Review",
+    "ids": {
+      "doi": "10.2196/88915",
+      "pmid": "42879774",
+      "pmcid": "PMC13720410"
+    },
+    "authors": [
+      "Blank L",
+      "Alkhouri S",
+      "Bakalov Y",
+      "Bassett C",
+      "Triplett H",
+      "Mavegam Tango Assoumou B",
+      "Shen G"
+    ],
+    "year": 2026,
+    "venue": "JMIR research protocols",
+    "abstract": "Background Burnout is increasingly recognized as a critical concern in medical education due to its associations with reduced professional performance, decreased empathy, and increased risk of medical errors. With growing evidence that medical students commonly experience burnout and its associated health consequences (eg, depression and suicide), it is essential to explore factors that may protect against its harmful effects on student well-being. Although spirituality is often considered a potential factor supporting mental health and resilience, its role in buffering burnout among medical students has not been comprehensively reviewed. Objective This scoping review seeks to map the extent, range, and characteristics of the literature examining the relationship between spirituality and burnout and defined forms of stress among medical students. Specifically, the review will (1) describe the nature and direction of reported associations and (2) identify gaps to inform priorities for future research. Methods This scoping review followed PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines to ensure a systematic and transparent process. Studies that examined the relationship between spirituality and burnout or related outcomes and correlates, such as anxiety, depression, stress, or suicidality, among undergraduate medical students were eligible. Only studies that focused specifically on medical students rather than other health care professionals or professional students were eligible. Eligible articles were peer-reviewed and published in English. MEDLINE (PubMed), APA PsycInfo, Scopus, and Embase databases were searched. Two reviewers independently screened titles and abstracts, followed by full-text review to determine final inclusion. Discrepancies were resolved through discussion with a third reviewer until consensus was reached. Extracted data were descriptively analyzed and summarized in charts and tables and synthesized narratively according to the review questions. Results The database searches were completed in July 2025 and yielded 1788 records. Screening was conducted from September 2025 through January 2026. Of the database records 39 (2.2%) peer-reviewed studies met the inclusion criteria. During full-text screening, articles were most frequently excluded because they did not explicitly evaluate the association between spirituality and burnout, represented an ineligible publication type, or included populations beyond undergraduate medical students without reporting separate results for medical students. Data extraction was completed in April 2026. The manuscript reporting results was completed in May 2026 and is under review as of September 2026. Conclusions This review will provide a comprehensive overview of how spirituality and religious practices have been examined in relation to burnout and stress among undergraduate medical students. By mapping conceptualizations and experiences of spirituality within medical training, as well as varying patterns in how these practices relate to student well-being, this review highlights key gaps in the evidence and directions for future research on factors that may support medical student mental health. Trial registration OSF Registries osf.io/tqwsk; https://osf.io/tqwsk. International registered report identifier (irrid) DERR1-10.2196/88915.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13720410?pdf=render",
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:Quotation accuracy in medical journal articles systematic review and meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The accuracy of citation and quotation in otolaryngology/head and neck surgery journals",
+    "ids": {
+      "doi": "10.1046/j.1365-2273.2000.00322.x",
+      "pmid": "10764235",
+      "openalex": "W2057292002"
+    },
+    "authors": [
+      "John Eugene Fenton",
+      "Hugh Brazier",
+      "A. Souza",
+      "Jonathan Hughes",
+      "Donald P. McShane"
+    ],
+    "year": 2000,
+    "venue": "Clinical Otolaryngology",
+    "abstract": "A high rate of errors of citation and quotation has been reported in the publications of many medical specialties. The aim of this study was to determine the prevalence of citation and quotation errors in otolaryngology/head and neck surgery journals. A retrospective analysis was performed based on the first issue for 1997 of each of four journals: Laryngoscope; Annals of Otology, Rhinology and Laryngology; Clinical Otolaryngyology; and Journal of Laryngology and Otology. A sample of 50 references from each journal was randomly selected and each was checked for accuracy against the original referenced paper. Citation errors were categorized as major, intermediate or minor and quotation errors as major or minor. Citation errors occurred in 37.5% of the references, 11.9% of which were considered major errors. Quotation errors occurred in 17%, with 11.1% major errors. This prevalence is similar to the established error rate in medical literature.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ],
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 95
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "openalex:quotation errors medical literature citation accuracy"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Accuracy of cited “facts” in medical research articles: A review of study methodology and recalculation of quotation error rate",
+    "ids": {
+      "doi": "10.1371/journal.pone.0184727",
+      "pmid": "28910404",
+      "pmcid": "PMC5599002",
+      "openalex": "W2755671901"
+    },
+    "authors": [
+      "Scott A. Mogull"
+    ],
+    "year": 2017,
+    "venue": "PLoS ONE",
+    "abstract": "Previous reviews estimated that approximately 20 to 25% of assertions cited from original research articles, or \"facts,\" are inaccurately quoted in the medical literature. These reviews noted that the original studies were dissimilar and only began to compare the methods of the original studies. The aim of this review is to examine the methods of the original studies and provide a more specific rate of incorrectly cited assertions, or quotation errors, in original research articles published in medical journals. Additionally, the estimate of quotation errors calculated here is based on the ratio of quotation errors to quotations examined (a percent) rather than the more prevalent and weighted metric of quotation errors to the references selected. Overall, this resulted in a lower estimate of the quotation error rate in original medical research articles. A total of 15 studies met the criteria for inclusion in the primary quantitative analysis. Quotation errors were divided into two categories: content (\"factual\") or source (improper indirect citation) errors. Content errors were further subdivided into major and minor errors depending on the degree that the assertion differed from the original source. The rate of quotation errors recalculated here is 14.5% (10.5% to 18.6% at a 95% confidence interval). These content errors are predominantly, 64.8% (56.1% to 73.5% at a 95% confidence interval), major errors or cited assertions in which the referenced source either fails to substantiate, is unrelated to, or contradicts the assertion. Minor errors, which are an oversimplification, overgeneralization, or trivial inaccuracies, are 35.2% (26.5% to 43.9% at a 95% confidence interval). Additionally, improper secondary (or indirect) citations, which are distinguished from calculations of quotation accuracy, occur at a rate of 10.4% (3.4% to 17.5% at a 95% confidence interval).",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "openalex_type": "review"
+    },
+    "open_access_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0184727&type=printable",
+    "metrics": {
+      "citations": 82
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T1",
+      "reason": "Systematic review of quotation-error studies (PLoS One 2017)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:quotation errors medical literature citation accuracy"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Citation and quotation accuracy in three anesthesia journals: a cross-sectional survey",
+    "ids": {
+      "doi": "10.3389/fanes.2026.1868790",
+      "openalex": "W7170149397"
+    },
+    "authors": [
+      "Anita Lukić",
+      "PARNIA KHAMOOSHI",
+      "Neil Patel",
+      "Arman Hemmat",
+      "Marta Modrić",
+      "Sadaf Mirkarimi",
+      "Krešimir Reiner",
+      "Kenneth D. Candido",
+      "Santhanam Suresh",
+      "Steven B. Edelstein",
+      "Vicko Glunčić",
+      "Ivan Krešimir Lukić"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Anesthesiology",
+    "abstract": "Introduction Citation and quotation errors are a known problem in the medical literature. However, quotation accuracy in anesthesiology has not been addressed before. Methods We analyzed the final issue of 2017 of three anesthesiology journals: Anesthesia and Analgesia , Anesthesiology , and British Journal of Anaesthesia . Those issues included 122 manuscripts quoting 3,033 references. We randomly selected 729 references to journal articles or web-pages and retrieved 715 (or 98%). Results The overall rate of citation errors in journal articles was 16% (111 errors/697 checked journal articles), with 27% of the errors being major (e.g., publication year or first author's family name). The total number of quotation errors was 114 (or 16%), but most (68%) were major (the referenced article contradicted, failed to substantiate, or was unrelated to the authors’ assertions). Only 18 evaluated references were web-pages. In addition to three dead links, we were not able to evaluate seven of the remaining ones (registration required, or no indication where on the site to look for the exact piece of information). Conclusions Comparing our results with previous publications, it is likely that the citation errors in anesthesiology were reduced over the past decades. However, the quotation error rate raises concerns: the rate is high and most of the errors are serious in nature. Joint efforts by all involved parties (authors, editors, and publishers) are called for, while the final solution will most likely be based on AI-guided tools. Moreover, more specific guidelines for citing web-pages should be implemented in the future.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2026.1868790/pdf",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T3",
+      "reason": "Cross-sectional survey of citation accuracy (Frontiers 2026)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:quotation errors medical literature citation accuracy"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Leveraging Large Language Models for Detecting Citation Quotation Errors in Biomedical Literature",
+    "ids": {
+      "doi": "10.48448/ygh3-7623",
+      "openalex": "W7115719769"
+    },
+    "authors": [
+      "American Medical Association 2025",
+      "Sarol, Janina"
+    ],
+    "year": 2025,
+    "venue": "Underline Science Inc.",
+    "abstract": "M. Janina Sarol,1 Jodi Schneider,1,2 Halil Kilicoglu1 Objective An estimated 25% of citations in medical journals are inaccurate.1 If not corrected, these citation quotation errors can propagate misinformation and establish unfounded claims.2 Correcting them before publication is vital, yet citation accuracy is overlooked in the peer review process. The prevalence of citation quotation errors in the biomedical literature also remains unclear, because existing studies rely on manual evaluation on a limited set of articles. Design We explored the use of large language models, specifically Gemini 1.5 Pro, GPT-4o (gpt-4o-2024-08-06), and LLaMA-3.1 (8B and 70B), to automatically identify citation quotation errors. We compared 2 approaches. In the first, we supplied the prompt with the citation in question, the paragraph containing the citation, and the full reference article. The second approach consists of a 3-step procedure and mimicked how a human reviewer might perform the task manually by first identifying the citation context, then locating relevant sentences in the reference article, and finally assessing citation accuracy. Specifically, the procedure consists of (1) extracting the citation sentence, (2) retrieving the 50 most relevant sentences using the MedCPT retriever model and reranking them with a fine-tuned MonoT5 model to select the top 5 sentences, and (3) verifying the citation accuracy with the large language model (Box 25-1015). Both approaches were evaluated from November 2024 to January 2025 using a citation quotation error dataset,3 the first publicly available corpus of its kind (Cohen κ for interrater agreement: 0.96 for citation context and 0.31 for accuracy detection). The better-performing approach was applied to assess 2898 citations from 2000 articles to the 100 most cited PubMed Central Open Access (PMC-OA) articles (24 different journals). https://assets.underline.io/markdown_image/1/image/d650d5b842c02ea3ae5d4d9c28d01a15.png https://assets.underline.io/markdown_image/1/image/e80718c94a9aa238f09a1d74fc02135d.png Results Gemini 1.5 Pro yielded best performance, obtaining an accuracy of 69% with both approaches. It outperformed GPT-4o slightly, while LLaMA-3 failed to generate meaningful results with the first approach and performed poorly with the second. Because the first approach only identified 25% (55 of 220) of the erroneous citations and the 3-step procedure identified 51% (113 of 220), the second approach was applied to the subset of PMC-OA articles. In the PMC-OA subset, 34% (981 of 2898) of the citation instances were assessed as erroneous. A total of 37% (742 of 2000) of citing articles were found to contain citation quotation errors; 98% (98 of 100) of reference articles were cited incorrectly at least once. Conclusions Our preliminary results confirm the high prevalence of citation quotation errors in the medical literature. We will present a more comprehensive analysis of citation quotation errors in the PMC-OA subset at the conference. Automated verification of citations could help journals and peer reviewers identify questionable citation practices and reduce propagation of misinformation, improving the trustworthiness of scientific evidence. References 1. Jergas H, Baethge C. Quotation accuracy in medical journal articles: a systematic review and meta-analysis. PeerJ. 2015;3:e1364. doi:10.7717/peerj.1364 2. Greenberg SA. How citation distortions create unfounded authority: analysis of a citation network. BMJ. 2009;339:b2680. doi:10.1136/bmj.b2680 3. Sarol MJ, Ming S, Radhakrishna S, Schneider J, Kilicoglu H. Assessing citation integrity in biomedical publications: corpus annotation and NLP models. Bioinformatics. 2024;40(7):btae420. doi:10.1093/bioinformatics/btae420 1University of Illinois at Urbana-Champaign, IL, US, janinasarol@gmail.com; 2Harvard Radcliffe Institute for Advanced Study, Cambridge, MA, US. Conflict of Interest Disclosures Jodi Schneider declares nonfinancial associations with Crossref; Committee on Publication Ethics; International Association of Scientific, Technical and Medical Publishers; the European Association of Science Editors; the International Society of Managing and Technical Editors; the Institute of Electrical and Electronics Engineers; the National Information Standards Organization; and the Center for Scientific Integrity (parent organization of Retraction Watch) and has received data-in-kind from Retraction Watch and Scite and usability testing compensation from the Institute of Electrical and Electronics Engineers. The National Information Standards Organization is a subawardee on her Alfred P. Sloan Foundation grant (G-2022-19409). No other disclosures were reported. Funding/Support This study was supported by the Office of Research Integrity (ORI) of the US Department of Health and Human Services (HHS) (ORIIR220073). The contents are those of the authors and do not necessarily represent the official views of, nor an endorsement by, the ORI, Office of the Assistant Secretary of Health, HHS, or the US government. Jodi Schneider was supported in part as the 2024-2025 Perrin Moorhead Grayson and Bruns Grayson Fellow, Harvard Radcliffe Institute for Advanced Study and by US National Science Foundation’s CAREER grant (2046454). Role of the Funder/Sponsor The funders had no role in considering the study design or in the collection, analysis, interpretation of data, writing of the report, or decision to submit the article for publication. Acknowledgment We thank Shruthan Radhakrishna for his contributions to fine-tuning the MonoT5 model. Additional Information Halil Kilicoglu is a co–corresponding author (halil@illinois.edu).",
+    "signals": {
+      "openalex_type": "other"
+    },
+    "open_access_url": "https://doi.org/10.48448/ygh3-7623",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T5",
+      "reason": "not a research article (other)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:quotation errors medical literature citation accuracy"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Increasing value and reducing waste in data extraction for systematic reviews: tracking data in data extraction forms",
+    "ids": {
+      "doi": "10.1186/s13643-017-0546-z",
+      "pmid": "28778216",
+      "pmcid": "PMC5544999",
+      "openalex": "W2742997554"
+    },
+    "authors": [
+      "Farhad Shokraneh",
+      "Clive Elliott Adams"
+    ],
+    "year": 2017,
+    "venue": "Systematic Reviews",
+    "abstract": "Data extraction is one of the most time-consuming tasks in performing a systematic review. Extraction is often onto some sort of form. Sharing completed forms can be used to check quality and accuracy of extraction or for re-cycling data to other researchers for updating. However, validating each piece of extracted data is time-consuming and linking to source problematic.In this methodology paper, we summarize three methods for reporting the location of data in original full-text reports, comparing their advantages and disadvantages.",
+    "signals": {
+      "pubmed_types": [
+        "Letter",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "openalex_type": "review"
+    },
+    "open_access_url": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-017-0546-z",
+    "metrics": {
+      "citations": 14
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T4",
+      "reason": "Methods commentary proposing traceable data extraction (Syst Rev 2017)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:Buscemi single data extraction double data extraction"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Quoting, Paraphrasing, and Summarizing - Purdue OWL®",
+    "ids": {
+      "url": "https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html"
+    },
+    "authors": [],
+    "venue": "owl.purdue.edu",
+    "signals": {},
+    "id": "S018",
+    "tier": {
+      "tier": "T4",
+      "reason": "Purdue OWL: university writing-centre guidance",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "6 Data extraction process",
+    "ids": {
+      "youtube": "Xvo7iZKFe1s",
+      "url": "https://www.youtube.com/watch?v=Xvo7iZKFe1s"
+    },
+    "authors": [
+      "Dr Clare Killingback"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "This video goes into detail on the data extraction process and shows you the relevant information to be pulling out from each study for your study characteristics table and your narrative section on this. Quantitative and qualitative examples are included.\n\nWant to Support My Free Content?\nIf you've found value in my YouTube videos and want to help keep the channel going so I can keep providing free content then I'd love you to buy me a coffee:\n\n💫 Buy Clare a coffee: https://ko-fi.com/clarekillingback \n\nChapters\n0:00 Data extraction process\n0:53 What is data extraction?\n2:30 Example study characteristics/ data extraction table (Quantitative)\n4:48 What if I now realise that my outcome measures are different?\n6:57 Qualitative example\n8:03 How to write up your narrative section on study characteristics (based on your data extraction)",
+    "signals": {},
+    "metrics": {
+      "views": 5560,
+      "likes": 112,
+      "comments": 9
+    },
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "Academic (University of Hull) teaching systematic review methods",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:data extraction systematic review how to",
+      "yt-dlp:Xvo7iZKFe1s"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Extract Data for a Systematic Review I systematic review step by step guide I Dr Dee I Ep 5",
+    "ids": {
+      "youtube": "fPv0Dhfu0ho",
+      "url": "https://www.youtube.com/watch?v=fPv0Dhfu0ho"
+    },
+    "authors": [
+      "Dr Dee"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "How to Extract Data for a Systematic Review (Without Losing Your Mind)\n\nYou’ve selected your studies.\nYou’ve done the hard work of screening.\nAnd now you’re looking at a set of papers thinking—\nWhat exactly do I take from all of this?\n\nBecause this is the moment where your review shifts.\nFrom selecting studies—\nto actually understanding them.\n\nAnd if you haven’t met before—\nI’m Dr Dee, a public health practitioner and academic.\nAnd on this channel, I break down research concepts so you can clearly understand them—\nand confidently apply them in your own work.\n\nLet’s make this simple.\nData extraction is the process of systematically collecting\nthe key information from each included study.\n\nNot everything.\nOnly what you need\nto answer your research question.\n\nAnd this is where many students go wrong.\nThey either extract too much—\nand get overwhelmed.\nOr too little—\nand can’t complete their synthesis.\n\nSo the goal is precision.\nYou extract data that directly connects\nto your PICOTS question.\n\nLet’s break down what that actually looks like.\n\nAt a minimum, most systematic reviews extract four types of information.\n\nFirst—\nStudy characteristics\n\nThis includes things like:\nAuthor\nYear\nCountry\nStudy design\n\nWhy this matters:\nBecause it helps you understand the context of the evidence.\n\nSecond—\nPopulation details\n\nWho was studied?\nAge group\nSample size\nKey characteristics\n\nThis links directly back to your “P” in PICOTS.\n\nThird—\nIntervention and comparator\n\nWhat exactly was done?\nAnd compared to what?\n\nThis is where you need to be specific.\nNot just “training” or “programme”—\nBut what kind?\nHow long?\nDelivered by whom?\n\nFourth—\nOutcomes and results\n\nWhat was measured?\nAnd what were the findings?\n\nThis is the most important part.\nBecause this is what you will later synthesise.\n\nNow here’s where things get more advanced.\n\nYou’re not just extracting what the study says.\nYou’re extracting it in a way\nthat allows comparison across studies.\n\nBecause your goal is not to summarise each paper.\nIt’s to bring them together.\n\nAnd that only works\nif your data is structured consistently.\n\nFor example—\nIf one study reports “improvement in wellbeing”\nAnd another reports “PHQ-9 score reduction”\n\nYou need to capture that in a way\nthat allows you to compare or group them.\n\nThis is why your extraction form matters.\n\nBefore you start extracting—\nyou should define:\nWhat fields you will extract\nHow they will be recorded\nAnd how detailed they need to be\n\nBecause changing your approach halfway through—\ncreates inconsistency.\n\nNow, let’s talk about a common trap.\n\nCopying and pasting.\n\nIt feels efficient.\nBut it creates problems.\n\nBecause raw text is hard to compare.\nHard to analyse.\nAnd easy to misinterpret later.\n\nInstead—\nyou want structured entries.\nClear. Concise. Comparable.\n\nNow—\nif you’ve done this before—\nyou know this stage can get messy quickly.\nMultiple papers.\nDifferent formats.\nDifferent outcomes.\n\nSo to make this easier—\nI’ve created a Data Extraction Template.\n\nIt guides you through:\nWhat to extract\nHow to structure it\nAnd how to keep it consistent across studies\n\nIt’s the same structure I use in teaching—\nand it’s designed to make your transition to synthesis much smoother.\nYou’ll find it linked below.\n\nAnd if you’re working through a systematic review step by step—\nmake sure you subscribe.\nBecause in the next episode—\nwe’ll take your extracted data\nand move into synthesis.\n\nWhere you stop describing studies—\nand start answering your question.\n\nBefore we finish—\nthree mistakes to avoid.\n\nFirst—\nExtracting everything.\nMore data does not mean better analysis.\n\nSecond—\nBeing inconsistent.\nRecording similar information in different ways.\n\nThird—\nNot linking extraction to your research question.\nIf the data doesn’t help answer your question—\nyou probably don’t need it.\n\nSo here’s the key takeaway:\nData extraction is not about collecting information.\nIt’s about preparing structured evidence\nfor synthesis.\n\nDone well—\nit makes synthesis clear.\nDone poorly—\nit makes synthesis almost impossible.\n\nIn the next episode—\nwe’ll bring everything together.\nAnd show you how to turn your extracted data\ninto a coherent, defensible synthesis.\n\nSo when you’re ready—\ngo straight to the next episode,\nand let’s finish building your review.\n\nsystematic reveiw data extraction,systematic review step by step guide,systematic review steps",
+    "signals": {},
+    "metrics": {
+      "views": 1264,
+      "likes": 22,
+      "comments": 5
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic; kept videos by identified academics or libraries",
+    "found_via": [
+      "youtube:data extraction systematic review how to"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Data extraction in Systematic Reviews",
+    "ids": {
+      "youtube": "bSXaN92-W_M",
+      "url": "https://www.youtube.com/watch?v=bSXaN92-W_M"
+    },
+    "authors": [
+      "Basel Mahardawi DDS, MSc, PhD"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "This video explains how to extract your data from the included studies in a systematic review, in order to make the main/master table.\nIn addition, it shows how to present this data in your \"study characteristics\" section of the manuscript.",
+    "signals": {},
+    "metrics": {
+      "views": 9265,
+      "likes": 94,
+      "comments": 0
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T4",
+      "reason": "Academic dentist/researcher teaching systematic review methods",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:data extraction systematic review how to",
+      "yt-dlp:bSXaN92-W_M"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How To Conduct A Systematic Review and Write-Up in 7 Steps (Using PRISMA, PICO and AI)",
+    "ids": {
+      "youtube": "OIxiqW596nw",
+      "url": "https://www.youtube.com/watch?v=OIxiqW596nw"
+    },
+    "authors": [
+      "Dr Amina Yonis"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "📕 Pre-order my first book, Make S.P.A.C.E. (out 26 November) → https://www.penguin.co.uk/books/470494/make-space-by-yonis-dr-amina/9781529956665\n📄 Follow all 7 steps with the Systematic Review Template + Writing Guide I use in this video → https://resources.thepagedoctor.com/l/systematicreviewtemplate\n\nHow to conduct and write up a systematic review in 7 steps. I walk through defining your research question with the PICO framework, developing a review protocol, running your search, screening studies with a PRISMA diagram, assessing quality, extracting and synthesising data, and writing the final report. Ideal for dissertations, theses and journal papers.\n\n★ WATCH NEXT\n→ How To Read A Paper Quickly & Effectively: https://youtu.be/Gv5ku0eoY6k\n→ The Research Process From Start to End: https://youtu.be/8Lzo3nhcTSk\n→ 5 Steps To Writing A Literature Review: https://youtu.be/nm9pVQaJjd0\n\n\n📚 For academic support, proofreading and mentorship https://www.thepagedoctor.com\n🧠 Pick my brain, book a 1-1 academic consultation with me https://resources.thepagedoctor.com/l/draminayonisconsultation\n🚀 Download my expert-designed academic writing templates and guides https://resources.thepagedoctor.com/\n \n★ MY ACADEMIC COURSES\n \n→ Write a thesis in 30 days masterclass & slides https://resources.thepagedoctor.com/l/the30daythesis\n→ Write a research proposal in a weekend masterclass & slides https://resources.thepagedoctor.com/l/thesiswritingcourse\n \n★ BUSINESS INQUIRIES + SPEAKING REQUESTS\n→ amina@aminayonis.com\n \n★ Subscribe to my newsletter → https://aminayonis.substack.com/\n \n★ CONNECT WITH ME\n→ Instagram: https://www.instagram.com/draminayonis/\n→ Twitter: https://www.x.com/DrAminaYonis\n→ LinkedIn: https://www.linkedin.com/in/aminayonis/\n→ TikTok: https://www.tiktok.com/@draminayonis\n→ All my links: https://www.linktr.ee/draminayonis\n→ My website: https://www.aminayonis.com\n→ For creators and businesses: https://wyaves.com/\n \n★ CHAPTER TIMESTAMPS\n00:00​ Introduction\n01:00 7 step summary\n02:30 Step 1 - define the research question\n05:07 Step 2 - develop the review protocol\n08:27 Step 3 - conduct the search\n12:00 Step 4 - scan for eligibility \n13:15 Step 5 - analyse quality\n14:15 Step 6 - extract and synthesise data\n15:50 Step 7 - write the report \n \n★ HELLO & WELCOME\nI’m Amina, an academic-turned-entrepreneur. I share content that will inspire, educate and help you reach your full potential. I juggle motherhood, academia and productivity & you can find it all here on my channel. I am a PhD holder in Cancer and Cell Biology from University College London and run The Page Doctor, an academic proofreading company. I also founded Wyaves, a social media agency that helps educational content creators turn their passion into profit and propel companies through their social media strategy. With the rise in AI and academia, I have been sharing ways to use AI ethically in the intersection of artificial intelligence and education. Most of all, I'm passionate about helping individuals make space for everything that is important to them & on this channel, I share my productivity hacks that will help you change your life.",
+    "signals": {},
+    "metrics": {
+      "views": 518882,
+      "likes": 13749,
+      "comments": 338
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic; kept videos by identified academics or libraries",
+    "found_via": [
+      "youtube:data extraction systematic review how to"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How To Extract Data from Systematic Review and Meta-Analysis HD 1080   WEB H264 4000",
+    "ids": {
+      "youtube": "8HVwAelAa8k",
+      "url": "https://www.youtube.com/watch?v=8HVwAelAa8k"
+    },
+    "authors": [
+      "Scott Parrott"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "Description of how to extract data from systematic reviews and meta-analyses into the AHRQ Systematic Review Data Repository",
+    "signals": {},
+    "metrics": {
+      "views": 8320,
+      "likes": 95,
+      "comments": 2
+    },
+    "id": "S023",
+    "tier": {
+      "tier": "T4",
+      "reason": "University professor teaching evidence appraisal",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:data extraction systematic review how to",
+      "yt-dlp:8HVwAelAa8k"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Plagiarism Tutorial Module 4: Quotation, Paraphrasing, and Summarizing",
+    "ids": {
+      "youtube": "uL9VjoR_GIk",
+      "url": "https://www.youtube.com/watch?v=uL9VjoR_GIk"
+    },
+    "authors": [
+      "Mary and Jeff Bell Library"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "This plagiarism tutorial playlist was created by the Mary and Jeff Bell Library and Writing Center at Texas A&M University-Corpus Christi. This video is part 4 of 5.   \n\nIn this video you will learn about quotation, paraphrasing, and summarizing. \n\nScript and slides by Ellie Sullivan and Sean Nicastro \nPresented by Sean Nicastro \n\nGet Help with Plagiarism and Research:  \n* The Bell Library: https://www.tamucc.edu/library/   \n* The TAMU-CC Writing Center: https://www.tamucc.edu/academics/supp...   \n* Get 24/7 Help with research & library questions: https://help.library.tamucc.edu/\n  \nReferences  \nInez S. (2015, June). 10 Examples of Paraphrasing for a Smarter, Better Essay. Kibin. https://www.kibin.com/essay-writing-blog/examples-of-paraphrasing/#:~:text=A%20paraphrase%20is%20similar%20to,longer)%20than%20the%20original%20source  \n\nNordquist, R. (2023, April 5). What Is a Written Summary? ThoughtCo. https://www.thoughtco.com/summary-composition-1692160  \n\nPearson, E.M. (2017, May). [Untitled image of man holding skull]. Playbill. https://playbill.com/article/first-look-at-waterwells-dual-language-production-of-hamlet",
+    "signals": {},
+    "metrics": {
+      "views": 1230,
+      "likes": 9,
+      "comments": 0
+    },
+    "id": "S024",
+    "tier": {
+      "tier": "T4",
+      "reason": "University library plagiarism tutorial",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:quoting paraphrasing summarizing sources library",
+      "yt-dlp:uL9VjoR_GIk"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Quoting, Paraphrasing, Summarizing in APA",
+    "ids": {
+      "youtube": "k3i3GHNqECY",
+      "url": "https://www.youtube.com/watch?v=k3i3GHNqECY"
+    },
+    "authors": [
+      "Rasmussen University Library & Learning Services"
+    ],
+    "year": 2018,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 38742,
+      "likes": 325,
+      "comments": 7
+    },
+    "id": "S025",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic; kept videos by identified academics or libraries",
+    "found_via": [
+      "youtube:quoting paraphrasing summarizing sources library"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "When to Quote, Paraphrase, and Summarize",
+    "ids": {
+      "youtube": "mr-xN0NKGwY",
+      "url": "https://www.youtube.com/watch?v=mr-xN0NKGwY"
+    },
+    "authors": [
+      "ISU Libraries"
+    ],
+    "year": 2019,
+    "venue": "YouTube",
+    "abstract": "Learn the difference between quoting, paraphrasing, and summarizing, and when to use each technique. Understand that anytime you use these methods in an assignment you must cite the source from which you got the information. \n\nAuthor of this video: Catherine Gray",
+    "signals": {},
+    "metrics": {
+      "views": 2080
+    },
+    "id": "S026",
+    "tier": {
+      "tier": "T4",
+      "reason": "University library (ISU) instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:quoting paraphrasing summarizing sources library",
+      "yt-dlp:mr-xN0NKGwY"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Quoting, Paraphrasing, and Summarizing",
+    "ids": {
+      "youtube": "DvMQjGXHQX8",
+      "url": "https://www.youtube.com/watch?v=DvMQjGXHQX8"
+    },
+    "authors": [
+      "University of Alabama Libraries"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Part of the Roll Tide Research series, “Using Information Ethically”, this video will discuss three different ways to incorporate source material into your paper without risking plagiarism. These methods include quoting, paraphrasing, and summarizing. Access the video transcript here: https://tinyurl.com/364m9tbs.  \n\nUA Writing Center: https://writingcenter.ua.edu/  \n\n00:00 Introduction\n00:23 Quoting\n01:18 Paraphrasing\n02:05 Summarizing\n03:34 Paraphrasing vs Summarizing\n04:24 Writing Center",
+    "signals": {},
+    "metrics": {
+      "views": 1466,
+      "likes": 10,
+      "comments": 0
+    },
+    "id": "S027",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic; kept videos by identified academics or libraries",
+    "found_via": [
+      "youtube:quoting paraphrasing summarizing sources library"
+    ]
+  }
+]
