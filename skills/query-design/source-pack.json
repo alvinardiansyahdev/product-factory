@@ -1,1 +1,565 @@
-[]
+[
+  {
+    "kind": "guideline",
+    "title": "Chapter 4: Searching for and selecting studies",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-04"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook ch.4: official methodological guidance",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-04"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Help - PubMed",
+    "ids": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
+    },
+    "authors": [
+      "Searching by author"
+    ],
+    "venue": "PubMed",
+    "signals": {},
+    "id": "S002",
+    "tier": {
+      "tier": "T4",
+      "reason": "NLM PubMed Help: official database documentation",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://pubmed.ncbi.nlm.nih.gov/help/"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "PRISMA-S: an extension to the PRISMA statement for reporting literature searches in systematic reviews ",
+    "ids": {
+      "doi": "10.5195/jmla.2021.962",
+      "pmid": "34285662",
+      "pmcid": "PMC8270366"
+    },
+    "authors": [
+      "Rethlefsen ML",
+      "Kirtley S",
+      "Waffenschmidt S",
+      "Ayala AP",
+      "Moher D",
+      "Page MJ",
+      "Koffel JB",
+      "PRISMA-S Group"
+    ],
+    "year": 2021,
+    "venue": "Journal of the Medical Library Association : JMLA",
+    "abstract": "Background Literature searches underlie the foundations of systematic reviews and related review types. Yet, the literature searching component of systematic reviews and related review types is often poorly reported. Guidance for literature search reporting has been diverse and, in many cases, does not offer enough detail to authors who need more specific information about reporting search methods and information sources in a clear, reproducible way. This document presents the PRISMA-S (Preferred Reporting Items for Systematic reviews and Meta-Analyses literature search extension) checklist, and explanation and elaboration. Methods The checklist was developed using a three-stage Delphi survey process, followed by a consensus conference and public review process. Results The final checklist includes sixteen reporting items, each of which is detailed with exemplar reporting and rationale. Conclusions The intent of PRISMA-S is to complement the PRISMA Statement and its extensions by providing a checklist that could be used by interdisciplinary authors, editors, and peer reviewers to verify that each component of a search is completely reported and, therefore, reproducible.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC8270366?pdf=render",
+    "metrics": {
+      "citations": 304
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T1",
+      "reason": "PRISMA-S consensus reporting guideline",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:PRISMA-S an extension to the PRISMA statement for reporting literature searches"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement",
+    "ids": {
+      "doi": "10.1016/j.jclinepi.2016.01.021",
+      "pmid": "27005575"
+    },
+    "authors": [
+      "McGowan J",
+      "Sampson M",
+      "Salzwedel DM",
+      "Cogo E",
+      "Foerster V",
+      "Lefebvre C"
+    ],
+    "year": 2016,
+    "venue": "Journal of clinical epidemiology",
+    "abstract": "Objective To develop an evidence-based guideline for Peer Review of Electronic Search Strategies (PRESS) for systematic reviews (SRs), health technology assessments, and other evidence syntheses. Study design and setting An SR, Web-based survey of experts, and consensus development forum were undertaken to identify checklists that evaluated or validated electronic literature search strategies and to determine which of their elements related to search quality or errors. Results Systematic review: No new search elements were identified for addition to the existing (2008-2010) PRESS 2015 Evidence-Based Checklist, and there was no evidence refuting any of its elements. Results suggested that structured PRESS could identify search errors and improve the selection of search terms. Web-based survey of experts: Most respondents felt that peer review should be undertaken after the MEDLINE search had been prepared but before it had been translated to other databases. Consensus development forum: Of the seven original PRESS elements, six were retained: translation of the research question; Boolean and proximity operators; subject headings; text word search; spelling, syntax and line numbers; and limits and filters. The seventh (skilled translation of the search strategy to additional databases) was removed, as there was consensus that this should be left to the discretion of searchers. An updated PRESS 2015 Guideline Statement was developed, which includes the following four documents: PRESS 2015 Evidence-Based Checklist, PRESS 2015 Recommendations for Librarian Practice, PRESS 2015 Implementation Strategies, and PRESS 2015 Guideline Assessment Form. Conclusion The PRESS 2015 Guideline Statement should help to guide and improve the peer review of electronic literature search strategies.",
+    "signals": {
+      "pubmed_types": [
+        "Research Support, Non-U.S. Gov't",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "http://www.jclinepi.com/article/S0895435616000585/pdf",
+    "metrics": {
+      "citations": 4116
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "europepmc:PRESS Peer Review of Electronic Search Strategies 2015 guideline statement"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "PICO, PICOS and SPIDER: a comparison study of specificity and sensitivity in three search tools for qualitative systematic reviews",
+    "ids": {
+      "doi": "10.1186/s12913-014-0579-0",
+      "pmid": "25413154",
+      "pmcid": "PMC4310146"
+    },
+    "authors": [
+      "Methley AM",
+      "Campbell S",
+      "Chew-Graham C",
+      "McNally R",
+      "Cheraghi-Sohi S"
+    ],
+    "year": 2014,
+    "venue": "BMC health services research",
+    "abstract": "Background Qualitative systematic reviews are increasing in popularity in evidence based health care. Difficulties have been reported in conducting literature searches of qualitative research using the PICO search tool. An alternative search tool, entitled SPIDER, was recently developed for more effective searching of qualitative research, but remained untested beyond its development team. Methods In this article we tested the 'SPIDER' search tool in a systematic narrative review of qualitative literature investigating the health care experiences of people with Multiple Sclerosis. Identical search terms were combined into the PICO or SPIDER search tool and compared across Ovid MEDLINE, Ovid EMBASE and EBSCO CINAHL Plus databases. In addition, we added to this method by comparing initial SPIDER and PICO tools to a modified version of PICO with added qualitative search terms (PICOS). Results Results showed a greater number of hits from the PICO searches, in comparison to the SPIDER searches, with greater sensitivity. SPIDER searches showed greatest specificity for every database. The modified PICO demonstrated equal or higher sensitivity than SPIDER searches, and equal or lower specificity than SPIDER searches. The modified PICO demonstrated lower sensitivity and greater specificity than PICO searches. Conclusions The recommendations for practice are therefore to use the PICO tool for a fully comprehensive search but the PICOS tool where time and resources are limited. Based on these limited findings the SPIDER tool would not be recommended due to the risk of not identifying relevant papers, but has potential due to its greater specificity.",
+    "signals": {
+      "pubmed_types": [
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://bmchealthservres.biomedcentral.com/counter/pdf/10.1186/s12913-014-0579-0",
+    "metrics": {
+      "citations": 1571
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T3",
+      "reason": "Comparative search-tool study (BMC Health Serv Res 2014)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:PICO, PICOS and SPIDER: a comparison study of specificity and sensitivity in three search tools"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Apa itu MeSH dan Boolean Connector dalam Pubmed? #MedicalSubjectHeadings #NCBI #NLM",
+    "ids": {
+      "youtube": "CcPC9v60ghw",
+      "url": "https://www.youtube.com/watch?v=CcPC9v60ghw"
+    },
+    "authors": [
+      "ABCDEFarmasi"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Nama Mata Kuliah : Evidence Based Medicine\nDosen Pengampu  : apt. Maria Philomena Erika Rengga, S.Farm., M.Farm-Klin.\nSemester                 : 6 (kurikulum 2017) dan 2 (kurikulum MBKM)\nTahun Akademik    : 2023/2024\nTopik                        : MeSH dan Boolean Operator/Connector dalam Pubmed (Medline)\nMetode Belajar       : Ceramah dan diskusi serta tugas demonstrasi dilaksanakan secara tatap muka pada sebagian kelas dan asinkron pada kelas lainnya dengan video pembelajaran direkam menggunakan MS Powerpoint. \n\nPustaka yang digunakan:\n1. Brownson RC, Baker EA, Leet TL,et al. Evidence based public Health. New York: Oxford University Press, 2003.\n2. Greenhalgh, Trisha. How To Read A Paper: The Basics of Evidence Based Medicine 4th Ed. Wiley-Blackwell: London. 2010. \n3. National Center for Biotechnology Information – National Library of Medicine\n\n#Headings #bestevidence #Subheadings #MeSH #Boolean #majortopic #Pubmed #EBMpractice #clinicalexperience #patientvalues #kuliahBuRilke #belajarfarmasi #belajarEBM #kuliahfarmasi #apotekerRilke",
+    "signals": {},
+    "metrics": {
+      "views": 4430,
+      "likes": 148,
+      "comments": 2
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "youtube:PubMed search tips MeSH Boolean NLM"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "This MeSH tutorial will dramatically improve your  literature search on PubMed",
+    "ids": {
+      "youtube": "7fWFupz0LVA",
+      "url": "https://www.youtube.com/watch?v=7fWFupz0LVA"
+    },
+    "authors": [
+      "EvidentiaSystems"
+    ],
+    "year": 2021,
+    "venue": "YouTube",
+    "abstract": "In this video tutorial, you will learn how to use MeSH terms to improve your literature search in PubMed. MeSH terms significantly boost your literature search results and optimize your search strategy in PubMed. \n\nLearn how to use MeSH terms to improve your Systematic Reviews or other scientific/medical publications!\n\nTo learn more about literature searching in PubMed and systematic reviews in general, visit our website at 🌐systematicreviewtools.app.\n\nIf you want professional help on your systematic literature review, visit 🌐medsearchsolution.com to book your consultation or send me a message! \n\nMusic: https://www.bensound.com\nImage and sound:\nBensound.com\nVideezy.com",
+    "signals": {},
+    "metrics": {
+      "views": 67232,
+      "likes": 1064,
+      "comments": 13
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T4",
+      "reason": "Evidentia Systems tutorial; research-methods educator",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:PubMed search tips MeSH Boolean NLM",
+      "yt-dlp:7fWFupz0LVA"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "PubMed advanced search in 1 minute 🤓📚 #research #Pubmed #search #education #medicine",
+    "ids": {
+      "youtube": "QXpk51uIY6M",
+      "url": "https://www.youtube.com/watch?v=QXpk51uIY6M"
+    },
+    "authors": [
+      "Researchologist 📚📝"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 101352,
+      "likes": 1413,
+      "comments": 8
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "youtube:PubMed search tips MeSH Boolean NLM"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Search PubMed for a Systematic Review 🔍 | MeSH, Boolean Operators & Search Strategy",
+    "ids": {
+      "youtube": "c4qA57P6fNc",
+      "url": "https://www.youtube.com/watch?v=c4qA57P6fNc"
+    },
+    "authors": [
+      "Asif AI Studio | Prof. Dr. Asif Hanif"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Struggling to find the right research papers for your systematic review? Master PubMed searching with this step-by-step tutorial!\n\nA well-designed PubMed search strategy is essential for conducting a high-quality systematic review and meta-analysis.\n\nIn this video, learn how to search PubMed effectively, identify relevant studies, and develop a transparent, reproducible literature search strategy.\n\n📚 What You'll Learn:\n✅ How to search research articles using PubMed\n✅ How to develop an effective search strategy\n✅ Using MeSH (Medical Subject Headings)\n✅ Boolean operators: AND, OR, NOT\n✅ Keywords, synonyms, and search combinations\n✅ How to use PubMed filters and Advanced Search\n✅ Tips for systematic reviews and meta-analyses\n✅ Common PubMed searching mistakes to avoid\n\n🎯 Who Should Watch?\nMedical researchers, PhD and postgraduate students, clinicians, epidemiologists, public health professionals, and anyone conducting a systematic review or meta-analysis.\n\n📌 Important: PubMed alone may not provide comprehensive coverage for every systematic review. Depending on the research question, additional databases such as Embase, CENTRAL, Scopus, or Web of Science may be required. Document your complete search strategy for reproducibility.\n\n🔗 PubMed: https://pubmed.ncbi.nlm.nih.gov/\n🔗 PubMed User Guide: https://pubmed.ncbi.nlm.nih.gov/help/\n🔗 PRISMA 2020: https://www.prisma-statement.org/\n\n🎓 ASIF AI Studio\nBiostatistics | Medical Research | Artificial Intelligence | Research Education\n\n👍 Like | 💬 Comment | 🔔 Subscribe for more research tutorials!\n\n#PubMed #SystematicReview #LiteratureSearch #MeSH #ResearchMethodology #MetaAnalysis #AsifAIStudio",
+    "signals": {},
+    "metrics": {
+      "views": 82,
+      "likes": 3,
+      "comments": 0
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "youtube:PubMed search tips MeSH Boolean NLM"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "PubMed: Basics of Searching",
+    "ids": {
+      "youtube": "qBV9HsPKXi0",
+      "url": "https://www.youtube.com/watch?v=qBV9HsPKXi0"
+    },
+    "authors": [
+      "Welch Medical Library"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "In this lecture, we'll focus on the most common search techniques and demonstrate how to use them in PubMed. Specifically, we'll discuss using the Boolean operators AND and OR to combine search terms, nesting to group similar terms, truncation to search for words with multiple endings, and quotes to search for phrases.",
+    "signals": {},
+    "metrics": {
+      "views": 239420,
+      "likes": 3975,
+      "comments": 48
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T4",
+      "reason": "Welch Medical Library (Johns Hopkins) instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:PubMed search tips MeSH Boolean NLM",
+      "yt-dlp:qBV9HsPKXi0"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "GG700-800 Part 2.3: Creating a Controlled Vocabulary and Search Strategy",
+    "ids": {
+      "youtube": "2s4F73DOcMY",
+      "url": "https://www.youtube.com/watch?v=2s4F73DOcMY"
+    },
+    "authors": [
+      "Laurier Librarian -- Geography"
+    ],
+    "year": 2021,
+    "venue": "YouTube",
+    "abstract": "0:00 Intro\n\n0:36 Thinking about concepts\n2:08 Search example\n2:15 Creating a search strategy\n2:19 Purpose of a search strategy\n3:42 Steps in creating a search strategy\n5:27 Example\n7:43 Documenting your research",
+    "signals": {},
+    "metrics": {
+      "views": 115
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "youtube:building a search strategy synonyms Boolean librarian"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Create a Search Strategy for Literature Reviews",
+    "ids": {
+      "youtube": "cQmiLiTG-1o",
+      "url": "https://www.youtube.com/watch?v=cQmiLiTG-1o"
+    },
+    "authors": [
+      "The Research Vault"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "#literaturereview  #reviews #researchtips #googleresearch #researchguide #researchpaper #strategies #search #pubmed #googlescholar \n\nSearching for the right studies during a literature review doesn’t have to be overwhelming! In this video, we break down easy and effective search strategies to help you find exactly what you need. From using keywords and MeSH terms to Boolean operators like AND, OR, and NOT, we’ll show you how to refine your searches on PubMed and Google Scholar. Whether you’re researching social media’s impact on adolescent mental health or another topic, these tips will save you time and effort. Hit like and subscribe for more helpful research tips!\n#researchguide #literaturereview #research \n\nChapters\n00:00 -Introduction to  Search Strategies\n01:53 -Applying Search Strategies to a Research Topic\n02:51-Using Keywords and Synonyms\n03:34 - Using Boolean Operators\n04:05-Using MeSH Terms (PubMed)\n04:58-Truncation and Wildcards\n05:28-Phrases and Proximity Searching\n05:58-Cited Reference Searching",
+    "signals": {},
+    "metrics": {
+      "views": 6713,
+      "likes": 72,
+      "comments": 0
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "youtube:building a search strategy synonyms Boolean librarian"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Boolean",
+    "ids": {
+      "youtube": "JtPuLeI5tlg",
+      "url": "https://www.youtube.com/watch?v=JtPuLeI5tlg"
+    },
+    "authors": [
+      "ODU Library"
+    ],
+    "year": 2021,
+    "venue": "YouTube",
+    "abstract": "Learn how to use Boolean search strategy--effective for catalogs, databases, and search engines.",
+    "signals": {},
+    "metrics": {
+      "views": 43,
+      "likes": 1
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no text, non-English, or no identified expertise",
+    "found_via": [
+      "youtube:building a search strategy synonyms Boolean librarian"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Search Strategy and Keywords",
+    "ids": {
+      "youtube": "3UNf7EJKmaU",
+      "url": "https://www.youtube.com/watch?v=3UNf7EJKmaU"
+    },
+    "authors": [
+      "SJU Library"
+    ],
+    "year": 2017,
+    "venue": "YouTube",
+    "abstract": "One of the hardest things about research is coming up with alternative ways of phrasing your topic. If you first don't find good results, try again with more academic language, synonyms, related words, or other keywords you find that make sense. \n\n\nThe Introductory audio was created by Setuniman and retrieved from\nhttp://www.freesound.org/people/Setuniman/sounds/156019/\nhttp://creativecommons.org/licenses/by-nc/3.0/legalcode\n\nWe used the first 3 seconds.",
+    "signals": {},
+    "metrics": {
+      "views": 263,
+      "likes": 3,
+      "comments": 0
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T4",
+      "reason": "St. John's University Library instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:building a search strategy synonyms Boolean librarian",
+      "yt-dlp:3UNf7EJKmaU"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Creating a Search: Grouping Related Terms and Synonyms",
+    "ids": {
+      "youtube": "OIWSFuXgoYk",
+      "url": "https://www.youtube.com/watch?v=OIWSFuXgoYk"
+    },
+    "authors": [
+      "Laupus Library"
+    ],
+    "year": 2019,
+    "venue": "YouTube",
+    "abstract": "Learn how to use parentheses to group related terms and synonyms when building your search.\n\nPart 4 of 6\n\nBy: Amanda Haberstroh",
+    "signals": {},
+    "metrics": {
+      "views": 243,
+      "likes": 1,
+      "comments": 0
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T4",
+      "reason": "Laupus Health Sciences Library (ECU) instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:building a search strategy synonyms Boolean librarian",
+      "yt-dlp:OIWSFuXgoYk"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Literature searching explained",
+    "ids": {
+      "url": "https://library.leeds.ac.uk/info/1404/literature-searching/14/literature-searching-explained/4"
+    },
+    "authors": [
+      "Library"
+    ],
+    "venue": "library.leeds.ac.uk",
+    "signals": {},
+    "id": "S016",
+    "tier": {
+      "tier": "T4",
+      "reason": "University of Leeds Library guide",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://library.leeds.ac.uk/info/1404/literature-searching/14/literature-searching-explained/4"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Oxford LibGuides: Systematic Literature Reviews at Master's Level: Step 3: Develop your search strategy",
+    "ids": {
+      "url": "https://libguides.bodleian.ox.ac.uk/mastersSLR/search"
+    },
+    "authors": [
+      "Carolyn Smith"
+    ],
+    "venue": "libguides.bodleian.ox.ac.uk",
+    "signals": {},
+    "id": "S017",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "page fetched was a database list or intro, not search-strategy guidance",
+    "found_via": [
+      "web:https://libguides.bodleian.ox.ac.uk/mastersSLR/search"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Library guides: Literature reviews: Getting started",
+    "ids": {
+      "url": "https://subjectguides.library.unsw.edu.au/systematic/searching"
+    },
+    "authors": [
+      "Jennifer Whitfield"
+    ],
+    "venue": "subjectguides.library.unsw.edu.au",
+    "signals": {},
+    "id": "S018",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "page fetched was a database list or intro, not search-strategy guidance",
+    "found_via": [
+      "web:https://subjectguides.library.unsw.edu.au/systematic/searching"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Library Info Guides: Literature searching: Develop a search strategy",
+    "ids": {
+      "url": "https://austin-health.libguides.com/lit_searching/develop"
+    },
+    "authors": [
+      "Mina Nichols-Boyd"
+    ],
+    "venue": "austin-health.libguides.com",
+    "signals": {},
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "Austin Health Library guide",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://austin-health.libguides.com/lit_searching/develop"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Library Guides: Systematic Reviews: Your search strategy",
+    "ids": {
+      "url": "https://guides.library.uwa.edu.au/systematicreviews/search-strategy"
+    },
+    "authors": [
+      "RAE Team"
+    ],
+    "venue": "guides.library.uwa.edu.au",
+    "signals": {},
+    "id": "S020",
+    "tier": {
+      "tier": "T4",
+      "reason": "University of Western Australia Library guide",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://guides.library.uwa.edu.au/systematicreviews/search-strategy"
+    ]
+  }
+]

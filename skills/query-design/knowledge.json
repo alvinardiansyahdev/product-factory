@@ -1,0 +1,290 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S001",
+    "locator": "¶8",
+    "quote": "Searches should aim for high sensitivity, which may result in relatively low precision.",
+    "point": "Aim for high sensitivity even at low precision",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K002",
+    "source_id": "S001",
+    "locator": "¶10",
+    "quote": "Both free-text and subject headings (e.g. Medical Subject Headings (MeSH) and Emtree) should be used.",
+    "point": "Use both free text and subject headings",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K003",
+    "source_id": "S001",
+    "locator": "¶124 (§4.4.2 Structure of a search strategy)",
+    "quote": "The starting point for developing a search strategy is to consider the main concepts being examined in a review.",
+    "point": "Start from the main concepts (PICO)",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K004",
+    "source_id": "S001",
+    "locator": "¶125 (§4.4.2 Structure of a search strategy)",
+    "quote": "It is usually unnecessary, however, and may even be undesirable, to search on every aspect of the review's clinical question",
+    "point": "Do not search every element; outcomes and comparators are often poorly described or indexed",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K005",
+    "source_id": "S001",
+    "locator": "¶130 (§4.4.2 Structure of a search strategy)",
+    "quote": "Within each concept, terms are joined together with the Boolean 'OR' operator, and the concepts are combined with the Boolean 'AND' operator. The 'NOT' operator should be avoided where possible to avoid the danger of inadvertently removing records that are relevant from the search set.",
+    "point": "OR within a concept, AND between concepts, avoid NOT",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K006",
+    "source_id": "S001",
+    "locator": "¶162 (§4.4.4 Controlled vocabulary and text words)",
+    "quote": "Search strategies need to be customized for each database. It is important that MeSH terms are 'exploded' wherever appropriate, in order not to miss relevant articles.",
+    "point": "Customise per database; explode MeSH",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K007",
+    "source_id": "S001",
+    "locator": "¶138 (§4.4.2 Structure of a search strategy)",
+    "quote": "use citation searching on key articles in addition to a database search",
+    "point": "Add citation searching on key articles",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K008",
+    "source_id": "S002",
+    "locator": "¶1594 (§Automatic Term Mapping (ATM))",
+    "quote": "Untagged terms that are entered in the search box are matched (in this order) against a Subject translation table (including MeSH (Medical Subject Headings)), a Journals translation table, the Author index, and an Investigator (Collaborator) index.",
+    "point": "Untagged PubMed terms are mapped to MeSH, journals, authors",
+    "stance": "supports",
+    "text_sha": "2cad2dce2272bc7e"
+  },
+  {
+    "id": "K009",
+    "source_id": "S002",
+    "locator": "¶194 (§Searching for a phrase)",
+    "quote": "When you enter search terms as a phrase, PubMed will not perform automatic term mapping that includes the MeSH term and any specific terms indented under that term in the MeSH hierarchy.",
+    "point": "Quoting a phrase turns off MeSH mapping and narrower terms",
+    "stance": "supports",
+    "text_sha": "2cad2dce2272bc7e"
+  },
+  {
+    "id": "K010",
+    "source_id": "S002",
+    "locator": "¶198 (§Wildcards and truncation)",
+    "quote": "To create a wildcard search in PubMed, use an asterisk (*) to substitute for 0 or more characters in a term or phrase.",
+    "point": "Asterisk truncation finds word variants",
+    "stance": "supports",
+    "text_sha": "2cad2dce2272bc7e"
+  },
+  {
+    "id": "K011",
+    "source_id": "S002",
+    "locator": "¶215 (§Combining search terms with Boolean operators (AND, OR, NOT))",
+    "quote": "Search Details show how a search was translated.",
+    "point": "Search Details shows how PubMed translated the query",
+    "stance": "supports",
+    "text_sha": "2cad2dce2272bc7e"
+  },
+  {
+    "id": "K012",
+    "source_id": "S003",
+    "locator": "¶10 (§INTRODUCTION)",
+    "quote": "Item 8: Present full electronic search strategy for at least one database, including any limits used, such that it could be repeated.",
+    "point": "Report full search with limits so it can be repeated",
+    "stance": "supports",
+    "text_sha": "f8323fca5daa4b89"
+  },
+  {
+    "id": "K013",
+    "source_id": "S003",
+    "locator": "¶9 (§INTRODUCTION)",
+    "quote": "Item 7: Describe all information sources (e.g., databases with dates of coverage, contact with study authors to identify additional studies) in the search and date last searched.",
+    "point": "Report sources and date last searched",
+    "stance": "supports",
+    "text_sha": "f8323fca5daa4b89"
+  },
+  {
+    "id": "K014",
+    "source_id": "S003",
+    "locator": "¶6 (§Abstract)",
+    "quote": "verify that each component of a search is completely reported and, therefore, reproducible.",
+    "point": "Searches must be completely reported to be reproducible",
+    "stance": "supports",
+    "text_sha": "f8323fca5daa4b89"
+  },
+  {
+    "id": "K015",
+    "source_id": "S005",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Results showed a greater number of hits from the PICO searches, in comparison to the SPIDER searches, with greater sensitivity. SPIDER searches showed greatest specificity for every database.",
+    "point": "PICO more sensitive, SPIDER more specific",
+    "stance": "supports",
+    "text_sha": "621c091fe3816f7c"
+  },
+  {
+    "id": "K016",
+    "source_id": "S005",
+    "locator": "¶5 (§Abstract)",
+    "quote": "The recommendations for practice are therefore to use the PICO tool for a fully comprehensive search but the PICOS tool where time and resources are limited. Based on these limited findings the SPIDER tool would not be recommended due to the risk of not identifying relevant papers",
+    "point": "Use PICO for comprehensive search; SPIDER risks missing papers",
+    "stance": "supports",
+    "text_sha": "621c091fe3816f7c"
+  },
+  {
+    "id": "K017",
+    "source_id": "S016",
+    "locator": "¶2",
+    "quote": "Your search strategy will account for all:",
+    "point": "Account for terms, phrases, truncation, subject headings",
+    "stance": "supports",
+    "text_sha": "01df6a19a00f7ad3"
+  },
+  {
+    "id": "K018",
+    "source_id": "S016",
+    "locator": "¶7",
+    "quote": "Each database works differently so you need to adapt your search strategy for each database.",
+    "point": "Adapt per database",
+    "stance": "supports",
+    "text_sha": "01df6a19a00f7ad3"
+  },
+  {
+    "id": "K019",
+    "source_id": "S016",
+    "locator": "¶8",
+    "quote": "It is a good idea to test your strategies and refine them after you have reviewed the search results.",
+    "point": "Test and refine after reviewing results",
+    "stance": "supports",
+    "text_sha": "01df6a19a00f7ad3"
+  },
+  {
+    "id": "K020",
+    "source_id": "S019",
+    "locator": "¶1 (§Using a concept or logic grid)",
+    "quote": "we recommend using a concept or logic grid to help break the question down into its key concepts. It's generally recommended to have at least two concepts",
+    "point": "Concept grid with at least two concepts and synonyms",
+    "stance": "supports",
+    "text_sha": "798c6675546c07d7"
+  },
+  {
+    "id": "K021",
+    "source_id": "S019",
+    "locator": "¶2 (§Using a concept or logic grid)",
+    "quote": "Consider singular/plural forms, variations in spelling (British vs American), acronyms and relevant subject headings.",
+    "point": "Variants: plural, spelling, acronyms, subject headings",
+    "stance": "supports",
+    "text_sha": "798c6675546c07d7"
+  },
+  {
+    "id": "K022",
+    "source_id": "S020",
+    "locator": "¶1",
+    "quote": "Developing a search strategy should always begin with preliminary searching to ensure that your question is feasible and hasn't already been answered in the literature.",
+    "point": "Start with preliminary searches to check feasibility",
+    "stance": "supports",
+    "text_sha": "debac425128fc6d2"
+  },
+  {
+    "id": "K023",
+    "source_id": "S020",
+    "locator": "¶3",
+    "quote": "you will then be able to select your seed articles, a 'gold set' of relevant references. For inclusion in your gold set, an article cannot simply be background reading but MUST be one that you will include in your review.",
+    "point": "Build a gold set of included papers",
+    "stance": "supports",
+    "text_sha": "debac425128fc6d2"
+  },
+  {
+    "id": "K024",
+    "source_id": "S010",
+    "locator": "05:49",
+    "quote": "To fix this problem you'll need to group your OR terms with parenthesis. This action is called nesting",
+    "point": "Ungrouped OR terms give strange results; nest them in parentheses",
+    "stance": "supports",
+    "text_sha": "55e15ed81c158976"
+  },
+  {
+    "id": "K025",
+    "source_id": "S010",
+    "locator": "00:33",
+    "quote": "While this lecture focuses on PubMed, the techniques that we're discussing work in most literature databases",
+    "point": "Core techniques work across databases",
+    "stance": "supports",
+    "text_sha": "55e15ed81c158976"
+  },
+  {
+    "id": "K026",
+    "source_id": "S007",
+    "locator": "00:32",
+    "quote": "mesh terms are the controlled vocabulary thesaurus used for indexing references in pubmed",
+    "point": "MeSH is controlled vocabulary used for indexing",
+    "stance": "supports",
+    "text_sha": "bbd8e05b57bfdf2c"
+  },
+  {
+    "id": "K027",
+    "source_id": "S007",
+    "locator": "02:11",
+    "quote": "subheadings can focus on a particular area and make your search more specific",
+    "point": "Subheadings and major topic narrow a MeSH search",
+    "stance": "supports",
+    "text_sha": "bbd8e05b57bfdf2c"
+  },
+  {
+    "id": "K028",
+    "source_id": "S014",
+    "locator": "00:00",
+    "quote": "the next step is to break down your topic in the key words",
+    "point": "Break the topic into keywords",
+    "stance": "supports",
+    "text_sha": "0d63c333a5893679"
+  },
+  {
+    "id": "K029",
+    "source_id": "S014",
+    "locator": "00:32",
+    "quote": "the next step is to think of synonyms or related words",
+    "point": "Find synonyms and related words for each keyword",
+    "stance": "supports",
+    "text_sha": "0d63c333a5893679"
+  },
+  {
+    "id": "K030",
+    "source_id": "S014",
+    "locator": "01:06",
+    "quote": "try using the library databases as a brainstorming device look for keywords by articles that are relevant to you",
+    "point": "Use relevant articles and database thesaurus to find keywords",
+    "stance": "supports",
+    "text_sha": "0d63c333a5893679"
+  },
+  {
+    "id": "K031",
+    "source_id": "S015",
+    "locator": "00:00",
+    "quote": "all of the words related to concept one are in a group all of the words related to concept two are in a group",
+    "point": "Group each concept's terms in parentheses",
+    "stance": "supports",
+    "text_sha": "406a1fb5ff7d1090"
+  },
+  {
+    "id": "K032",
+    "source_id": "S001",
+    "locator": "¶342 (§4.5 Documenting and reporting the search process)",
+    "quote": "Review authors should document the search process in enough detail to ensure that it can be reported correctly in the review",
+    "point": "Document the search so it is reproducible",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  }
+]
