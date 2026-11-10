@@ -191,7 +191,7 @@ Findings:
 - [ ] Upload practitioner PDFs / course notes when Flow S asks
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
 - [ ] Owner tasks queued 2026-11-10 (M5 acceptance waits on these; `npm run web`, then the pages named):
-  - [ ] Evals page, `source-vetter` › `pubmed-abstracts-1`: label the 3 tiers where the agent and PubMed disagree (S004 Practice Guideline: agent T4, PubMed T1; S007 "systematic review and meta-analysis" typed Review: agent T1, PubMed T4; S011 cross-sectional analysis of RCT data: agent T3, PubMed T2)
+  - [x] (2026-11-11, owner sided with the agent on all 3; re-run 24/24) Evals page, `source-vetter` › `pubmed-abstracts-1`: label the 3 tiers where the agent and PubMed disagree (S004 Practice Guideline: agent T4, PubMed T1; S007 "systematic review and meta-analysis" typed Review: agent T1, PubMed T4; S011 cross-sectional analysis of RCT data: agent T3, PubMed T2)
   - [x] (2026-11-11) Review the 10 gen-0 forge skills (`skills/*/SKILL.md` + `trace.md`); known thin spots: knowledge-extraction has 1 practitioner_written source, skill-scoping research sits at the minimum with one weak study
   - [x] (2026-11-11) Review the 6 forge playbooks (`agents/{skill-architect,source-scout,source-vetter,knowledge-extractor,skill-smith,skill-auditor}/playbook.md`)
   - [ ] Pilot run `evidence-tiers` (Runs page): approve or edit at the 4 gates, scope → Source Pack → review → publish
