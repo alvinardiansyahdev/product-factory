@@ -168,7 +168,7 @@ export function stepDetail(workspace: string, runId: string, path: string): Step
     ...(output !== undefined ? { output } : {}),
     log: readJsonl<LogEvent>(join(dir, "log.jsonl")),
     ...(step.kind === "gate" && existsSync(join(dir, "show.json"))
-      ? { gate: { prompt: readFileSync(join(dir, "prompt.txt"), "utf8").trim(), show: readJsonIf(join(dir, "show.json")) } }
+      ? { gate: { prompt: readFileSync(join(dir, "prompt.txt"), "utf8").trim(), show: readJsonIf(join(dir, "show.json")), ...(step.view ? { view: step.view } : {}) } }
       : {}),
     ...(trace !== undefined ? { playbook_trace: trace } : {}),
     toolbox_calls: readJsonl<Record<string, unknown>>(join(dir, "toolbox-calls.jsonl")),

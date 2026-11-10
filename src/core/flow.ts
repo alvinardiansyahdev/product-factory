@@ -33,6 +33,8 @@ const GateStep = z.strictObject({
   kind: z.literal("gate"),
   prompt: z.string().min(1),
   show: Ref,
+  // A dedicated web screen for this decision; without it the generic review/edit card is used.
+  view: z.enum(["topic-shortlist"]).optional(),
 });
 
 export type AgentStep = z.infer<typeof AgentStep>;

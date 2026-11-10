@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Source, SourceKind, Tier } from "../sources/model.ts";
-import { DEFAULT_WEIGHTS, evidenceQuality, researchBacking, scoreTopics, scoringScripts, type CandidateTopic } from "./topic.ts";
+import { confirmTopic, DEFAULT_WEIGHTS, evidenceQuality, researchBacking, scoreTopics, scoringScripts, type CandidateTopic } from "./topic.ts";
 
 const src = (n: number, tier: Tier, kind: SourceKind = "paper", excluded?: string): Source => ({
   id: `S${String(n).padStart(3, "0")}`,
@@ -124,5 +124,35 @@ describe("flow script", () => {
     const files = { "candidate-topics.json": { topics: [topic("CT01")] }, "topic-scores.json": { scores: [{ topic_id: "CT01", dimensions: dims(4) }] }, "sources.json": SOURCES };
     expect(((await scoringScripts.scoreTopics!(files)) as { recommended: string }).recommended).toBe("CT01");
     await expect(async () => scoringScripts.scoreTopics!({ ...files, "sources.json": [{ id: "S001" }] })).rejects.toThrow();
+  });
+});
+
+describe("Topic gate decision", () => {
+  const scored = () =>
+    scoreTopics({
+      candidates: { topics: [topic("CT01"), topic("CT02", { source_ids: [] }), topic("CT03", { ymyl: "debt_loans" })] },
+      scores: { scores: [{ topic_id: "CT01", dimensions: dims(4, ["S010", "S020"]) }, { topic_id: "CT02", dimensions: dims(5, ["S010"]) }] },
+      sources: SOURCES,
+    });
+
+  it("takes the recommended Topic when the gate is approved unedited, and lists the Sources it cites", () => {
+    const s = scored();
+    const r = confirmTopic(s, s);
+    expect(r.selected_topic.topic.id).toBe("CT01");
+    expect(r.overrode_recommendation).toBe(false);
+    expect(Object.keys(r.cited_sources).sort()).toEqual(["S001", "S002", "S003", "S004", "S010", "S020"]);
+  });
+
+  it("re-ranks with the owner's weights, records an override and keeps only the selected Topic's Trends", () => {
+    const weights = { ...DEFAULT_WEIGHTS, research_backing: 0, evidence_quality: 0 };
+    const r = confirmTopic(scored(), { selected: "CT02", weights, trends: [{ topic_id: "CT02", file: "multiTimeline.csv", data: { type: "timeline" } }, { topic_id: "CT01", file: "x.csv", data: {} }] });
+    expect(r.selected_topic.total).toBe(5);
+    expect(r.overrode_recommendation).toBe(true);
+    expect(r.trends.map((t) => t.file)).toEqual(["multiTimeline.csv"]);
+  });
+
+  it("refuses a Topic blocked by the hard filter or one that does not exist", () => {
+    expect(() => confirmTopic(scored(), { selected: "CT03", weights: DEFAULT_WEIGHTS })).toThrow(/hard filter: YMYL/);
+    expect(() => confirmTopic(scored(), { selected: "CT99", weights: DEFAULT_WEIGHTS })).toThrow(/does not exist/);
   });
 });

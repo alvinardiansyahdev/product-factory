@@ -92,7 +92,7 @@ export type ScoredTopic = {
   total: number | null;
   verdict: Verdict;
 };
-export type Shortlist = { topics: ScoredTopic[]; shortlist: string[]; recommended: string | null; short_of_minimum: boolean };
+export type Shortlist = { weights: Weights; topics: ScoredTopic[]; shortlist: string[]; recommended: string | null; short_of_minimum: boolean; sources: Record<string, SourceRef> };
 
 export function hardFilter(t: CandidateTopic): string | null {
   if (t.ymyl) return `YMYL (${t.ymyl}); banned by ADR 0006`;
@@ -158,20 +158,65 @@ export function scoreTopics(input: { candidates: z.input<typeof CandidateTopics>
       research_backing: researchBacking(topic.source_ids.map((id) => byId.get(id)).filter(usable)),
       evidence_quality: evidenceQuality(cited),
     };
-    const sum = Object.values(weights).reduce((a, b) => a + b, 0);
-    const total = Math.round((Object.entries(weights).reduce((acc, [d, w]) => acc + w * dimensions[d as Dimension]!.score, 0) / sum) * 100) / 100;
-    const strong = total >= SCALES.build_total;
-    const verdict: Verdict = !strong ? "skip" : dimensions.evidence_quality!.score >= SCALES.build_evidence_quality ? "build" : "needs_more_evidence";
-    return { topic, skipped_by_filter: null, dimensions, total, verdict };
+    return { topic, skipped_by_filter: null, dimensions, total: null, verdict: "skip" };
   });
   if (problems.length) throw new Error(`topic scoring refused:\n- ${problems.join("\n- ")}`);
+  return { ...rankTopics(topics, weights), sources: sourceIndex(input.sources) };
+}
 
+// Weighted total, Verdict and Shortlist from scored dimensions. Pure and browser-safe, so the
+// Topic gate can show the effect of edited weights; confirmTopic recomputes it on the server.
+export function rankTopics(scored: ScoredTopic[], weights: Weights): Omit<Shortlist, "sources"> {
+  const sum = Object.values(weights).reduce((a, b) => a + b, 0);
+  if (sum <= 0) throw new Error("weights must not all be zero");
+  const topics = scored.map((t): ScoredTopic => {
+    if (t.skipped_by_filter) return { ...t, total: null, verdict: "skip" };
+    const total = Math.round((Object.entries(weights).reduce((acc, [d, w]) => acc + w * (t.dimensions[d as Dimension]?.score ?? 0), 0) / sum) * 100) / 100;
+    const verdict: Verdict = total < SCALES.build_total ? "skip" : (t.dimensions.evidence_quality?.score ?? 0) >= SCALES.build_evidence_quality ? "build" : "needs_more_evidence";
+    return { ...t, total, verdict };
+  });
   const rank = (a: ScoredTopic, b: ScoredTopic) =>
     b.total! - a.total! || b.dimensions.evidence_quality!.score - a.dimensions.evidence_quality!.score || a.topic.id.localeCompare(b.topic.id);
   const build = topics.filter((t) => t.verdict === "build").sort(rank);
   const more = topics.filter((t) => t.verdict === "needs_more_evidence").sort(rank);
   const shortlist = [...build, ...more].slice(0, SCALES.shortlist_max).map((t) => t.topic.id);
-  return { topics, shortlist, recommended: build[0]?.topic.id ?? null, short_of_minimum: shortlist.length < SCALES.shortlist_min };
+  return { weights, topics, shortlist, recommended: build[0]?.topic.id ?? null, short_of_minimum: shortlist.length < SCALES.shortlist_min };
+}
+
+export type SourceRef = { id: string; title: string; url: string | null; tier: string; kind: string; year: number | null };
+const sourceIndex = (sources: Source[]): Record<string, SourceRef> =>
+  Object.fromEntries(
+    sources.map((s) => [s.id, { id: s.id, title: s.title, url: s.ids.url ?? (s.ids.doi ? `https://doi.org/${s.ids.doi}` : null), tier: s.tier.tier, kind: s.kind, year: s.year ?? null }]),
+  );
+
+// The owner's decision at the Topic gate. The gate may also be approved unedited (from the CLI),
+// in which case its output is the Shortlist itself and the recommended Topic is taken.
+export const TopicDecision = z.strictObject({
+  selected: z.string(),
+  weights: Weights,
+  trends: z.array(z.strictObject({ topic_id: z.string(), file: z.string().min(1), data: z.record(z.string(), z.unknown()) })).default([]),
+});
+export type TopicDecision = z.infer<typeof TopicDecision>;
+
+export function confirmTopic(scored: Shortlist, approved: unknown) {
+  const d = TopicDecision.safeParse(approved);
+  const decision = d.success ? d.data : { selected: scored.recommended, weights: scored.weights, trends: [] };
+  const ranking = rankTopics(scored.topics, decision.weights);
+  if (!decision.selected) throw new Error("no Topic selected and none recommended: every Topic was skipped");
+  const topic = ranking.topics.find((t) => t.topic.id === decision.selected);
+  if (!topic) throw new Error(`selected Topic ${decision.selected} does not exist`);
+  if (topic.skipped_by_filter) throw new Error(`selected Topic ${decision.selected} is blocked by the hard filter: ${topic.skipped_by_filter}`);
+  for (const t of decision.trends) if (!ranking.topics.some((x) => x.topic.id === t.topic_id)) throw new Error(`Trends file ${t.file} is for unknown Topic ${t.topic_id}`);
+  return {
+    selected_topic: topic,
+    overrode_recommendation: decision.selected !== ranking.recommended,
+    weights: decision.weights,
+    shortlist: ranking.shortlist,
+    trends: decision.trends.filter((t) => t.topic_id === decision.selected),
+    cited_sources: Object.fromEntries(
+      [...new Set([...topic.topic.source_ids, ...Object.values(topic.dimensions).flatMap((x) => x?.source_ids ?? [])])].flatMap((id) => (scored.sources[id] ? [[id, scored.sources[id]]] : [])),
+    ),
+  };
 }
 
 // Flow step: inputs candidate-topics.json, topic-scores.json, sources.json, optional weights.json.
@@ -183,4 +228,6 @@ export const scoringScripts: Record<string, ScriptFn> = {
       sources: z.array(Source).parse(inputs["sources.json"]),
       ...(inputs["weights.json"] ? { weights: Weights.parse(inputs["weights.json"]) } : {}),
     }),
+  // inputs: shortlist.json (scoreTopics output), decision.json (the Topic gate's output).
+  confirmTopic: (inputs) => confirmTopic(inputs["shortlist.json"] as Shortlist, (inputs["decision.json"] as { approved: unknown }).approved),
 };

@@ -1091,6 +1091,100 @@ pre.code {
   margin-left: auto;
 }
 
+/* Topic gate */
+.topic-doc {
+  gap: 0.75rem;
+}
+.topic-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.topic {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  min-width: 0;
+}
+.topic.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+}
+.topic-pick {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: start;
+  cursor: pointer;
+}
+.topic-pick input {
+  margin-top: 0.3rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent);
+}
+.topic-main {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+}
+.topic-title {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.topic-title .badge {
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+.verdict {
+  color: var(--muted);
+}
+.verdict.v-build {
+  color: var(--ok);
+}
+.verdict.v-needs_more_evidence {
+  color: var(--run);
+}
+.topic > button.link {
+  justify-self: start;
+}
+.topic-scores {
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.topic-scores dt {
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.topic-scores dd {
+  margin: 0.1rem 0 0;
+  color: var(--muted);
+}
+.topic-cites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.5rem;
+  margin-top: 0.2rem;
+}
+.weights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 0.75rem;
+  margin: 0.6rem 0 0.4rem;
+}
+.trends {
+  display: grid;
+  gap: 0.35rem;
+}
+.trends input[type="file"] {
+  max-width: 100%;
+}
+
 /* Checks, log, files */
 .checks {
   display: grid;

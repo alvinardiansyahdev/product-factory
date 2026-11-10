@@ -139,7 +139,7 @@ Findings:
 ## M6 — Flow A: Opportunity Research
 - [ ] Forge skills and playbooks for A's agents; user labels pain-analyst cases
 - [x] Hard filter, Research Backing, Evidence Quality, weighted total, verdict (scripts): `src/scoring/topic.ts`, flow script `scoreTopics`. Refuses any score citing a missing or excluded Source. `[HOUSE]` scales, owner may change: Research Backing 1→5 at 1/2/4/7 T1–T3 Sources; Evidence Quality = 1 + best tier (T1–T2 +2, T3–T4 +1) + ≥ 3 kinds of T1–T4 Source (+1) + ≥ 8 Sources cited (+1), so community posts alone stay below the build bar; total < 3.5 → skip; Shortlist = build then needs-more-evidence by total, up to 10
-- [ ] Shortlist + recommendation; Topic gate; weights editor; Trends CSV upload at the gate
+- [x] Shortlist + recommendation; Topic gate; weights editor; Trends CSV upload at the gate: gate `view: topic-shortlist` opens a dedicated screen (Topic cards with scores, reasons and cited Sources; live re-rank on edited weights; override to any Topic not blocked by the hard filter; Google Trends CSV parsed in the browser). Script `confirmTopic` recomputes the ranking on the server and refuses a blocked or unknown Topic
 - [ ] **Acceptance**: seed "freelancers" → ≥ 30 Candidate Topics, 5–10 shortlisted, every agent score cites existing sources; agent evals pass
 
 ## M7 — Flow B: Product Strategist
