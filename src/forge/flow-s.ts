@@ -124,7 +124,10 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       }
       for (const c of found.candidates) {
         try {
-          if (c.kind === "video") await addTranscript(reg, youtubeId(c.url), transcript);
+          // A course or webinar page is labelled video by the scout but is read as a web page.
+          const video = c.kind === "video" ? (() => { try { return youtubeId(c.url); } catch { return undefined; } })() : undefined;
+          if (video) await addTranscript(reg, video, transcript);
+          else if (c.kind === "video") await addWebPage(http(), reg, c.url, "web_page", `scout: ${c.found_via}`);
           else await addWebPage(http(), reg, c.url, c.kind as WebKind, `scout: ${c.found_via}`);
         } catch (e) {
           errors.push(`${c.url}: ${err(e)}`);
