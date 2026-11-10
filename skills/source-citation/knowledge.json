@@ -1,0 +1,236 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S004",
+    "locator": "¶1",
+    "quote": "People must be able to check that facts and claims in Wikipedia articles are not just made up. This means each fact or claim must be attributable to reliable, published sources.",
+    "point": "Each claim must be attributable to published sources so readers can check it",
+    "stance": "supports",
+    "text_sha": "1a22d45cedd9ed53"
+  },
+  {
+    "id": "K002",
+    "source_id": "S004",
+    "locator": "¶3",
+    "quote": "All quotations, and any material whose verifiability has been challenged or is likely to be challenged, must include an inline citation to a reliable source that directly supports[b] the material. Any material that needs an inline citation but does not have one may be removed.",
+    "point": "Inline citation to a source that directly supports the material; uncited material may be removed",
+    "stance": "supports",
+    "text_sha": "1a22d45cedd9ed53"
+  },
+  {
+    "id": "K003",
+    "source_id": "S004",
+    "locator": "¶4",
+    "quote": "When material that needs an inline citation appears in two or more articles, an inline citation is needed in each.",
+    "point": "Repeat the citation wherever the material appears",
+    "stance": "supports",
+    "text_sha": "1a22d45cedd9ed53"
+  },
+  {
+    "id": "K004",
+    "source_id": "S005",
+    "locator": "¶10 (§Citation types)",
+    "quote": "An inline citation means any citation added close to the material it supports, for example after the sentence or paragraph, normally in the form of a footnote.",
+    "point": "Inline citation sits close to the material it supports",
+    "stance": "supports",
+    "text_sha": "50746c6a288a2f35"
+  },
+  {
+    "id": "K005",
+    "source_id": "S005",
+    "locator": "¶15 (§Short and full citations)",
+    "quote": "A full citation fully identifies a reliable source and, where applicable, the place in that source (such as a page number) where the information in question can be found.",
+    "point": "A full citation names the place in the source, such as a page",
+    "stance": "supports",
+    "text_sha": "50746c6a288a2f35"
+  },
+  {
+    "id": "K006",
+    "source_id": "S005",
+    "locator": "¶12 (§Citation types)",
+    "quote": "A general reference is a citation that supports content, but is not linked to any particular piece of material in the article through an inline citation.",
+    "point": "General references at the end are not linked to particular material",
+    "stance": "supports",
+    "text_sha": "50746c6a288a2f35"
+  },
+  {
+    "id": "K007",
+    "source_id": "S006",
+    "locator": "¶15 (§Principle #2A commitment to Standards and Transparency of Sources)",
+    "quote": "Signatories want their readers to be able to verify findings themselves. Signatories provide all sources in enough detail that readers can replicate their work",
+    "point": "Give sources in enough detail for readers to replicate the work",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K008",
+    "source_id": "S006",
+    "locator": "¶17 (§Principle #2A commitment to Standards and Transparency of Sources)",
+    "quote": "The applicant uses the best available primary, not secondary, sources of evidence wherever suitable primary sources are available. Where suitable primary sources are not available, the applicant explains the use of a secondary source.",
+    "point": "Use primary sources; explain when only secondary exist",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K009",
+    "source_id": "S006",
+    "locator": "¶18 (§Principle #2A commitment to Standards and Transparency of Sources)",
+    "quote": "The applicant checks all key elements of claims against more than one named source of evidence save where the one source is the only source relevant on the topic.",
+    "point": "Check key elements against more than one named source",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K010",
+    "source_id": "S006",
+    "locator": "¶10 (§Principle #1A commitment to Non-partisanship and Fairness)",
+    "quote": "The applicant discloses in its fact checks relevant interests of the sources it quotes where the reader might reasonably conclude those interests could influence the accuracy of the evidence provided.",
+    "point": "Disclose relevant interests of quoted sources and own relationships",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K011",
+    "source_id": "S009",
+    "locator": "¶10 (§Commitment of Transparency of Sources)",
+    "quote": "We want our readers to be able to verify our findings themselves. We provide all sources in enough detail that readers can replicate our work",
+    "point": "Readers should be able to replicate the work from the sources given",
+    "stance": "supports",
+    "text_sha": "2c2d49a2f8d2631b"
+  },
+  {
+    "id": "K012",
+    "source_id": "S009",
+    "locator": "¶8 (§Commitment to Transparency of Funding and Organization)",
+    "quote": "We are transparent about our funding sources. If we accept funding from other organizations, we ensure that funders have no influence over the conclusions we reach in our reports.",
+    "point": "Be transparent about funding; funders do not influence conclusions",
+    "stance": "supports",
+    "text_sha": "2c2d49a2f8d2631b"
+  },
+  {
+    "id": "K013",
+    "source_id": "S007",
+    "locator": "¶4",
+    "quote": "The Code revolves primarily around transparency: factcheckers should publish their methodology, their sources, and their funding. Most importantly, they should be open to and honest about corrections.",
+    "point": "Publish methodology, sources, funding; be open about corrections",
+    "stance": "supports",
+    "text_sha": "68a9f2266b966726"
+  },
+  {
+    "id": "K014",
+    "source_id": "S001",
+    "locator": "¶5",
+    "quote": "authors should prepare a transparent, complete, and accurate account of why the review was done, what they did, and what they found",
+    "point": "Reports should give a transparent, complete, accurate account",
+    "stance": "supports",
+    "text_sha": "558e634b36afe19b"
+  },
+  {
+    "id": "K015",
+    "source_id": "S002",
+    "locator": "¶8 (§Introduction)",
+    "quote": "Such quotation errors undermine the scientific argument and foundation for the research being reported in the article and, moreover, may distort[2] and amplify[2-4] false information throughout the medical literature.",
+    "point": "Quotation errors distort and amplify false information",
+    "stance": "supports",
+    "text_sha": "3e6eb68905f4b3cc"
+  },
+  {
+    "id": "K016",
+    "source_id": "S002",
+    "locator": "¶2 (§Abstract)",
+    "quote": "The rate of quotation errors recalculated here is 14.5% (10.5% to 18.6% at a 95% confidence interval).",
+    "point": "About 14.5% of cited assertions are inaccurate",
+    "stance": "supports",
+    "text_sha": "3e6eb68905f4b3cc"
+  },
+  {
+    "id": "K017",
+    "source_id": "S003",
+    "locator": "p.1",
+    "quote": "The total number of quotation errors was 114 (or 16%), but most (68%) were major (the referenced article contradicted, failed to substantiate, or was unrelated to the authors' assertions).",
+    "point": "16% quotation errors, mostly major: source contradicted, failed to substantiate, or unrelated",
+    "stance": "supports",
+    "text_sha": "914cec8e0c88b4d6"
+  },
+  {
+    "id": "K018",
+    "source_id": "S022",
+    "locator": "¶1 (§Abstract)",
+    "quote": "Within this set of documents, 55% of the GPT-3.5 citations but just 18% of the GPT-4 citations are fabricated.",
+    "point": "LLM-generated citations are often fabricated: 55% GPT-3.5, 18% GPT-4",
+    "stance": "supports",
+    "text_sha": "515a293233c17cee"
+  },
+  {
+    "id": "K019",
+    "source_id": "S022",
+    "locator": "¶5 (§Significance of the topic)",
+    "quote": "minimizing investigators' tendency to trust ChatGPT more than they should",
+    "point": "People trust chatbot output more than they should",
+    "stance": "supports",
+    "text_sha": "515a293233c17cee"
+  },
+  {
+    "id": "K020",
+    "source_id": "S015",
+    "locator": "00:32",
+    "quote": "check whether each reference in my list corresponds to a real PubMed indexed article and to report back clearly on the match quality.",
+    "point": "Check each reference corresponds to a real indexed article",
+    "stance": "supports",
+    "text_sha": "c227a515e4b5baaf"
+  },
+  {
+    "id": "K021",
+    "source_id": "S015",
+    "locator": "01:04",
+    "quote": "It has the PubMed record hyperlink so we can [music] check it.",
+    "point": "Verification gives a link so a human can check the record",
+    "stance": "supports",
+    "text_sha": "c227a515e4b5baaf"
+  },
+  {
+    "id": "K022",
+    "source_id": "S010",
+    "locator": "01:03",
+    "quote": "simply unintentionally forgetting to cite information still puts you in violation of academic integrity so remember when in doubt cite",
+    "point": "Forgetting to cite is still a violation; when in doubt, cite",
+    "stance": "supports",
+    "text_sha": "9c71c38bd3310530"
+  },
+  {
+    "id": "K023",
+    "source_id": "S011",
+    "locator": "00:32",
+    "quote": "It's an interesting piece of information, but as a reader, I want to",
+    "point": "Unsourced statements leave the reader asking how you know",
+    "stance": "supports",
+    "text_sha": "4f802d3b5eeb3e39"
+  },
+  {
+    "id": "K024",
+    "source_id": "S011",
+    "locator": "01:02",
+    "quote": "This statement uses specific data, which better illustrates my point for the reader. I can also see that this information is coming from experts",
+    "point": "A specific, attributed figure is stronger for the reader",
+    "stance": "supports",
+    "text_sha": "4f802d3b5eeb3e39"
+  },
+  {
+    "id": "K025",
+    "source_id": "S012",
+    "locator": "01:02",
+    "quote": "Remember, it does not matter where you got the information. It does not matter if you paid for it or not.",
+    "point": "Cite regardless of where you found it or whether it was free",
+    "stance": "supports",
+    "text_sha": "c3ed3aed712cf461"
+  },
+  {
+    "id": "K026",
+    "source_id": "S013",
+    "locator": "00:04",
+    "quote": "clearly stating when you use someone else's ideas, words or images by citing correctly in the body of your work and referencing your sources accurately.",
+    "point": "Cite in the body and reference sources accurately",
+    "stance": "supports",
+    "text_sha": "2a380b5bd97d0399"
+  }
+]

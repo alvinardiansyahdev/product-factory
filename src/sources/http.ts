@@ -32,6 +32,8 @@ export type HttpOptions = {
   hostHeaders?: Record<string, Record<string, string>>;
   fetchImpl?: typeof fetch;
   sleep?: (ms: number) => Promise<void>;
+  // Covers the whole request including the body. A timed-out request is not retried.
+  timeoutMs?: number;
 };
 
 // Per-host spacing keeps us inside each service's published rate limit.
@@ -50,6 +52,7 @@ export function createHttp(opts: HttpOptions): Http {
   const intervals = { ...DEFAULT_INTERVALS, ...opts.minIntervalMs };
   const nextSlot = new Map<string, number>();
   const retries = opts.retries ?? 4;
+  const timeoutMs = opts.timeoutMs ?? 30_000;
 
   async function wait(host: string) {
     const gap = intervals[host] ?? 0;
@@ -87,20 +90,28 @@ export function createHttp(opts: HttpOptions): Http {
       const host = new URL(url).host;
       for (let attempt = 0; ; attempt++) {
         await wait(host);
-        let res: Response;
+        let r: HttpResponse;
+        let retryAfter: string | null = null;
         try {
-          res = await fetchImpl(url, { headers: { "user-agent": opts.userAgent, ...opts.hostHeaders?.[host], ...headers }, redirect: "follow" });
+          const res = await fetchImpl(url, {
+            headers: { "user-agent": opts.userAgent, ...opts.hostHeaders?.[host], ...headers },
+            redirect: "follow",
+            signal: AbortSignal.timeout(timeoutMs),
+          });
+          retryAfter = res.headers.get("retry-after");
+          r = { status: res.status, contentType: res.headers.get("content-type") ?? "", body: Buffer.from(await res.arrayBuffer()) };
         } catch (e) {
-          if (attempt >= retries) throw new Error(`network error for ${redact(url)}: ${(e as Error).message}`);
+          const err = e as Error;
+          if (err.name === "TimeoutError") throw new Error(`timed out after ${timeoutMs / 1000}s fetching ${redact(url)}`);
+          if (attempt >= retries) throw new Error(`network error for ${redact(url)}: ${err.message}`);
           await sleep(1000 * 2 ** attempt);
           continue;
         }
-        if ((res.status === 429 || res.status >= 500) && attempt < retries) {
-          const after = Number(res.headers.get("retry-after"));
+        if ((r.status === 429 || r.status >= 500) && attempt < retries) {
+          const after = Number(retryAfter);
           await sleep(Number.isFinite(after) && after > 0 ? after * 1000 : 1500 * 2 ** attempt);
           continue;
         }
-        const r = { status: res.status, contentType: res.headers.get("content-type") ?? "", body: Buffer.from(await res.arrayBuffer()) };
         writeCache(url, r);
         return r;
       }

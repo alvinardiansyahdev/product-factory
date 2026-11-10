@@ -1,1 +1,648 @@
-[]
+[
+  {
+    "kind": "paper",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "ids": {
+      "doi": "10.1136/bmj.n71",
+      "pmid": "33782057",
+      "pmcid": "PMC8005924"
+    },
+    "authors": [
+      "Page MJ",
+      "McKenzie JE",
+      "Bossuyt PM",
+      "Boutron I",
+      "Hoffmann TC",
+      "Mulrow CD",
+      "Shamseer L",
+      "Tetzlaff JM",
+      "Akl EA",
+      "Brennan SE",
+      "Chou R",
+      "Glanville J",
+      "Grimshaw JM",
+      "Hróbjartsson A",
+      "Lalu MM",
+      "Li T",
+      "Loder EW",
+      "Mayo-Wilson E",
+      "McDonald S",
+      "McGuinness LA",
+      "Stewart LA",
+      "Thomas J",
+      "Tricco AC",
+      "Welch VA",
+      "Whiting P",
+      "Moher D"
+    ],
+    "year": 2021,
+    "venue": "BMJ (Clinical research ed.)",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "PRISMA 2020 consensus reporting guideline",
+      "by": "gen0"
+    },
+    "found_via": [
+      "pubmed:The PRISMA 2020 statement: an updated guideline for reporting systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Accuracy of cited “facts” in medical research articles: A review of study methodology and recalculation of quotation error rate",
+    "ids": {
+      "doi": "10.1371/journal.pone.0184727",
+      "pmid": "28910404",
+      "pmcid": "PMC5599002",
+      "openalex": "W2755671901"
+    },
+    "authors": [
+      "Scott A. Mogull"
+    ],
+    "year": 2017,
+    "venue": "PLoS ONE",
+    "abstract": "Previous reviews estimated that approximately 20 to 25% of assertions cited from original research articles, or \"facts,\" are inaccurately quoted in the medical literature. These reviews noted that the original studies were dissimilar and only began to compare the methods of the original studies. The aim of this review is to examine the methods of the original studies and provide a more specific rate of incorrectly cited assertions, or quotation errors, in original research articles published in medical journals. Additionally, the estimate of quotation errors calculated here is based on the ratio of quotation errors to quotations examined (a percent) rather than the more prevalent and weighted metric of quotation errors to the references selected. Overall, this resulted in a lower estimate of the quotation error rate in original medical research articles. A total of 15 studies met the criteria for inclusion in the primary quantitative analysis. Quotation errors were divided into two categories: content (\"factual\") or source (improper indirect citation) errors. Content errors were further subdivided into major and minor errors depending on the degree that the assertion differed from the original source. The rate of quotation errors recalculated here is 14.5% (10.5% to 18.6% at a 95% confidence interval). These content errors are predominantly, 64.8% (56.1% to 73.5% at a 95% confidence interval), major errors or cited assertions in which the referenced source either fails to substantiate, is unrelated to, or contradicts the assertion. Minor errors, which are an oversimplification, overgeneralization, or trivial inaccuracies, are 35.2% (26.5% to 43.9% at a 95% confidence interval). Additionally, improper secondary (or indirect) citations, which are distinguished from calculations of quotation accuracy, occur at a rate of 10.4% (3.4% to 17.5% at a 95% confidence interval).",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "openalex_type": "review"
+    },
+    "open_access_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0184727&type=printable",
+    "metrics": {
+      "citations": 82
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T1",
+      "reason": "Systematic review of quotation-error studies",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:Accuracy of cited facts in medical research articles review of study methodology"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Citation and quotation accuracy in three anesthesia journals: a cross-sectional survey",
+    "ids": {
+      "doi": "10.3389/fanes.2026.1868790",
+      "openalex": "W7170149397"
+    },
+    "authors": [
+      "Anita Lukić",
+      "PARNIA KHAMOOSHI",
+      "Neil Patel",
+      "Arman Hemmat",
+      "Marta Modrić",
+      "Sadaf Mirkarimi",
+      "Krešimir Reiner",
+      "Kenneth D. Candido",
+      "Santhanam Suresh",
+      "Steven B. Edelstein",
+      "Vicko Glunčić",
+      "Ivan Krešimir Lukić"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Anesthesiology",
+    "abstract": "Introduction Citation and quotation errors are a known problem in the medical literature. However, quotation accuracy in anesthesiology has not been addressed before. Methods We analyzed the final issue of 2017 of three anesthesiology journals: Anesthesia and Analgesia , Anesthesiology , and British Journal of Anaesthesia . Those issues included 122 manuscripts quoting 3,033 references. We randomly selected 729 references to journal articles or web-pages and retrieved 715 (or 98%). Results The overall rate of citation errors in journal articles was 16% (111 errors/697 checked journal articles), with 27% of the errors being major (e.g., publication year or first author's family name). The total number of quotation errors was 114 (or 16%), but most (68%) were major (the referenced article contradicted, failed to substantiate, or was unrelated to the authors’ assertions). Only 18 evaluated references were web-pages. In addition to three dead links, we were not able to evaluate seven of the remaining ones (registration required, or no indication where on the site to look for the exact piece of information). Conclusions Comparing our results with previous publications, it is likely that the citation errors in anesthesiology were reduced over the past decades. However, the quotation error rate raises concerns: the rate is high and most of the errors are serious in nature. Joint efforts by all involved parties (authors, editors, and publishers) are called for, while the final solution will most likely be based on AI-guided tools. Moreover, more specific guidelines for citing web-pages should be implemented in the future.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.frontiersin.org/journals/anesthesiology/articles/10.3389/fanes.2026.1868790/pdf",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T3",
+      "reason": "Cross-sectional citation accuracy survey",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:Citation and quotation accuracy in three anesthesia journals"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Wikipedia:Verifiability - Wikipedia",
+    "ids": {
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Verifiability"
+    },
+    "authors": [],
+    "venue": "en.wikipedia.org",
+    "signals": {},
+    "id": "S004",
+    "tier": {
+      "tier": "T4",
+      "reason": "Wikipedia core content policy: community-developed editorial standard",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://en.wikipedia.org/wiki/Wikipedia:Verifiability"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Wikipedia:Citing sources - Wikipedia",
+    "ids": {
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Citing_sources"
+    },
+    "authors": [],
+    "venue": "en.wikipedia.org",
+    "signals": {},
+    "id": "S005",
+    "tier": {
+      "tier": "T4",
+      "reason": "Wikipedia citation guideline: community-developed editorial standard",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://en.wikipedia.org/wiki/Wikipedia:Citing_sources"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "The commitments of the Code of Principles",
+    "ids": {
+      "url": "https://ifcncodeofprinciples.poynter.org/the-commitments"
+    },
+    "authors": [],
+    "venue": "ifcncodeofprinciples.poynter.org",
+    "signals": {},
+    "id": "S006",
+    "tier": {
+      "tier": "T4",
+      "reason": "IFCN Code of Principles: professional standard of fact-checkers",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://ifcncodeofprinciples.poynter.org/the-commitments"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "International Factchecking Network Code of Principles",
+    "ids": {
+      "url": "https://fullfact.org/blog/2016/sep/international-factchecking-network-code-principles/"
+    },
+    "authors": [
+      "Amy Hawkins"
+    ],
+    "year": 2016,
+    "venue": "fullfact.org",
+    "signals": {},
+    "id": "S007",
+    "tier": {
+      "tier": "T4",
+      "reason": "Full Fact (IFCN co-designer) explanation of the code",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://fullfact.org/blog/2016/sep/international-factchecking-network-code-principles/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "The Essence of Journalism Is a Discipline of Verification",
+    "ids": {
+      "url": "https://niemanreports.org/?p=4261"
+    },
+    "authors": [
+      "Common Media"
+    ],
+    "year": 2001,
+    "venue": "Nieman Reports",
+    "signals": {},
+    "id": "S008",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "essay on objectivity; no citation guidance used",
+    "found_via": [
+      "web:https://niemanreports.org/?p=4261"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Code of Principles - FactCheckNI",
+    "ids": {
+      "url": "https://factcheckni.org/about-us/code-of-principles/"
+    },
+    "authors": [],
+    "venue": "FactCheckNI",
+    "signals": {},
+    "id": "S009",
+    "tier": {
+      "tier": "T4",
+      "reason": "FactCheckNI's own published principles (restates IFCN code; not independent of S006)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://factcheckni.org/about-us/code-of-principles/"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Academic Integrity: Citations",
+    "ids": {
+      "youtube": "3q4FS4P11Us",
+      "url": "https://www.youtube.com/watch?v=3q4FS4P11Us"
+    },
+    "authors": [
+      "Carleton University Library"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "In this video, we talk about citations. There are many different styles that your citation can follow, so this video provides an introduction to the concept of citations and why they are important/required for researchers.\n\nOther videos in this series\nVideo 1: Academic Integrity: Introduction https://youtu.be/__ipQ8vJSak\nVideo 2: Academic Integrity: Defining key terms https://youtu.be/I1wmLWZnkeA\nVideo 3: Academic Integrity: Paraphrasing https://youtu.be/5MltdvNm4Q4\nVideo 4: This video\n\nCitation Resources\nOWL Purdue: https://owl.purdue.edu/owl/purdue_owl.html\nOWL Purdue (APA): https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html\nOWL Purdue (MLA): https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_style_introduction.html\nOWL Purdue Chicago: https://owl.purdue.edu/owl/research_and_citation/chicago_manual_17th_edition/chicago_style_introduction.html\nOWL Purdue IEEE: https://owl.purdue.edu/owl/research_and_citation/ieee_style/ieee_overview.html\n\nGuides at Carleton University MacOdrum Library\nPublication manual of the American Psychological Association : the official guide to APA style: https://bit.ly/3ArP5Yd\nMLA Handbook: https://bit.ly/3QP1ZoB\nThe Chicago Manual of Style Online: https://bit.ly/3QUR3pL\nIEEE Editorial Style Manual for Authors: https://bit.ly/3dq6Luj\nIEEE Reference Guide: https://bit.ly/2xT8FvC\n\nCarleton University Library's \"Cite your sources\" page\nhttps://library.carleton.ca/guides/help/citing-your-sources\n\nFor the complete Academic Integrity Policy at Carleton University you can find it here: https://carleton.ca/secretariat/wp-content/uploads/Academic-Integrity-Policy-2021.pdf",
+    "signals": {},
+    "metrics": {
+      "views": 828,
+      "likes": 1,
+      "comments": 0
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T4",
+      "reason": "Carleton University Library instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:why cite sources academic integrity library",
+      "yt-dlp:3q4FS4P11Us"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Why Citing and Referencing is Important",
+    "ids": {
+      "youtube": "RnMSiVtEe70",
+      "url": "https://www.youtube.com/watch?v=RnMSiVtEe70"
+    },
+    "authors": [
+      "Conestoga College Library"
+    ],
+    "year": 2021,
+    "venue": "YouTube",
+    "abstract": "Visit the APA @ Conestoga website to learn more about quoting & paraphrasing, citing, referencing, and formatting in APA @ Conestoga style: https://lib.conestogac.on.ca/apa-conestoga\n\n0:42 - Why research is important to you as a writer\n2:16 - Why do we cite and reference?",
+    "signals": {},
+    "metrics": {
+      "views": 18822
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T4",
+      "reason": "Conestoga College Library instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:why cite sources academic integrity library",
+      "yt-dlp:RnMSiVtEe70"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Citing Sources: Why & How to Do It",
+    "ids": {
+      "youtube": "-JV9cLDCgas",
+      "url": "https://www.youtube.com/watch?v=-JV9cLDCgas"
+    },
+    "authors": [
+      "OSLIS Elementary Videos"
+    ],
+    "year": 2018,
+    "venue": "YouTube",
+    "abstract": "This tutorial will show you why you need to cite sources in your research paper and how to do it.",
+    "signals": {},
+    "metrics": {
+      "views": 458039,
+      "likes": 2455
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T4",
+      "reason": "Oregon School Library Information System instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:why cite sources academic integrity library",
+      "yt-dlp:-JV9cLDCgas"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "What is academic Integrity?",
+    "ids": {
+      "youtube": "8AKdsDMPv20",
+      "url": "https://www.youtube.com/watch?v=8AKdsDMPv20"
+    },
+    "authors": [
+      "RMIT University Library Videos"
+    ],
+    "year": 2021,
+    "venue": "YouTube",
+    "abstract": "Academic integrity means acting with honesty, trust, fairness, respect and responsibility in learning, teaching and research.*\nhttps://learninglab.rmit.edu.au/university-essentials/acting-academic-integrity/\n\nRMIT Study Support Hub: https://www.rmit.edu.au/students/study-support/study-support-hub\nAsk the Library: https://www.rmit.edu.au/library/help/ask-the-library\n\n* Definition of academic integrity from the Exemplary Academic Integrity Project (EAIP): Embedding and extending exemplary academic integrity policy and support frameworks across the higher education sector (2013), Plain English definition of Academic Integrity,  Office for Learning and Teaching Strategic Commissioned Project 2012-2013, www.unisa.edu.au/EAIP",
+    "signals": {},
+    "metrics": {
+      "views": 289320,
+      "likes": 383,
+      "comments": 20
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T4",
+      "reason": "RMIT University Library instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:why cite sources academic integrity library",
+      "yt-dlp:8AKdsDMPv20"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Academic Integrity Part 1",
+    "ids": {
+      "youtube": "Kfmy9dt0Ymc",
+      "url": "https://www.youtube.com/watch?v=Kfmy9dt0Ymc"
+    },
+    "authors": [
+      "Gumberg Library"
+    ],
+    "year": 2014,
+    "venue": "YouTube",
+    "abstract": "This tutorial defines the terms related to academic integrity, including plagiarism and cheating.",
+    "signals": {},
+    "metrics": {
+      "views": 4377,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:why cite sources academic integrity library"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Verify AI-Generated Citations.",
+    "ids": {
+      "youtube": "lOQZUGaMlwQ",
+      "url": "https://www.youtube.com/watch?v=lOQZUGaMlwQ"
+    },
+    "authors": [
+      "AINGENS"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Fabricated citations and miscitations are no longer edge cases in scientific publishing. They are a real research integrity problem.\n\nAcross journal publications, references can be inaccurate, misquoted, wrongly attributed, or, in some cases, entirely fabricated. These errors do more than create messy bibliographies. They distort evidence trails, mislead readers, waste reviewer time, and can quietly propagate false authority across future papers.\n\nThat is exactly why this MACg use case matters. MACg is an evidence-first platform for literature search and medical writing, including presentation generation.  \n\nIn this workflow, MACg acts as a citation verification assistant by using PubMed-indexed literature. Given an approximate reference list, it checks whether each citation corresponds to a real PubMed article, identifies the best match, flags likely miscitations, and distinguishes between:\n\n-confirmed matches,\n-probable matches,\n-probable corrected matches for mis-cited references, \nand cases where no convincing match can be found.\n\nInstead of relying on exact string matching, the process uses flexible verification logic:\n\n-author name,\n-distinctive title terms,\n-journal,\n-year,\n\nand a second-pass author-journal recheck when needed.\n\nThis is important because real-world references are often imperfect. Titles are shortened, page ranges are compressed, author order may vary, journals are abbreviated, and years can be off by one or more. \n\nA useful verification workflow has to be robust to those realities.\n\nFor medical affairs, medical writing, HEOR, publications teams, and journal editors, this kind of screening can help:\n\n-catch citation problems before submission,\n-reduce the risk of propagating false or inaccurate references,\n-improve manuscript quality,\nand strengthen confidence in literature-based outputs.\n\nAs AI use expands in scientific writing, citation verification is becoming a necessity, not a nice-to-have. Tools that validate references against trusted databases like PubMed can play a practical role in protecting the integrity of the published record. \n\nVisit MACg.ai to try out MACg to search, write, cite, and create presentations on one platform. \n\n#ResearchIntegrity #MedicalWriting #ScientificPublishing #PubMed #Literature #CitationTools",
+    "signals": {},
+    "metrics": {
+      "views": 23432,
+      "likes": 0,
+      "comments": 1
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T5",
+      "reason": "AI tool vendor demo (commercial interest); used only for the verification procedure it shows",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:citation accuracy check the original source misquoted research",
+      "yt-dlp:lOQZUGaMlwQ"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Verify Every Citation in 15 Minutes | Claude AI Foundations",
+    "ids": {
+      "youtube": "2Q0XcU8ZKbU",
+      "url": "https://www.youtube.com/watch?v=2Q0XcU8ZKbU"
+    },
+    "authors": [
+      "Claude for Lawyers"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "#ClaudeForLawyers #LegalAI #LegalCitations\n\nEvery citation in a court filing carries the lawyer's signature. The model can suggest. The lawyer signs. And the lawyer who signs a brief containing a citation that does not survive verification is the lawyer who answers to the bench, to the partner, to the client, and to the bar. The verification step is not optional. It has never been optional. And in the era of AI-assisted drafting, the verification step is where careers either compound or come apart.\n\nThe panel walks through a fifteen-minute verification protocol that fits inside the working day of a senior practitioner under realistic time pressure. Not a leisurely check. Not a two-hour deep dive. A focused, structured pass that catches the failure modes that matter most, in the order that matters most, with the time budget the working lawyer actually has.\n\nThe protocol runs in five steps. Step one confirms the case exists at all. Step two confirms the citation format is correct for the venue. Step three confirms the proposition the case is being cited for is the proposition the case actually stands for. Step four checks the citator for negative treatment, subsequent history, and procedural posture. Step five confirms the cited language survives a quick read of the surrounding context, because real cases get misquoted as often as fake ones get invented.\n\nFifteen minutes per citation is the realistic floor for a senior practitioner working under time pressure. For a brief with eight citations, that is two hours. For a brief with twenty, it is the rest of the afternoon. The protocol is honest about the time it takes, and the panel does not pretend otherwise.\n\nThis is one of the durable Foundations skills. It applies whether you're running Claude through the consumer app, the API, or inside Claude for Legal. The connector layer in the Claude for Legal release (Westlaw, Practical Law, CourtListener) makes the protocol faster because the authority sits one click away inside the workflow, but the protocol itself does not change. Sourcing reduces fabrication risk. It does not eliminate it. The lawyer remains the last verifier on every workflow that touches a court filing.\n\n—\n\nResources referenced in this episode:\n· Channel — Foundations No. 07 (Five Cues to Stop Claude Inventing Cases You're About to Cite) — the protective check that runs before the protocol begins\n· Channel — Unpacked No. 04 (The Research Connector Workflow) — covers Westlaw, Practical Law, and CourtListener inside Claude, which compress steps one and four of the verification protocol substantially\n\n—\n\nComing next in Foundations:\nNo. 07 — Five Cues to Stop Claude Inventing Cases You're About to Cite\nNo. 08 — How to Prep a Witness in 90 Minutes\n\n—\n\nFor partnership, sponsorship, and creator collaboration enquiries: claudeforlawyers@gmail.com\nFor bespoke Claude training tailored to your firm or in-house team: claudeforlawyers@gmail.com\n\n—\n\nDISCLAIMER. This channel is for educational purposes only and does not constitute legal advice. The panel framing represents the collective judgement of a panel of senior practitioners with decades of combined experience across multiple practice areas. Claude is an AI assistant produced by Anthropic; this channel is editorially independent and is not a vendor channel. All workflows discussed should be reviewed against your jurisdiction's professional conduct rules and your firm's information governance policies before deployment on a live matter.",
+    "signals": {},
+    "metrics": {
+      "views": 370,
+      "likes": 5,
+      "comments": 0
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:citation accuracy check the original source misquoted research"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "🧐👉 KPMG’s AI Report: 40 of 45 Citations Were Faked by AI #QixNewsAI",
+    "ids": {
+      "youtube": "ZNO0yfi1eKY",
+      "url": "https://www.youtube.com/watch?v=ZNO0yfi1eKY"
+    },
+    "authors": [
+      "QixNews"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "🚨 KPMG's AI Hallucination Scandal: 40 of 45 Citations Faked\n\nKPMG's flagship report, \"Total Experience: Redefining Excellence in the Age of Agentic AI,\" was pulled after a GPTZero investigation revealed that 40 of its 45 citations were fabricated by AI. This is the latest in a string of Big Four AI failures, following similar incidents at Deloitte and EY.\n\n🔍 Key Findings from GPTZero:\n- Only 5 citations accurately pointed to real sources.\n- 28 citations had paraphrased or partially fabricated components.\n- 12 citations were too vague to verify.\n- The report misquoted KPMG's own CEO Outlook, claiming 55% of CEOs prioritize AI vs. the real 71%.\n- GPTZero coined the term \"vibe citing\" to describe AI-generated references that look real but are actually fabricated or heavily altered.\n\n💡 Why This Matters:\n- KPMG's own 2025 AI trust study found that 56% of people make errors by relying on unverified AI outputs.\n- The report's fake data has already been cited by industry publications and LLMs, \"poisoning the well\" of online knowledge.\n- This incident highlights the risks of using AI to generate publishable content without rigorous human verification.\n\n🛑 Practical Advice for Professionals:\n- Always verify AI-generated citations by opening URLs and checking sources.\n- Cross-check numbers against original documents, especially when citing your own organization's research.\n- Disclose AI usage in published content, following Deloitte's revised report model.\n- Remember: AI can accelerate drafts and brainstorming, but human oversight is essential for accuracy.\n\n📌 The Big Four's AI Hallucination Timeline:\n- Deloitte Australia (2025): A$439,000 report with 19 hallucinations; A$98,000 refunded.\n- Deloitte Canada (2025): CAD 1.6M report with 4 fabricated papers.\n- EY Canada (May 2026): Report with 16 of 27 citations hallucinated, 72% AI-generated.\n- KPMG (June 2026): Total Experience report with 40 of 45 citations fabricated.\n\n🔗 Sources:\n- GPTZero Investigation: https://gptzero.me/news/investigations-kpmg\n- Big Four News Digest: https://www.bigfournews.com/p/big-four-news-20-may-2026\n\n#KPMG #AIHallucinations #VibeCiting #GPTZero #AgenticAI #BigFour #AIRisk #ThoughtLeadership\n\n#KPMG #AI_hallucinations #vibe_citing #GPTZero #agentic_AI #QixNewsAI #Shorts",
+    "signals": {},
+    "metrics": {
+      "views": 19,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:citation accuracy check the original source misquoted research"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Why I Don't Trust the Bible",
+    "ids": {
+      "youtube": "8LxkmFu-Vmo",
+      "url": "https://www.youtube.com/watch?v=8LxkmFu-Vmo"
+    },
+    "authors": [
+      "Alex O'Connor"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Watch the full debate: https://youtu.be/UMKkX8qRHsw?si=d-N-Nq7wz6W5mHjv\n\nFor early, ad-free access to videos, support the channel at https://www.patreon.com/alexoc\n\nTo donate to my PayPal (thank you): http://www.paypal.me/cosmicskeptic\n\n - VIDEO NOTES\n\nFrom the debate, \"Is The Bible True?\" held in the Bronx, NYC between Alex O'Connor and Dinesh D'Souza on June 1st, 2024.\n\n - SPECIAL THANKS\n\nA special thanks to my top-tier supporters on Patreon:\n\nTom Rindell\nJames Younger, DDS\n\n - CONNECT\n\nMy Website: https://www.alexoconnor.com\n\nSOCIAL LINKS:\n\nTwitter: http://www.twitter.com/cosmicskeptic\nFacebook: http://www.facebook.com/cosmicskeptic\nInstagram: http://www.instagram.com/cosmicskeptic\nTikTok: @CosmicSkeptic\n\nThe Within Reason Podcast: https://podcasts.apple.com/gb/podcast/within-reason/id1458675168\n\n - CONTACT\n\nBusiness email: contact@alexoconnor.com\n\n------------------------------------------",
+    "signals": {},
+    "metrics": {
+      "views": 965154,
+      "likes": 25515,
+      "comments": 6931
+    },
+    "id": "S018",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:citation accuracy check the original source misquoted research"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Wikipedia Reliable Sources Explained in 60 Seconds",
+    "ids": {
+      "youtube": "k7kNh22s77Y",
+      "url": "https://www.youtube.com/watch?v=k7kNh22s77Y"
+    },
+    "authors": [
+      "Wikipediawithswaroop"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Not every link qualifies as a Wikipedia reference 📚\nLearn what reliable sources really mean on Wikipedia—why newspapers, books, and reputed journals are accepted, while blogs, ads, and self-published content are rejected.\nIf you want your edits to survive, sources matter more than opinions.\n\n#Wikipedia #ReliableSources #WikiTips #WikipediaEditing #FactCheck #Citations #WikiEditors #KnowledgeBase #NoOriginalResearch #Verifiability",
+    "signals": {},
+    "metrics": {
+      "views": 19,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S019",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:Wikipedia verifiability reliable sources explained"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How Reliable Wikipedia Really Is",
+    "ids": {
+      "youtube": "jgureU1WUlI",
+      "url": "https://www.youtube.com/watch?v=jgureU1WUlI"
+    },
+    "authors": [
+      "jakkew"
+    ],
+    "year": 2014,
+    "venue": "YouTube",
+    "abstract": "How reliable and accurate is Wikipedia? Here I explain how some Wikipedia articles are reliable and some are not. I also explain how to approximate the quality of an article based on its characteristics.",
+    "signals": {},
+    "metrics": {
+      "views": 185,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:Wikipedia verifiability reliable sources explained"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Is Wikipedia a Credible Source?",
+    "ids": {
+      "youtube": "jHrGsxSpM5E",
+      "url": "https://www.youtube.com/watch?v=jHrGsxSpM5E"
+    },
+    "authors": [
+      "Seeker"
+    ],
+    "year": 2013,
+    "venue": "YouTube",
+    "abstract": "It's the go-to website for information on just about anything. But is the info on Wikipedia worth it's weight in megabytes? Trace has the answer and tells us about a new plan to up the accuracy of some of its most popular pages.\n\nRead More: \nUCSF First U.S. Medical School to Offer Credit For Wikipedia Articles\nhttp://www.ucsf.edu/news/2013/09/109201/ucsf-first-us-medical-school-offer-credit-wikipedia-articles\n\"UC San Francisco soon will be the first U.S. medical school at which medical students can earn academic credit for editing medical content on Wikipedia.\"\n\nMedical Students Can Now Earn Credit for Editing Wikipedia\nhttp://motherboard.vice.com/blog/medical-students-can-now-earn-credit-for-editing-wikipedia\n\"Starting this winter, medical students at the University of California San Francisco will be able to obtain academic credit from an unlikely source: Wikipedia.\"\n\nUsing Wikipedia\nhttp://digitalliteracy.cornell.edu/tutorial/dpl3222.html\n\"As a tool for scholarly research, Wikipedia can be either a grade-killer or a valuable friend, depending on who you ask and what you hope to accomplish using it. What is fairly certain is that your professor won't let you cite it in a scholarly research paper.\"\n\nCiting Wikipedia\nhttp://en.wikipedia.org/wiki/Wikipedia#Citing_Wikipedia\nMost university lecturers discourage students from citing any encyclopedia in academic work, preferring primary sources; some specifically prohibit Wikipedia citations. Wales stresses that encyclopedias of any type are not usually appropriate to use as citeable sources, and should not be relied upon as authoritative.\"\n\nSpecial Report Internet encyclopaedias go head to head\nhttp://www.nature.com/nature/journal/v438/n7070/full/438900a.html\n\"Jimmy Wales' Wikipedia comes close to Britannica in terms of the accuracy of its science entries, a Nature investigation finds.\"\n\nBritannica attacks... and we respond.\nhttp://www.nature.com/nature/journal/v440/n7084/pdf/440582b.pdf\n\nWatch More:\nAre We All Internet Addicts?\nhttp://www.youtube.com/watch?v=wtA-AmrbX4Q\nScientists Vs Internet Trolls\nhttp://www.youtube.com/watch?v=zWi8T4Gqyy4\n7 NEW Wonders Of the World:\nhttp://www.youtube.com/watch?v=PeIQI7jdM2k&list=PLS0CO0PT_kEJ7V1WlDeHdpXpgjQsq7zJI&index=4\n____________________\n\nDNews is dedicated to satisfying your curiosity and to bringing you mind-bending stories & perspectives you won't find anywhere else! New videos twice daily. \n\nWatch More DNews on TestTube http://testtube.com/dnews\n\nSubscribe now! http://www.youtube.com/subscription_center?add_user=dnewschannel\n\nDNews on Twitter http://twitter.com/dnews\n\nAnthony Carboni on Twitter http://twitter.com/acarboni\n\nLaci Green on Twitter http://twitter.com/gogreen18\n\nTrace Dominguez on Twitter http://twitter.com/trace501\n\nDNews on Facebook http://facebook.com/dnews\n\nDNews on Google+ http://gplus.to/dnews\n\nDiscovery News http://discoverynews.com",
+    "signals": {},
+    "metrics": {
+      "views": 245199,
+      "likes": 3479,
+      "comments": 839
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "off-topic or no identified expertise",
+    "found_via": [
+      "youtube:Wikipedia verifiability reliable sources explained"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+    "ids": {
+      "doi": "10.1038/s41598-023-41032-5",
+      "pmid": "37679503",
+      "pmcid": "PMC10484980",
+      "openalex": "W4386510404"
+    },
+    "authors": [
+      "William H. Walters",
+      "Esther Isabelle Wilder"
+    ],
+    "year": 2023,
+    "venue": "Scientific Reports",
+    "abstract": "Although chatbots such as ChatGPT can facilitate cost-effective text generation and editing, factually incorrect responses (hallucinations) limit their utility. This study evaluates one particular type of hallucination: fabricated bibliographic citations that do not represent actual scholarly works. We used ChatGPT-3.5 and ChatGPT-4 to produce short literature reviews on 42 multidisciplinary topics, compiling data on the 636 bibliographic citations (references) found in the 84 papers. We then searched multiple databases and websites to determine the prevalence of fabricated citations, to identify errors in the citations to non-fabricated papers, and to evaluate adherence to APA citation format. Within this set of documents, 55% of the GPT-3.5 citations but just 18% of the GPT-4 citations are fabricated. Likewise, 43% of the real (non-fabricated) GPT-3.5 citations but just 24% of the real GPT-4 citations include substantive citation errors. Although GPT-4 is a major improvement over GPT-3.5, problems remain.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ],
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.nature.com/articles/s41598-023-41032-5.pdf",
+    "metrics": {
+      "citations": 738
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T3",
+      "reason": "Cross-sectional study of LLM-generated citations (Sci Rep 2023)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:Fabrication and errors in the bibliographic citations generated by ChatGPT"
+    ]
+  }
+]

@@ -159,6 +159,17 @@ describe("http client", () => {
     const cached = readFileSync(join(dir, "cache", (await import("node:fs")).readdirSync(join(dir, "cache"))[0]!), "utf8");
     expect(cached).not.toContain("SECRET");
   });
+
+  it("gives up on a hung server after the timeout instead of waiting forever", async () => {
+    let calls = 0;
+    const fetchImpl = ((_url: string, init: RequestInit) => {
+      calls++;
+      return new Promise((_, reject) => init.signal!.addEventListener("abort", () => reject(init.signal!.reason)));
+    }) as unknown as typeof fetch;
+    const http = createHttp({ userAgent: "t", fetchImpl, timeoutMs: 50, sleep: async () => {} });
+    await expect(http.get("https://slow.example/page")).rejects.toThrow(/timed out after 0.05s/);
+    expect(calls).toBe(1);
+  });
 });
 
 describe("evidence tiers", () => {
