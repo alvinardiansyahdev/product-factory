@@ -1,0 +1,308 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S008",
+    "locator": "¶2",
+    "quote": "Good Skills are concise, well-structured, and tested with real usage.",
+    "point": "Good skills are concise, well structured, tested",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K002",
+    "source_id": "S008",
+    "locator": "¶9 (§Concise is key)",
+    "quote": "being concise in SKILL.md still matters: once Claude loads it, every token competes with conversation history and other context.",
+    "point": "Every token competes with context once loaded",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K003",
+    "source_id": "S008",
+    "locator": "¶11 (§Concise is key)",
+    "quote": "Only add context Claude doesn't already have. Challenge each piece of information:",
+    "point": "Only add context the model does not already have",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K004",
+    "source_id": "S008",
+    "locator": "¶18 (§Set appropriate degrees of freedom)",
+    "quote": "Match the level of specificity to the task's fragility and variability.",
+    "point": "Match specificity to the task's fragility",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K005",
+    "source_id": "S008",
+    "locator": "¶38 (§Set appropriate degrees of freedom)",
+    "quote": "Narrow bridge with cliffs on both sides: There's only one safe way forward. Provide specific guardrails and exact instructions (low freedom).",
+    "point": "Fragile, error-prone operations need exact steps",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K006",
+    "source_id": "S008",
+    "locator": "¶135 (§Use consistent terminology)",
+    "quote": "Consistency helps Claude parse and follow instructions.",
+    "point": "Use one term consistently",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K007",
+    "source_id": "S008",
+    "locator": "¶140 (§Examples pattern)",
+    "quote": "Examples convey the desired style and level of detail to Claude more clearly than descriptions alone.",
+    "point": "Examples convey style and detail better than descriptions",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K008",
+    "source_id": "S008",
+    "locator": "¶142 (§Build evaluations first)",
+    "quote": "Create evaluations BEFORE writing extensive documentation. This ensures your Skill solves real problems rather than documenting imagined ones.",
+    "point": "Build evaluations before writing documentation",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K009",
+    "source_id": "S008",
+    "locator": "¶147 (§Build evaluations first)",
+    "quote": "Write minimal instructions: Create just enough content to address the gaps and pass evaluations.",
+    "point": "Measure baseline, write minimal instructions, iterate",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K010",
+    "source_id": "S008",
+    "locator": "¶111 (§Use workflows for complex tasks)",
+    "quote": "Break complex operations into clear, sequential steps. For particularly complex workflows, provide a checklist that Claude can copy into its response and check off as it progresses.",
+    "point": "Break complex tasks into sequential steps with a checklist",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K011",
+    "source_id": "S008",
+    "locator": "¶115 (§Use workflows for complex tasks)",
+    "quote": "Clear steps prevent Claude from skipping critical validation.",
+    "point": "Clear steps prevent skipping validation",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K012",
+    "source_id": "S008",
+    "locator": "¶116 (§Implement feedback loops)",
+    "quote": "Common pattern: Run validator → fix errors → repeat",
+    "point": "Feedback loop: validate, fix, repeat",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K013",
+    "source_id": "S008",
+    "locator": "¶122 (§Avoid time-sensitive information)",
+    "quote": "Don't include information that will become outdated:",
+    "point": "Avoid information that will become outdated",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K014",
+    "source_id": "S008",
+    "locator": "¶183 (§Observe how Claude navigates Skills)",
+    "quote": "Iterate based on these observations rather than assumptions.",
+    "point": "Iterate based on observed use, not assumptions",
+    "stance": "supports",
+    "text_sha": "62bbf457585edeaa"
+  },
+  {
+    "id": "K015",
+    "source_id": "S013",
+    "locator": "¶1",
+    "quote": "A procedure is a sequence of numbered steps for accomplishing a task.",
+    "point": "A procedure is numbered steps for a task",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K016",
+    "source_id": "S013",
+    "locator": "¶2 (§Introductory sentences)",
+    "quote": "This introductory sentence should provide context to the reader that isn't part of the section heading. Don't simply repeat the heading",
+    "point": "Introduce a procedure with context that is not the heading",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K017",
+    "source_id": "S014",
+    "locator": "¶9 (§Multiple-step procedures)",
+    "quote": "Use a separate step for each instruction.",
+    "point": "One instruction per step",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K018",
+    "source_id": "S014",
+    "locator": "¶11 (§Multiple-step procedures)",
+    "quote": "Don't overwhelm customers with too many steps in a single procedure.",
+    "point": "Don't overwhelm with too many steps",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K019",
+    "source_id": "S014",
+    "locator": "¶19 (§Tips for writing steps)",
+    "quote": "The rest of the time, start each sentence with an imperative verb.",
+    "point": "Start steps with an imperative verb",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K020",
+    "source_id": "S014",
+    "locator": "¶21 (§Tips for writing steps)",
+    "quote": "Make sure that customers know where the action should take place before you describe the action.",
+    "point": "Say where before what",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K021",
+    "source_id": "S018",
+    "locator": "p.1",
+    "quote": "models are better at using relevant information that occurs at the very beginning (primacy bias) or end of its input context (recency bias), and performance degrades significantly when models must access and use information located in the middle of its input context.",
+    "point": "LLMs use information at the start or end of context best; middle degrades",
+    "stance": "supports",
+    "text_sha": "cef823999db55061"
+  },
+  {
+    "id": "K022",
+    "source_id": "S003",
+    "locator": "p.2",
+    "quote": "for novice learners, worked examples are more effective in facilitating learning and transfer compared to conventional problem solving",
+    "point": "Worked examples beat problem solving for novices",
+    "stance": "supports",
+    "text_sha": "a70a235d942c9e91"
+  },
+  {
+    "id": "K023",
+    "source_id": "S003",
+    "locator": "p.2",
+    "quote": "adding instructional explanations to worked examples had a significant, but small, positive effect on learning",
+    "point": "Explanations added to examples help a little",
+    "stance": "supports",
+    "text_sha": "a70a235d942c9e91"
+  },
+  {
+    "id": "K024",
+    "source_id": "S002",
+    "locator": "¶9 (§Worked examples)",
+    "quote": "the worked example effect postulates that interspersing already worked-out solutions in a learning unit instead of solely presenting problem-solving tasks can be beneficial for knowledge acquisition",
+    "point": "Worked-out solutions interspersed help knowledge acquisition",
+    "stance": "supports",
+    "text_sha": "c7f6bda3cc230fb8"
+  },
+  {
+    "id": "K025",
+    "source_id": "S002",
+    "locator": "¶5 (§Abstract)",
+    "quote": "Correct but also erroneous worked examples are frequently used methods to foster students' learning performance, especially in problem-solving.",
+    "point": "Correct and erroneous examples are both used; order matters",
+    "stance": "supports",
+    "text_sha": "c7f6bda3cc230fb8"
+  },
+  {
+    "id": "K026",
+    "source_id": "S019",
+    "locator": "01:32",
+    "quote": "do not assume that your readers have performed the process before or have operated the equipment as many times as you have",
+    "point": "Don't assume readers have done the process before",
+    "stance": "supports",
+    "text_sha": "573de9836a8ce8e6"
+  },
+  {
+    "id": "K027",
+    "source_id": "S019",
+    "locator": "02:37",
+    "quote": "you must plan your steps perform a trial run write and test a draft and revise and edit your instructions",
+    "point": "Plan, trial run, write and test a draft, revise",
+    "stance": "supports",
+    "text_sha": "573de9836a8ce8e6"
+  },
+  {
+    "id": "K028",
+    "source_id": "S019",
+    "locator": "03:40",
+    "quote": "then conduct a usability test by asking individuals from the intended audience like customers or technicians to follow your instructions",
+    "point": "Usability test: have the intended audience follow the instructions",
+    "stance": "supports",
+    "text_sha": "573de9836a8ce8e6"
+  },
+  {
+    "id": "K029",
+    "source_id": "S024",
+    "locator": "01:05",
+    "quote": "And that brings us to mistake number one, which is creating SOPs for things that don't need SOPs.",
+    "point": "Don't write procedures for things that don't need them",
+    "stance": "supports",
+    "text_sha": "36e38c7db5e319a4"
+  },
+  {
+    "id": "K030",
+    "source_id": "S024",
+    "locator": "02:08",
+    "quote": "if you create Standard Operating Procedures or instructions that actually are helpful to people, who would have thunk it? People will actually use them",
+    "point": "Write procedures people will actually use",
+    "stance": "supports",
+    "text_sha": "36e38c7db5e319a4"
+  },
+  {
+    "id": "K031",
+    "source_id": "S026",
+    "locator": "02:32",
+    "quote": "every good sop should have a vision right what is the vision and purpose of this operating procedure and why do we need it",
+    "point": "State purpose and why the procedure exists",
+    "stance": "supports",
+    "text_sha": "c7a285053e5b874b"
+  },
+  {
+    "id": "K032",
+    "source_id": "S026",
+    "locator": "02:32",
+    "quote": "number four is definition of done this one for me is actually the most important task in the SOP",
+    "point": "Definition of done is the most important part",
+    "stance": "supports",
+    "text_sha": "c7a285053e5b874b"
+  },
+  {
+    "id": "K033",
+    "source_id": "S025",
+    "locator": "00:00",
+    "quote": "they're not usable people don't use them because they're they're terrible people don't know what the task is there's no reading cues involved",
+    "point": "Most SOPs are unusable: no clear task, no reading cues",
+    "stance": "supports",
+    "text_sha": "00a64031e391fe27"
+  },
+  {
+    "id": "K034",
+    "source_id": "S025",
+    "locator": "00:30",
+    "quote": "organizations either get their subject matter experts to write them who don't know anything about writing Sops and best practices or they get technical writers to write them who don't know the right questions to ask",
+    "point": "SMEs lack writing practice; writers lack the right questions",
+    "stance": "supports",
+    "text_sha": "00a64031e391fe27"
+  }
+]

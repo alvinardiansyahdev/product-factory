@@ -1,1 +1,859 @@
-[]
+[
+  {
+    "kind": "paper",
+    "title": "Effects of the Physical Environment on Cognitive Load and Learning: Towards a New Model of Cognitive Load",
+    "ids": {
+      "doi": "10.1007/s10648-014-9262-6",
+      "openalex": "W2084653151"
+    },
+    "authors": [
+      "Hwan-Hee Choi",
+      "Jeroen J. G. van Merriënboer",
+      "FRED G. W. C. PAAS"
+    ],
+    "year": 2014,
+    "venue": "Educational Psychology Review",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://cris.maastrichtuniversity.nl/en/publications/6f9b1126-0c9e-46c3-bed6-d55e932f014f",
+    "metrics": {
+      "citations": 475
+    },
+    "id": "S001",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "openalex:worked examples effect learning cognitive load meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The influence of the order and congruency of correct and erroneous worked examples on learning and (meta-)cognitive load",
+    "ids": {
+      "doi": "10.3389/fpsyg.2022.1032003",
+      "pmid": "36389584",
+      "pmcid": "PMC9648051",
+      "openalex": "W4307366296"
+    },
+    "authors": [
+      "Lukas Wesenberg",
+      "Felix Krieglstein",
+      "Sebastian Jansen",
+      "Günter Daniel Rey",
+      "Maik Beege",
+      "Sascha Schneider"
+    ],
+    "year": 2022,
+    "venue": "Frontiers in Psychology",
+    "abstract": "Several studies highlight the importance of the order of different instructional methods when designing learning environments. Correct but also erroneous worked examples are frequently used methods to foster students’ learning performance, especially in problem-solving. However, so far no study examined how the order of these example types affects learning. While the expertise reversal effect would suggest presenting correct examples first, the productive failure approach hypothesizes the reversed order to be learning-facilitating. In addition, congruency of subsequent exemplified problems was tested as a moderator of the effect of order on learning. For example, with arithmetic tasks, congruent problems target exactly the same calculation while incongruent problems refer to different calculations. Following cascade theory, a model of cognitive skill acquisition, presenting correct examples first should be more effective when the subsequent exemplified problems are different. To test the (conflicting) hypotheses, 83 university students were assigned to one of the four conditions in a 2 (correct vs. erroneous example first) × 2 (same vs. different exemplified problems) between-subject design. Learners navigated through a slideshow on the topic of Vedic mathematics consisting of explicit instruction, worked examples differing in terms of the experimental condition, and transfer problems. Although no main or interaction effects were found regarding students’ learning performance, mediational analysis offered support for the expertise reversal effect, as it indicated that there is a significant indirect effect of order via mental load on learning. Presenting correct examples first and erroneous examples second resulted in a lower mental load, which in turn was associated with better learning performance. In contrast, presenting erroneous examples first and correct examples second resulted in a more accurate self-assessment of learning performance. These findings offer first insights into the question of how the presentation order of different example types impacts learning and provide practical recommendations for the design of educational media. Results are discussed in light of the ongoing debate regarding the question if less guided instructional methods should precede or succeed more guided methods.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ],
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2022.1032003/pdf",
+    "metrics": {
+      "citations": 9
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T3",
+      "reason": "Experimental study on worked-example order (Frontiers in Psychology 2022)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:worked examples effect learning cognitive load meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Cognitive Load Theory: Advances in Research on Worked Examples, Animations, and Cognitive Load Measurement",
+    "ids": {
+      "doi": "10.1007/s10648-010-9145-4",
+      "openalex": "W2080955106"
+    },
+    "authors": [
+      "Tamara van Gog",
+      "FRED G. W. C. PAAS",
+      "John Sweller"
+    ],
+    "year": 2010,
+    "venue": "Educational Psychology Review",
+    "abstract": "The contributions to this special issue document some recent advances of cognitive load theory, and are based on contributions to the Third International Cognitive Load Theory Conference (2009), Heerlen, The Netherlands. The contributions focus on developments in example-based learning, amongst others on the effects of integrating worked examples in cognitive tutoring systems; specify the effects of transience on cognitive load and why segmentation may help counteract these effects in terms of the role of time in working memory load; and discuss the possibilities offered by electroencephalography (EEG) to provide a continuous and objective measure of cognitive load. This article provides a short introduction to the contributions in this issue.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://link.springer.com/content/pdf/10.1007/s10648-010-9145-4.pdf",
+    "metrics": {
+      "citations": 115
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T3",
+      "reason": "Special-issue overview of worked-example research (Educ Psychol Rev 2010); summarises studies, not a systematic review",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:worked examples effect learning cognitive load meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Comparison of AI-assisted and human-produced podcasts derived from Cochrane Plain Language Summaries: protocol for a randomised non-inferiority trial (Health Information Effectiveness Trials-2)",
+    "ids": {
+      "doi": "10.1016/j.jclinepi.2026.112272",
+      "pmid": "42019637"
+    },
+    "authors": [
+      "O'Byrne I",
+      "Pope J",
+      "Byrne P",
+      "Dahly D",
+      "Judge C",
+      "O'Donnell M",
+      "Krewer F",
+      "Li M",
+      "Saif-Ur-Rahman KM",
+      "Conway T",
+      "Thomas J",
+      "Sheils G",
+      "Burke N",
+      "O'Byrne M",
+      "O'Byrne A",
+      "Devane D"
+    ],
+    "year": 2026,
+    "venue": "Journal of clinical epidemiology",
+    "abstract": "Background and objectives Podcasts can make health evidence easier to follow, but it is unclear whether artificial intelligence (AI)-assisted production can match human production when both use the same audio format. This trial will evaluate whether a vetted AI workflow can match human communicators on comprehension, quality, safety, accessibility, and trust when both deliver podcasts derived from the same evidence base. Methods We will run a randomized, two-arm, noninferiority trial comparing AI-assisted podcasts with human-produced podcasts. Adults (≥18 years; English-proficient) will be recruited from the general public via Prolific, an online research participant recruitment platform, and randomly allocated 1:1 to listen to three short episodes (6-8 minutes each) based on the same Cochrane Plain Language Summaries. The AI arm uses Wondercraft AI in a human-in-the-loop workflow; the human arm features experienced communicators working to an identical brief. In both arms, content is limited to the plain language summary, with authorship masked for participants and expert raters. The primary outcome is comprehension, measured by a 10-item test per episode, with the primary analysis using the participant-level mean score across the three episodes, aligned with the \"Understanding\" dimension of the Quality, Understanding, Expression, Safety, and Trust framework. Secondary outcomes include format accessibility (listenability), quality of information, perceived trust, and safety. Noninferiority margins are prespecified; for comprehension, the margin is 1 point on the 10-item scale. If noninferiority is shown, we will also assess superiority. We plan to recruit 458 participants. Differences between arms will be estimated using appropriate repeated-measures models, with two-sided 95% confidence intervals. Results This is a study protocol; results will be reported on completion of the trial. Conclusion By providing head-to-head evidence in the same audio format, the study will address a practical question faced by journals and health organizations already experimenting with AI tools: can AI generate clear, safe, and trusted audio content at scale, and where does human input remain essential?",
+    "signals": {
+      "pubmed_types": [
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't",
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Comparative Study",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:plain language summaries comprehension randomized trial"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Psychological Impact of AI-Simplified Brain MRI Reports: A Randomized Trial of Patient Understanding, Anxiety, and Health Literacy",
+    "ids": {
+      "doi": "10.3390/jcm15114158",
+      "pmid": "42279018",
+      "pmcid": "PMC13258259"
+    },
+    "authors": [
+      "Alarifi M",
+      "Luo J",
+      "Jabour A",
+      "Alashban Y",
+      "Alahmad H",
+      "Alshedi A",
+      "Almanaa M"
+    ],
+    "year": 2026,
+    "venue": "Journal of clinical medicine",
+    "abstract": "Background/Objectives : Immediate patient access to radiology reports has increased the need for communication that patients can understand, yet it remains unclear whether simplifying report language improves comprehension without worsening psychological distress. This study aimed to determine whether AI-based simplification of a brain MRI report improves patient understanding, to assess whether anxiety differs between standard and AI-simplified reports, and to examine the relationships among anxiety, report understanding, and health literacy. Methods : We conducted a minimal-risk, survey-based randomized experimental study using Qualtrics and Amazon Mechanical Turk. A total of 803 participants were randomized 1:1 to view either an original radiology report (control, n = 402) or an AI-simplified version of the same report (intervention, n = 401). The stimulus was a single de-identified brain MRI/MRV report. Primary outcomes were report understanding and post-exposure anxiety, and secondary measures included radiology literacy and general health literacy assessed with the Short Test of Functional Health Literacy in Adults (S-TOFHLA). Between-group differences were analyzed using Mann-Whitney U tests, and associations between variables were examined using correlation analyses. Results : Participants who received the AI-simplified report achieved significantly higher understanding scores than those who viewed the original report (mean 5.78 ± 1.31 vs. 5.61 ± 1.49; p = 0.007). Anxiety scores were similar between groups (mean 3.24 ± 0.84 vs. 3.23 ± 0.85; p = 0.103). A positive correlation was observed between anxiety and general health literacy (r = 0.283, p p Conclusions : AI-based simplification improved patient understanding of radiology reports but did not reduce anxiety. Greater understanding was associated with higher anxiety, suggesting that clearer language alone may be insufficient to address the emotional burden of reading radiology results without clinical context or reassurance.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13258259?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:plain language summaries comprehension randomized trial"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Tailoring an auricular point acupressure self-management program for chronic pain: lessons learned from rural partners",
+    "ids": {
+      "pmcid": "PMC13585991"
+    },
+    "authors": [
+      "Min J",
+      "Kawi J",
+      "Bora R",
+      "Pace S",
+      "Nnaka T",
+      "Wu H",
+      "Bolin J"
+    ],
+    "venue": "Frontiers in pain research (Lausanne, Switzerland)",
+    "signals": {},
+    "open_access_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13585991/pdf/?tool=EBI",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:plain language summaries comprehension randomized trial"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Plain language guide series",
+    "ids": {
+      "url": "https://www.plainlanguage.gov/guidelines/"
+    },
+    "authors": [],
+    "year": 2025,
+    "venue": "Digital.gov",
+    "signals": {},
+    "id": "S007",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "not used: thin extract or off-focus",
+    "found_via": [
+      "web:https://www.plainlanguage.gov/guidelines/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Skill authoring best practices",
+    "ids": {
+      "url": "https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/best-practices"
+    },
+    "authors": [],
+    "venue": "Claude Platform Docs",
+    "signals": {},
+    "id": "S008",
+    "tier": {
+      "tier": "T4",
+      "reason": "Anthropic's official Skill authoring guidance: the platform owner's practice",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/best-practices"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Strategies for Using Instructions in Procedural Tasks",
+    "ids": {
+      "openalex": "W2511476378"
+    },
+    "authors": [
+      "Elsa Eiríksdóttir"
+    ],
+    "year": 2007,
+    "venue": "UPT. Syiah Kuala University Library (Syiah Kuala University)",
+    "abstract": "The study examined whether an instruction-based strategy (studying the instructions before attempting the task) or a task-based strategy (attempting the task and referencing instructions) was more effective for procedural performance and learning. Four groups of participants learned to perform macram tasks and assembly tasks, and received detailed instructions at different times in the process of attempting the tasks. Performance was assessed at training and a week later by recording task completion time, correctness, and subjective cognitive load. The strategy for using instructions affected initial performance on the macram tasks, where instruction-based strategy was superior, but not later retention or transfer. This pattern of results was not found for the assembly tasks indicating that characteristics of the tasks influenced the effectiveness of the strategy for using instructions.",
+    "signals": {
+      "openalex_type": "dissertation"
+    },
+    "open_access_url": "http://hdl.handle.net/1853/14500",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: dissertation)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text",
+    "found_via": [
+      "openalex:Procedural instructions, principles, and examples: how to structure instructions for procedural tasks"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A surgical safety checklist to reduce morbidity and mortality in a global population",
+    "ids": {
+      "doi": "10.1056/nejmsa0810119",
+      "pmid": "19144931"
+    },
+    "authors": [
+      "Haynes AB",
+      "Weiser TG",
+      "Berry WR",
+      "Lipsitz SR",
+      "Breizat AH",
+      "Dellinger EP",
+      "Herbosa T",
+      "Joseph S",
+      "Kibatala PL",
+      "Lapitan MC",
+      "Merry AF",
+      "Moorthy K",
+      "Reznick RK",
+      "Taylor B",
+      "Gawande AA",
+      "Safe Surgery Saves Lives Study Group"
+    ],
+    "year": 2009,
+    "venue": "The New England journal of medicine",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Multicenter Study",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or no open-access text",
+    "found_via": [
+      "pubmed:surgical safety checklist morbidity mortality"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Impact of the WHO Surgical Safety Checklist Relative to Its Design and Intended Use: A Systematic Review and Meta-Meta-Analysis",
+    "ids": {
+      "doi": "10.1016/j.jamcollsurg.2021.08.692",
+      "pmid": "34592406"
+    },
+    "authors": [
+      "Sotto KT",
+      "Burian BK",
+      "Brindle ME"
+    ],
+    "year": 2021,
+    "venue": "Journal of the American College of Surgeons",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ]
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis, Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or no open-access text",
+    "found_via": [
+      "pubmed:surgical safety checklist morbidity mortality"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Artificial intelligence in hospital infection prevention: an integrative review",
+    "ids": {
+      "doi": "10.3389/fpubh.2025.1547450",
+      "pmid": "40241963",
+      "pmcid": "PMC12001280"
+    },
+    "authors": [
+      "El Arab RA",
+      "Almoosa Z",
+      "Alkhunaizi M",
+      "Abuadas FH",
+      "Somerville J"
+    ],
+    "year": 2025,
+    "venue": "Frontiers in public health",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic",
+    "found_via": [
+      "pubmed:surgical safety checklist morbidity mortality"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Procedures",
+    "ids": {
+      "url": "https://developers.google.com/style/procedures"
+    },
+    "authors": [],
+    "venue": "Google for Developers",
+    "signals": {},
+    "id": "S013",
+    "tier": {
+      "tier": "T4",
+      "reason": "Google developer documentation style guide: procedures",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://developers.google.com/style/procedures"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Writing step-by-step instructions - Microsoft Style Guide",
+    "ids": {
+      "url": "https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions"
+    },
+    "authors": [
+      "tonyafehr"
+    ],
+    "venue": "learn.microsoft.com",
+    "signals": {},
+    "id": "S014",
+    "tier": {
+      "tier": "T4",
+      "reason": "Microsoft Writing Style Guide: step-by-step instructions",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Human factors methods for designing safe health information technology: what do the experts think?",
+    "ids": {
+      "doi": "10.1093/jamia/ocag106",
+      "pmid": "42366129",
+      "pmcid": "PMC13630284"
+    },
+    "authors": [
+      "Awad S",
+      "Begg R",
+      "Loveday T",
+      "Baillie A",
+      "Baysari MT"
+    ],
+    "year": 2026,
+    "venue": "Journal of the American Medical Informatics Association : JAMIA",
+    "abstract": "Objective Human Factors (HF) methods have potential to ensure the design of health information technology (HIT) is safe and usable, but limited research has examined what HF methods have been applied or could be applied to HIT. This study aimed to identify key HF and safety analysis methods used and/or recommended by HF experts working in healthcare or non-healthcare industries that may be suitable for supporting the design, redesign and configuration of HIT. Materials and methods We ran semi-structured interviews with 21 HF experts working across health and non-health industries to identify key HF and safety analysis methods used and/or recommended for supporting the design, redesign and configuration of HITs. Results Forty-seven HF methods across 11 method categories were reported by HF experts. Non-health participants reported a wider range of Human Error Identification and Risk Assessment Methods and were the only cohort to report workload assessment methods. Both health and non-health participants described their approaches for selecting methods and recommended that methods be applied flexibly. Discussion This study highlights the need to uplift HF capability by teaching methods to system designers, particularly where access to HF experts is limited and undertaking efforts to learn from HF practice in safety-critical industries outside of healthcare. Conclusion Further work is required to integrate HF methods and approaches, especially those focused on safety, into the work of HIT designers.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13630284?pdf=render",
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or no open-access text",
+    "found_via": [
+      "europepmc:checklist design effectiveness errors systematic review aviation healthcare"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Team Situation Awareness Within the Medical Field Context: A Scoping Review",
+    "ids": {
+      "doi": "10.1111/nicc.70650",
+      "pmid": "42638328",
+      "pmcid": "PMC13504068"
+    },
+    "authors": [
+      "Shi T",
+      "Ma H",
+      "Yao X",
+      "Zhang S",
+      "Luo Y"
+    ],
+    "year": 2026,
+    "venue": "Nursing in critical care",
+    "abstract": "Background In the medical field, the lack of team situation awareness is a substantial cause of communication failures, decision-making delays and treatment errors, particularly in emergency scenarios such as resuscitation and trauma management. Although this concept has been extensively studied in aviation and military fields, its application and efficacy in complex medical environments remain in a phase of rapid development and faces challenges. Aims To conduct a scoping review of team situation awareness research in the medical field. Study design This scoping review followed Arksey and O'Malley's methodology framework and the PRISMA-ScR guidelines. We searched nine electronic databases (PubMed, Web of Science, Embase, CINAHL, Cochrane Library, Wanfang Data, CNKI, VIP and CBM) from the database inception to 5 February 2026. The data from the literature were extracted, summarised and analysed by two independent researchers. Results Sixteen English-language studies were included, one randomised controlled trial, three non-randomised intervention or quality-improvement studies, 10 quantitative observational or instrument-development studies and two qualitative studies. Among the 14 quantitative studies, simulation-based acute-care environments were most common (n = 8), followed by real-world clinical settings (n = 6). Eight studies used the Situation Awareness Global Assessment Technique (SAGAT) or a team variant, six used observational rating instruments and six used study-specific questionnaires, similarity indices or process measures; categories overlapped because several studies used more than one approach. Interventions were categorised as technology-assisted (n = 1), process-management (n = 2) and educational strategies (n = 1). Conclusion Evidence on team situation awareness in healthcare is moving from conceptual exploration towards tool development and implementing interventions. However, standardised measurement, real-world validation and long-term evaluation remain insufficient. Relevance to clinical practice Team situation awareness should be embedded in interprofessional healthcare education and clinical practice as a core non-technical safety competency. This requires clinicians and nurse leaders to: (1) implement structured briefings, huddles, closed-loop communication and shared high-risk patient labelling to create a common understanding of patient status and care priorities; (2) incorporate team situation awareness assessment into emergency resuscitation simulations and real-world debriefings using feasible observational or simulation-based tools; and (3) develop interprofessional training and technology-supported workflows that enable physicians, nurses and allied health professionals anticipate deterioration, coordinate roles and respond rapidly.",
+    "signals": {
+      "pubmed_types": [
+        "Scoping Review",
+        "review-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13504068?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Scoping Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or no open-access text",
+    "found_via": [
+      "europepmc:checklist design effectiveness errors systematic review aviation healthcare"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "From Evidence to Value: Integrating Evidence-Based Medicine, Patient Safety, Quality Improvement, Learning Health Systems, and Value-Based Healthcare",
+    "ids": {
+      "doi": "10.1111/jep.70605",
+      "pmid": "42743407",
+      "pmcid": "PMC13577495"
+    },
+    "authors": [
+      "Okabayashi T",
+      "Inada R",
+      "Imai T",
+      "Ozaki K",
+      "Hayashi K"
+    ],
+    "year": 2026,
+    "venue": "Journal of evaluation in clinical practice",
+    "abstract": "Rationale Evidence-Based Medicine (EBM) has strengthened clinical decision-making, but evidence alone cannot ensure that care is delivered safely, consistently, or in a manner that produces outcomes meaningful to patients. Patient safety, Quality Improvement (QI), Learning Health Systems (LHS), and Value-Based Healthcare (VBHC) have emerged to address these limitations. Understanding their relationships is important for healthcare systems seeking improvement and patient-centred care. Aims and objectives To examine the historical development and conceptual relationships among EBM, patient safety, QI, LHS, and VBHC, and to propose an integrated framework for understanding their complementary roles in healthcare quality. Method A narrative review was conducted using PubMed as a database, supplemented by reference-list searching. Literature published from approximately 1990 to June 2026 was considered. Searches combined terms related to EBM, patient safety, QI, LHS, VBHC, implementation science, systems thinking, shared decision-making, quality of care, and healthcare transformation. Landmark publications, conceptual papers, guidelines, consensus statements, systematic reviews, and original studies were narratively synthesized. Results The review identifies a Five-Stage Evolution Framework: EBM establishes what works; patient safety addresses how effective care can be delivered safely; QI enables reliable and continuous improvement; LHS creates feedback loops that allow healthcare systems to learn from routine clinical practice; and VBHC evaluates whether these efforts generate outcomes that matter to patients relative to the resources required. These paradigms are complementary rather than competing approaches. Their integration also requires systems thinking, data literacy, interprofessional collaboration, shared decision-making, and attention to patient values and equity. Challenges include the evidence-to-practice gap, organizational barriers, data quality, algorithmic bias, privacy, and the difficulty of measuring individualized value. Conclusion Modern healthcare should move beyond isolated quality initiatives toward an integrated system that generates evidence, delivers care safely, continuously learns and improves, and creates meaningful value for patients. The proposed framework is conceptual and requires empirical evaluation.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13577495?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or no open-access text",
+    "found_via": [
+      "europepmc:checklist design effectiveness errors systematic review aviation healthcare"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "2307.03172",
+    "ids": {
+      "url": "https://arxiv.org/pdf/2307.03172"
+    },
+    "authors": [],
+    "venue": "arxiv.org",
+    "signals": {},
+    "id": "S018",
+    "tier": {
+      "tier": "T3",
+      "reason": "Peer-reviewed empirical study of LLM long-context use (Liu et al., TACL 2024)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://arxiv.org/pdf/2307.03172"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Writing Instructions and Procedures",
+    "ids": {
+      "youtube": "NJ0BiDv9Wa8",
+      "url": "https://www.youtube.com/watch?v=NJ0BiDv9Wa8"
+    },
+    "authors": [
+      "GreggU"
+    ],
+    "year": 2019,
+    "venue": "YouTube",
+    "abstract": "Clear and accurate instructions and procedures are essential to the world of work. Instructions tell - and frequently show - how to do something: perform a specific task; operate a machine; construct, install, maintain, monitor, adjust, or repair equipment.\n\nWhile the purpose of writing instructions is to explain how to perform a task in a step-by-step manner, the purpose of writing procedures is slightly different. Often the two terms are incorrectly used interchangeably. Procedures refers to policies, duties, protocols, and guidelines that a business or organization expects its employees to follow. Procedures refers to policies, duties, protocols, and guidelines that a business or organization expects its employees to follow.\n\nPerhaps no other type of occupational writing demands more from the writer than do instructions because so much is at stake - for both you and your reader. The reader has to understand what you write and be able to perform the steps. You cannot afford to be unclear, inaccurate, or incomplete. Instructions are significant for many reasons, including safety, efficiency, and convenience.\n\nWell-written instructions help businesses run smoothly and efficiently. No work would be done if employees did not have clear instructions to follow. Clear, easy-to-follow instructions make a customer’s job easier and less frustrating. Instructions reflect a product’s or service’s quality and convenience. They can create goodwill or destroy it. How many times have you heard complaints about a company because its instructions were hard to follow? Poorly written and illustrated instructions will cost your customers time and you their business.\n\nTo assess your audience’s needs, put yourself in your readers’ position. Do not assume that your readers have performed the process before or have operated the equipment as many times as you have. The more you know about how and why your reader will use your instructions, the steps likely to cause problems, and the background information you need to supply, the easier and clearer your instructions will be to follow. To make sure your instructions are accurate and easy for your audience to perform, you must plan your steps, perform a trial run, write and test your draft, and revise and edit.\n\nA procedure is an established or official way of doing something. Procedures deal with a wide range of “how-to” activities within an organization. Policy procedures have a major impact on a company and its workers. They affect schedules, payrolls, acceptable and unacceptable behaviors at work, and a range of protocols governing the way the organization does business internally and externally. Procedures also help an organization run smoothly and consistently. Adhering to them, all employees follow the same regulations and standards.\n\nMany times procedures involve a policy or a change in the work environment. Help readers by including, whenever necessary, definitions, headings, some prefatory explanations, and an offer to assist employees with any questions they may have. Always present the procedures to management to approve or to revise before sending them to employees via hard copy or as an e-document.\n\nNo one ever complained that a set of instructions was too clear or too easy to follow. Similarly, make sure that the procedures you may be called upon to write are easy to understand and to follow.",
+    "signals": {},
+    "metrics": {
+      "views": 52951,
+      "likes": 324,
+      "comments": 6
+    },
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "GreggU business-communication education channel; textbook-style instruction",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:how to write clear step-by-step instructions technical writing",
+      "yt-dlp:NJ0BiDv9Wa8"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Writing technical documentation - tutorial with Confluence",
+    "ids": {
+      "youtube": "d6Cs11AZqV4",
+      "url": "https://www.youtube.com/watch?v=d6Cs11AZqV4"
+    },
+    "authors": [
+      "Christian Lempa"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "In this video, I explain to you why it's important to write good technical documentation and come up with some useful tips. I also will show you the tool Confluence from Atlassian which I use to write my technical documentation and how can you use it. #ITDocumentation #Confluence #HomeLab\n\n\nFollow me:\n\nTWITTER: https://twitter.com/christianlempa\nINSTAGRAM: https://instagram.com/christianlempa\nDISCORD: https://discord.gg/christian-lempa-s-tech-community-702179729767268433\nGITHUB: https://github.com/christianlempa\nPATREON: https://www.patreon.com/christianlempa\nMY EQUIPMENT: https://kit.co/christianlempa\n\n\nTimestamps:\n\n00:00 - Introduction\n01:23 - Why do we write technical documentation?\n03:46 - Some tips on how to write good technical documentation\n05:37 - What software and tools should you use?\n08:46 - Confluence walkthrough\n13:08 - Summary and Outro\n\n----\nAll links with \"*\" are affiliate links.",
+    "signals": {},
+    "metrics": {
+      "views": 288051,
+      "likes": 3928,
+      "comments": 138
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "not used: thin extract or off-focus",
+    "found_via": [
+      "youtube:how to write clear step-by-step instructions technical writing",
+      "yt-dlp:d6Cs11AZqV4"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Technical Writing for Beginners | Complete FREE Course with Real-Life Examples",
+    "ids": {
+      "youtube": "_kFAXQCaufc",
+      "url": "https://www.youtube.com/watch?v=_kFAXQCaufc"
+    },
+    "authors": [
+      "Presley’s Digital Kitchen"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "📘 **Welcome to Presley’s Digital Kitchen!**\n\nWant to learn technical writing but don't know where to start? In this **FREE Technical Writing for Beginners course**, I'll walk you through the basics of technical writing using simple explanations, practical examples, and real-life situations!\n\nWhether you're a student, interested in a career in Information Technology (IT), exploring technical writing jobs, or simply want to improve your writing skills, this course is for you!\n\n💻 **WHAT YOU'LL LEARN:**\n\n✅ What technical writing is and why it's important  \n✅ How technical writing is used in Information Technology (IT)  \n✅ How to write clear step-by-step instructions  \n✅ How to create professional technical documents  \n✅ How to write IT help desk tickets and troubleshooting guides  \n✅ How to document software problems and bug reports  \n✅ How to write user guides and tutorials  \n✅ Common technical writing mistakes and how to fix them  \n✅ How to make your writing easier for others to understand  \n✅ Practice activities to help you improve your skills  \n\n🐦 **REAL-LIFE EXAMPLES!**\n\nI love making learning relatable, so throughout this course, I'll share examples involving:\n\n🍳 Cooking recipes and kitchen instructions  \n🐦 My cockatiel birds and daily observation logs  \n💻 Computers, Windows 11, and IT troubleshooting  \n🎥 YouTube tutorials and OBS Studio  \n🌐 Website documentation and digital projects  \n📚 Everyday situations that demonstrate technical writing skills  \n\nYou don't need any previous experience to follow along!\n\n🎓 **WHO IS THIS COURSE FOR?**\n\n• Complete beginners  \n• College students  \n• Aspiring technical writers  \n• IT and computer science students  \n• People interested in technology careers  \n• Content creators and small business owners  \n• Anyone wanting to improve their communication and documentation skills  \n\n✨ **ONE COMPLETE COURSE!**\n\nEverything is explained in one video, so you can learn at your own pace, pause, take notes, and practice along the way.\n\n💚 **ABOUT PRESLEY'S DIGITAL KITCHEN**\n\nWelcome to my little corner of YouTube, where I enjoy sharing cooking, technology, tutorials, creative projects, and things I'm learning along the way!\n\nI believe learning something new doesn't have to be complicated. My goal is to make it easier, more enjoyable, and relatable for everyday people.\n\n🌐 Visit my website:\nhttps://presleys-digital-kitchen.pages.dev/\n\n👍 If you enjoy this course, please LIKE the video, SUBSCRIBE to my channel, and SHARE it with someone interested in technical writing or IT!\n\n💬 **QUESTION FOR YOU:**\nAre you learning technical writing for school, a future IT career, or personal interest? Let me know in the comments!\n\n#TechnicalWriting #TechnicalWritingForBeginners #TechnicalWritingCourse #InformationTechnology #ITBeginners #TechnicalDocumentation #FreeOnlineCourse #LearnTechnicalWriting #PresleysDigitalKitchen",
+    "signals": {},
+    "metrics": {
+      "views": 450,
+      "likes": 5,
+      "comments": 0
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise or low reach",
+    "found_via": [
+      "youtube:how to write clear step-by-step instructions technical writing"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "3 Ways To Write Clear Instructions | Life Hacks",
+    "ids": {
+      "youtube": "Xol0YG9evos",
+      "url": "https://www.youtube.com/watch?v=Xol0YG9evos"
+    },
+    "authors": [
+      "Everything But What"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "3 Ways To Write Clear Instructions\n\nif you're a teacher or technical writer, you probably have to write instructions every day. but for many other people, writing clear instructions can be difficult. you might skip a key step because you assume your readers will automatically do it, or you might confuse your readers by including too many actions in one step. to write clear instructions, first make sure you understand exactly how to complete the task. follow your instructions literally to make sure they will accomplish the task\n\nChapters: \n00:00 Introduction\n00:43 Method 1: Understanding the Task\n04:08 Method 2: Writing Your Instructions\n10:30 Method 3: Testing Your Instructions\n\nKey items in the Video:\n Method 1: Understanding the Task\n  - 1. Gather the materials needed.\n  - 2. Perform the task yourself.\n  - 3. Make a detailed outline.\n  - 4. Define your audience.\n  - 5. Draft a short introduction.\n Method 2: Writing Your Instructions\n  - 1. Divide the task into baby steps.\n  - 2. Start each step with an action word.\n  - 3. Follow a logical progression.\n  - 4. Choose your words carefully.\n  - 5. Use positive actions.\n  - 6. Write in second person.\n  - 7. Include alternatives.\n  - 8. Use graphics where helpful.\n Method 3: Testing Your Instructions\n  - 1. Organize your instructions into parts.\n  - 2. Try your instructions as written.\n  - 3. Edit your instructions carefully.\n  - 4. Include a list of tools or supplies needed.\n  - 5. Provide warnings where appropriate.\n\n\nThanks for watching. Please Subscribe.",
+    "signals": {},
+    "metrics": {
+      "views": 12,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise or low reach",
+    "found_via": [
+      "youtube:how to write clear step-by-step instructions technical writing"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Unlock the Secret to Writing Clear Instructions fast!",
+    "ids": {
+      "youtube": "DJ4zOcTNxfM",
+      "url": "https://www.youtube.com/watch?v=DJ4zOcTNxfM"
+    },
+    "authors": [
+      "Smart Kids Academy"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Smart Kids Academy Learning Resources:\nhttps://payhip.com/GlowAndLearnDigital/collection/smart-kids-academy-learning-tools\n\nLearn how to write clear, effective instructions in just 3 minutes! This step-by-step how-to guide breaks down the process of creating easy-to-follow instructions—perfect for manuals, tutorials, checklists, and workplace procedures. This video focuses on precision, audience awareness, sequencing, and testing your steps for clarity. Follow simple tips to improve readability, avoid ambiguity, and speed up the writing process. Like and share if this helped you create better instructions faster!\n\nKeywords: writing instructions, how-to guide, clear instructions, step-by-step, instructional design, technical writing\n#HowTo #WritingTips #Instructions\n\n📌 Don’t forget to subscribe to Smart Kids Academy for more fun lessons, writing tips, and educational activities.\n#CreativeWriting #KidsLearning #SmartKidsAcademy #MissSmart #WritingForKids",
+    "signals": {},
+    "metrics": {
+      "views": 149,
+      "likes": 4,
+      "comments": 0
+    },
+    "id": "S023",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise or low reach",
+    "found_via": [
+      "youtube:how to write clear step-by-step instructions technical writing"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "7 Steps to Write Standard Operating Procedures that ACTUALLY Work",
+    "ids": {
+      "youtube": "Ezf72VMzQZU",
+      "url": "https://www.youtube.com/watch?v=Ezf72VMzQZU"
+    },
+    "authors": [
+      "Layla at ProcessDriven"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "🔗 Free SOP Template: https://processdriven.co/sop-template?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work | Wondering how to write standard operating procedures that will support your team and daily operations? Watch the video to learn 7 easy steps for creating SOPs in 15 minutes or less.  \n\n📖 Prefer to read along? Read the blog here: https://processdriven.co/documentation/b-documentation/write-standard-operating-procedures/?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n\nVideos & resources mentioned in this episode:\n🔗 Free Delegation Course + SOP Template https://processdriven.co/task-plunger/?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work\nhttps://www.youtube.com/watch?v=VOQSq_dbTjY&pp=ygUjdWx0aW1hdGUgcmVtb3RlIGVtcGxveWVlIG9uYm9hcmRpbmc%3D\n🔗 109 Time-Saving SOP Topics: https://processdriven.co/sops/?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n🔗 Register for the next SOP Swap Workshop: https://processdriven.co/services/sop/?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n\nHere's what this video covers:\n00:00 What is a standard operating procedure?\n00:08 How to make SOP documents\n00:26 Free SOP example template\n01:04 How should I title an SOP\n03:01 How to make SOP for company\n06:13 How do I start writing a SOP\n07:50 What size is a great SOP\n10:39 What does a good SOP look like\n11:48 Should an SOP have FAQs\n13:19 How to improve SOP overtime\n \n[ FREE RESOURCES ] \n👉 Subscribe to get new content, freebies, and tips directly in your inbox: https://processdriven.co/email?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n👉 Get a FREE operations audit to measure how systemized your team is with a Systemization Snapshot™: https://processdriven.co/snapshot?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n👉 Watch my FREE training here to understand #ProcessDriven framework for systemizing business: https://processdriven.co/blueprint?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n👉 Want to steal our gear/setup/software stack? https://processdriven.co/gear?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n\n[ WORK WITH ME ] \n🔥 Want to get your systems & processes in order? Join my signature program, ProcessDriven Foundations™ at: https://processdriven.co/services/membership?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n🔥 Learn SmartSuite basics with my beginner course: https://processdriven.co/services/smartsuite?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n🔥 Learn ClickUp basics with my beginner course: https://processdriven.co/services/mini?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n🔥 Interested in becoming a sponsor for the ProcessDriven YouTube channel? Reach out directly at: https://processdriven.co/sponsor?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n\n[ DISCLAIMERS ]\nContent we publish is sharing information based on our own experience and opinions. We're not your business coach, lawyer, or advisor in any way. We encourage you to do your own research and find a way to Enjoy the Process with your own style and due diligence!\n\nYou may notice how our content often includes affiliate links or sponsored content. ProcessDriven may receive compensation for this type of content, which supports the work we do at no cost to you. For details, visit https://processdriven.co/terms?utm_source=conf&utm_medium=organic&utm_campaign=mg-e379&utm_content=7-steps-to-write-standard-operating-procedures-that-actually-work \n\n#sops #standardoperatingprocedures #systemizing #smallbusiness #smallteams #processdriven #processimprovement",
+    "signals": {},
+    "metrics": {
+      "views": 214676,
+      "likes": 6186,
+      "comments": 408
+    },
+    "id": "S024",
+    "tier": {
+      "tier": "T4",
+      "reason": "ProcessDriven: process consultant, six years with client teams",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:writing standard operating procedures SOP best practices",
+      "yt-dlp:Ezf72VMzQZU"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Write User-Friendly SOPs (Write SOPs that Your Team Will Actually Use!)",
+    "ids": {
+      "youtube": "6IWfUu8undI",
+      "url": "https://www.youtube.com/watch?v=6IWfUu8undI"
+    },
+    "authors": [
+      "Hurley Write, Inc."
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Most SOPs are hard to use because they're written by subject matter experts who don't know SOP best practices, or by technical writers who don't know what to ask. Pam Hurley, PhD, explains how to write standard operating procedures that are clear, practical and easy to follow.\n\n▶ Book a free consult with Hurley Write: https://www.hurleywrite.com/contact/?utm_source=youtube&utm_medium=video&utm_campaign=free_consult&utm_content=user-friendly-sops\n\nAbout Hurley Write: We help pharma, biotech, medical device and engineering teams de-risk their technical documentation through customized training and the PROS Communication Diagnostic™. Certified woman-owned small business, 30+ years.\nCall 877-24WRITE | https://www.hurleywrite.com/\n\nExplore more:\n• Customized workshops: https://www.hurleywrite.com/workshops/\n• Online courses: https://www.hurleywrite.com/online-courses/\n\n#SOP #standardoperatingprocedures #technicalwriting",
+    "signals": {},
+    "metrics": {
+      "views": 647,
+      "likes": 0,
+      "comments": 1
+    },
+    "id": "S025",
+    "tier": {
+      "tier": "T4",
+      "reason": "Pam Hurley, Hurley Write: 30 years teaching SOP writing",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:writing standard operating procedures SOP best practices",
+      "yt-dlp:6IWfUu8undI"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Creating SOPs: How To Write Standard Operating Procedures (Step By Step)",
+    "ids": {
+      "youtube": "nRhozVH_9EA",
+      "url": "https://www.youtube.com/watch?v=nRhozVH_9EA"
+    },
+    "authors": [
+      "Jordan Ross"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "Creating SOPs: How To Write Standard Operating Procedures For Your Agency (Step By Step). You can make the best sop for your agency business using this process.\n\n***Free Consultation For YOU To Automate & Scale Your Agency***\nhttps://zpr.io/W4GjXmxevGFY\n\n▶️ Get my best trainings:\nhttps://growth.8figureagency.co/8f-trainings/\n\n▶️ Free Skool Community: https://www.skool.com/the-8f-community-8411/about\n\nI'll cover:\n- How to create SOPs\n- The best way to write SOPs\n- How to optimize SOP creation\n- How to streamline SOP creation\n- How to make Loom videos for SOPs\n- How to create SOPs for your team / business employees\n- How to create clear SOPs\n- what is definition of done and how to clearly define definition of done\n- how to create video SOPs\n- how to make picure SOPs\n- How to make written SOPs\n\nI'll show you how to create standard operating procedures (SOPs) for your agency that meet the needs of your organization or team in an efficient and effective manner.\n\nLearn the best practices for developing SOPs such as following a standardized template, outlining the steps clearly, and ensuring your SOP is organized, consistent, and easy to follow.\n\nDiscover the detailed process of how to create SOPs, make SOPs, write SOPs, create a SOP, make a SOP, and write a SOP, as well as tips on writing standard operating procedures, SOP writing help, and a SOP template.\n\nWriting a standard operating procedure (SOP) is an essential task for any business owner or manager, and requires attention to detail, precision, and a clear understanding of the process or activity for which you are writing. \n\n\n***About 8 Figure Agency***\nWe help agencies get out of the feast or famine cycle by creating predictable cash flow, increasing profit margins, and making sure that you can hit your goals every year. This is done through better operational processes and smarter management decisions.\n\nIt doesn’t matter if you’re just getting started or are already well established; our proven system has been battle tested by hundreds of agencies all across the world and is guaranteed to deliver results faster than anything else out there today. Now’s the time for a change, book your free systems audit today to see how we could help.\n\n***Free Consultation***\nhttps://8figureagency.co/get-a-free-analysis/\n\n***Email***\njordan@8figureagency.co\n\n***Website***\nhttps://8figureagency.co/\n\n***Twitter***\n@jordan_ross_8F",
+    "signals": {},
+    "metrics": {
+      "views": 99402,
+      "likes": 897,
+      "comments": 26
+    },
+    "id": "S026",
+    "tier": {
+      "tier": "T4",
+      "reason": "Jordan Ross: agency operations consultant; practitioner experience, no research claims",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:writing standard operating procedures SOP best practices",
+      "yt-dlp:nRhozVH_9EA"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Creating SOPs: Standard Operating Procedures (Step-by-Step Wiki)",
+    "ids": {
+      "youtube": "ZXRd-jgV4YQ",
+      "url": "https://www.youtube.com/watch?v=ZXRd-jgV4YQ"
+    },
+    "authors": [
+      "Automation Helpers"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "I am going to show you how to create Standard Operating Procedures. Not how to write SOPs but how to build a custom SOP Library or Team wiki.\n\nLearn the best practices for building SOPs such as following a standardized template, outlining the steps clearly, and ensuring your SOP is organized, consistent, and easy to follow.\n\n➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖\n🎯 Need help with your business?\nBook a FREE 30-minute consultation HERE:\n👉 https://a2m8.help/YBmgYvK\n➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖\n\n🔥 Get started with Zite today FREE:\nAnd get free building Credits! 👇🏻\nhttps://try.fillout.com/automation-helpers\n\n📕 Resources:\nZite Users\nhttps://www.zite.com/help/platform/access/user-sync\n\n(Some of these links are affiliate links and help support the channel)\n\n⏰ Timestamps:\n\n\nLike what you're seeing?\n📮 Subscribe to our channel and stay ahead with the latest Software, Automation, no-code, and App building content to grow your business!\n https://a2m8.help/yt-subscribe\n\nGot questions or a topic you want us to cover?\nDrop it in the comments: we're always listening!\n\n▶️ Check out more helpful videos:\n• https://www.youtube.com/watch?v=BX61XKNYvIY\n• https://www.youtube.com/watch?v=SiRBq9GtB74\n• https://www.youtube.com/watch?v=sLP86r_kqR4\n• https://www.youtube.com/watch?v=0inVCwpbP3s\n• https://www.youtube.com/watch?v=GHpLFqKct8E\n\n#sopbuild #sopwiki #automationhelpers #soplibrary #createsop",
+    "signals": {},
+    "metrics": {
+      "views": 1040,
+      "likes": 16,
+      "comments": 1
+    },
+    "id": "S027",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise or low reach",
+    "found_via": [
+      "youtube:writing standard operating procedures SOP best practices"
+    ]
+  }
+]
