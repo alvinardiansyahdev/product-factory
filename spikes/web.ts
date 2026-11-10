@@ -21,6 +21,12 @@ const check = (name: string, ok: boolean, detail = "") => {
   console.log(`${ok ? "PASS" : "FAIL"}  ${name}${detail ? `  (${detail})` : ""}`);
 };
 
+async function clickButton(page: Page, scope: string, text: string): Promise<void> {
+  const buttons = await page.$$(`${scope} button`);
+  for (const b of buttons) if ((await b.evaluate((el) => el.textContent?.trim())) === text) return b.click();
+  throw new Error(`no button "${text}" in ${scope}`);
+}
+
 async function waitFor<T>(what: string, fn: () => Promise<T | undefined>, timeoutMs: number): Promise<T> {
   const end = Date.now() + timeoutMs;
   while (Date.now() < end) {
@@ -31,9 +37,9 @@ async function waitFor<T>(what: string, fn: () => Promise<T | undefined>, timeou
   throw new Error(`timed out waiting for ${what}`);
 }
 
-const runState = (page: Page) => page.$eval(".run-header .badge", (el) => el.getAttribute("data-state") ?? "").catch(() => "");
+const runState = (page: Page) => page.$eval(".run-head .badge", (el) => el.getAttribute("data-state") ?? "").catch(() => "");
 const stepStates = (page: Page) =>
-  page.$$eval(".step", (els) => els.map((el) => `${el.getAttribute("data-path")}=${el.querySelector(".dot")?.className.replace("dot s-", "")}`));
+  page.$$eval(".canvas .node", (els) => els.map((el) => `${el.getAttribute("data-path")}=${/\bs-([a-z_]+)/.exec(el.className)?.[1]}`));
 
 execFileSync("npm", ["run", "web:build"], { cwd: CODE_ROOT, stdio: "ignore" });
 const server = spawn(process.execPath, ["--import", "tsx", join(CODE_ROOT, "src/server/main.ts"), "--port", String(PORT)], {
@@ -66,29 +72,32 @@ try {
     "gate",
     async () => {
       for (const s of await stepStates(page)) seen.add(s);
-      sawActivity ||= (await page.$$(".act-tool")).length > 0;
+      sawActivity ||= (await page.$$(".ev-tool")).length > 0;
       return (await runState(page)) === "waiting_for_gate" ? true : undefined;
     },
     240_000,
   );
   check("page showed the agent step running live", seen.has("summarize=running"), [...seen].join(" "));
   check("page showed the agent's tool calls while it worked", sawActivity);
-  await page.waitForSelector(".gate textarea[name=gate-content]");
-  check("gate editor opened on its own", true);
+  await page.waitForSelector(".gate .gate-doc .doc-heading");
+  const shownTitle = await page.$eval(".gate .doc-heading", (el) => el.textContent ?? "");
+  const shownPoints = await page.$$eval(".gate .doc-list li", (els) => els.length);
+  check("gate shows the content as a document, not JSON", shownTitle.length > 0 && shownPoints > 0, `title "${shownTitle}", ${shownPoints} points`);
   await page.screenshot({ path: join(workspace, "runs", runId, "web-gate.png"), fullPage: true });
 
-  // Approve with an edit
-  const shown = JSON.parse(await page.$eval(".gate textarea", (el) => (el as HTMLTextAreaElement).value)) as { title: string; points: string[] };
-  const edited = { ...shown, title: EDITED_TITLE };
-  await page.click(".gate textarea");
-  await page.keyboard.down("Control");
-  await page.keyboard.press("a");
-  await page.keyboard.up("Control");
+  // Approve with an edit made in the form
+  const shown = { points: Array.from({ length: shownPoints }) };
+  await clickButton(page, ".gate", "Edit");
+  const title = await page.waitForSelector(".gate .field input");
+  await title!.evaluate((el) => (el as HTMLInputElement).select());
   await page.keyboard.press("Backspace");
-  await page.type(".gate textarea", JSON.stringify(edited, null, 2), { delay: 0 });
-  const label = await page.$eval(".gate button.primary", (el) => el.textContent);
-  check("editing switches the button to 'Approve with edits'", label === "Approve with edits", label ?? "");
-  await page.click(".gate button.primary");
+  await page.type(".gate .field input", EDITED_TITLE);
+  await clickButton(page, ".gate", "Preview");
+  const previewTitle = await page.$eval(".gate .doc-heading", (el) => el.textContent);
+  check("preview shows the edited title", previewTitle === EDITED_TITLE, previewTitle ?? "");
+  const label = await page.$eval(".gate button.accent", (el) => el.textContent);
+  check("editing switches the button to 'Approve with my edits'", label === "Approve with my edits", label ?? "");
+  await page.click(".gate button.accent");
   await waitFor("done", async () => ((await runState(page)) === "done" ? true : undefined), 60_000);
   for (const s of await stepStates(page)) seen.add(s);
   await page.screenshot({ path: join(workspace, "runs", runId, "web-done.png"), fullPage: true });

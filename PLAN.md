@@ -104,6 +104,8 @@ Findings:
 - [x] Slash commands `/flow-s`, `/flow-a`, `/flow-b`, `/flow-c`, `/flow-p1`, `/flow-p2` (`.claude/commands/`) start runs with `pf run --detach`; until a flow file exists they name the milestone that builds it
 - [x] **Acceptance** (2026-11-10): `npm run spike:web` 10/10 in headless Chrome against the real pipeline (server → detached driver → real `claude -p`): the toy flow was started from the form, the page showed `summarize` running and its tool calls live, the gate editor opened, the JSON was edited and approved, and the disk shows the edit in the gate output and in `assemble` (`20261110T002657-toy-3b75`, screenshots `web-*.png` in the run dir). `/flow-a` checked with a real `claude -p` (reports M6); `pf run --detach` reached the gate on its own. `npm test` 236/236; both typechecks clean.
 
+- [x] Redesign (2026-11-10, direction in `DESIGN.md`, chosen by the owner: "Warm editorial"): flow canvas of step cards with live connectors, foreach groups with per-item tabs, step durations (`started_at` in step status); decisions in a dedicated card shown as a formatted document, edited through a per-field form (raw JSON only under Advanced), reject with a required note; "decisions waiting" in the top bar and at the top of Runs; light/dark toggle. `npm run spike:web` 11/11; click-through of every control 23/23 with no console errors; 12 colour pairs checked at WCAG AA in both themes; no horizontal overflow at 390 px.
+
 Findings:
 - The toolbox rule "input files at /work" led the haiku agent to `Read /work/text.json` before the real path (seen live in the activity view). The rule now says files are in the working directory and `/work` exists only inside Tool code; the next run read the right paths first (one observation).
 

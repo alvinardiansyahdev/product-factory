@@ -91,6 +91,10 @@ describe("web api", () => {
       ["assemble", "pending"],
     ]);
     expect(view.steps[1]?.activity_bytes).toBeGreaterThan(0);
+    const summarize = view.steps[1]!;
+    expect(Date.parse(summarize.started_at!)).toBeLessThanOrEqual(Date.parse(summarize.updated_at!));
+    expect(view.steps[2]?.started_at).toBeDefined();
+    expect(view.steps[3]?.started_at).toBeUndefined();
   });
 
   it("shows what an agent did, including a stream still being written", async () => {

@@ -99,6 +99,7 @@ function nodes(steps: Step[], prefix: string, store: RunStore): StepNode[] {
     const dir = join(store.dir, "steps", path);
     const node: StepNode = { id: step.id, path, kind: step.kind, label: label(step), state: status?.state ?? "pending", attempts: status?.attempts ?? 0 };
     if (status?.error) node.error = status.error;
+    if (status?.started_at) node.started_at = status.started_at;
     if (status) node.updated_at = status.updated_at;
     const latest = rawFiles(dir).at(-1);
     if (latest) node.activity_bytes = statSync(latest.file).size;

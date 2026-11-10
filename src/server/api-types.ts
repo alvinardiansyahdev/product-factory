@@ -27,6 +27,7 @@ export type StepNode = {
   state: StepState;
   attempts: number;
   error?: string;
+  started_at?: string;
   updated_at?: string;
   // Size of the newest agent stream file; changes while an agent works.
   activity_bytes?: number;

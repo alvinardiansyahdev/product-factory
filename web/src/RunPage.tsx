@@ -1,277 +1,343 @@
-import { useEffect, useState } from "react";
-import type { RunView, StepDetail, StepNode } from "../../src/server/api-types.ts";
+import { useEffect, useRef, useState } from "react";
+import type { Activity, RunView, StepDetail, StepNode } from "../../src/server/api-types.ts";
 import { ago, api, go, post, useSnapshot } from "./api.ts";
-import { JsonView, Section, StateBadge } from "./ui.tsx";
+import { FlowCanvas } from "./FlowCanvas.tsx";
+import { GateCard } from "./GateCard.tsx";
+import { DocumentView, duration, Icon, JsonView, StateBadge } from "./ui.tsx";
 
 const flatten = (nodes: StepNode[]): StepNode[] => nodes.flatMap((n) => [n, ...(n.iterations ?? []).flatMap((i) => flatten(i.steps))]);
 
 export function RunPage({ runId, selected }: { runId: string; selected: string }) {
   const { data, error } = useSnapshot<RunView>(`/api/runs/${runId}/events`);
-  if (error && !data) return <p className="error page">{error}</p>;
-  if (!data) return <p className="muted page">Loading…</p>;
+  if (error && !data) return <EmptyState title="This run could not be loaded" body={error} />;
+  if (!data) return <p className="loading">Loading the run…</p>;
+
   const all = flatten(data.steps);
-  const fallback = data.run.open_gate ?? all.find((n) => n.state === "running")?.path ?? all.filter((n) => n.state !== "pending").at(-1)?.path ?? all[0]?.path;
-  const node = all.find((n) => n.path === selected) ?? all.find((n) => n.path === fallback);
-  const select = (path: string) => go(`/runs/${runId}/${path}`);
+  const leaves = all.filter((n) => n.kind !== "foreach");
+  const fallback = data.run.open_gate ?? all.find((n) => n.state === "running")?.path ?? leaves.filter((n) => n.state !== "pending").at(-1)?.path ?? leaves[0]?.path;
+  const node = all.find((n) => n.path === selected && n.kind !== "foreach") ?? all.find((n) => n.path === fallback);
+  const gateNode = data.run.open_gate ? all.find((n) => n.path === data.run.open_gate) : undefined;
+
   return (
     <div className="run">
-      <RunHeader view={data} />
-      <div className="run-body">
-        <nav className="steps" aria-label="Steps">
-          <StepList nodes={data.steps} current={node?.path} onSelect={select} />
-        </nav>
+      <RunHeader view={data} done={leaves.filter((n) => n.state === "done").length} total={leaves.length} />
+      <section className="canvas-card" aria-label="Flow">
+        <FlowCanvas steps={data.steps} selected={node?.path} onSelect={(p) => go(`/runs/${runId}/${p}`)} />
+      </section>
+      <div className={`run-grid${gateNode ? " has-gate" : ""}`}>
         {node && <StepPanel key={node.path} runId={runId} node={node} driven={data.run.driver_pid !== undefined} />}
+        <aside className="run-aside">
+          {gateNode ? <OpenGate runId={runId} node={gateNode} /> : <RunInput input={data.run.input} />}
+        </aside>
       </div>
     </div>
   );
 }
 
-function RunHeader({ view }: { view: RunView }) {
+function OpenGate({ runId, node }: { runId: string; node: StepNode }) {
+  const [detail, setDetail] = useState<StepDetail>();
+  useEffect(() => {
+    api<StepDetail>(`/api/runs/${runId}/step?path=${encodeURIComponent(node.path)}`).then(setDetail);
+  }, [runId, node.path, node.updated_at]);
+  if (!detail?.gate) return <div className="gate loading">Loading the decision…</div>;
+  return <GateCard key={node.updated_at} runId={runId} path={node.path} prompt={detail.gate.prompt} show={detail.gate.show} />;
+}
+
+function RunInput({ input }: { input: unknown }) {
+  return (
+    <section className="side-card">
+      <h2>Run input</h2>
+      <DocumentView value={input} />
+    </section>
+  );
+}
+
+function RunHeader({ view, done, total }: { view: RunView; done: number; total: number }) {
   const r = view.run;
   const [error, setError] = useState<string>();
-  const canResume = r.driver_pid === undefined && r.state !== "done" && r.state !== "waiting_for_gate";
+  const stalled = r.state === "running" && r.driver_pid === undefined;
+  const canResume = r.driver_pid === undefined && (r.state === "failed" || r.state === "paused" || stalled);
   const resume = () => post(`/api/runs/${r.run_id}/resume`, {}).then(() => setError(undefined), (e: Error) => setError(e.message));
   return (
-    <header className="run-header">
-      <div>
-        <h1>
-          {r.root}/{r.flow} <span className="mono muted">{r.run_id}</span>
-        </h1>
-        <p>
-          <StateBadge state={r.state} />{" "}
-          <span className="muted">
-            {r.driver_pid !== undefined ? `driven by process ${r.driver_pid}` : "no process driving this run"} · updated {ago(r.updated_at)}
-          </span>
-        </p>
-        {r.open_gate && (
-          <p className="notice">
-            Waiting for your decision at <a href={`#/runs/${r.run_id}/${r.open_gate}`}>{r.open_gate}</a>.
+    <header className="run-head">
+      <a className="back" href="#/">
+        <Icon name="back" /> All runs
+      </a>
+      <div className="run-title">
+        <div>
+          <h1>{r.flow}</h1>
+          <p className="run-meta">
+            <StateBadge state={r.state} />
+            <span>
+              {done} of {total} steps done
+            </span>
+            <span>started {ago(r.created_at)}</span>
+            <span className="mono">{r.run_id}</span>
           </p>
+        </div>
+        {canResume && (
+          <button className="primary" onClick={resume}>
+            Resume run
+          </button>
         )}
-        {r.state === "running" && r.driver_pid === undefined && <p className="notice">This run stopped without finishing (its process ended). Resume continues from the last unfinished step.</p>}
-        {r.resume_after && <p className="notice">Paused by the usage limit. Resume after {new Date(r.resume_after).toLocaleString()}.</p>}
-        {r.error && <p className="error">{r.error}</p>}
-        {error && <p className="error">{error}</p>}
       </div>
-      {canResume && (
-        <button className="primary" onClick={resume}>
-          Resume
-        </button>
-      )}
+      <div className="progress" aria-hidden>
+        <span style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
+      </div>
+      {stalled && <p className="notice">The process running this flow stopped before it finished. Resume continues from the last unfinished step.</p>}
+      {r.resume_after && <p className="notice">Paused by the Claude usage limit. Resume after {new Date(r.resume_after).toLocaleString()}.</p>}
+      {r.error && r.state === "failed" && <p className="error">{r.error}</p>}
+      {error && <p className="error">{error}</p>}
     </header>
   );
 }
 
-function StepList({ nodes, current, onSelect }: { nodes: StepNode[]; current?: string | undefined; onSelect: (p: string) => void }) {
-  return (
-    <ol className="step-list">
-      {nodes.map((n) => (
-        <li key={n.path}>
-          <button className="step" aria-current={n.path === current ? "step" : undefined} onClick={() => onSelect(n.path)} data-path={n.path}>
-            <span className={`dot s-${n.state}`} aria-hidden />
-            <span className="step-id">{n.id}</span>
-            <span className="step-kind">{n.kind}</span>
-            {n.attempts > 1 && <span className="hint">×{n.attempts}</span>}
-          </button>
-          {n.iterations && n.iterations.length > 0 && (
-            <ol className="iterations">
-              {n.iterations.map((it) => (
-                <li key={it.index}>
-                  <span className="muted">#{it.index}</span>
-                  <StepList nodes={it.steps} current={current} onSelect={onSelect} />
-                </li>
-              ))}
-            </ol>
-          )}
-        </li>
-      ))}
-    </ol>
-  );
-}
+type Tab = "activity" | "output" | "trace" | "log" | "files";
 
 function StepPanel({ runId, node, driven }: { runId: string; node: StepNode; driven: boolean }) {
   const [detail, setDetail] = useState<StepDetail>();
   const [error, setError] = useState<string>();
+  const [tab, setTab] = useState<Tab>();
   useEffect(() => {
     api<StepDetail>(`/api/runs/${runId}/step?path=${encodeURIComponent(node.path)}`).then(setDetail, (e: Error) => setError(e.message));
   }, [runId, node.path, node.state, node.updated_at, node.activity_bytes]);
 
+  const tabs: { id: Tab; label: string }[] = [];
+  if (detail?.attempts_activity.length) tabs.push({ id: "activity", label: "Activity" });
+  if (detail && (detail.output !== undefined || detail.gate)) tabs.push({ id: "output", label: node.kind === "gate" ? "Decision" : "Output" });
+  if (detail?.playbook_trace !== undefined || detail?.rejected.length || detail?.toolbox_calls.length) tabs.push({ id: "trace", label: "Checks" });
+  tabs.push({ id: "log", label: "Log" }, { id: "files", label: "Files" });
+  const preferred: Tab = node.state === "running" && detail?.attempts_activity.length ? "activity" : detail?.output !== undefined || detail?.gate ? "output" : tabs[0]!.id;
+  const active = tab && tabs.some((t) => t.id === tab) ? tab : preferred;
+
   const rerun = () => {
-    if (!confirm(`Rerun from ${node.path}? This step and everything after it starts again.`)) return;
+    if (!confirm(`Run "${node.path}" and every step after it again?`)) return;
     post(`/api/runs/${runId}/rerun`, { path: node.path }).catch((e: Error) => setError(e.message));
   };
+  const took = node.started_at && node.updated_at && node.state === "done" ? duration(Date.parse(node.updated_at) - Date.parse(node.started_at)) : undefined;
 
   return (
     <section className="panel" aria-label={`Step ${node.path}`}>
-      <header className="panel-header">
+      <header className="panel-head">
         <div>
-          <h2 className="mono">{node.path}</h2>
-          <p>
-            <StateBadge state={node.state} /> <span className="muted">
-              {node.kind} · {node.label}
-              {node.attempts > 0 && ` · attempt ${node.attempts}`}
-            </span>
+          <h2>{node.path.replaceAll("/", " › ")}</h2>
+          <p className="panel-meta">
+            <StateBadge state={node.state} />
+            <span>{node.label}</span>
+            {node.attempts > 1 && <span>attempt {node.attempts}</span>}
+            {took && node.kind !== "gate" && took !== "0.0s" && <span>took {took}</span>}
           </p>
         </div>
-        {!driven && node.kind !== "foreach" && node.state !== "pending" && (
-          <button onClick={rerun} title="Reset this step and everything after it, then run again">
-            Rerun from here
+        {!driven && (node.state === "done" || node.state === "failed") && (
+          <button className="quiet" onClick={rerun}>
+            Run again from here
           </button>
         )}
       </header>
       {error && <p className="error">{error}</p>}
       {node.error && <p className="error">{node.error}</p>}
-      {detail && <StepBody runId={runId} detail={detail} />}
+      {!detail ? (
+        <p className="loading">Loading…</p>
+      ) : node.state === "pending" ? (
+        <EmptyState title="Not started yet" body="This step runs after the steps before it finish." />
+      ) : (
+        <>
+          <div className="tabs" role="tablist">
+            {tabs.map((t) => (
+              <button key={t.id} role="tab" aria-selected={t.id === active} onClick={() => setTab(t.id)}>
+                {t.label}
+              </button>
+            ))}
+          </div>
+          <div className="tab-body" role="tabpanel">
+            {active === "activity" && <ActivityFeed attempts={detail.attempts_activity} live={node.state === "running"} />}
+            {active === "output" &&
+              (detail.state === "awaiting_approval" ? (
+                <EmptyState title="Waiting for you" body="Review this content and decide in the “Needs your decision” card." />
+              ) : (
+                <OutputView detail={detail} />
+              ))}
+            {active === "trace" && <Checks detail={detail} />}
+            {active === "log" && <Log detail={detail} />}
+            {active === "files" && <Files runId={runId} detail={detail} />}
+          </div>
+        </>
+      )}
     </section>
   );
 }
 
-function StepBody({ runId, detail: d }: { runId: string; detail: StepDetail }) {
+const base = (p: unknown) => String(p ?? "").split("/").pop();
+
+function describe(e: Extract<Activity, { kind: "tool" }>): { title: string; detail: string } {
+  let input: Record<string, unknown> = {};
+  try {
+    input = JSON.parse(e.input) as Record<string, unknown>;
+  } catch {
+    // clipped input; show the raw text
+  }
+  if (e.name === "Read") return { title: "Read a file", detail: base(input.file_path) ?? "" };
+  if (e.name === "StructuredOutput") return { title: "Submitted the answer", detail: "" };
+  if (e.name === "WebSearch") return { title: "Searched the web", detail: String(input.query ?? "") };
+  if (e.name === "WebFetch") return { title: "Opened a page", detail: String(input.url ?? "") };
+  const tb = /^mcp__toolbox__toolbox_(\w+)$/.exec(e.name);
+  if (tb) {
+    const verb = { search: "Searched the toolbox", describe: "Looked at a tool", run: "Ran a tool", propose: "Proposed a new tool" }[tb[1]!] ?? `Toolbox ${tb[1]}`;
+    return { title: verb, detail: String(input.need ?? input.tool ?? "") };
+  }
+  return { title: e.name, detail: e.input };
+}
+
+function ActivityFeed({ attempts, live }: { attempts: StepDetail["attempts_activity"]; live: boolean }) {
+  const end = useRef<HTMLLIElement>(null);
+  const count = attempts.reduce((n, a) => n + a.events.length, 0);
+  useEffect(() => {
+    if (live) end.current?.scrollIntoView({ block: "nearest" });
+  }, [count, live]);
   return (
-    <>
-      {d.gate && d.state === "awaiting_approval" && <GateEditor runId={runId} path={d.path} prompt={d.gate.prompt} show={d.gate.show} />}
-      {d.attempts_activity.map((a) => (
-        <Section key={a.attempt} title={`Agent activity, attempt ${a.attempt}`} open={a.attempt === d.attempts_activity.length}>
-          <ol className="activity">
-            {a.events.length === 0 && <li className="muted">Waiting for the agent…</li>}
-            {a.events.map((e, i) => (
-              <li key={i} className={`act act-${e.kind}`}>
-                {e.kind === "tool" ? (
-                  <>
-                    <span className="act-name">{e.name}</span> <span className="mono muted">{e.input}</span>
-                  </>
-                ) : e.kind === "text" ? (
-                  <span>{e.text}</span>
-                ) : (
-                  <span>
-                    {e.ok ? "Finished" : `Failed: ${e.error}`}
-                    {e.seconds !== undefined && ` in ${e.seconds}s`}
-                    {e.cost_usd !== undefined && ` (API-equivalent cost $${e.cost_usd.toFixed(3)})`}
-                  </span>
-                )}
+    <div className="feed">
+      {attempts.map((a) => (
+        <div key={a.attempt}>
+          {attempts.length > 1 && <h3 className="feed-attempt">Attempt {a.attempt}</h3>}
+          <ol className="timeline">
+            {a.events.map((e, i) => {
+              if (e.kind === "tool") {
+                const d = describe(e);
+                return (
+                  <li key={i} className="ev ev-tool">
+                    <Icon name="tool" />
+                    <div>
+                      <b>{d.title}</b>
+                      {d.detail && <span className="ev-detail">{d.detail}</span>}
+                    </div>
+                  </li>
+                );
+              }
+              if (e.kind === "text")
+                return (
+                  <li key={i} className="ev ev-say">
+                    <Icon name="say" />
+                    <p>{e.text}</p>
+                  </li>
+                );
+              return (
+                <li key={i} className={`ev ev-end${e.ok ? "" : " ev-bad"}`}>
+                  <Icon name={e.ok ? "finish" : "failed"} />
+                  <div>
+                    <b>{e.ok ? "Finished" : "Stopped with an error"}</b>
+                    <span className="ev-detail">
+                      {e.seconds !== undefined && `${e.seconds}s`}
+                      {e.error}
+                    </span>
+                  </div>
+                </li>
+              );
+            })}
+            {live && a.attempt === attempts.length && (
+              <li className="ev ev-live" ref={end}>
+                <Icon name="running" />
+                <span>Working…</span>
+              </li>
+            )}
+          </ol>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function OutputView({ detail: d }: { detail: StepDetail }) {
+  const [json, setJson] = useState(false);
+  const value = d.gate && d.output === undefined ? d.gate.show : d.output;
+  const decision = d.gate && d.output && typeof d.output === "object" ? (d.output as { approved: unknown; edited: boolean; note: string | null }) : undefined;
+  return (
+    <div className="output">
+      <div className="output-bar">
+        {decision && <span className="muted">{decision.edited ? "Approved with your edits" : "Approved as shown"}{decision.note ? ` · note: ${decision.note}` : ""}</span>}
+        <button className="link" onClick={() => setJson(!json)}>
+          {json ? "Show as document" : "Show JSON"}
+        </button>
+      </div>
+      {json ? <JsonView value={value} /> : <DocumentView value={decision ? decision.approved : value} />}
+    </div>
+  );
+}
+
+function Checks({ detail: d }: { detail: StepDetail }) {
+  const trace = Array.isArray(d.playbook_trace) ? (d.playbook_trace as { step: string; status: string; reason?: string }[]) : [];
+  return (
+    <div className="checks">
+      {trace.length > 0 && (
+        <>
+          <h3>Playbook steps</h3>
+          <ol className="trace">
+            {trace.map((t, i) => (
+              <li key={i} className={`trace-${t.status}`}>
+                <Icon name={t.status === "done" ? "done" : "pending"} />
+                <div>
+                  <b>{t.step}</b> <span className="muted">{t.status}</span>
+                  {t.reason && <p>{t.reason}</p>}
+                </div>
               </li>
             ))}
           </ol>
-        </Section>
-      ))}
-      {d.output !== undefined && (
-        <Section title="Output">
-          <JsonView value={d.output} />
-        </Section>
-      )}
-      {d.gate && d.state !== "awaiting_approval" && (
-        <Section title="What the gate showed" open={false}>
-          <p>{d.gate.prompt}</p>
-          <JsonView value={d.gate.show} />
-        </Section>
+        </>
       )}
       {d.rejected.map((r) => (
-        <Section key={r.attempt} title={`Rejected answer, attempt ${r.attempt}`} open={false}>
+        <details key={r.attempt} className="rejected">
+          <summary>Answer rejected on attempt {r.attempt}</summary>
           <JsonView value={r.answer} />
-        </Section>
+        </details>
       ))}
-      {d.playbook_trace !== undefined && (
-        <Section title="Playbook trace" open={false}>
-          <JsonView value={d.playbook_trace} />
-        </Section>
-      )}
       {d.toolbox_calls.length > 0 && (
-        <Section title={`Toolbox calls (${d.toolbox_calls.length})`} open={false}>
+        <>
+          <h3>Toolbox calls</h3>
           <JsonView value={d.toolbox_calls} />
-        </Section>
+        </>
       )}
-      <Section title={`Log (${d.log.length})`} open={false}>
-        <ol className="log">
-          {d.log.map((e, i) => {
-            const { at, event, ...rest } = e;
-            return (
-              <li key={i}>
-                <span className="muted mono">{new Date(at).toLocaleTimeString()}</span> <b>{event}</b>{" "}
-                {Object.keys(rest).length > 0 && <span className="mono muted">{JSON.stringify(rest)}</span>}
-              </li>
-            );
-          })}
-        </ol>
-      </Section>
-      <Section title={`Files (${d.files.length})`} open={false}>
-        <ul className="files">
-          {d.files.map((f) => (
-            <li key={f.name}>
-              <a className="mono" target="_blank" rel="noreferrer" href={`/api/runs/${runId}/file?path=${encodeURIComponent(d.path)}&name=${encodeURIComponent(f.name)}`}>
-                {f.name}
-              </a>{" "}
-              <span className="muted">{f.bytes.toLocaleString()} B</span>
-            </li>
-          ))}
-        </ul>
-      </Section>
-    </>
+    </div>
   );
 }
 
-function GateEditor({ runId, path, prompt, show }: { runId: string; path: string; prompt: string; show: unknown }) {
-  const isText = typeof show === "string";
-  const original = isText ? (show as string) : JSON.stringify(show, null, 2);
-  const [text, setText] = useState(original);
-  const [note, setNote] = useState("");
-  const [error, setError] = useState<string>();
-  const [busy, setBusy] = useState(false);
-
-  let parsed: unknown = text;
-  let parseError: string | undefined;
-  if (!isText) {
-    try {
-      parsed = JSON.parse(text);
-    } catch (e) {
-      parseError = (e as Error).message;
-    }
-  }
-  const changed = text !== original;
-
-  async function decide(approve: boolean) {
-    setBusy(true);
-    setError(undefined);
-    try {
-      if (approve) await post(`/api/runs/${runId}/approve`, { path, ...(changed ? { edited: parsed } : {}), ...(note.trim() ? { note: note.trim() } : {}) });
-      else await post(`/api/runs/${runId}/reject`, { path, note });
-    } catch (e) {
-      setError((e as Error).message);
-    } finally {
-      setBusy(false);
-    }
-  }
-
+function Log({ detail: d }: { detail: StepDetail }) {
+  if (d.log.length === 0) return <p className="muted">Nothing logged yet.</p>;
   return (
-    <section className="gate card" aria-label="Gate">
-      <h3>Your decision</h3>
-      <p className="gate-prompt">{prompt}</p>
-      <label>
-        <span>
-          {isText ? "Content (Markdown)" : "Content (JSON)"} {changed && <span className="hint">edited</span>}
-        </span>
-        <textarea name="gate-content" className="mono" rows={Math.min(30, original.split("\n").length + 2)} value={text} onChange={(e) => setText(e.target.value)} spellCheck={isText} />
-      </label>
-      {parseError && <p className="error">Not valid JSON: {parseError}</p>}
-      <label>
-        <span>
-          Note <span className="muted">(required to reject)</span>
-        </span>
-        <input name="gate-note" value={note} onChange={(e) => setNote(e.target.value)} />
-      </label>
-      {error && <p className="error">{error}</p>}
-      <div className="actions">
-        <button className="primary" disabled={busy || parseError !== undefined} onClick={() => decide(true)}>
-          {changed ? "Approve with edits" : "Approve"}
-        </button>
-        <button className="danger" disabled={busy || !note.trim()} onClick={() => decide(false)}>
-          Reject
-        </button>
-        {changed && (
-          <button disabled={busy} onClick={() => setText(original)}>
-            Undo edits
-          </button>
-        )}
-      </div>
-    </section>
+    <ol className="log">
+      {d.log.map((e, i) => {
+        const { at, event, ...rest } = e;
+        return (
+          <li key={i}>
+            <time className="mono">{new Date(at).toLocaleTimeString()}</time>
+            <b>{event.replace(/_/g, " ")}</b>
+            {Object.keys(rest).length > 0 && <span className="mono muted">{JSON.stringify(rest)}</span>}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+function Files({ runId, detail: d }: { runId: string; detail: StepDetail }) {
+  if (d.files.length === 0) return <p className="muted">No files yet.</p>;
+  return (
+    <ul className="files">
+      {d.files.map((f) => (
+        <li key={f.name}>
+          <a className="mono" target="_blank" rel="noreferrer" href={`/api/runs/${runId}/file?path=${encodeURIComponent(d.path)}&name=${encodeURIComponent(f.name)}`}>
+            {f.name}
+          </a>
+          <span className="muted">{f.bytes.toLocaleString()} bytes</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function EmptyState({ title, body }: { title: string; body: string }) {
+  return (
+    <div className="empty">
+      <h3>{title}</h3>
+      <p>{body}</p>
+    </div>
   );
 }

@@ -9,6 +9,7 @@ export const StepStatus = z.strictObject({
   state: StepState,
   attempts: z.number().int().nonnegative(),
   error: z.string().optional(),
+  started_at: z.string().optional(),
   updated_at: z.string(),
 });
 export type StepStatus = z.infer<typeof StepStatus>;
@@ -119,8 +120,13 @@ export class RunStore {
     return readJson(file, StepStatus);
   }
 
-  setStatus(path: string, status: Omit<StepStatus, "updated_at">): void {
-    writeJsonAtomic(join(this.stepDir(path), "status.json"), { ...status, updated_at: now() });
+  // started_at marks when the step began its current run (or when a gate opened); it is kept
+  // until the step finishes, so the UI can show how long a step took.
+  setStatus(path: string, status: Omit<StepStatus, "updated_at" | "started_at">): void {
+    const prev = existsSync(join(this.dir, "steps", path, "status.json")) ? this.status(path) : undefined;
+    const active = (s?: StepState) => s === "running" || s === "awaiting_approval";
+    const started_at = active(status.state) && !active(prev?.state) ? now() : (prev?.started_at ?? (active(status.state) ? now() : undefined));
+    writeJsonAtomic(join(this.stepDir(path), "status.json"), { ...status, ...(started_at ? { started_at } : {}), updated_at: now() });
   }
 
   output(path: string): unknown {
