@@ -7,17 +7,15 @@ import { Icon, StateBadge } from "./ui.tsx";
 
 type Theme = "light" | "dark";
 
+// Dark is the default, as in the owner's reference (DESIGN.md); the choice is remembered.
 function useTheme(): [Theme, () => void] {
-  const initial = (): Theme => {
+  const [theme, setTheme] = useState<Theme>(() => {
     try {
-      const saved = localStorage.getItem("pf-theme");
-      if (saved === "light" || saved === "dark") return saved;
+      return localStorage.getItem("pf-theme") === "light" ? "light" : "dark";
     } catch {
-      // storage blocked; follow the system
+      return "dark";
     }
-    return matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-  };
-  const [theme, setTheme] = useState<Theme>(initial);
+  });
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
   }, [theme]);
@@ -40,38 +38,45 @@ export function App() {
   const runs = useSnapshot<RunSummary[]>("/api/events");
   const waiting = (runs.data ?? []).filter((r) => r.open_gate);
   const run = /^\/runs\/([^/]+)\/?(.*)$/.exec(hash);
-  const section = hash.startsWith("/toolbox") ? "toolbox" : "runs";
+  const section = hash.startsWith("/toolbox") ? "toolbox" : hash.startsWith("/new") ? "new" : "runs";
   return (
     <div className="shell">
-      <header className="topbar">
+      <aside className="sidebar">
         <a className="brand" href="#/">
           Product Factory
         </a>
-        <nav aria-label="Main">
+        <nav aria-label="Main" className="side-nav">
+          <a href="#/new" aria-current={section === "new" ? "page" : undefined}>
+            <Icon name="plus" /> New run
+          </a>
           <a href="#/" aria-current={section === "runs" ? "page" : undefined}>
-            Runs
+            <Icon name="runs" /> Runs
           </a>
           <a href="#/toolbox" aria-current={section === "toolbox" ? "page" : undefined}>
-            Toolbox
+            <Icon name="tool" /> Toolbox
           </a>
         </nav>
-        <div className="topbar-end">
+        <div className="side-end">
           {waiting.length > 0 && (
             <a className="needs-you" href={`#/runs/${waiting[0]!.run_id}/${waiting[0]!.open_gate}`}>
               <Icon name="gate" />
-              {waiting.length} {waiting.length === 1 ? "decision" : "decisions"} waiting
+              <span>
+                {waiting.length} {waiting.length === 1 ? "decision" : "decisions"} waiting
+              </span>
             </a>
           )}
-          <button className="icon-button" onClick={toggleTheme} aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>
-            <Icon name={theme === "dark" ? "sun" : "moon"} />
+          <button className="side-button" onClick={toggleTheme} aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>
+            <Icon name={theme === "dark" ? "sun" : "moon"} /> {theme === "dark" ? "Light theme" : "Dark theme"}
           </button>
         </div>
-      </header>
-      <main>
+      </aside>
+      <main className="main">
         {run ? (
           <RunPage key={run[1]} runId={run[1]!} selected={decodeURIComponent(run[2] ?? "")} />
         ) : section === "toolbox" ? (
           <ToolboxPage />
+        ) : section === "new" ? (
+          <StartRun />
         ) : (
           <RunsPage runs={runs.data} error={runs.error} />
         )}
@@ -84,61 +89,68 @@ function RunsPage({ runs, error }: { runs?: RunSummary[] | undefined; error?: st
   const waiting = (runs ?? []).filter((r) => r.open_gate);
   const others = (runs ?? []).filter((r) => !r.open_gate);
   return (
-    <div className="home">
-      <div className="home-main">
-        <h1>Runs</h1>
-        {error && !runs && <p className="error">Lost the connection to the server: {error}</p>}
-        {waiting.length > 0 && (
-          <section className="waiting" aria-labelledby="waiting-title">
-            <h2 id="waiting-title">Waiting for your decision</h2>
-            <ul>
-              {waiting.map((r) => (
+    <div className="page">
+      <header className="page-head">
+        <div>
+          <h1>Runs</h1>
+          <p className="muted">Every flow you started, newest first.</p>
+        </div>
+        <a className="button primary" href="#/new">
+          <Icon name="plus" /> New run
+        </a>
+      </header>
+      {error && !runs && <p className="error">Lost the connection to the server: {error}</p>}
+      {waiting.length > 0 && (
+        <section className="waiting" aria-labelledby="waiting-title">
+          <h2 id="waiting-title" className="gradient-text">
+            Waiting for your decision
+          </h2>
+          <ul>
+            {waiting.map((r) => (
+              <li key={r.run_id}>
+                <a className="waiting-item" href={`#/runs/${r.run_id}/${r.open_gate}`}>
+                  <span className="gate-mark small">
+                    <Icon name="gate" />
+                  </span>
+                  <span>
+                    <b>
+                      {r.flow} › {r.open_gate}
+                    </b>
+                    <span className="muted">
+                      {" "}
+                      · waiting since {ago(r.updated_at)} · <span className="mono">{r.run_id}</span>
+                    </span>
+                  </span>
+                  <span className="waiting-cta">Review</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {!runs ? (
+        <p className="loading">Loading runs…</p>
+      ) : runs.length === 0 ? (
+        <EmptyState title="No runs yet" body="Start a flow from New run. Its steps appear here while it works." />
+      ) : (
+        others.length > 0 && (
+          <section className="list-card" aria-labelledby="all-title">
+            <h2 id="all-title">{waiting.length > 0 ? "Other runs" : "All runs"}</h2>
+            <ul className="run-rows">
+              {others.map((r) => (
                 <li key={r.run_id}>
-                  <a className="waiting-item" href={`#/runs/${r.run_id}/${r.open_gate}`}>
-                    <span className="gate-mark small">
-                      <Icon name="gate" />
-                    </span>
-                    <span>
-                      <b>
-                        {r.flow} › {r.open_gate}
-                      </b>
-                      <span className="muted">
-                        {" "}
-                        · waiting since {ago(r.updated_at)} · <span className="mono">{r.run_id}</span>
-                      </span>
-                    </span>
-                    <span className="waiting-cta">Review</span>
+                  <a className="run-row" href={`#/runs/${r.run_id}`} data-run={r.run_id}>
+                    <span className="run-row-flow">{r.flow}</span>
+                    <StateBadge state={r.state} />
+                    <span className="muted">{r.driver_pid !== undefined ? "working now" : `updated ${ago(r.updated_at)}`}</span>
+                    <span className="mono muted run-row-id">{r.run_id}</span>
                   </a>
                 </li>
               ))}
             </ul>
           </section>
-        )}
-        {!runs ? (
-          <p className="loading">Loading runs…</p>
-        ) : runs.length === 0 ? (
-          <EmptyState title="No runs yet" body="Start a flow with the form on this page. Its steps appear here while it works." />
-        ) : (
-          others.length > 0 && (
-            <section aria-labelledby="all-title">
-              <h2 id="all-title">{waiting.length > 0 ? "Other runs" : "All runs"}</h2>
-              <ul className="run-rows">
-                {others.map((r) => (
-                  <li key={r.run_id}>
-                    <a className="run-row" href={`#/runs/${r.run_id}`} data-run={r.run_id}>
-                      <span className="run-row-flow">{r.flow}</span>
-                      <StateBadge state={r.state} />
-                      <span className="muted">{r.driver_pid !== undefined ? "working now" : `updated ${ago(r.updated_at)}`}</span>
-                      <span className="mono muted run-row-id">{r.run_id}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )
-        )}
-      </div>
-      <StartRun />
+        )
+      )}
     </div>
   );
 }
@@ -186,35 +198,43 @@ function StartRun() {
 
   const current = flows?.find((f) => f.id === flow);
   return (
-    <aside className="side-card start">
-      <h2>Start a flow</h2>
-      {!flows ? (
-        <p className="loading">Loading flows…</p>
-      ) : flows.length === 0 ? (
-        <p className="muted">No flows exist yet.</p>
-      ) : (
-        <>
-          <label className="field">
-            <span className="field-label">Flow</span>
-            <select value={flow} onChange={(e) => pick(flows.find((f) => f.id === e.target.value)!)} name="flow">
+    <div className="page narrow">
+      <header className="page-head center">
+        <div>
+          <h1>
+            Start a new <span className="gradient-text">run</span>
+          </h1>
+          <p className="muted">Pick a flow and give it its input. You can watch every step and decide at each gate.</p>
+        </div>
+      </header>
+      <section className="list-card start">
+        {!flows ? (
+          <p className="loading">Loading flows…</p>
+        ) : flows.length === 0 ? (
+          <p className="muted">No flows exist yet.</p>
+        ) : (
+          <>
+            <div className="flow-picks" role="radiogroup" aria-label="Flow">
               {flows.map((f) => (
-                <option key={f.id} value={f.id}>
-                  {f.id}
-                </option>
+                <button key={f.id} role="radio" aria-checked={f.id === flow} className="flow-pick" onClick={() => pick(f)} data-flow={f.id}>
+                  <b>{f.name}</b>
+                  <span className="muted small">{f.description}</span>
+                  <span className="mono muted small">{f.root}</span>
+                </button>
               ))}
-            </select>
-          </label>
-          {current && <p className="muted small">{current.description}</p>}
-          <label className="field">
-            <span className="field-label">Input (JSON)</span>
-            <textarea name="input" value={input} onChange={(e) => setInput(e.target.value)} rows={8} spellCheck={false} className="mono" />
-          </label>
-          <button className="primary" onClick={start} disabled={busy || !flow}>
-            {busy ? "Starting…" : `Start ${current?.name ?? "flow"}`}
-          </button>
-        </>
-      )}
-      {error && <p className="error">{error}</p>}
-    </aside>
+            </div>
+            <label className="field">
+              <span className="field-label">Input (JSON)</span>
+              <textarea name="input" value={input} onChange={(e) => setInput(e.target.value)} rows={8} spellCheck={false} className="mono" />
+            </label>
+            <button className="primary start-button" onClick={start} disabled={busy || !flow}>
+              <Icon name="plus" />
+              {busy ? "Starting…" : `Start ${current?.name ?? "flow"}`}
+            </button>
+          </>
+        )}
+        {error && <p className="error">{error}</p>}
+      </section>
+    </div>
   );
 }

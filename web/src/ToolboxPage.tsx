@@ -6,7 +6,8 @@ import { StateBadge } from "./ui.tsx";
 
 export function ToolboxPage() {
   const [view, setView] = useState<ToolboxView>();
-  const [selected, setSelected] = useState<ToolRow>();
+  const [picked, setSelected] = useState<ToolRow>();
+  const selected = picked ?? view?.tools[0];
   const [message, setMessage] = useState<string>();
   const [error, setError] = useState<string>();
 
@@ -70,7 +71,7 @@ export function ToolboxPage() {
               </li>
             ))}
           </ul>
-          {selected ? <ToolPanel key={`${selected.root}:${selected.ref}`} row={selected} onAct={act} /> : <EmptyState title="Pick a tool" body="Its code, tests, and recent runs show here." />}
+          {selected && <ToolPanel key={`${selected.root}:${selected.ref}`} row={selected} onAct={act} />}
         </div>
       )}
     </div>

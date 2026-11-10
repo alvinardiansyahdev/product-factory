@@ -57,11 +57,12 @@ try {
 
   // Start
   await page.goto(BASE);
-  await page.waitForSelector("select[name=flow] option[value='toy/toy']");
-  await page.select("select[name=flow]", "toy/toy");
+  await page.click(".side-nav a[href='#/new']");
+  await page.waitForSelector(".flow-pick[data-flow='toy/toy']");
+  await page.click(".flow-pick[data-flow='toy/toy']");
   const prefilled = await page.$eval("textarea[name=input]", (el) => (el as HTMLTextAreaElement).value);
   check("start form prefilled with the flow's example input", prefilled.includes("Freelancers lose money"));
-  await page.click("button.primary");
+  await page.click("button.start-button");
   runId = await waitFor("run page", async () => /#\/runs\/([^/]+)/.exec(page.url())?.[1], 10_000);
   console.log(`run ${runId}`);
 

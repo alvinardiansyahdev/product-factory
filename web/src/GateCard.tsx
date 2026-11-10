@@ -48,7 +48,7 @@ export function GateCard({ runId, path, prompt, show }: { runId: string; path: s
           <Icon name="gate" />
         </span>
         <div>
-          <h2 id="gate-title">Needs your decision</h2>
+          <h2 id="gate-title" className="gradient-text">Needs your decision</h2>
           <p className="gate-prompt">{prompt}</p>
         </div>
       </header>
