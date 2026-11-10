@@ -125,10 +125,13 @@ Findings:
 
 ## M5 — Skill Forge (Flow S)
 - [ ] Forge agents: skill-architect, source-scout, source-vetter, knowledge-extractor, skill-smith, skill-auditor
+  - [x] Gen-0 playbooks and role prompts (draft); output schemas SkillScope, SourceCandidates, VettedSourcePack, KnowledgeItems, SkillDraft, SkillAudit
+  - [x] Gen-0 forge skills: all 10 drafted and passing the sourcing bar; owner review pending
 - [ ] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user. Owner decision 2026-11-10: gen-0 meets the full sourcing bar (≥ 10 sources, ≥ 3 types, ≥ 2 quotes per rule), not a lighter one
 - [ ] Heuristic tiers need source-vetter or owner confirmation before backing a claim (ADR 0002 amendment, owner approved 2026-11-10)
 - [ ] `flows/flow-s.yaml`
-- [ ] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`
+- [x] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`; T5 Sources never count as backing
+- [x] Playbook trace lint: every Procedure step cites rules of Skills the agent owns, or `[HOUSE]`
 - [ ] Eval harness `pf eval <agent>`; results by date, model, and content hashes
 - [ ] Labelling screen for user ground truth
 - [ ] **Acceptance**: pilot skill `evidence-tiers` forged end to end, meets the sourcing bar, its evals pass, user approved

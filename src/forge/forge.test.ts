@@ -3,6 +3,8 @@ import { htmlToPage } from "../sources/web.ts";
 import type { Source } from "../sources/model.ts";
 import { checkSourcingBar, renderTrace, type SkillArtifact } from "./lint.ts";
 import { findQuote, normalize, parseRules, type KnowledgeItem } from "./skillpack.ts";
+import { checkPlaybook, parsePlaybookSteps } from "./playbook.ts";
+import type { Agent, Skill } from "../core/agents.ts";
 
 describe("verbatim quotes", () => {
   const segs = [
@@ -99,5 +101,42 @@ describe("web pages", () => {
     expect(page.published).toBe("2023-05-01");
     expect(page.segments.map((s) => s.locator)).toEqual(["¶1 (§Grading evidence)", "¶2 (§Downgrading)", "¶3 (§Downgrading)", "¶4 (§Downgrading)"]);
     expect(page.segments.map((s) => s.text).join(" ")).not.toMatch(/Home \| About|Copyright/);
+  });
+});
+
+describe("playbook trace", () => {
+  const body = `## Procedure
+
+### S1. Find who is behind each Source
+Read laterally.
+Uses: vetting R1, R3; tiers R2
+
+### S2. Write the decision
+Uses: [HOUSE]
+
+### S3. Guess
+No uses line.
+
+## Decision rules
+`;
+  const skill = (name: string, rules: string): Skill => ({ front: { name, status: "draft", summary: "s", source_directions: "d" }, body: `## Rules\n${rules}`, dir: "/x" });
+  const skills = new Map([["vetting", skill("vetting", "### R1. A\nEvidence: [HOUSE]\n### R3. B\nEvidence: [HOUSE]\n")], ["tiers", skill("tiers", "### R1. C\nEvidence: [HOUSE]\n")]]);
+  const agent = (mandatory: string[]) =>
+    ({ contract: { name: "vetter", skills: ["vetting", "tiers"] }, playbook: { front: { agent: "vetter", status: "draft", mandatory_steps: mandatory }, body }, rolePrompt: "", dir: "/x" }) as unknown as Agent;
+
+  it("parses steps with the Skill rules they use", () => {
+    expect(parsePlaybookSteps(body)).toEqual([
+      { id: "S1", title: "Find who is behind each Source", uses: [{ skill: "vetting", rule: "R1" }, { skill: "vetting", rule: "R3" }, { skill: "tiers", rule: "R2" }], house: false },
+      { id: "S2", title: "Write the decision", uses: [], house: true },
+      { id: "S3", title: "Guess", uses: [], house: false },
+    ]);
+  });
+
+  it("flags untraced steps, unknown rules, and mandatory steps that do not exist", () => {
+    expect(checkPlaybook(agent(["S1", "S9"]), skills)).toEqual([
+      "S1: tiers has no rule R2",
+      "S3: needs a 'Uses:' line citing Skill rules or [HOUSE]",
+      "mandatory step S9 is not a Procedure step",
+    ]);
   });
 });

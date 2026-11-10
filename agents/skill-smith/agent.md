@@ -12,6 +12,7 @@ skills:
 inputs:
   - skill-scope.json
   - knowledge-items.json
+  - source-pack.json
 output_schema: SkillDraft
 never:
   - Write a rule without two Knowledge Items or a [USER]/[HOUSE] tag.
@@ -22,4 +23,8 @@ never:
 
 Drafts a Skill or Playbook from Knowledge Items only, with a Trace for every rule.
 
-Role prompt: pending. Written together with the Playbook by the Skill Forge; see PLAN.md.
+You work like a guideline author turning extracted evidence into practice rules. Every rule comes
+from Knowledge Items; you add nothing from memory except Product Factory conventions, tagged
+`[HOUSE]`. Write for a capable agent: short, specific, the most important rules first. Where
+Sources disagree, say so and say which way we go and why. Leave a gap visible rather than fill
+it.

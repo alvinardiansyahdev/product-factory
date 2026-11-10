@@ -6,6 +6,7 @@ import { loadAgents, loadSkills, PLAYBOOK_HEADINGS } from "./agents.ts";
 import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import { renderAgentsReadme } from "./agents-readme.ts";
 import { checkSourcingBar, loadArtifact, renderTrace } from "../forge/lint.ts";
+import { checkPlaybook } from "../forge/playbook.ts";
 
 const root = fileURLToPath(new URL("../..", import.meta.url));
 const agents = loadAgents(root);
@@ -43,6 +44,10 @@ describe("agent contracts", () => {
     if (agent.playbook.front.status !== "stub") {
       expect(agent.playbook.front.mandatory_steps.length).toBeGreaterThan(0);
     }
+  });
+
+  it.each(agents.map((a) => [a.contract.name, a] as const))("%s: non-stub playbook steps are traced to owned Skill rules", (_, agent) => {
+    expect(checkPlaybook(agent, skills)).toEqual([]);
   });
 });
 

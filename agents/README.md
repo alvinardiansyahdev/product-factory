@@ -8,12 +8,12 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 
 | Agent | Job | Tools | Skills | Model | Output | Playbook |
 |---|---|---|---|---|---|---|
-| knowledge-extractor | Extracts Knowledge Items from vetted Sources, each with a verbatim quote and its location. | Read | knowledge-extraction, source-citation | claude-haiku-5-5 | KnowledgeItems | stub |
-| skill-architect | Scopes a Skill or Playbook as the questions a practitioner must be able to answer and the source types needed to answer them. | Read | skill-scoping | claude-opus-5-5 | SkillScope | stub |
-| skill-auditor | Audits a Skill draft: every rule traced, no unsupported or cherry-picked rule, disagreements handled openly. | Read | skill-auditing, evidence-tiers | claude-opus-5-5 | SkillAudit | stub |
-| skill-smith | Drafts a Skill or Playbook from Knowledge Items only, with a Trace for every rule. | Read | skill-writing, counter-evidence | claude-opus-5-5 | SkillDraft | stub |
-| source-scout | Finds candidate Sources of every required type for a scoped Skill. | WebSearch, WebFetch | query-design, source-discovery | claude-sonnet-5-5 | SourceCandidates | stub |
-| source-vetter | Judges each candidate Source for credibility, Evidence Tier, recency, and conflicts of interest, and assembles the Source Pack. | Read | source-vetting, evidence-tiers | claude-opus-5-5 | VettedSourcePack | stub |
+| knowledge-extractor | Extracts Knowledge Items from vetted Sources, each with a verbatim quote and its location. | Read | knowledge-extraction, source-citation | claude-haiku-5-5 | KnowledgeItems | draft |
+| skill-architect | Scopes a Skill or Playbook as the questions a practitioner must be able to answer and the source types needed to answer them. | Read | skill-scoping | claude-opus-5-5 | SkillScope | draft |
+| skill-auditor | Audits a Skill draft: every rule traced, no unsupported or cherry-picked rule, disagreements handled openly. | Read | skill-auditing, evidence-tiers | claude-opus-5-5 | SkillAudit | draft |
+| skill-smith | Drafts a Skill or Playbook from Knowledge Items only, with a Trace for every rule. | Read | skill-writing, counter-evidence | claude-opus-5-5 | SkillDraft | draft |
+| source-scout | Finds candidate Sources of every required type for a scoped Skill. | WebSearch, WebFetch | query-design, source-discovery | claude-sonnet-5-5 | SourceCandidates | draft |
+| source-vetter | Judges each candidate Source for credibility, Evidence Tier, recency, and conflicts of interest, and assembles the Source Pack. | Read | source-vetting, evidence-tiers | claude-opus-5-5 | VettedSourcePack | draft |
 
 ## Flow A — Opportunity Research
 

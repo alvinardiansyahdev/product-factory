@@ -1,4 +1,5 @@
 import type { z } from "zod";
+import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "./forge.ts";
 
 // Output schemas named by agent contracts. `null` means the schema is not designed yet; the
 // milestone that first runs the agent must replace it (flow lint refuses agents with a null
@@ -32,10 +33,10 @@ export const OUTPUT_SCHEMAS: Record<string, z.ZodType | null> = {
   PromoCheck: null,
   LaunchKitCopy: null,
   // Flow S — M5
-  SkillScope: null,
-  SourceCandidates: null,
-  VettedSourcePack: null,
-  KnowledgeItems: null,
-  SkillDraft: null,
-  SkillAudit: null,
+  SkillScope,
+  SourceCandidates,
+  VettedSourcePack,
+  KnowledgeItems,
+  SkillDraft,
+  SkillAudit,
 };
