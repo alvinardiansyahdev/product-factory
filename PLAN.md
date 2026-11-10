@@ -129,7 +129,7 @@ Findings:
   - [x] Gen-0 forge skills: all 10 drafted and passing the sourcing bar; owner review pending
 - [ ] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user. Owner decision 2026-11-10: gen-0 meets the full sourcing bar (≥ 10 sources, ≥ 3 types, ≥ 2 quotes per rule), not a lighter one
 - [ ] Heuristic tiers need source-vetter or owner confirmation before backing a claim (ADR 0002 amendment, owner approved 2026-11-10)
-- [ ] `flows/flow-s.yaml`
+- [x] `flows/flow-s.yaml`: scope → gate → discover → gather (script) → vet → Source Pack gate → extract → verbatim check (script) → draft → render + bar (script) → audit → owner review gate → publish (script); end-to-end test with fake agents and network. Pilot input: `flows/flow-s.evidence-tiers.json`
 - [x] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`; T5 Sources never count as backing
 - [x] Playbook trace lint: every Procedure step cites rules of Skills the agent owns, or `[HOUSE]`
 - [ ] Eval harness `pf eval <agent>`; results by date, model, and content hashes

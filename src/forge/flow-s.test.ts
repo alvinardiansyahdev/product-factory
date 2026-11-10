@@ -1,0 +1,171 @@
+import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import type { AgentInvoker, AgentRequest, AgentResponse } from "../core/agent-call.ts";
+import { loadAgent, loadSkills } from "../core/agents.ts";
+import { decideGate, resumeRun, startRun, type RunnerDeps } from "../core/runner.ts";
+import { RunStore } from "../core/state.ts";
+import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
+import type { Http } from "../sources/http.ts";
+import { forgeChecks, forgeScripts } from "./flow-s.ts";
+import { checkSourcingBar, loadArtifact } from "./lint.ts";
+
+const repo = fileURLToPath(new URL("../..", import.meta.url));
+const SKILL = "pilot-skill";
+
+// Ten Sources: four papers, three practitioner pages, three videos; each says two things.
+const pages = Array.from({ length: 7 }, (_, i) => ({
+  url: `https://example.org/source-${i + 1}`,
+  kind: i < 4 ? ("paper" as const) : ("web_page" as const),
+  claims: [`Finding ${i + 1}A: a written scope reduces disputes between freelancers and clients in study ${i + 1}.`, `Finding ${i + 1}B: deposits paid up front protect a freelancer's cash flow according to source ${i + 1}.`],
+}));
+const videos = ["vid00000001", "vid00000002", "vid00000003"].map((id, i) => ({
+  id,
+  claims: [`so in my practice number ${i + 8} the scope document is what saves you from arguments later on`, `and i always take a deposit first number ${i + 8} because it keeps the cash coming in`],
+}));
+const html = (title: string, claims: string[]) =>
+  `<html><head><title>${title}</title></head><body><article><h1>${title}</h1>${claims.map((c) => `<p>${c} ${"Context sentence that keeps this paragraph long enough to read as an article. ".repeat(3)}</p>`).join("")}</article></body></html>`;
+
+const http: Http = {
+  get: async (url) => {
+    const p = pages.find((x) => x.url === url);
+    if (!p) return { status: 404, contentType: "text/html", body: Buffer.from("") };
+    return { status: 200, contentType: "text/html", body: Buffer.from(html(`Source ${p.url.slice(-1)} on scope and deposits`, p.claims)) };
+  },
+};
+const transcript = async (id: string) => {
+  const v = videos.find((x) => x.id === id)!;
+  return { video_id: id, title: `Practitioner talk ${id}`, channel: "Practitioner channel", language: "en", automatic: true, segments: v.claims.map((text, i) => ({ locator: `0${i}:00`, text })) };
+};
+
+let tmp: string;
+let root: string;
+let workspace: string;
+let script: AgentResponse[];
+let calls: AgentRequest[];
+const invoke: AgentInvoker = async (req) => {
+  calls.push(req);
+  const next = script.shift();
+  if (!next) throw new Error("no scripted agent response left");
+  return next;
+};
+const ok = (agent: string, result: unknown): AgentResponse => ({
+  kind: "ok",
+  output: { status: "ok", playbook_trace: loadAgent(root, agent).playbook.front.mandatory_steps.map((step) => ({ step, status: "done", evidence_ids: [] })), result },
+});
+
+function deps(): RunnerDeps {
+  const scripts = forgeScripts({ root, workspace, http: () => http, keys: () => ({ contactEmail: "test@example.org" }), transcript, now: () => new Date("2026-11-10T00:00:00Z") });
+  return { root, workspace, registry: { schemas: OUTPUT_SCHEMAS, scripts, checks: forgeChecks }, invokeAgent: invoke };
+}
+
+beforeEach(() => {
+  tmp = mkdtempSync(join(tmpdir(), "pf-flow-s-"));
+  root = join(tmp, "root");
+  workspace = join(tmp, "workspace");
+  for (const d of ["agents", "skills", "flows"]) cpSync(join(repo, d), join(root, d), { recursive: true });
+  mkdirSync(workspace);
+  script = [];
+  calls = [];
+});
+afterEach(() => rmSync(tmp, { recursive: true, force: true }));
+
+const scope = {
+  skill: SKILL,
+  key_question: "How does a solo freelancer protect a project from scope disputes and late payment?",
+  task: "Setting project terms before work starts",
+  performers: "Solo freelancers in their first years",
+  setting: "Remote client work with no legal team",
+  existing_material: [],
+  practitioner_questions: ["What goes in a scope document?", "When to ask for a deposit?", "What cues signal scope creep?", "What is a good deposit size?", "What do novices get wrong?"].map((question, i) => ({ id: `Q${i + 1}`, kind: "decision", question })),
+  out_of_scope: ["Tax"],
+  source_directions: { research: ["contract studies"], practitioner_written: ["freelancer guides"], practitioner_video: ["freelancer channels"] },
+};
+
+describe("Flow S", () => {
+  it("forges a Skill end to end and publishes it only after the owner approves", async () => {
+    const d = deps();
+    const runId = startRun(join(root, "flows", "flow-s.yaml"), { skill: SKILL, purpose: "test" }, d);
+    const store = RunStore.open(workspace, runId);
+
+    script = [ok("skill-architect", scope)];
+    expect(await resumeRun(runId, d)).toBe("waiting_for_gate");
+    decideGate(d, runId, "approve-scope", { approve: true });
+
+    const candidates = {
+      queries: [],
+      candidates: [
+        ...pages.map((p) => ({ title: p.url, url: p.url, kind: p.kind, publisher: null, found_via: "web search", question_ids: ["Q1"], why: "on topic" })),
+        ...videos.map((v) => ({ title: v.id, url: `https://www.youtube.com/watch?v=${v.id}`, kind: "video", publisher: null, found_via: "youtube", question_ids: ["Q2"], why: "practitioner" })),
+        { title: "dead link", url: "https://example.org/missing", kind: "web_page", publisher: null, found_via: "web search", question_ids: ["Q1"], why: "x" },
+      ],
+      owner_requests: [],
+      gaps: [],
+    };
+    script = [ok("source-scout", candidates)];
+    const ids = Array.from({ length: 10 }, (_, i) => `S${String(i + 1).padStart(3, "0")}`);
+    const vetted = { decisions: ids.map((source_id, i) => ({ source_id, decision: "include", tier: i < 4 ? "T3" : "T4", who: "author", lateral_check: "ok", conflicts: null, recency: null, reason: "credible on this topic" })), gaps: [] };
+    script.push(ok("source-vetter", vetted));
+    expect(await resumeRun(runId, d)).toBe("waiting_for_gate");
+    const gather = store.output("gather") as { pack: unknown[]; texts: Record<string, string>; errors: string[] };
+    expect(gather.pack).toHaveLength(10);
+    expect(gather.texts["S008.md"]).toMatch(/\[00:00\] so in my practice/);
+    expect(gather.errors.join()).toMatch(/missing.*404/);
+    expect(store.output("apply-vetting")).toMatchObject({ summary: { meets_bar: true, coverage: { research: 4, practitioner_written: 3, practitioner_video: 3 } } });
+    decideGate(d, runId, "approve-pack", { approve: true });
+
+    const claims = [...pages.map((p) => p.claims), ...videos.map((v) => v.claims)];
+    const extracted = {
+      items: [
+        ...claims.flatMap((pair, i) => pair.map((quote) => ({ source_id: ids[i], locator: "?", quote, point: "p", stance: "supports", question_ids: ["Q1"] }))),
+        { source_id: "S001", locator: "p.1", quote: "A sentence that no Source ever contained, invented by the model.", point: "p", stance: "supports", question_ids: ["Q1"] },
+      ],
+      unanswered_questions: ["Q4"],
+    };
+    const k = (n: number) => `K${String(n).padStart(3, "0")}`;
+    const draft = {
+      summary: "Protecting freelance projects with scope documents and deposits",
+      intro: "How freelancers set terms before work starts.",
+      rules: Array.from({ length: 5 }, (_, i) => ({ id: `R${i + 1}`, title: `Rule ${i + 1}`, text: "Do the thing.", evidence: [k(4 * i + 1), k(4 * i + 3)], tags: [] })),
+      worked_examples: ["A deposit before starting (R2)."],
+      counter_examples: ["Starting on a handshake (R1)."],
+      disagreements: [],
+      unanswered_questions: ["Q4"],
+    };
+    const audit = { rules: draft.rules.map((r) => ({ rule_id: r.id, verdict: "traced", knowledge_ids: r.evidence, reason: "quotes support it" })), critical_flaws: [], weaknesses: [], verdict: "pass" };
+    script = [ok("knowledge-extractor", extracted), ok("skill-smith", draft), ok("skill-auditor", audit)];
+    const state = await resumeRun(runId, d);
+    expect(store.run().error ?? state).toBe("waiting_for_gate");
+
+    const verified = store.output("verify-quotes") as { items: { id: string; locator: string }[]; dropped: { reason: string }[] };
+    expect(verified.items).toHaveLength(20);
+    expect(verified.items[0]!.locator).toMatch(/^¶/);
+    expect(verified.dropped).toEqual([expect.objectContaining({ reason: "quote not found verbatim" })]);
+    const bundle = store.output("review-bundle") as { markdown: string; bar: { problems: string[] } };
+    expect(bundle.bar.problems).toEqual([]);
+    expect(bundle.markdown).toContain("### R1. Rule 1\nDo the thing.\nEvidence: K001, K003");
+    expect(existsSync(join(root, "skills", SKILL))).toBe(false);
+    expect(calls.find((c) => c.agent.contract.name === "skill-auditor")!.stepDir).toBeTruthy();
+    expect(readFileSync(join(store.stepDir("audit"), "source-texts", "S001.md"), "utf8")).toContain("Finding 1A");
+
+    decideGate(d, runId, "review", { approve: true });
+    expect(await resumeRun(runId, d)).toBe("done");
+    const skill = loadSkills(root).get(SKILL)!;
+    expect(skill.front).toMatchObject({ status: "draft", generation: 1 });
+    expect(checkSourcingBar(loadArtifact(skill)).problems).toEqual([]);
+    expect(existsSync(join(workspace, "forge", SKILL, "text", "S010.json"))).toBe(true);
+  });
+
+  it("refuses to publish a draft that fails the sourcing bar", () => {
+    const work = join(workspace, "forge-runs", SKILL, "w");
+    mkdirSync(work, { recursive: true });
+    cpSync(join(repo, "skills", "evidence-tiers", "source-pack.json"), join(work, "source-pack.json"));
+    cpSync(join(repo, "skills", "evidence-tiers", "knowledge.json"), join(work, "knowledge.json"));
+    const markdown = "---\nname: x\nstatus: draft\nsummary: s\nsource_directions: d\n---\n\n## Rules\n\n### R1. Thin\nEvidence: K001\n";
+    const publish = deps().registry.scripts.forgePublish!;
+    expect(() => publish({ "work.json": work, "review.json": { skill: SKILL, markdown, audit: { verdict: "pass" } } })).toThrow(/sourcing bar fails/);
+    expect(existsSync(join(root, "skills", SKILL))).toBe(false);
+  });
+});

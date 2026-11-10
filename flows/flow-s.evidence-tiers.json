@@ -1,0 +1,7 @@
+{
+  "skill": "evidence-tiers",
+  "purpose": "Pilot: forge generation 1 of evidence-tiers through Flow S and compare it with the hand-built generation 0.",
+  "used_by": ["source-vetter", "skill-auditor"],
+  "request": "How to assign an Evidence Tier (T1-T5) to a Source: rank by study design, adjust for risk of bias and other certainty factors, and say only as much as the certainty allows. Product Factory maps the judgement onto T1 guideline/systematic review/meta-analysis, T2 RCT, T3 observational, T4 expert or practitioner, T5 community.",
+  "existing_material": []
+}

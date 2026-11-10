@@ -1,0 +1,114 @@
+name: flow-s
+description: Skill Forge. Scopes a Skill, finds and vets Sources, extracts verbatim Knowledge Items, drafts and audits the Skill, and publishes it after owner review.
+steps:
+  - id: scope
+    kind: agent
+    agent: skill-architect
+    task: Scope the Skill described in skill-request.json.
+    inputs:
+      skill-request.json: run.input
+
+  - id: approve-scope
+    kind: gate
+    prompt: Check the key question and practitioner questions. Edit them if they miss what the Skill must cover, then approve.
+    show: steps.scope.output
+
+  - id: discover
+    kind: agent
+    agent: source-scout
+    task: Find candidate Sources and write the queries for the Skill Scope in skill-scope.json.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+
+  - id: gather
+    kind: script
+    script: forgeGather
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      source-candidates.json: steps.discover.output
+
+  - id: vet
+    kind: agent
+    agent: source-vetter
+    task: Vet every Source in source-pack.json for this Skill Scope. Texts are in source-texts/.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      source-pack.json: steps.gather.output.pack
+      source-texts/: steps.gather.output.texts
+
+  - id: apply-vetting
+    kind: script
+    script: forgeApplyVetting
+    inputs:
+      work.json: steps.gather.output.work_dir
+      vetted-source-pack.json: steps.vet.output
+
+  - id: approve-pack
+    kind: gate
+    prompt: Source Pack gate. Check coverage, tiers, and exclusions. If the pack misses the bar, reject and add Sources (uploads, owner material) before forging again.
+    show: steps.apply-vetting.output.summary
+
+  - id: extract
+    kind: agent
+    agent: knowledge-extractor
+    task: Extract Knowledge Items for the Skill Scope from the Sources in source-pack.json. Texts are in source-texts/.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      source-pack.json: steps.apply-vetting.output.pack
+      source-texts/: steps.apply-vetting.output.texts
+
+  - id: verify-quotes
+    kind: script
+    script: forgeVerifyKnowledge
+    inputs:
+      work.json: steps.gather.output.work_dir
+      knowledge-items.json: steps.extract.output
+    checks: [hasKnowledge]
+
+  - id: draft
+    kind: agent
+    agent: skill-smith
+    task: Draft the Skill for skill-scope.json from the Knowledge Items in knowledge-items.json.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      knowledge-items.json: steps.verify-quotes.output.items
+      source-pack.json: steps.apply-vetting.output.pack
+    checks: [draftRuleBacking]
+
+  - id: render
+    kind: script
+    script: forgeRenderDraft
+    inputs:
+      work.json: steps.gather.output.work_dir
+      skill-scope.json: steps.approve-scope.output.approved
+      skill-draft.json: steps.draft.output
+
+  - id: audit
+    kind: agent
+    agent: skill-auditor
+    task: Audit the Skill draft in skill-draft.json against its Knowledge Items and Source texts.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      skill-draft.json: steps.draft.output
+      knowledge-items.json: steps.verify-quotes.output.items
+      source-pack.json: steps.apply-vetting.output.pack
+      source-texts/: steps.apply-vetting.output.texts
+
+  - id: review-bundle
+    kind: script
+    script: forgeReviewBundle
+    inputs:
+      rendered.json: steps.render.output
+      audit.json: steps.audit.output
+
+  - id: review
+    kind: gate
+    prompt: Review the drafted Skill, its sourcing-bar report, and the audit. Approve to publish it to skills/ as generation 1, or reject with what must change.
+    show: steps.review-bundle.output
+
+  - id: publish
+    kind: script
+    script: forgePublish
+    inputs:
+      work.json: steps.gather.output.work_dir
+      review.json: steps.review.output.approved

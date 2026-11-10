@@ -1,0 +1,268 @@
+import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { stringify } from "yaml";
+import { parseFrontmatter } from "../core/frontmatter.ts";
+import type { CheckFn, ScriptFn } from "../core/registry.ts";
+import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "../schemas/forge.ts";
+import { loadSourceKeys, sourceHttp, type SourceKeys } from "../sources/config.ts";
+import { fetchTranscript, youtubeId, type Transcript } from "../sources/fulltext.ts";
+import { addTranscript, addWebPage, fetchFullText, gatherYoutube, searchScholarly, type WebKind } from "../sources/gather.ts";
+import type { Http } from "../sources/http.ts";
+import type { Source, SourceText } from "../sources/model.ts";
+import { SourceRegistry } from "../sources/store.ts";
+import { checkSourcingBar, renderTrace, type BarReport } from "./lint.ts";
+import { findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
+
+// Flow S scripts. Agents judge and write; these do everything that must be exact: running
+// queries, fetching texts, assigning ids, checking quotes verbatim, rendering, publishing.
+// Each run works in workspace/forge-runs/<skill>/<stamp>/ until the owner approves.
+
+export type ForgeEnv = {
+  root: string;
+  workspace: string;
+  http?: () => Http;
+  keys?: () => SourceKeys;
+  transcript?: (id: string) => Promise<Transcript>;
+  now?: () => Date;
+};
+
+const PER_QUERY = { scholarly: 8, youtube: 4 } as const;
+
+export type KnowledgeWithQuestions = KnowledgeItem & { question_ids: string[] };
+
+const registryAt = (work: string) => new SourceRegistry(work, { file: "source-pack.json", textDir: join(work, "text") });
+
+export function renderSourceText(s: Source, t: SourceText): string {
+  const head = [`# ${s.id}: ${s.title}`, "", `Kind: ${s.kind}. Authors: ${s.authors.slice(0, 5).join(", ") || "unknown"}. Year: ${s.year ?? "unknown"}. Venue: ${s.venue ?? "unknown"}.`, `Text from: ${t.origin}`, ""];
+  return [...head, ...t.segments.map((seg) => `[${seg.locator}] ${seg.text.replace(/\s+/g, " ").trim()}\n`)].join("\n");
+}
+
+// The included Sources that have stored text, and their texts as one file each.
+function packView(reg: SourceRegistry) {
+  const pack = reg.list().filter((s) => !s.excluded_reason && reg.text(s.id));
+  const texts = Object.fromEntries(pack.map((s) => [`${s.id}.md`, renderSourceText(s, reg.text(s.id)!)]));
+  return { pack, texts };
+}
+
+const err = (e: unknown) => (e as Error).message.split("\n")[0]!.slice(0, 200);
+
+export function renderSkillMarkdown(skill: string, draft: SkillDraft, sourceDirections: string): string {
+  const rules = draft.rules.flatMap((r) => [`### ${r.id}. ${r.title}`, r.text.trim(), `Evidence: ${[...r.evidence, ...r.tags.map((t) => `[${t}]`)].join(", ")}`, ""]);
+  const disagreements = draft.disagreements.length
+    ? draft.disagreements.flatMap((d) => [`**${d.topic}** (${d.knowledge_ids.join(", ")}): ${d.resolution.trim()}`, ""])
+    : ["None found among the Sources.", ""];
+  const front = { name: skill, status: "draft", generation: 1, summary: draft.summary.replace(/\s+/g, " ").trim(), source_directions: sourceDirections.replace(/\s+/g, " ").trim() };
+  return [
+    "---",
+    stringify(front, { lineWidth: 0 }).trimEnd(),
+    "---",
+    "",
+    `# ${skill}`,
+    "",
+    draft.intro.trim(),
+    "",
+    "## Rules",
+    "",
+    ...rules,
+    "## Worked examples",
+    "",
+    ...draft.worked_examples.map((w) => `- ${w.trim()}`),
+    "",
+    "## Counter-examples",
+    "",
+    ...draft.counter_examples.map((c) => `- ${c.trim()}`),
+    "",
+    "## Disagreements",
+    "",
+    ...disagreements,
+  ].join("\n");
+}
+
+function barFor(work: string, skill: string, markdown: string): { bar: BarReport; trace: string } {
+  const doc = parseFrontmatter(markdown, "SKILL.md");
+  const front = (doc.front ?? {}) as Record<string, unknown>;
+  const knowledge = JSON.parse(readFileSync(join(work, "knowledge.json"), "utf8")) as KnowledgeItem[];
+  const artifact = {
+    skill: { front: { name: skill, status: "draft" as const, summary: String(front.summary ?? ""), source_directions: String(front.source_directions ?? "") }, body: doc.body, dir: work },
+    rules: parseRules(doc.body),
+    knowledge,
+    pack: [...registryAt(work).list()],
+  };
+  return { bar: checkSourcingBar(artifact), trace: renderTrace(artifact) };
+}
+
+export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
+  const keys = env.keys ?? (() => loadSourceKeys());
+  const http = env.http ?? (() => sourceHttp(keys(), join(env.workspace, "cache", "http")));
+  const transcript = env.transcript ?? fetchTranscript;
+  const now = env.now ?? (() => new Date());
+
+  return {
+    // Runs the scout's queries, adds the pages it located, and fetches every text it can.
+    forgeGather: async (inputs) => {
+      const scope = SkillScope.parse(inputs["skill-scope.json"]);
+      const found = SourceCandidates.parse(inputs["source-candidates.json"]);
+      const work = join(env.workspace, "forge-runs", scope.skill, now().toISOString().replace(/[:.]/g, "-"));
+      mkdirSync(work, { recursive: true });
+      const reg = registryAt(work);
+      const k = keys();
+      const opts = { contactEmail: k.contactEmail, ...(k.ncbiKey ? { ncbiKey: k.ncbiKey } : {}) };
+      const errors: string[] = [];
+      for (const q of found.queries) {
+        try {
+          if (q.route === "youtube") {
+            if (!k.youtubeKey) throw new Error("no YOUTUBE_API_KEY");
+            const r = await gatherYoutube(http(), reg, q.query, { key: k.youtubeKey, limit: PER_QUERY.youtube });
+            errors.push(...r.errors.map((e) => `${q.route} "${q.query}": ${e.error}`));
+          } else if (q.route !== "web") {
+            const r = await searchScholarly(http(), reg, q.query, { ...opts, limit: PER_QUERY.scholarly, dbs: [q.route] });
+            errors.push(...r.errors.map((e) => `${e.db} "${q.query}": ${err(e.error)}`));
+          }
+        } catch (e) {
+          errors.push(`${q.route} "${q.query}": ${err(e)}`);
+        }
+      }
+      for (const c of found.candidates) {
+        try {
+          if (c.kind === "video") await addTranscript(reg, youtubeId(c.url), transcript);
+          else await addWebPage(http(), reg, c.url, c.kind as WebKind, `scout: ${c.found_via}`);
+        } catch (e) {
+          errors.push(`${c.url}: ${err(e)}`);
+        }
+      }
+      reg.save();
+      for (const s of reg.list()) {
+        if (s.excluded_reason || reg.text(s.id)) continue;
+        try {
+          if (s.kind === "video" && s.ids.youtube) await addTranscript(reg, s.ids.youtube, transcript);
+          else if (s.kind === "paper" || s.kind === "guideline") await fetchFullText(http(), reg, s.id, opts);
+        } catch (e) {
+          errors.push(`${s.id} text: ${err(e)}`);
+        }
+      }
+      reg.save();
+      writeFileSync(join(work, "gather-errors.json"), `${JSON.stringify(errors, null, 2)}\n`);
+      return { work_dir: work, ...packView(reg), registered: reg.list().length, errors };
+    },
+
+    // Writes the vetter's tiers and exclusions into the run's registry; summarises coverage
+    // for the Source Pack gate.
+    forgeApplyVetting: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const vetted = VettedSourcePack.parse(inputs["vetted-source-pack.json"]);
+      const reg = registryAt(work);
+      for (const d of vetted.decisions) {
+        if (!reg.get(d.source_id)) continue;
+        reg.setTier(d.source_id, { tier: d.tier, reason: d.reason, by: "vetter" });
+        if (d.decision === "exclude") reg.exclude(d.source_id, d.reason);
+      }
+      reg.save();
+      const view = packView(reg);
+      const counted = view.pack.filter((s) => s.tier.tier !== "T5");
+      const coverage = { research: 0, practitioner_written: 0, practitioner_video: 0 } as Record<string, number>;
+      for (const s of counted) coverage[SOURCE_TYPE[s.kind]] = (coverage[SOURCE_TYPE[s.kind]] ?? 0) + 1;
+      const shortfall = [
+        ...(counted.length < 10 ? [`${counted.length} T1-T4 Sources with text; the bar is 10`] : []),
+        ...Object.entries(coverage).filter(([, n]) => n === 0).map(([t]) => `no ${t} Source`),
+      ];
+      const decided = new Map(vetted.decisions.map((d) => [d.source_id, d]));
+      return {
+        work_dir: work,
+        ...view,
+        summary: {
+          coverage,
+          meets_bar: shortfall.length === 0,
+          shortfall,
+          gaps: vetted.gaps,
+          sources: reg.list().map((s) => ({
+            id: s.id,
+            title: s.title,
+            type: SOURCE_TYPE[s.kind],
+            tier: s.tier.tier,
+            included: !s.excluded_reason,
+            has_text: Boolean(reg.text(s.id)),
+            reason: decided.get(s.id)?.reason ?? s.excluded_reason ?? s.tier.reason,
+          })),
+        },
+      };
+    },
+
+    // Keeps only quotes found word for word in the stored text; assigns ids and hashes.
+    forgeVerifyKnowledge: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const out = KnowledgeItems.parse(inputs["knowledge-items.json"]);
+      const reg = registryAt(work);
+      const items: KnowledgeWithQuestions[] = [];
+      const dropped: { source_id: string; quote: string; reason: string }[] = [];
+      for (const k of out.items) {
+        const s = reg.get(k.source_id);
+        const t = s && !s.excluded_reason ? reg.text(k.source_id) : undefined;
+        const hit = t && findQuote(t.segments, k.quote);
+        if (!t || !hit) {
+          dropped.push({ source_id: k.source_id, quote: k.quote.slice(0, 120), reason: t ? "quote not found verbatim" : "Source excluded or has no text" });
+          continue;
+        }
+        if (items.some((x) => x.source_id === k.source_id && normalize(x.quote) === hit.quote)) continue;
+        const item = KnowledgeItem.parse({ id: `K${String(items.length + 1).padStart(3, "0")}`, source_id: k.source_id, locator: hit.locator, quote: hit.quote, point: k.point, stance: k.stance, text_sha: textSha(t.segments) });
+        items.push({ ...item, question_ids: k.question_ids });
+      }
+      writeFileSync(join(work, "knowledge.json"), `${JSON.stringify(items.map(({ question_ids: _q, ...k }) => k), null, 2)}\n`);
+      return { work_dir: work, items, dropped, unanswered_questions: out.unanswered_questions };
+    },
+
+    // Renders SKILL.md from the smith's draft and measures it against the sourcing bar.
+    forgeRenderDraft: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const scope = SkillScope.parse(inputs["skill-scope.json"]);
+      const draft = SkillDraft.parse(inputs["skill-draft.json"]);
+      const current = join(env.root, "skills", scope.skill, "SKILL.md");
+      const directions = existsSync(current)
+        ? String((parseFrontmatter(readFileSync(current, "utf8"), current).front as Record<string, unknown>).source_directions ?? "")
+        : Object.entries(scope.source_directions).map(([t, d]) => `${t}: ${d.join("; ")}`).join(". ");
+      const markdown = renderSkillMarkdown(scope.skill, draft, directions);
+      const { bar, trace } = barFor(work, scope.skill, markdown);
+      writeFileSync(join(work, "SKILL.md"), markdown);
+      writeFileSync(join(work, "trace.md"), trace);
+      return { work_dir: work, skill: scope.skill, markdown, bar };
+    },
+
+    // What the owner sees at the final gate.
+    forgeReviewBundle: (inputs) => {
+      const rendered = inputs["rendered.json"] as { skill: string; markdown: string; bar: BarReport };
+      const audit = SkillAudit.parse(inputs["audit.json"]);
+      return { skill: rendered.skill, markdown: rendered.markdown, bar: rendered.bar, audit };
+    },
+
+    // After owner approval: replaces the Skill in skills/<skill>/ and its stored texts.
+    forgePublish: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string } };
+      const { bar, trace } = barFor(work, review.skill, review.markdown);
+      if (bar.problems.length) throw new Error(`not published; the sourcing bar fails:\n- ${bar.problems.join("\n- ")}`);
+      const dir = join(env.root, "skills", review.skill);
+      mkdirSync(dir, { recursive: true });
+      writeFileSync(join(dir, "SKILL.md"), review.markdown);
+      writeFileSync(join(dir, "trace.md"), trace);
+      cpSync(join(work, "knowledge.json"), join(dir, "knowledge.json"));
+      cpSync(join(work, "source-pack.json"), join(dir, "source-pack.json"));
+      const texts = forgeTextDir(env.workspace, review.skill);
+      if (existsSync(texts)) renameSync(texts, `${texts}.before-${now().toISOString().replace(/[:.]/g, "-")}`);
+      mkdirSync(join(texts, ".."), { recursive: true });
+      cpSync(join(work, "text"), texts, { recursive: true });
+      rmSync(join(work, "text"), { recursive: true, force: true });
+      return { published: dir, rules: bar.rules, cited_sources: bar.cited_sources, audit_verdict: review.audit.verdict };
+    },
+  };
+}
+
+export const forgeChecks: Record<string, CheckFn> = {
+  hasKnowledge: (out) => ((out as { items?: unknown[] }).items?.length ? [] : ["no Knowledge Item survived the verbatim check"]),
+  draftRuleBacking: (out) => {
+    const r = SkillDraft.safeParse(out);
+    if (!r.success) return ["not a SkillDraft"];
+    return r.data.rules.flatMap((rule, i) => [
+      ...(rule.id !== `R${i + 1}` ? [`${rule.id}: rule ids must run R1, R2, ... in order`] : []),
+      ...(rule.tags.length || new Set(rule.evidence).size >= 2 ? [] : [`${rule.id}: needs two Knowledge Items or a [USER]/[HOUSE] tag`]),
+    ]);
+  },
+};

@@ -166,6 +166,19 @@ describe("runner", () => {
 });
 
 describe("validateFlow", () => {
+  it("writes a folder input as one file per entry and refuses unsafe names", async () => {
+    const yaml = (to: string) => `name: dirs\ndescription: Folder inputs.\nsteps:\n  - id: make\n    kind: script\n    script: make\n  - id: use\n    kind: script\n    script: use\n    inputs:\n      ${to}: steps.make.output\n`;
+    const reg = (files: Record<string, string>) => ({ ...toyRegistry, scripts: { make: () => files, use: (i: Record<string, unknown>) => ({ got: Object.keys(i) }) } });
+    writeFileSync(join(root, "flows", "dirs.yaml"), yaml("texts/"));
+    const ok = startRun(join(root, "flows", "dirs.yaml"), {}, deps({ registry: reg({ "S001.md": "# One", "S002.md": "# Two" }) }));
+    expect(await resumeRun(ok, deps({ registry: reg({ "S001.md": "# One", "S002.md": "# Two" }) }))).toBe("done");
+    expect(readFileSync(join(store(ok).stepDir("use"), "texts", "S002.md"), "utf8")).toBe("# Two");
+
+    const bad = startRun(join(root, "flows", "dirs.yaml"), {}, deps({ registry: reg({ "../escape.md": "x" }) }));
+    expect(await resumeRun(bad, deps({ registry: reg({ "../escape.md": "x" }) }))).toBe("failed");
+    expect(store(bad).run().error).toMatch(/plain file name/);
+  });
+
   it("rejects step inputs that do not match the agent contract", () => {
     const path = flowPath();
     writeFileSync(path, readFileSync(path, "utf8").replace("stats.json: steps.count.output", "extra.json: steps.count.output"));

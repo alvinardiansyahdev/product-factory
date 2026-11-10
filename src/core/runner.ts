@@ -1,5 +1,5 @@
 import { createHash, randomBytes } from "node:crypto";
-import { existsSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { loadAgent, loadSkills, type Agent, type Skill } from "./agents.ts";
 import { buildTask, type AgentInvoker } from "./agent-call.ts";
@@ -151,9 +151,20 @@ function writeInputs(dir: string, inputs: Record<string, string>, scope: Scope):
   for (const [file, ref] of Object.entries(inputs)) {
     const value = resolveRef(ref, scope);
     values[file] = value;
-    writeFileSync(join(dir, file), typeof value === "string" && !file.endsWith(".json") ? value : `${JSON.stringify(value, null, 2)}\n`);
+    if (file.endsWith("/")) writeDirInput(join(dir, file), value, file);
+    else writeFileSync(join(dir, file), typeof value === "string" && !file.endsWith(".json") ? value : `${JSON.stringify(value, null, 2)}\n`);
   }
   return values;
+}
+
+// An input named `name/` is a folder: its value maps plain file names to text contents.
+function writeDirInput(path: string, value: unknown, name: string) {
+  if (value === null || typeof value !== "object" || Array.isArray(value)) throw new Error(`input ${name} must be an object of file name to text`);
+  mkdirSync(path, { recursive: true });
+  for (const [f, text] of Object.entries(value)) {
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(f) || typeof text !== "string") throw new Error(`input ${name}: '${f}' must be a plain file name with text content`);
+    writeFileSync(join(path, f), text);
+  }
 }
 
 async function execStep(step: Step, path: string, scope: Scope, ctx: Ctx): Promise<Outcome> {

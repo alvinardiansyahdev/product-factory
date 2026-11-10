@@ -46,7 +46,7 @@ export const SourceCandidates = z.strictObject({
     z.strictObject({
       title: text,
       url: z.string().url().describe("A page you located; never a guessed URL."),
-      kind: SourceKind.exclude(["community_post", "dataset"]),
+      kind: SourceKind.extract(["paper", "guideline", "book", "web_page", "video"]),
       publisher: z.string().nullable(),
       found_via: text.describe("The search, citation chase, or page that led here."),
       question_ids: z.array(QuestionId).min(1),
