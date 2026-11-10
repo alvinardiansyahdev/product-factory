@@ -1,1 +1,598 @@
-[]
+[
+  {
+    "kind": "guideline",
+    "title": "Chapter 4: Searching for and selecting studies",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-04"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook ch.4: official methodological guidance",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-04"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Digital health technologies and measurable management outcomes in primary care: A systematic review, descriptive quantitative synthesis, and temporal sensitivity analysis",
+    "ids": {
+      "doi": "10.1371/journal.pdig.0001778",
+      "pmid": "42981350",
+      "pmcid": "PMC13734591"
+    },
+    "authors": [
+      "Villegas-Ch W",
+      "Cabrera-Andrade A",
+      "Buenaño-Fernández D",
+      "Zambrano AK"
+    ],
+    "year": 2026,
+    "venue": "PLOS digital health",
+    "abstract": "The rapid digital transformation of primary health care has integrated electronic health records (EHRs), telemedicine, mobile health (mHealth), artificial intelligence (AI), machine learning (ML), and natural language processing (NLP) into routine service management. However, evidence on their relationship with operational efficiency and management performance remains fragmented. This systematic review synthesized evidence on digital health technologies and measurable management outcomes in primary care, including waiting times, administrative efficiency, resource utilization, operating costs, and patient or professional satisfaction. Following PRISMA 2020 principles and the PICO framework, searches were conducted in PubMed/MEDLINE, Scopus, Web of Science, CINAHL, and IEEE Xplore for records published from January 1, 2018, to October 7, 2025. A structured eligibility audit reduced the candidate analytical corpus from 256 records to 172 studies included in the final descriptive quantitative synthesis. Telemedicine/mHealth was the largest category (n = 98; 57.0%), followed by EHR/interoperability (n = 35; 20.3%) and AI/ML or predictive analytics (n = 29; 16.9%). The most frequent indicators were patient or professional satisfaction (n = 24) and operating costs (n = 20). Because of methodological heterogeneity, formal meta-analysis was not performed. Temporal sensitivity analysis showed continuity in EHR/interoperability and telemedicine/mHealth, with a recent increase in AI/ML representation. A stratified preliminary JBI check in 40 studies found mostly low or moderate risk classifications, but it was used only to contextualize reporting quality and does not represent a full risk-of-bias assessment of all 172 studies.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13734591?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic search hit",
+    "found_via": [
+      "europepmc:Effectiveness and efficiency of search methods in systematic reviews of complex evidence: audit of primary sources"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Applying systematic review search methods to the grey literature: a case study examining guidelines for school-based breakfast programs in Canada",
+    "ids": {
+      "doi": "10.1186/s13643-015-0125-0",
+      "pmid": "26494010",
+      "pmcid": "PMC4619264"
+    },
+    "authors": [
+      "Godin K",
+      "Stapleton J",
+      "Kirkpatrick SI",
+      "Hanning RM",
+      "Leatherdale ST"
+    ],
+    "year": 2015,
+    "venue": "Systematic reviews",
+    "abstract": "Background Grey literature is an important source of information for large-scale review syntheses. However, there are many characteristics of grey literature that make it difficult to search systematically. Further, there is no 'gold standard' for rigorous systematic grey literature search methods and few resources on how to conduct this type of search. This paper describes systematic review search methods that were developed and applied to complete a case study systematic review of grey literature that examined guidelines for school-based breakfast programs in Canada. Methods A grey literature search plan was developed to incorporate four different searching strategies: (1) grey literature databases, (2) customized Google search engines, (3) targeted websites, and (4) consultation with contact experts. These complementary strategies were used to minimize the risk of omitting relevant sources. Since abstracts are often unavailable in grey literature documents, items' abstracts, executive summaries, or table of contents (whichever was available) were screened. Screening of publications' full-text followed. Data were extracted on the organization, year published, who they were developed by, intended audience, goal/objectives of document, sources of evidence/resources cited, meals mentioned in the guidelines, and recommendations for program delivery. Results The search strategies for identifying and screening publications for inclusion in the case study review was found to be manageable, comprehensive, and intuitive when applied in practice. The four search strategies of the grey literature search plan yielded 302 potentially relevant items for screening. Following the screening process, 15 publications that met all eligibility criteria remained and were included in the case study systematic review. The high-level findings of the case study systematic review are briefly described. Conclusions This article demonstrated a feasible and seemingly robust method for applying systematic search strategies to identify web-based resources in the grey literature. The search strategy we developed and tested is amenable to adaptation to identify other types of grey literature from other disciplines and answering a wide range of research questions. This method should be further adapted and tested in future research syntheses.",
+    "signals": {
+      "pubmed_types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://systematicreviewsjournal.biomedcentral.com/counter/pdf/10.1186/s13643-015-0125-0",
+    "metrics": {
+      "citations": 492
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T3",
+      "reason": "Case study of grey-literature search methods (Syst Rev 2015)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:Applying systematic review search methods to the grey literature: a case study examining guidelines for school-based breakfast programs"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Google Scholar to overshadow them all? Comparing the sizes of 12 academic search engines and bibliographic databases",
+    "ids": {
+      "doi": "10.1007/s11192-018-2958-5",
+      "openalex": "W2900201388"
+    },
+    "authors": [
+      "Michael Gusenbauer"
+    ],
+    "year": 2018,
+    "venue": "Scientometrics",
+    "abstract": "Information on the size of academic search engines and bibliographic databases (ASEBDs) is often outdated or entirely unavailable. Hence, it is difficult to assess the scope of specific databases, such as Google Scholar. While scientometric studies have estimated ASEBD sizes before, the methods employed were able to compare only a few databases. Consequently, there is no up-to-date comparative information on the sizes of popular ASEBDs. This study aims to fill this blind spot by providing a comparative picture of 12 of the most commonly used ASEBDs. In doing so, we build on and refine previous scientometric research by counting query hit data as an indicator of the number of accessible records. Iterative query optimization makes it possible to identify a maximum number of hits for most ASEBDs. The results were validated in terms of their capacity to assess database size by comparing them with official information on database sizes or previous scientometric studies. The queries used here are replicable, so size information can be updated quickly. The findings provide first-time size estimates of ProQuest and EbscoHost and indicate that Google Scholar’s size might have been underestimated so far by more than 50%. By our estimation Google Scholar, with 389 million records, is currently the most comprehensive academic search engine.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://link.springer.com/content/pdf/10.1007/s11192-018-2958-5.pdf",
+    "metrics": {
+      "citations": 810
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T3",
+      "reason": "Scientometric comparison of 12 search engines (Scientometrics 2019)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "openalex:Google Scholar to overshadow them all? Comparing the sizes of 12 academic search engines"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Effectiveness and efficiency of search methods in systematic reviews of complex evidence: audit of primary sources",
+    "ids": {
+      "doi": "10.1136/bmj.38636.593461.68",
+      "pmid": "16230312",
+      "pmcid": "PMC1283190",
+      "openalex": "W2149364707"
+    },
+    "authors": [
+      "Trisha Greenhalgh",
+      "Richard Peacock"
+    ],
+    "year": 2005,
+    "venue": "BMJ",
+    "abstract": "OBJECTIVE: To describe where papers come from in a systematic review of complex evidence. Method Audit of how the 495 primary sources for the review were originally identified. RESULTS: Only 30% of sources were obtained from the protocol defined at the outset of the study (that is, from the database and hand searches). Fifty one per cent were identified by \"snowballing\" (such as pursuing references of references), and 24% by personal knowledge or personal contacts. CONCLUSION: Systematic reviews of complex evidence cannot rely solely on protocol-driven search strategies.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.bmj.com/content/bmj/331/7524/1064.full.pdf",
+    "metrics": {
+      "citations": 2088
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "duplicate of S007 (same paper, text fetched from PMC page)",
+    "found_via": [
+      "openalex:Greenhalgh Peacock snowballing audit primary sources BMJ 2005"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Interleaved snowballing: Reducing the workload of literature curators",
+    "ids": {
+      "doi": "10.48550/arxiv.2402.08339",
+      "openalex": "W4391833416"
+    },
+    "authors": [
+      "Ralf Stephan"
+    ],
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "abstract": "We formally define the literature (reference) snowballing method and present a refined version of it. We show that the improved algorithm can substantially reduce curator work, even before application of text classification, by reducing the number of candidates to classify. We also present a desktop application named LitBall that implements this and other literature collection methods, through access to the Semantic Scholar academic graph (S2AG).",
+    "signals": {
+      "openalex_type": "preprint"
+    },
+    "open_access_url": "https://arxiv.org/pdf/2402.08339",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: preprint)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "curation workload method, not discovery guidance",
+    "found_via": [
+      "openalex:Greenhalgh Peacock snowballing audit primary sources BMJ 2005"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Effectiveness and efficiency of search methods in systematic reviews of complex evidence: audit of primary sources",
+    "ids": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1283190/"
+    },
+    "authors": [],
+    "year": 2005,
+    "venue": "PubMed Central (PMC)",
+    "signals": {},
+    "id": "S007",
+    "tier": {
+      "tier": "T3",
+      "reason": "Audit of source origins in a systematic review (BMJ 2005); kind recorded as guideline because fetched as web page",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://pmc.ncbi.nlm.nih.gov/articles/PMC1283190/"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Systematic Searching 3.6 | Citation Chasing and Snowballing for Systematic Reviews",
+    "ids": {
+      "youtube": "f7WXg7Uns_8",
+      "url": "https://www.youtube.com/watch?v=f7WXg7Uns_8"
+    },
+    "authors": [
+      "EvidentiaSystems"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Optional, increasingly expected, and especially useful on thin topics: citation chasing (snowballing) after you have an included set.\n\nBackward = reference lists of includes. Forward = later papers that cite those includes. Co-citation is a further map of how the papers talk to each other. Demo: Haddaway’s CitationChaser (Shiny app; GitHub if you prefer to run it locally), RIS in, Lens.org as the source (expect some missed links), export, then deduplicate against what you already have. Other mappers exist (Research Rabbit, Connected Papers, Litmaps, Citation Gecko); this course does not treat them in depth.\n\nFor systematic reviewers and librarians who have finished Phase 2 includes — researchers and HEOR on niche questions.\n\nTimestamps\n0:00 When citation chasing sits in the workflow\n0:48 Forward vs backward (and co-citation)\n2:42 Backward procedure\n3:04 Forward procedure\n3:48 CitationChaser demo (Haddaway)\n6:30 Lens.org coverage limits\n7:12 Backward (references) export\n8:26 Forward (citations) export\n9:36 Other mapping tools (overview only)\n10:46 Next: updating searches\n\n\nFree ebook (snowballing chapter): https://systematicreviewtools.app/ebook\n\n——\nThis is Course 1 of Systematic Searching from Evidentia Systems\n\nSubscribe to @EvidentiaSystems for the rest of the course. Watch the series in playlist order:\nhttps://www.youtube.com/playlist?list=PLA871Cu-Swng\n\nFree ebook (PICO, MeSH, Emtree, Boolean, snowballing): https://systematicreviewtools.app/ebook\nFree tools: https://systematicreviewtools.app\nEvidence Table Builder Tool: https://evidencetablebuilder.com/\nStudy-screener tool: https://study-screener.com/\nAI-SystematicReview: https://ai-systematicreview.com/\nAcademy: https://systematicreviewtools.app/info-center/academy\n\n#CitationChasing #Snowballing #SystematicReview #CitationChaser #EvidenceSynthesis",
+    "signals": {},
+    "metrics": {
+      "views": 45,
+      "likes": 1,
+      "comments": 1
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic or no identified expertise",
+    "found_via": [
+      "youtube:citation chasing snowballing literature search"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "FORWARD and BACKWARD Citation Chasing with FOUR TOOLS | Five Minute Friday",
+    "ids": {
+      "youtube": "p5gSg7u7Cjs",
+      "url": "https://www.youtube.com/watch?v=p5gSg7u7Cjs"
+    },
+    "authors": [
+      "Carrie Price"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "In this Research Break Friday, I demonstrate several ways to perform forward and backward/retrospective and prospective citation chasing.\n\nPubMed: 0:30\nGoogle Scholar: 1:34\nScopus: 2:20\nCitationChaser: 3:58\n\nPubMed: https://pubmed.ncbi.nlm.nih.gov/\nGoogle Scholar: https://scholar.google.com/\nScopus: institutional subscription needed\nCitationChaser: https://estech.shinyapps.io/citationchaser/\n\nRead more about CitationChaser:\n\nHaddaway, N. R., Grainger, M. J., & Gray, C. T. (2022). Citationchaser: A tool for transparent and efficient forward and backward citation chasing in systematic searching. Research Synthesis Methods. https://onlinelibrary.wiley.com/doi/10.1002/jrsm.1563?af=R\n\n\n🔽 CONNECT WITH ME\n- Official web site: http://carrieprice78.github.io/\n- LinkedIn: https://www.linkedin.com/in/carrieprice78/\n- Twitter: https://twitter.com/carrieprice78\n\n🎒 LEARN FROM ME\n- Essential Searching Skills for Librarians on Systematic Review Teams through the Medical Library Association: http://www.medlib-ed.org/about/MEDLIB-ED\n- Searching School Playlist: https://youtube.com/playlist?list=PLcZkkMRqDCelIm_NUxiAU2n3u_K8Bi3J9 \n- PubMed Playlist: https://youtube.com/playlist?list=PLcZkkMRqDCekkjSHww5LXCQaWPApsrrBl\n\n🙏 REQUEST VIDEOS\nhttps://carrieprice78.github.io/ using the contact form at the bottom\n\n🔔 SUBSCRIBE ON YOUTUBE\nhttps://www.youtube.com/channel/UCMqAATLPshn8Znip6E3QMSw\n\n🙌 SUPPORT THE CHANNEL\n- Like, share, and subscribe!\n- Buy me a coffee: https://ko-fi.com/carrieprice78\n\n📚 ABOUT ME\nI'm a research impact and health professions librarian. I love to make free educational videos to help you with searching and research workflows. \n\n📺 THIS VIDEO\nThis video and its contents are licensed with CC BY-NC 2.0 https://creativecommons.org/licenses/by-nc/2.0/\n\nMusic: Hologram by Bobby Richards",
+    "signals": {},
+    "metrics": {
+      "views": 2941,
+      "likes": 36,
+      "comments": 3
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:citation chasing snowballing literature search"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Citation Chaining",
+    "ids": {
+      "youtube": "p0OBxIWH-L0",
+      "url": "https://www.youtube.com/watch?v=p0OBxIWH-L0"
+    },
+    "authors": [
+      "Dalhousie Libraries"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Video transcript: https://cdn.dal.ca/content/dam/dalhousie/pdf/library/Transcripts/Citation-chaining.pdf\nResearch guides: http://dal.ca.libguides.com/ \nLive Help: https://libraries.dal.ca/help/ask-us.html\nMore online tutorials: https://libraries.dal.ca/help/online-tutorials.html \nContact info for research assistance at Dal Libraries: https://libraries.dal.ca/services/reference-research-services.html",
+    "signals": {},
+    "metrics": {
+      "views": 410,
+      "likes": 3
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T4",
+      "reason": "Dalhousie Libraries instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:citation chasing snowballing literature search",
+      "yt-dlp:p0OBxIWH-L0"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Forward + backward from seed papers — free Citation chasing tool #Shorts",
+    "ids": {
+      "youtube": "z3JgsjJQFSY",
+      "url": "https://www.youtube.com/watch?v=z3JgsjJQFSY"
+    },
+    "authors": [
+      "786-MIII Meta-analysis "
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Citation chasing: forward + backward from seed papers. Free, in your browser — no install, no upload, no account.\n\nTry it: https://mahmood726-cyber.github.io/allmeta/citation-chaser/index.html\nAll the tools: https://mahmood726-cyber.github.io/allmeta/\n\nOpen source (MIT).\n\n#SystematicReview #CitationChasing #Snowballing #MetaAnalysis #EvidenceSynthesis #Cochrane #ResearchMethods #LiteratureSearch #PRISMA #OpenScience",
+    "signals": {},
+    "metrics": {
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic or no identified expertise",
+    "found_via": [
+      "youtube:citation chasing snowballing literature search"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Systematic Searching 3.1 | Advanced Database Techniques: Module Overview",
+    "ids": {
+      "youtube": "NLI3U2qgjVs",
+      "url": "https://www.youtube.com/watch?v=NLI3U2qgjVs"
+    },
+    "authors": [
+      "EvidentiaSystems"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Module 3 is the professional workflow after a solid PubMed search: other databases, translation, exports, overlap, and what you do with the set before publication.\n\nThe lesson outlines the path: which databases fit the question; translating PubMed syntax; downloading and filing results; removing duplicates; citation chasing (snowballing) for sparse topics; checking whether known “golden” papers were retrieved; updating a search that is more than about six months old; and reporting methods, PRISMA, and appendix tables.\n\nFor systematic reviewers, librarians, PhD students, and HEOR teams moving from one database to a review-ready evidence set.\n\nTimestamps\n0:00 Other databases and their specialisms\n0:23 Translating PubMed syntax\n0:47 Overlap and deduplication\n1:11 Citation chasing / snowballing\n1:57 Checking known papers are in the set\n2:44 Updating searches before you publish\n3:31 Reporting the search (methods, appendix)\n3:59 Next: database overview\n\nPractice: Search Translator https://systematicreviewtools.app/tools/search-strategy-tools/search-translator\nFree ebook: https://systematicreviewtools.app/ebook\n\n——\nThis is Course 1 of Systematic Searching from Evidentia Systems\n\nSubscribe to @EvidentiaSystems for the rest of the course. Watch the series in playlist order:\nhttps://www.youtube.com/playlist?list=PLA871Cu-Swng\n\nFree ebook (PICO, MeSH, Emtree, Boolean, snowballing): https://systematicreviewtools.app/ebook\nFree tools: https://systematicreviewtools.app\nEvidence Table Builder Tool: https://evidencetablebuilder.com/\nStudy-screener tool: https://study-screener.com/\nAI-SystematicReview: https://ai-systematicreview.com/\nAcademy: https://systematicreviewtools.app/info-center/academy\n\n#SystematicReview #LiteratureSearch #Embase #Deduplication #PRISMA",
+    "signals": {},
+    "metrics": {
+      "views": 14,
+      "likes": 0,
+      "comments": 1
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic or no identified expertise",
+    "found_via": [
+      "youtube:citation chasing snowballing literature search"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "What is Grey Literature and How to Find it",
+    "ids": {
+      "youtube": "Z67r9MmCxMI",
+      "url": "https://www.youtube.com/watch?v=Z67r9MmCxMI"
+    },
+    "authors": [
+      "Toronto Metropolitan University Libraries"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "In this video, you will learn about what grey literature is, why it can be helpful, and where to find it.\n\nRshare - https://rshare.library.torontomu.ca/\nResearch Help Guide: Grey Literature - https://learn.library.torontomu.ca/Research/Grey_lit\nChat with a librarian - https://library.torontomu.ca/ask/\n\nScript, video editing, and voice over by Ann Sze\n\nCC BY\nThis video has been created by the Toronto Metropolitan University Library and is licensed under a Creative Commons Attribution International 4.0 License unless otherwise marked: https://creativecommons.org/licenses/by/4.0/",
+    "signals": {},
+    "metrics": {
+      "views": 601,
+      "likes": 6,
+      "comments": 0
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T4",
+      "reason": "Toronto Metropolitan University Libraries video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:grey literature search how to find",
+      "yt-dlp:Z67r9MmCxMI"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Grey Literature: How to Find & Use It in Your Next Research Project",
+    "ids": {
+      "youtube": "8gKZ9d2vNSo",
+      "url": "https://www.youtube.com/watch?v=8gKZ9d2vNSo"
+    },
+    "authors": [
+      "David Taylor"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Dive into the overlooked world of grey literature—a treasure trove of academic resources that goes beyond traditional publishing. Explore what grey literature is, where to find it, and how you can utilize it for your research and studies.\n\n🔍 **What You’ll Learn:**\n- The definition and importance of grey literature in academic research\n- Key sources and databases to discover grey literature\n- Tips for evaluating the credibility and relevance of grey literature\n- Practical strategies for incorporating grey literature into your work\n\n👓 Whether you're a student, researcher, or simply curious about expanding your academic toolkit, this video equips you with the knowledge to unlock a wealth of information that many have yet to tap into. Don’t miss out on this opportunity to enhance your research skills!\n\n👍 **Like, Subscribe, and Hit the Notification Bell** to stay updated on all things academic! Share your thoughts in the comments below—have you used grey literature in your research? \n\nUSEFUL LINKS\nGreyNet International -- https://www.greynet.org/       List of Search Engines\nGrey Matters -- https://greymatters.cadth.ca/    Health-related grey literature \nOaister Search Engine -- https://oaister.on.worldcat.org/discovery     A Google for Grey Lit\nOnline Computer Library Center -- https://www.oclc.org/en/home.html\nOpenDOAR --  https://v2.sherpa.ac.uk/opendoar/    Directory of Open Access Repositories\nPADI -- http://www.nla.gov.au/padi/topics/372.html     Preserving Access to Digital Information\n\n\n📲CONNECT: Subscribe ► https://bit.ly/3ihg6nS\n\n#GreyLiterature #AcademicResearch #ResearchTips #LibraryResources #scholarlycommunication #researchpapers #researchpaperwriting #researchscholar",
+    "signals": {},
+    "metrics": {
+      "views": 3088,
+      "likes": 75,
+      "comments": 7
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic or no identified expertise",
+    "found_via": [
+      "youtube:grey literature search how to find"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Grey Lit Searching",
+    "ids": {
+      "youtube": "d6pToxgzs00",
+      "url": "https://www.youtube.com/watch?v=d6pToxgzs00"
+    },
+    "authors": [
+      "Hope Brings Strength Health Sciences Library"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "A tutorial for researchers on grey literature—research and reports published outside traditional peer-reviewed journals.  Answering questions such as \"what is grey literature?\", \"when do I use it?\", and \"where can I find it?\".",
+    "signals": {},
+    "metrics": {
+      "views": 28,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic or no identified expertise",
+    "found_via": [
+      "youtube:grey literature search how to find"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Source Grey Literature",
+    "ids": {
+      "youtube": "zDTiZbA3OxE",
+      "url": "https://www.youtube.com/watch?v=zDTiZbA3OxE"
+    },
+    "authors": [
+      "Murdoch University Library"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "This video explains what is considered grey literature and how to find it via databases, the internet and directly from researchers. It also covers how to evaluate grey literature from these sources. \n\n0:00 Introduction\n0:05 Grey literature examples\n0:29 Source grey literature from databases\n1:20 Source grey literature from the Internet\n2:33 Source grey literature from researchers\n3:05 Grey literature evaluation\n\n ➤ For more on Finding and Evaluating Resources: https://www.youtube.com/playlist?list=PL8g2zv8CUeJeqfWe6mwSXJtBRvKEPt4Sh\n\n ➤ Murdoch University Literature Review Guide: https://libguides.murdoch.edu.au/LitReview/search#s-lib-ctab-22245964-0\n ➤ Murdoch University Systematic Review Guide: https://libguides.murdoch.edu.au/systematic/databases#s-lib-ctab-22245964-0\n\n ➤ Contact us: https://www.murdoch.edu.au/library/support\n\nMurdoch University Library acknowledges the Whadjuk and Binjarep people on whose land we reside.",
+    "signals": {},
+    "metrics": {
+      "views": 2705,
+      "likes": 27
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T4",
+      "reason": "Murdoch University Library video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:grey literature search how to find",
+      "yt-dlp:zDTiZbA3OxE"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Using Grey Literature",
+    "ids": {
+      "youtube": "yfdV4hxJ4GQ",
+      "url": "https://www.youtube.com/watch?v=yfdV4hxJ4GQ"
+    },
+    "authors": [
+      "Arthur Lakes Library"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "Sometimes your research will require you to use sources and information beyond books and scholarly journal articles.  These tutorials will provide you with tips for finding and using grey literature in your research.",
+    "signals": {},
+    "metrics": {
+      "views": 283,
+      "likes": 3,
+      "comments": 0
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T4",
+      "reason": "Colorado School of Mines Arthur Lakes Library video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:grey literature search how to find",
+      "yt-dlp:yfdV4hxJ4GQ"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Checking if you are a bot:",
+    "ids": {
+      "url": "https://www.lib.sfu.ca/node/31328"
+    },
+    "authors": [],
+    "venue": "lib.sfu.ca",
+    "signals": {},
+    "id": "S018",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "bot-check page, no content",
+    "found_via": [
+      "web:https://www.lib.sfu.ca/node/31328"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Library guides and databases: Planning your search: Grey literature",
+    "ids": {
+      "url": "https://library-guides.ucl.ac.uk/planning-search/grey-literature"
+    },
+    "authors": [
+      "Angela Young"
+    ],
+    "venue": "library-guides.ucl.ac.uk",
+    "signals": {},
+    "id": "S019",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "navigation stub, no content",
+    "found_via": [
+      "web:https://library-guides.ucl.ac.uk/planning-search/grey-literature"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Guides: Finding Grey Literature: Overview",
+    "ids": {
+      "url": "https://hslmcmaster.libguides.com/greylit/overview"
+    },
+    "authors": [
+      "Stephanie Sanger"
+    ],
+    "venue": "hslmcmaster.libguides.com",
+    "signals": {},
+    "id": "S020",
+    "tier": {
+      "tier": "T4",
+      "reason": "McMaster Health Sciences Library guide",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://hslmcmaster.libguides.com/greylit/overview"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "LibGuides: Grey Literature: Finding grey literature",
+    "ids": {
+      "url": "https://libguides.uvic.ca/greylit/find"
+    },
+    "authors": [
+      "Jessica Mussell"
+    ],
+    "venue": "libguides.uvic.ca",
+    "signals": {},
+    "id": "S021",
+    "tier": {
+      "tier": "T4",
+      "reason": "University of Victoria Libraries guide",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://libguides.uvic.ca/greylit/find"
+    ]
+  }
+]

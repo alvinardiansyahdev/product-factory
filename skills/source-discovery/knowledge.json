@@ -1,0 +1,254 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S007",
+    "locator": "¶3 (§Abstract)",
+    "quote": "Only 30% of sources were obtained from the protocol defined at the outset of the study (that is, from the database and hand searches). Fifty one per cent were identified by \"snowballing\" (such as pursuing references of references), and 24% by personal knowledge or personal contacts.",
+    "point": "Only 30% of sources came from the protocol searches; 51% from snowballing, 24% personal knowledge",
+    "stance": "supports",
+    "text_sha": "f52f630c86fa7ae9"
+  },
+  {
+    "id": "K002",
+    "source_id": "S007",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Systematic reviews of complex evidence cannot rely solely on protocol-driven search strategies.",
+    "point": "Complex evidence cannot rely on protocol-driven searches alone",
+    "stance": "supports",
+    "text_sha": "f52f630c86fa7ae9"
+  },
+  {
+    "id": "K003",
+    "source_id": "S007",
+    "locator": "¶27 (§Results)",
+    "quote": "Electronic searching, including developing and refining search strategies and adapting these to different databases, took about two weeks of specialist librarian time and yielded only about a quarter of the sources-an average of one useful paper every 40 minutes of searching.",
+    "point": "Database searching was slow: one useful paper per 40 minutes",
+    "stance": "supports",
+    "text_sha": "f52f630c86fa7ae9"
+  },
+  {
+    "id": "K004",
+    "source_id": "S007",
+    "locator": "¶24 (§Method)",
+    "quote": "Informal approaches such as browsing, \"asking around,\" and being alert to serendipitous discovery can substantially increase the yield and efficiency of search efforts",
+    "point": "Browsing and asking around increase yield and efficiency",
+    "stance": "supports",
+    "text_sha": "f52f630c86fa7ae9"
+  },
+  {
+    "id": "K005",
+    "source_id": "S001",
+    "locator": "¶98 (§4.3.5 Other sources)",
+    "quote": "They should examine previous reviews on the same topic and check reference lists of included studies and relevant systematic reviews",
+    "point": "Check reference lists of included studies and previous reviews",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K006",
+    "source_id": "S001",
+    "locator": "¶97 (§4.3.5 Other sources)",
+    "quote": "The term 'grey literature' is often used to refer to reports published outside of traditional commercial publishing. In particular, review authors consider searching sources such as dissertations and conference abstracts",
+    "point": "Grey literature: reports outside commercial publishing, dissertations, conference abstracts",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K007",
+    "source_id": "S001",
+    "locator": "¶138 (§4.4.2 Structure of a search strategy)",
+    "quote": "use citation searching on key articles in addition to a database search",
+    "point": "Use citation searching on key articles",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K008",
+    "source_id": "S001",
+    "locator": "¶77 (§4.3.2 Ongoing studies and unpublished data sources)",
+    "quote": "Asking researchers for information about completed or terminated but never published studies has not always been found to be fruitful",
+    "point": "Asking researchers sometimes yields studies, sometimes not",
+    "stance": "qualifies",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K009",
+    "source_id": "S001",
+    "locator": "¶32 (§4.2.2 Minimizing bias)",
+    "quote": "A search of MEDLINE alone is not considered adequate.",
+    "point": "One database is not adequate",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K010",
+    "source_id": "S003",
+    "locator": "¶3 (§Abstract)",
+    "quote": "A grey literature search plan was developed to incorporate four different searching strategies: (1) grey literature databases, (2) customized Google search engines, (3) targeted websites, and (4) consultation with contact experts. These complementary strategies were used to minimize the risk of omitting relevant sources.",
+    "point": "Grey literature plan: databases, custom Google searches, targeted websites, experts",
+    "stance": "supports",
+    "text_sha": "694e9b2b36874638"
+  },
+  {
+    "id": "K011",
+    "source_id": "S003",
+    "locator": "¶10 (§Background)",
+    "quote": "However, grey literature searches are often not as systematic as traditional systematic searches of academic literature [7].",
+    "point": "Grey literature searches are often less systematic; web material is a challenge",
+    "stance": "supports",
+    "text_sha": "694e9b2b36874638"
+  },
+  {
+    "id": "K012",
+    "source_id": "S004",
+    "locator": "p.1",
+    "quote": "By our estimation Google Scholar, with 389 million records, is currently the most comprehensive academic search engine.",
+    "point": "Google Scholar is the most comprehensive academic search engine (389M records)",
+    "stance": "supports",
+    "text_sha": "6f2a3fdb238aeba4"
+  },
+  {
+    "id": "K013",
+    "source_id": "S004",
+    "locator": "p.1",
+    "quote": "Information on the size of academic search engines and bibliographic databases (ASEBDs) is often outdated or entirely unavailable.",
+    "point": "Database sizes and scope are often unknown",
+    "stance": "supports",
+    "text_sha": "6f2a3fdb238aeba4"
+  },
+  {
+    "id": "K014",
+    "source_id": "S020",
+    "locator": "¶7",
+    "quote": "may not go through as rigorous of a peer review process",
+    "point": "Grey literature: hard to find, faster, less peer review, often not archived",
+    "stance": "supports",
+    "text_sha": "fc9401213d517248"
+  },
+  {
+    "id": "K015",
+    "source_id": "S020",
+    "locator": "¶9 (§Why Include Grey Literature?)",
+    "quote": "Grey literature completes the picture of research on a particular topic. It is an important source for:",
+    "point": "Grey literature completes the picture, e.g. recent results and data",
+    "stance": "supports",
+    "text_sha": "fc9401213d517248"
+  },
+  {
+    "id": "K016",
+    "source_id": "S021",
+    "locator": "¶2",
+    "quote": "What kind of information are you looking for? Are you looking for data/statistics? Government documents or reports?",
+    "point": "Ask what kind of information you need",
+    "stance": "supports",
+    "text_sha": "33cd38460d1c9ac9"
+  },
+  {
+    "id": "K017",
+    "source_id": "S021",
+    "locator": "¶3",
+    "quote": "Who would publish this type of information? Identify interested parties (e.g. could be scholars, organizations, governments, or industries, who might produce information on your topic).",
+    "point": "Ask who would publish it, including those with a vested interest",
+    "stance": "supports",
+    "text_sha": "33cd38460d1c9ac9"
+  },
+  {
+    "id": "K018",
+    "source_id": "S021",
+    "locator": "¶1",
+    "quote": "There are many options for searching for grey literature and we really want to emphasize there is no one perfect way.",
+    "point": "No perfect way; you have to stop at some point",
+    "stance": "supports",
+    "text_sha": "33cd38460d1c9ac9"
+  },
+  {
+    "id": "K019",
+    "source_id": "S010",
+    "locator": "00:32",
+    "quote": "Backward citation chain involves looking through an articles references to find more articles you may be able to use",
+    "point": "Backward chaining: mine the references of a good paper",
+    "stance": "supports",
+    "text_sha": "1544df141d7ce781"
+  },
+  {
+    "id": "K020",
+    "source_id": "S010",
+    "locator": "02:12",
+    "quote": "Rather than looking for an original article's references to find more sources, you will look to see what other more recent sources have cited your original article.",
+    "point": "Forward chaining: find newer papers that cite it",
+    "stance": "supports",
+    "text_sha": "1544df141d7ce781"
+  },
+  {
+    "id": "K021",
+    "source_id": "S010",
+    "locator": "01:40",
+    "quote": "One thing to keep in mind with backward citation chaining is that the further back you go, the older your citations will get.",
+    "point": "Backward chaining goes older; check recency",
+    "stance": "supports",
+    "text_sha": "1544df141d7ce781"
+  },
+  {
+    "id": "K022",
+    "source_id": "S013",
+    "locator": "00:36",
+    "quote": "This includes research reports, theses, conference proceedings, government documents, practice guidelines, working papers, patents, or white papers",
+    "point": "Grey literature types: reports, theses, proceedings, government documents, guidelines, white papers",
+    "stance": "supports",
+    "text_sha": "c6ca523f94d5b019"
+  },
+  {
+    "id": "K023",
+    "source_id": "S013",
+    "locator": "02:15",
+    "quote": "Grey literature often does not go through a peer review process so the quality can vary. As with any source, be sure to evaluate it critically.",
+    "point": "Grey literature quality varies; evaluate critically",
+    "stance": "supports",
+    "text_sha": "c6ca523f94d5b019"
+  },
+  {
+    "id": "K024",
+    "source_id": "S016",
+    "locator": "00:01",
+    "quote": "Grey literature can be sourced from databases, from the Internet",
+    "point": "Sources: databases, the internet, and contacting researchers",
+    "stance": "supports",
+    "text_sha": "32b3fabc2a6e8914"
+  },
+  {
+    "id": "K025",
+    "source_id": "S016",
+    "locator": "01:36",
+    "quote": "Internet searches can be refined so that results are only sourced from specific types of websites. This is done by domain searching.",
+    "point": "Domain searching narrows web search to .gov, .edu, .org",
+    "stance": "supports",
+    "text_sha": "32b3fabc2a6e8914"
+  },
+  {
+    "id": "K026",
+    "source_id": "S016",
+    "locator": "02:08",
+    "quote": "Researchers and experts in a field of study are useful to contact directly",
+    "point": "Contact researchers and experts directly",
+    "stance": "supports",
+    "text_sha": "32b3fabc2a6e8914"
+  },
+  {
+    "id": "K027",
+    "source_id": "S017",
+    "locator": "00:33",
+    "quote": "first what type of information am I looking",
+    "point": "Decide what type of information you need first",
+    "stance": "supports",
+    "text_sha": "34a594dfc3a8c076"
+  },
+  {
+    "id": "K028",
+    "source_id": "S017",
+    "locator": "01:05",
+    "quote": "second who might produce or be interested in the type of information that I'm looking for",
+    "point": "Ask who might produce the information",
+    "stance": "supports",
+    "text_sha": "34a594dfc3a8c076"
+  }
+]
