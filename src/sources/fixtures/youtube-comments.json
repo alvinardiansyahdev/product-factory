@@ -1,0 +1,91 @@
+{
+ "items": [
+  {
+   "kind": "youtube#commentThread",
+   "etag": "SOB4tAlWs1U9wMCXoJ4m9gsEuZI",
+   "id": "Ugzj1009rjyox1uocSJ4AaABAg",
+   "snippet": {
+    "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+    "videoId": "J1j4_T28acw",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "EvcdJOjpH7GOGGqtRTEgGcdpk1w",
+     "id": "Ugzj1009rjyox1uocSJ4AaABAg",
+     "snippet": {
+      "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+      "videoId": "J1j4_T28acw",
+      "textDisplay": "how is nobody talking about this! you have really found your niche with these topics.",
+      "textOriginal": "how is nobody talking about this! you have really found your niche with these topics.",
+      "authorDisplayName": "@commenter1",
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2025-03-08T21:59:56Z",
+      "updatedAt": "2025-03-08T21:59:56Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "G5C54B3oHPw_Z_dhbPTjGcFnwBE",
+   "id": "UgxSIz-OsKoXhBTDckh4AaABAg",
+   "snippet": {
+    "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+    "videoId": "J1j4_T28acw",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "WLF4ktwSTcA95l4x1BR-Fgk0Vx0",
+     "id": "UgxSIz-OsKoXhBTDckh4AaABAg",
+     "snippet": {
+      "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+      "videoId": "J1j4_T28acw",
+      "textDisplay": "This is a tough one! I do feel bad when I tell someone NO but I'm also running a business. I got burned early on and learned NOT to do extra work for free (even if I was thrilled to be working with the client) it was too easy for me to have squirrel brain and be SO EXCITED to work with someone that I wanted to impress them so I would say yes. Thank you for these extra tips, it helps me feel so much better about saying NO!",
+      "textOriginal": "This is a tough one! I do feel bad when I tell someone NO but I'm also running a business. I got burned early on and learned NOT to do extra work for free (even if I was thrilled to be working with the client) it was too easy for me to have squirrel brain and be SO EXCITED to work with someone that I wanted to impress them so I would say yes. Thank you for these extra tips, it helps me feel so much better about saying NO!",
+      "authorDisplayName": "@commenter2",
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 3,
+      "publishedAt": "2022-03-30T15:22:59Z",
+      "updatedAt": "2022-03-30T15:22:59Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 1,
+    "isPublic": true
+   }
+  },
+  {
+   "kind": "youtube#commentThread",
+   "etag": "WquxEc1doyFaVldL54X0m9sidnA",
+   "id": "UgwzvRO-Euqz7CooUch4AaABAg",
+   "snippet": {
+    "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+    "videoId": "J1j4_T28acw",
+    "topLevelComment": {
+     "kind": "youtube#comment",
+     "etag": "eArn5cYSWmmmOc3af5Pqo5vLSf8",
+     "id": "UgwzvRO-Euqz7CooUch4AaABAg",
+     "snippet": {
+      "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+      "videoId": "J1j4_T28acw",
+      "textDisplay": "Thank you for your special section to your people pleasers. I\u2019m very empathetic and tend to have scope creep happen to me. I wanted to let you know I appreciate your thought",
+      "textOriginal": "Thank you for your special section to your people pleasers. I\u2019m very empathetic and tend to have scope creep happen to me. I wanted to let you know I appreciate your thought",
+      "authorDisplayName": "@commenter3",
+      "canRate": true,
+      "viewerRating": "none",
+      "likeCount": 1,
+      "publishedAt": "2025-02-18T18:59:12Z",
+      "updatedAt": "2025-02-18T18:59:12Z"
+     }
+    },
+    "canReply": true,
+    "totalReplyCount": 0,
+    "isPublic": true
+   }
+  }
+ ]
+}

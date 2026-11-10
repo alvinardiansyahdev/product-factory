@@ -1,0 +1,90 @@
+import { join, resolve } from "node:path";
+import { parseArgs } from "node:util";
+import { loadSourceKeys, sourceHttp } from "./config.ts";
+import { addPdfUpload, addTranscript, addTrendsCsv, fetchFullText, gatherYoutube, searchScholarly } from "./gather.ts";
+import { SCHOLARLY, type ScholarlyDb } from "./scholarly.ts";
+import { SourceRegistry } from "./store.ts";
+
+export const SOURCES_USAGE = `pf sources <command> [--into <dir>]   (default dir: workspace/sources)
+  search <query> [--db openalex,pubmed,europepmc,semanticscholar,crossref] [--limit N]
+  youtube <query> [--limit N] [--comments N]
+  transcript <youtube url or id>
+  fulltext <S###>
+  pdf <file.pdf> [--title <text>]
+  trends <multiTimeline.csv | relatedQueries.csv>
+  list`;
+
+export async function sourcesCli(argv: string[], workspace: string): Promise<void> {
+  const { values, positionals } = parseArgs({
+    args: argv,
+    allowPositionals: true,
+    options: { into: { type: "string" }, db: { type: "string" }, limit: { type: "string" }, comments: { type: "string" }, title: { type: "string" } },
+  });
+  const [command, ...rest] = positionals;
+  const arg = rest.join(" ");
+  const reg = new SourceRegistry(resolve(values.into ?? join(workspace, "sources")));
+  const limit = values.limit ? Number(values.limit) : undefined;
+  const need = (what: string) => {
+    if (!arg) throw new Error(`usage:\n${SOURCES_USAGE}\nmissing ${what}`);
+    return arg;
+  };
+  const keys = () => loadSourceKeys();
+  const http = () => sourceHttp(keys(), join(workspace, "cache", "http"));
+  const opts = () => {
+    const k = keys();
+    return { contactEmail: k.contactEmail, ...(k.ncbiKey ? { ncbiKey: k.ncbiKey } : {}), ...(limit ? { limit } : {}) };
+  };
+
+  switch (command) {
+    case "search": {
+      const dbs = values.db?.split(",").map((d) => d.trim()) as ScholarlyDb[] | undefined;
+      for (const d of dbs ?? []) if (!(d in SCHOLARLY)) throw new Error(`unknown database ${d}; use ${Object.keys(SCHOLARLY).join(", ")}`);
+      const r = await searchScholarly(http(), reg, need("query"), { ...opts(), ...(dbs ? { dbs } : {}) });
+      printSources(reg, r.ids);
+      console.log(`\n${r.created} new, ${r.merged} merged into existing; registry ${reg.dir} has ${reg.list().length}`);
+      for (const e of r.errors) console.log(`  ${e.db} failed: ${e.error.slice(0, 160)}`);
+      return;
+    }
+    case "youtube": {
+      const k = keys();
+      if (!k.youtubeKey) throw new Error("YOUTUBE_API_KEY is empty in .env");
+      const r = await gatherYoutube(http(), reg, need("query"), { key: k.youtubeKey, ...(limit ? { limit } : {}), ...(values.comments ? { comments: Number(values.comments) } : {}) });
+      printSources(reg, r.ids);
+      for (const e of r.errors) console.log(`  ${e.db} failed: ${e.error.slice(0, 160)}`);
+      return;
+    }
+    case "transcript": {
+      const r = await addTranscript(reg, need("YouTube URL or id"));
+      console.log(`${r.id}: ${r.segments} segments from ${r.automatic ? "automatic" : "uploaded"} captions`);
+      return;
+    }
+    case "fulltext": {
+      const r = await fetchFullText(http(), reg, need("source id"), opts());
+      console.log(`${arg}: ${r.pages} pages from ${r.origin}`);
+      return;
+    }
+    case "pdf": {
+      const r = await addPdfUpload(reg, resolve(need("file")), values.title ? { title: values.title } : {});
+      console.log(`${r.id}: ${r.pages} pages`);
+      return;
+    }
+    case "trends": {
+      const r = addTrendsCsv(reg, resolve(need("CSV file")));
+      console.log(`${r.id} (${r.type})\n${JSON.stringify(r.summary, null, 2)}`);
+      return;
+    }
+    case "list":
+      printSources(reg, reg.list().map((s) => s.id));
+      return;
+    default:
+      throw new Error(`usage:\n${SOURCES_USAGE}`);
+  }
+}
+
+function printSources(reg: SourceRegistry, ids: readonly string[]) {
+  for (const id of ids) {
+    const s = reg.get(id)!;
+    const where = s.ids.doi ? `doi:${s.ids.doi}` : s.ids.pmid ? `pmid:${s.ids.pmid}` : (s.ids.url ?? s.ids.file ?? "");
+    console.log(`${s.id} ${s.tier.tier}${s.excluded_reason ? " EXCLUDED" : ""} ${s.kind.padEnd(14)} ${s.year ?? "    "} ${s.title.slice(0, 90)}${reg.text(id) ? " [text]" : ""}\n      ${where}  (${s.tier.reason}; via ${s.found_via.length})`);
+  }
+}

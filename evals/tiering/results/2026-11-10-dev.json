@@ -1,0 +1,197 @@
+{
+  "split": "dev",
+  "cases": 191,
+  "fallback_accuracy": 0.8586387434554974,
+  "with_pubmed_accuracy": 1,
+  "misses": [
+    {
+      "pmid": "41381833",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "systematic-review",
+      "title": "Developing a conceptual framework for adolescent disaster resilience education in Iran"
+    },
+    {
+      "pmid": "41380461",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "systematic-review",
+      "title": "Towards practical management of the Marburg variant of multiple sclerosis"
+    },
+    {
+      "pmid": "41379741",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "systematic-review",
+      "title": "Why Is Neonatal Evidence Mainly of Very Low or Low Certainty: A Meta-Epidemiological Review of Cochrane Neonatal Reviews"
+    },
+    {
+      "pmid": "41263247",
+      "expected": "T1",
+      "got": "T2",
+      "stratum": "meta-analysis",
+      "title": "Breast surgery for metastatic breast cancer"
+    },
+    {
+      "pmid": "41257638",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "meta-analysis",
+      "title": "Prevalence and risk factors of suicidal ideation and suicide attempts among young people in the MENAT region: a systematic review and meta-analysis"
+    },
+    {
+      "pmid": "40558245",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Step-by-Step Description of Standardized Technique for Robotic Pancreatoduodenectomy"
+    },
+    {
+      "pmid": "40544056",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Appraisal of Clinical Practice Guideline: Achilles, pain, stiffness and muscle power deficits: mid-portion Achilles tendinopathy revision – 2024"
+    },
+    {
+      "pmid": "40541244",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "guideline",
+      "title": "Brazilian Public Health System protocol for the diagnosis, treatment, and clinical monitoring of acute ischemic stroke"
+    },
+    {
+      "pmid": "40526054",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Cardiac Computed Tomography for Prosthetic Heart Valve Assessment"
+    },
+    {
+      "pmid": "40484125",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Post-myocardial infarction patient pathways in Portugal"
+    },
+    {
+      "pmid": "41428007",
+      "expected": "T2",
+      "got": "T3",
+      "stratum": "rct",
+      "title": "New insights into the effects of dissolution profiles on the pharmacokinetics of trientine dihydrochloride"
+    },
+    {
+      "pmid": "41424028",
+      "expected": "T2",
+      "got": "T3",
+      "stratum": "rct",
+      "title": "First-line atezolizumab monotherapy vs. single-agent chemotherapy in patients with advanced or metastatic non-small cell lung cancer who are ineligible for platinum-based therapy: Analysis of the IPSOS Asian subpopulation"
+    },
+    {
+      "pmid": "41940209",
+      "expected": "T3",
+      "got": "T4",
+      "stratum": "plain-article",
+      "title": "From foundations to frontiers: The evolving continuum of periodontology and implant-based care"
+    },
+    {
+      "pmid": "41509067",
+      "expected": "T4",
+      "got": "T1",
+      "stratum": "narrative-review",
+      "title": "Mesenchymal Stem Cell Therapy in Osteoarthritis and Rheumatoid Arthritis: A Systematic Review of Exosomal microRNAs"
+    },
+    {
+      "pmid": "41504804",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "narrative-review",
+      "title": "Beyond Controversy? The Promotion and Early Critical Reception of Sociobiology: The New Synthesis, Fifty Years Later"
+    },
+    {
+      "pmid": "41503937",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "narrative-review",
+      "title": "The contribution and mode of integration of parvocellular and magnocellular information in the course of shape orientation perception"
+    },
+    {
+      "pmid": "41503657",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "narrative-review",
+      "title": "Roles of Tumor-Associated Macrophages in the Development of Colorectal Cancer and Their Potential as Therapeutic Targets."
+    },
+    {
+      "pmid": "41503592",
+      "expected": "T4",
+      "got": "T1",
+      "stratum": "narrative-review",
+      "title": "Relationship between stroke onset timing and clinical outcomes in ischemic and hemorrhagic strokes: a systematic review"
+    },
+    {
+      "pmid": "41458313",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "case-report",
+      "title": "Multimodal treatment for failed pyeloplasty: Description of a new technique"
+    },
+    {
+      "pmid": "41251964",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Awareness and Perceived Value of Multi-Cancer Early Detection (MCED) Tests in US Adults"
+    },
+    {
+      "pmid": "41251756",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Anabolic-first therapy and planned sequential care in very-high-risk fracture patients: leveraging the REFRA FLS-SEIOMM signal for global implementation"
+    },
+    {
+      "pmid": "41251637",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Distal tibial osteophytes vs. medial malleolar anatomy in patient-specific instrumentation: Toward a minimal common data element (mCDE) framework"
+    },
+    {
+      "pmid": "41251332",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Bridging the Gap: How Distance to Hospitals Limits HCV Treatment Initiation in France"
+    },
+    {
+      "pmid": "41250822",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Atrioventricular Conduction Abnormalities Amid Armed Conflict: Beyond the Electrophysiological Perspective"
+    },
+    {
+      "pmid": "41249650",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Identifying Educational Needs and Training Preferences to Improve Women-Specific Care in VA Primary Care: A National Needs Assessment of Primary Care Providers and Nurses"
+    },
+    {
+      "pmid": "41249633",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Community-driven Osteoporosis Awareness Day—a successful initiative marathon day in Erbil"
+    },
+    {
+      "pmid": "41249565",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Response to the commentary by Xu et al. on the PV-AIM study"
+    }
+  ]
+}

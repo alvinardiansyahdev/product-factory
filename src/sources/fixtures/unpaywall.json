@@ -1,0 +1,50 @@
+{
+ "is_oa": true,
+ "best_oa_location": {
+  "endpoint_id": null,
+  "evidence": "deprecated",
+  "host_type": "publisher",
+  "is_best": true,
+  "license": "cc-by",
+  "oa_date": "2019-03-19",
+  "pmh_id": null,
+  "repository_institution": null,
+  "updated": "deprecated",
+  "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0213946&type=printable",
+  "url_for_landing_page": "https://doi.org/10.1371/journal.pone.0213946",
+  "url_for_pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0213946&type=printable",
+  "version": "publishedVersion"
+ },
+ "oa_locations": [
+  {
+   "endpoint_id": null,
+   "evidence": "deprecated",
+   "host_type": "publisher",
+   "is_best": true,
+   "license": "cc-by",
+   "oa_date": "2019-03-19",
+   "pmh_id": null,
+   "repository_institution": null,
+   "updated": "deprecated",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0213946&type=printable",
+   "url_for_landing_page": "https://doi.org/10.1371/journal.pone.0213946",
+   "url_for_pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0213946&type=printable",
+   "version": "publishedVersion"
+  },
+  {
+   "endpoint_id": "b5e840539009389b1a6",
+   "evidence": "deprecated",
+   "host_type": "repository",
+   "is_best": false,
+   "license": "cc-by",
+   "oa_date": "2019-03-19",
+   "pmh_id": "oai:europepmc.org:5429416",
+   "repository_institution": "European Bioinformatics Institute",
+   "updated": "deprecated",
+   "url": "http://europepmc.org/pmc/articles/PMC6424426",
+   "url_for_landing_page": "http://europepmc.org/pmc/articles/PMC6424426",
+   "url_for_pdf": null,
+   "version": "publishedVersion"
+  }
+ ]
+}

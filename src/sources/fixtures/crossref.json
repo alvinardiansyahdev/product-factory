@@ -1,0 +1,190 @@
+{
+ "message": {
+  "items": [
+   {
+    "DOI": "10.4324/9781315129525-6",
+    "title": [
+     "Relationship Between Job-Related Stressors And Job Burnout: Differences Between Self-Employed And Organization-Employed Professionals"
+    ],
+    "author": [
+     {
+      "given": "Lior",
+      "family": "Oren",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       7,
+       5
+      ]
+     ]
+    },
+    "type": "book-chapter",
+    "container-title": [
+     "Social Intelligence, Leadership, and Problem Solving"
+    ],
+    "is-referenced-by-count": 2,
+    "URL": "https://doi.org/10.4324/9781315129525-6"
+   },
+   {
+    "DOI": "10.1787/888932302948",
+    "title": [
+     "4.5. Comparison of the employed and self-employed in the NHI"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "type": "component",
+    "is-referenced-by-count": 0,
+    "URL": "https://doi.org/10.1787/888932302948"
+   },
+   {
+    "abstract": "<title>Abstract</title>\n                <p>Background\n Burnout syndrome is one of the most significant psychosocial risks in today’s society and has the potential to become chronic. In addition to its considerable economic, public health, and individual costs, burnout syndrome can lead to serious physical and mental health issues and a reduced quality of life. Previous studies have identified self-employed individuals as being at high risk of developing burnout syndrome due to their exposure to high levels of stress. Therefore, early and effective prevention strategies are highly relevant for those at greater risk of burnout. This longitudinal study examined whether self-employed individuals from various professional backgrounds experienced changes in burnout symptoms after participating in a standardized burnout prevention program including regular refresher courses. Additionally, the relationship between various variables, such as workplace quality, and changes in symptoms was examined.\nMethods\n Participants underwent a standardized burnout prevention program consisting of a one-week session and follow-up interventions over two years. Next to sociodemographic variables, current burnout symptoms were evaluated using standardized rating scales, including Burnout Screening Scales I and II (BOSS I and BOSS II). The German version of the self-reported Brief Symptom Inventory (BSI) was used to evaluate the subjective perception of mental distress. Current working conditions and psychological well-being were evaluated using a questionnaire on the subjective work quality.\nResults\n This study enrolled a total of 110 self-employed individuals (52% male), with an average age of 48.5 years. Male participants reported working significantly more hours per week than female participants. Overall, burnout symptoms and mental distress were mild at the beginning of the study and decreased significantly over time. At the same time, the subjective work quality improved over time.\nConclusion\n These findings suggest that this burnout prevention program yields modest, short-term improvements for self-employed individuals with minimal or no pre-existing symptoms of burnout. However, the sustainability of these beneficial effects is unclear. This underscores the need for more longitudinal research to a better understanding of long-term outcomes.</p>",
+    "DOI": "10.21203/rs.3.rs-10579671/v1",
+    "type": "posted-content",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Effectiveness of a Burnout Prevention Program for Self- Employed Individuals"
+    ],
+    "author": [
+     {
+      "given": "Theresa V.M.",
+      "family": "Raudaschl",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Medical University Innsbruck"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ilsemarie",
+      "family": "Kurzthaler",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Medical University Innsbruck"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Maria",
+      "family": "Stippler-Korp",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Practice for Psychology and Psychotherapy, Telfs"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Timo",
+      "family": "Schurr",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Medical University Innsbruck"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Christian",
+      "family": "Pfeifer",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Medical University Innsbruck"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Beatrice",
+      "family": "Frajo-Apor",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Medical University Innsbruck"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Alex",
+      "family": "Hofer",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Medical University Innsbruck"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       10
+      ]
+     ]
+    },
+    "URL": "https://doi.org/10.21203/rs.3.rs-10579671/v1"
+   }
+  ]
+ }
+}

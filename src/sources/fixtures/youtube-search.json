@@ -1,0 +1,136 @@
+{
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ra73B_-TYm1O7vX7elY7veUCqEU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "J1j4_T28acw"
+   },
+   "snippet": {
+    "publishedAt": "2022-03-16T14:00:07Z",
+    "channelId": "UCzB7zFhM1jLQdV0A-iZtZqg",
+    "title": "5 ways to avoid scope creep as a freelancer (+ free script template)",
+    "description": "Let's talk about SCOPE CREEP & why it absolutely sucks as a freelancer to have to deal with scope creep from your clients.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/J1j4_T28acw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/J1j4_T28acw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/J1j4_T28acw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/J1j4_T28acw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/J1j4_T28acw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Deya",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-03-16T14:00:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ehYzYtH-99X-EPmcEcFnWfP4fS8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "UgtrG88EDhU"
+   },
+   "snippet": {
+    "publishedAt": "2024-09-04T12:44:03Z",
+    "channelId": "UCiTDv6q1XYwZnAm2EYN8wKw",
+    "title": "How to Handle Scope Creep in Client Projects",
+    "description": "In this quick video, I address a common issue many face in client projects: scope creep. If you're unfamiliar with the term, scope ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/UgtrG88EDhU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/UgtrG88EDhU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/UgtrG88EDhU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/UgtrG88EDhU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/UgtrG88EDhU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "WPTuts",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-09-04T12:44:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Xctu6W46psHT-z4wY1AsBBbmI6Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "z3cB4SLDdqo"
+   },
+   "snippet": {
+    "publishedAt": "2019-05-23T12:30:07Z",
+    "channelId": "UCGhKNcbq3QWhpgHZV4Y-xPQ",
+    "title": "The Freelancer&#39;s Guide to Dealing With Scope Creep",
+    "description": "If you've been in the freelancing world for a while, you've probably heard the term “scope creep.” Unfortunately, it is a problem that ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/z3cB4SLDdqo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/z3cB4SLDdqo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/z3cB4SLDdqo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/z3cB4SLDdqo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/z3cB4SLDdqo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Freelance Coach ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2019-05-23T12:30:07Z"
+   }
+  }
+ ]
+}

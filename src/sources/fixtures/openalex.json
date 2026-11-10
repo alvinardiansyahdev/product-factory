@@ -1,0 +1,3125 @@
+{
+ "results": [
+  {
+   "id": "https://openalex.org/W7212106812",
+   "doi": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+   "title": "Effectiveness of a Burnout Prevention Program for Self- Employed Individuals",
+   "display_name": "Effectiveness of a Burnout Prevention Program for Self- Employed Individuals",
+   "relevance_score": 92.29944,
+   "publication_year": 2026,
+   "publication_date": "2026-09-10",
+   "ids": {
+    "openalex": "https://openalex.org/W7212106812",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10579671/v1"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "doi:10.21203/rs.3.rs-10579671/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-10579671/latest.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306525896",
+     "display_name": "Research Square",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Research Square",
+    "raw_type": "posted-content"
+   },
+   "volume": null,
+   "type": "preprint",
+   "is_traditional": true,
+   "indexed_in": [
+    "crossref"
+   ],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://www.researchsquare.com/article/rs-10579671/latest.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5151212998",
+      "display_name": "Theresa V.M. Raudaschl",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143397708",
+       "display_name": "Innsbruck Medical University",
+       "ror": "https://ror.org/03pt86f80",
+       "country_code": "AT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Theresa V.M. Raudaschl",
+     "raw_affiliation_strings": [
+      "Medical University Innsbruck"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical University Innsbruck",
+       "institution_ids": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5113478808",
+      "display_name": "Ilsemarie Kurzthaler",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143397708",
+       "display_name": "Innsbruck Medical University",
+       "ror": "https://ror.org/03pt86f80",
+       "country_code": "AT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Ilsemarie Kurzthaler",
+     "raw_affiliation_strings": [
+      "Medical University Innsbruck"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical University Innsbruck",
+       "institution_ids": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011676953",
+      "display_name": "Maria Stippler",
+      "orcid": "https://orcid.org/0009-0005-2849-262X",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-2849-262X"
+      ]
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "raw_author_name": "Maria Stippler-Korp",
+     "raw_affiliation_strings": [
+      "Practice for Psychology and Psychotherapy, Telfs"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Practice for Psychology and Psychotherapy, Telfs",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5011189065",
+      "display_name": "Timo Schurr",
+      "orcid": "https://orcid.org/0000-0002-6757-7862",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6757-7862"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143397708",
+       "display_name": "Innsbruck Medical University",
+       "ror": "https://ror.org/03pt86f80",
+       "country_code": "AT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Timo Schurr",
+     "raw_affiliation_strings": [
+      "Medical University Innsbruck"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical University Innsbruck",
+       "institution_ids": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5101931159",
+      "display_name": "Christian Pfeifer",
+      "orcid": "https://orcid.org/0000-0002-2258-433X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2258-433X"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143397708",
+       "display_name": "Innsbruck Medical University",
+       "ror": "https://ror.org/03pt86f80",
+       "country_code": "AT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Christian Pfeifer",
+     "raw_affiliation_strings": [
+      "Medical University Innsbruck"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical University Innsbruck",
+       "institution_ids": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5050032056",
+      "display_name": "Beatrice Frajo-Apor",
+      "orcid": "https://orcid.org/0000-0002-4385-1863",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-4385-1863"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143397708",
+       "display_name": "Innsbruck Medical University",
+       "ror": "https://ror.org/03pt86f80",
+       "country_code": "AT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Beatrice Frajo-Apor",
+     "raw_affiliation_strings": [
+      "Medical University Innsbruck"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical University Innsbruck",
+       "institution_ids": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5024411297",
+      "display_name": "Alex Hofer",
+      "orcid": "https://orcid.org/0000-0002-5834-4258",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5834-4258"
+      ]
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I143397708",
+       "display_name": "Innsbruck Medical University",
+       "ror": "https://ror.org/03pt86f80",
+       "country_code": "AT",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ],
+     "countries": [
+      "AT"
+     ],
+     "is_corresponding": false,
+     "raw_author_name": "Alex Hofer",
+     "raw_affiliation_strings": [
+      "Medical University Innsbruck"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Medical University Innsbruck",
+       "institution_ids": [
+        "https://openalex.org/I143397708"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "has_fulltext": true,
+   "cited_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T12704",
+    "display_name": "Stress and Burnout Research",
+    "score": 0.9868000149726868,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T12704",
+     "display_name": "Stress and Burnout Research",
+     "score": 0.9868000149726868,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12869",
+     "display_name": "Occupational Health and Burnout",
+     "score": 0.010200000368058681,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2739",
+      "display_name": "Public Health, Environmental and Occupational Health"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11084",
+     "display_name": "Workplace Health and Well-being",
+     "score": 0.0010000000474974513,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2739",
+      "display_name": "Public Health, Environmental and Occupational Health"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/burnout",
+     "display_name": "burnout",
+     "score": 0.8790000081062317
+    },
+    {
+     "id": "https://openalex.org/keywords/burnout-prevention-programs",
+     "display_name": "burnout prevention programs",
+     "score": 0.972000002861023
+    },
+    {
+     "id": "https://openalex.org/keywords/self-employed-workers",
+     "display_name": "self-employed workers",
+     "score": 0.9679999947547913
+    },
+    {
+     "id": "https://openalex.org/keywords/occupational-stress",
+     "display_name": "occupational stress",
+     "score": 0.8769999742507935
+    },
+    {
+     "id": "https://openalex.org/keywords/work-environment-quality",
+     "display_name": "workplace quality",
+     "score": 0.7639999985694885
+    },
+    {
+     "id": "https://openalex.org/keywords/psychological-distress",
+     "display_name": "psychological distress",
+     "score": 0.6919999718666077
+    },
+    {
+     "id": "https://openalex.org/keywords/psychological-well-being",
+     "display_name": "psychological well-being",
+     "score": 0.9700000286102295
+    },
+    {
+     "id": "https://openalex.org/keywords/work-quality",
+     "display_name": "work quality",
+     "score": 0.4359999895095825
+    },
+    {
+     "id": "https://openalex.org/keywords/intervention-sustainability",
+     "display_name": "intervention sustainability",
+     "score": 0.3790000081062317
+    },
+    {
+     "id": "https://openalex.org/keywords/gender-differences-in-working-hours",
+     "display_name": "gender differences in working hours",
+     "score": 0.6940000057220459
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C143916079",
+     "wikidata": "https://www.wikidata.org/wiki/Q2629248",
+     "display_name": "Burnout",
+     "level": 2,
+     "score": 0.8345999717712402
+    },
+    {
+     "id": "https://openalex.org/C150966472",
+     "wikidata": "https://www.wikidata.org/wiki/Q3410145",
+     "display_name": "Psychosocial",
+     "level": 2,
+     "score": 0.6195999979972839
+    },
+    {
+     "id": "https://openalex.org/C27415008",
+     "wikidata": "https://www.wikidata.org/wiki/Q7256382",
+     "display_name": "Psychological intervention",
+     "level": 2,
+     "score": 0.5773000121116638
+    },
+    {
+     "id": "https://openalex.org/C70410870",
+     "wikidata": "https://www.wikidata.org/wiki/Q199906",
+     "display_name": "Clinical psychology",
+     "level": 1,
+     "score": 0.5110999941825867
+    },
+    {
+     "id": "https://openalex.org/C71924100",
+     "wikidata": "https://www.wikidata.org/wiki/Q11190",
+     "display_name": "Medicine",
+     "level": 0,
+     "score": 0.48969998955726624
+    },
+    {
+     "id": "https://openalex.org/C134362201",
+     "wikidata": "https://www.wikidata.org/wiki/Q317309",
+     "display_name": "Mental health",
+     "level": 2,
+     "score": 0.4715000092983246
+    },
+    {
+     "id": "https://openalex.org/C139265228",
+     "wikidata": "https://www.wikidata.org/wiki/Q5283089",
+     "display_name": "Distress",
+     "level": 2,
+     "score": 0.45080000162124634
+    },
+    {
+     "id": "https://openalex.org/C558461103",
+     "wikidata": "https://www.wikidata.org/wiki/Q154430",
+     "display_name": "Anxiety",
+     "level": 2,
+     "score": 0.4088999927043915
+    },
+    {
+     "id": "https://openalex.org/C2780755674",
+     "wikidata": "https://www.wikidata.org/wiki/Q327988",
+     "display_name": "Occupational burnout",
+     "level": 4,
+     "score": 0.3725000023841858
+    },
+    {
+     "id": "https://openalex.org/C2779951463",
+     "wikidata": "https://www.wikidata.org/wiki/Q7268788",
+     "display_name": "Quality of life (healthcare)",
+     "level": 2,
+     "score": 0.36149999499320984
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.3594000041484833
+    },
+    {
+     "id": "https://openalex.org/C187155963",
+     "wikidata": "https://www.wikidata.org/wiki/Q629029",
+     "display_name": "Occupational safety and health",
+     "level": 2,
+     "score": 0.34470000863075256
+    },
+    {
+     "id": "https://openalex.org/C118552586",
+     "wikidata": "https://www.wikidata.org/wiki/Q7867",
+     "display_name": "Psychiatry",
+     "level": 1,
+     "score": 0.3269999921321869
+    },
+    {
+     "id": "https://openalex.org/C2778476105",
+     "wikidata": "https://www.wikidata.org/wiki/Q628539",
+     "display_name": "Workload",
+     "level": 2,
+     "score": 0.323199987411499
+    },
+    {
+     "id": "https://openalex.org/C2993812724",
+     "wikidata": "https://www.wikidata.org/wiki/Q327988",
+     "display_name": "Burnout syndrome",
+     "level": 3,
+     "score": 0.322299987077713
+    },
+    {
+     "id": "https://openalex.org/C2777895361",
+     "wikidata": "https://www.wikidata.org/wiki/Q1758614",
+     "display_name": "Longitudinal study",
+     "level": 2,
+     "score": 0.3093999922275543
+    },
+    {
+     "id": "https://openalex.org/C2776867660",
+     "wikidata": "https://www.wikidata.org/wiki/Q1814941",
+     "display_name": "Depression (economics)",
+     "level": 2,
+     "score": 0.3034000098705292
+    },
+    {
+     "id": "https://openalex.org/C138816342",
+     "wikidata": "https://www.wikidata.org/wiki/Q189603",
+     "display_name": "Public health",
+     "level": 2,
+     "score": 0.29010000824928284
+    },
+    {
+     "id": "https://openalex.org/C2778421134",
+     "wikidata": "https://www.wikidata.org/wiki/Q628764",
+     "display_name": "Occupational medicine",
+     "level": 3,
+     "score": 0.2624000012874603
+    },
+    {
+     "id": "https://openalex.org/C203151758",
+     "wikidata": "https://www.wikidata.org/wiki/Q3244907",
+     "display_name": "Standardized test",
+     "level": 2,
+     "score": 0.2596000134944916
+    },
+    {
+     "id": "https://openalex.org/C2776788475",
+     "wikidata": "https://www.wikidata.org/wiki/Q815298",
+     "display_name": "Occupational stress",
+     "level": 2,
+     "score": 0.258899986743927
+    },
+    {
+     "id": "https://openalex.org/C2908647359",
+     "wikidata": "https://www.wikidata.org/wiki/Q2625603",
+     "display_name": "Population",
+     "level": 2,
+     "score": 0.2587999999523163
+    },
+    {
+     "id": "https://openalex.org/C125370674",
+     "wikidata": "https://www.wikidata.org/wiki/Q1527480",
+     "display_name": "Stressor",
+     "level": 2,
+     "score": 0.2522999942302704
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "doi:10.21203/rs.3.rs-10579671/v1",
+     "doi": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+     "pdf_url": "https://www.researchsquare.com/article/rs-10579671/latest.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306525896",
+      "display_name": "Research Square",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Research Square",
+     "raw_type": "posted-content"
+    }
+   ],
+   "best_oa_location": {
+    "id": "doi:10.21203/rs.3.rs-10579671/v1",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.21203/rs.3.rs-10579671/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-10579671/latest.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306525896",
+     "display_name": "Research Square",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Research Square",
+    "raw_type": "posted-content"
+   },
+   "sustainable_development_goals": [
+    {
+     "id": "https://metadata.un.org/sdg/3",
+     "score": 1,
+     "display_name": "Good health and well-being"
+    },
+    {
+     "id": "https://metadata.un.org/sdg/8",
+     "score": 0.9211000204086304,
+     "display_name": "Decent work and economic growth"
+    }
+   ],
+   "study_designs": [],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W7212106812.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W7212106812.grobid-xml"
+   },
+   "referenced_works_count": 14,
+   "referenced_works": [
+    "https://openalex.org/W1991059780",
+    "https://openalex.org/W2079064706",
+    "https://openalex.org/W2107959833",
+    "https://openalex.org/W2118487843",
+    "https://openalex.org/W2123984045",
+    "https://openalex.org/W2318688063",
+    "https://openalex.org/W2488757378",
+    "https://openalex.org/W2774486220",
+    "https://openalex.org/W2969388522",
+    "https://openalex.org/W3004863939",
+    "https://openalex.org/W4210314283",
+    "https://openalex.org/W4230843745",
+    "https://openalex.org/W4296164536",
+    "https://openalex.org/W4416597299"
+   ],
+   "related_works": [
+    "https://openalex.org/W2586427129",
+    "https://openalex.org/W4412694463",
+    "https://openalex.org/W2419387984",
+    "https://openalex.org/W4402800445",
+    "https://openalex.org/W2788493346",
+    "https://openalex.org/W2954934489",
+    "https://openalex.org/W7065128707",
+    "https://openalex.org/W3181018037",
+    "https://openalex.org/W2045957822",
+    "https://openalex.org/W7135056399"
+   ],
+   "abstract_inverted_index": {
+    "110": [
+     221
+    ],
+    "Abstract": [
+     0
+    ],
+    "Background": [
+     1
+    ],
+    "Burnout": [
+     2,
+     167
+    ],
+    "syndrome": [
+     3,
+     34,
+     64
+    ],
+    "is": [
+     4,
+     306
+    ],
+    "one": [
+     5
+    ],
+    "of": [
+     6,
+     48,
+     61,
+     72,
+     88,
+     143,
+     181,
+     195,
+     220,
+     230,
+     256,
+     297,
+     302,
+     320
+    ],
+    "the": [
+     7,
+     17,
+     119,
+     182,
+     192,
+     210,
+     254,
+     257,
+     265,
+     268,
+     300,
+     310
+    ],
+    "most": [
+     8
+    ],
+    "significant": [
+     9
+    ],
+    "psychosocial": [
+     10
+    ],
+    "risks": [
+     11
+    ],
+    "in": [
+     12,
+     103,
+     108,
+     130
+    ],
+    "today’s": [
+     13
+    ],
+    "society": [
+     14
+    ],
+    "and": [
+     15,
+     30,
+     40,
+     44,
+     76,
+     128,
+     147,
+     171,
+     175,
+     201,
+     248,
+     259
+    ],
+    "has": [
+     16
+    ],
+    "potential": [
+     18
+    ],
+    "to": [
+     19,
+     24,
+     37,
+     66,
+     69,
+     154,
+     190,
+     316
+    ],
+    "become": [
+     20
+    ],
+    "chronic.": [
+     21
+    ],
+    "In": [
+     22
+    ],
+    "addition": [
+     23
+    ],
+    "its": [
+     25
+    ],
+    "considerable": [
+     26
+    ],
+    "economic,": [
+     27
+    ],
+    "public": [
+     28
+    ],
+    "health,": [
+     29
+    ],
+    "individual": [
+     31
+    ],
+    "costs,": [
+     32
+    ],
+    "burnout": [
+     33,
+     63,
+     104,
+     111,
+     139,
+     158,
+     246,
+     281
+    ],
+    "can": [
+     35
+    ],
+    "lead": [
+     36
+    ],
+    "serious": [
+     38
+    ],
+    "physical": [
+     39
+    ],
+    "mental": [
+     41,
+     196,
+     249
+    ],
+    "health": [
+     42
+    ],
+    "issues": [
+     43
+    ],
+    "a": [
+     45,
+     109,
+     137,
+     144,
+     207,
+     218,
+     317
+    ],
+    "reduced": [
+     46
+    ],
+    "quality": [
+     47,
+     271
+    ],
+    "life.": [
+     49
+    ],
+    "Previous": [
+     50
+    ],
+    "studies": [
+     51
+    ],
+    "have": [
+     52
+    ],
+    "identified": [
+     53
+    ],
+    "self-employed": [
+     54,
+     95,
+     222,
+     289
+    ],
+    "individuals": [
+     55,
+     96,
+     223,
+     290
+    ],
+    "as": [
+     56,
+     125
+    ],
+    "being": [
+     57
+    ],
+    "at": [
+     58,
+     85,
+     253
+    ],
+    "high": [
+     59,
+     70
+    ],
+    "risk": [
+     60,
+     87
+    ],
+    "developing": [
+     62
+    ],
+    "due": [
+     65
+    ],
+    "their": [
+     67
+    ],
+    "exposure": [
+     68
+    ],
+    "levels": [
+     71
+    ],
+    "stress.": [
+     73
+    ],
+    "Therefore,": [
+     74
+    ],
+    "early": [
+     75
+    ],
+    "effective": [
+     77
+    ],
+    "prevention": [
+     78,
+     112,
+     140,
+     282
+    ],
+    "strategies": [
+     79
+    ],
+    "are": [
+     80
+    ],
+    "highly": [
+     81
+    ],
+    "relevant": [
+     82
+    ],
+    "for": [
+     83,
+     288,
+     312
+    ],
+    "those": [
+     84
+    ],
+    "greater": [
+     86
+    ],
+    "burnout.": [
+     89,
+     298
+    ],
+    "This": [
+     90,
+     215,
+     308
+    ],
+    "longitudinal": [
+     91,
+     314
+    ],
+    "study": [
+     92,
+     216,
+     258
+    ],
+    "examined": [
+     93
+    ],
+    "whether": [
+     94
+    ],
+    "from": [
+     97
+    ],
+    "various": [
+     98,
+     122
+    ],
+    "professional": [
+     99
+    ],
+    "backgrounds": [
+     100
+    ],
+    "experienced": [
+     101
+    ],
+    "changes": [
+     102,
+     129
+    ],
+    "symptoms": [
+     105,
+     131,
+     159,
+     247,
+     296
+    ],
+    "after": [
+     106
+    ],
+    "participating": [
+     107
+    ],
+    "standardized": [
+     110,
+     138,
+     163
+    ],
+    "program": [
+     113,
+     141,
+     283
+    ],
+    "including": [
+     114,
+     166
+    ],
+    "regular": [
+     115
+    ],
+    "refresher": [
+     116
+    ],
+    "courses.": [
+     117
+    ],
+    "Additionally,": [
+     118
+    ],
+    "relationship": [
+     120
+    ],
+    "between": [
+     121
+    ],
+    "variables,": [
+     123,
+     156
+    ],
+    "such": [
+     124
+    ],
+    "workplace": [
+     126
+    ],
+    "quality,": [
+     127
+    ],
+    "was": [
+     132,
+     188
+    ],
+    "examined.": [
+     133
+    ],
+    "Methods": [
+     134
+    ],
+    "Participants": [
+     135
+    ],
+    "underwent": [
+     136
+    ],
+    "consisting": [
+     142
+    ],
+    "one-week": [
+     145
+    ],
+    "session": [
+     146
+    ],
+    "follow-up": [
+     148
+    ],
+    "interventions": [
+     149
+    ],
+    "over": [
+     150,
+     262,
+     273
+    ],
+    "two": [
+     151
+    ],
+    "years.": [
+     152,
+     232
+    ],
+    "Next": [
+     153
+    ],
+    "sociodemographic": [
+     155
+    ],
+    "current": [
+     157
+    ],
+    "were": [
+     160,
+     204,
+     251
+    ],
+    "evaluated": [
+     161,
+     205
+    ],
+    "using": [
+     162,
+     206
+    ],
+    "rating": [
+     164
+    ],
+    "scales,": [
+     165
+    ],
+    "Screening": [
+     168
+    ],
+    "Scales": [
+     169
+    ],
+    "I": [
+     170,
+     174
+    ],
+    "II": [
+     172
+    ],
+    "(BOSS": [
+     173
+    ],
+    "BOSS": [
+     176
+    ],
+    "II).": [
+     177
+    ],
+    "The": [
+     178
+    ],
+    "German": [
+     179
+    ],
+    "version": [
+     180
+    ],
+    "self-reported": [
+     183
+    ],
+    "Brief": [
+     184
+    ],
+    "Symptom": [
+     185
+    ],
+    "Inventory": [
+     186
+    ],
+    "(BSI)": [
+     187
+    ],
+    "used": [
+     189
+    ],
+    "evaluate": [
+     191
+    ],
+    "subjective": [
+     193,
+     211,
+     269
+    ],
+    "perception": [
+     194
+    ],
+    "distress.": [
+     197
+    ],
+    "Current": [
+     198
+    ],
+    "working": [
+     199,
+     236
+    ],
+    "conditions": [
+     200
+    ],
+    "psychological": [
+     202
+    ],
+    "well-being": [
+     203
+    ],
+    "questionnaire": [
+     208
+    ],
+    "on": [
+     209
+    ],
+    "work": [
+     212,
+     270
+    ],
+    "quality.": [
+     213
+    ],
+    "Results": [
+     214
+    ],
+    "enrolled": [
+     217
+    ],
+    "total": [
+     219
+    ],
+    "(52%": [
+     224
+    ],
+    "male),": [
+     225
+    ],
+    "with": [
+     226,
+     291
+    ],
+    "an": [
+     227
+    ],
+    "average": [
+     228
+    ],
+    "age": [
+     229
+    ],
+    "48.5": [
+     231
+    ],
+    "Male": [
+     233
+    ],
+    "participants": [
+     234
+    ],
+    "reported": [
+     235
+    ],
+    "significantly": [
+     237,
+     261
+    ],
+    "more": [
+     238,
+     313
+    ],
+    "hours": [
+     239
+    ],
+    "per": [
+     240
+    ],
+    "week": [
+     241
+    ],
+    "than": [
+     242
+    ],
+    "female": [
+     243
+    ],
+    "participants.": [
+     244
+    ],
+    "Overall,": [
+     245
+    ],
+    "distress": [
+     250
+    ],
+    "mild": [
+     252
+    ],
+    "beginning": [
+     255
+    ],
+    "decreased": [
+     260
+    ],
+    "time.": [
+     263,
+     274
+    ],
+    "At": [
+     264
+    ],
+    "same": [
+     266
+    ],
+    "time,": [
+     267
+    ],
+    "improved": [
+     272
+    ],
+    "Conclusion": [
+     275
+    ],
+    "These": [
+     276
+    ],
+    "findings": [
+     277
+    ],
+    "suggest": [
+     278
+    ],
+    "that": [
+     279
+    ],
+    "this": [
+     280
+    ],
+    "yields": [
+     284
+    ],
+    "modest,": [
+     285
+    ],
+    "short-term": [
+     286
+    ],
+    "improvements": [
+     287
+    ],
+    "minimal": [
+     292
+    ],
+    "or": [
+     293
+    ],
+    "no": [
+     294
+    ],
+    "pre-existing": [
+     295
+    ],
+    "However,": [
+     299
+    ],
+    "sustainability": [
+     301
+    ],
+    "these": [
+     303
+    ],
+    "beneficial": [
+     304
+    ],
+    "effects": [
+     305
+    ],
+    "unclear.": [
+     307
+    ],
+    "underscores": [
+     309
+    ],
+    "need": [
+     311
+    ],
+    "research": [
+     315
+    ],
+    "better": [
+     318
+    ],
+    "understanding": [
+     319
+    ],
+    "long-term": [
+     321
+    ],
+    "outcomes.": [
+     322
+    ]
+   },
+   "counts_by_year": [],
+   "updated_date": "2026-11-09T13:22:03.289127",
+   "created_date": "2026-09-11T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W2419387984",
+   "doi": null,
+   "title": "The differences in levels of burnout between the self employed and employees",
+   "display_name": "The differences in levels of burnout between the self employed and employees",
+   "relevance_score": 85.70804,
+   "publication_year": 2009,
+   "publication_date": "2009-01-01",
+   "ids": {
+    "openalex": "https://openalex.org/W2419387984",
+    "mag": "2419387984"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:esource.dbs.ie:10788/2710",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://hdl.handle.net/10788/2710",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306402655",
+     "display_name": "eSource (Dublin Business School)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I3289505",
+     "host_organization_name": "Dublin Business School",
+     "host_organization_lineage": [
+      "https://openalex.org/I3289505"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "Final Year Project"
+   },
+   "volume": null,
+   "type": "report",
+   "is_traditional": false,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": false,
+    "oa_status": "closed",
+    "oa_url": null,
+    "any_repository_has_fulltext": false
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5109040402",
+      "display_name": "Niall O'Reilly",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": true,
+     "raw_author_name": "Niall O'Reilly",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 0,
+   "institutions_distinct_count": 0,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5109040402"
+   ],
+   "corresponding_institution_ids": [],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "has_fulltext": false,
+   "cited_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T12704",
+    "display_name": "Stress and Burnout Research",
+    "score": 0.9976000189781189,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3207",
+     "display_name": "Social Psychology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/32",
+     "display_name": "Psychology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T12704",
+     "display_name": "Stress and Burnout Research",
+     "score": 0.9976000189781189,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12869",
+     "display_name": "Occupational Health and Burnout",
+     "score": 0.0008999999845400453,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2739",
+      "display_name": "Public Health, Environmental and Occupational Health"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T14220",
+     "display_name": "Workaholism, burnout, and well-being",
+     "score": 0.00039999998989515007,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/burnout",
+     "display_name": "burnout",
+     "score": 0.9879999756813049
+    },
+    {
+     "id": "https://openalex.org/keywords/self-employment",
+     "display_name": "self-employment",
+     "score": 0.8410000205039978
+    },
+    {
+     "id": "https://openalex.org/keywords/workers",
+     "display_name": "workers",
+     "score": 0.7599999904632568
+    },
+    {
+     "id": "https://openalex.org/keywords/self-efficacy",
+     "display_name": "self-efficacy",
+     "score": 0.8820000290870667
+    },
+    {
+     "id": "https://openalex.org/keywords/perceived-stress",
+     "display_name": "perceived stress",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/optimism",
+     "display_name": "optimism",
+     "score": 0.9980000257492065
+    },
+    {
+     "id": "https://openalex.org/keywords/neuroticism",
+     "display_name": "neuroticism",
+     "score": 0.9950000047683716
+    },
+    {
+     "id": "https://openalex.org/keywords/extraversion",
+     "display_name": "extraversion",
+     "score": 0.9990000128746033
+    },
+    {
+     "id": "https://openalex.org/keywords/health-status",
+     "display_name": "health status",
+     "score": 0.8569999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/occupational-stress",
+     "display_name": "occupational stress",
+     "score": 0.6510000228881836
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C143916079",
+     "wikidata": "https://www.wikidata.org/wiki/Q2629248",
+     "display_name": "Burnout",
+     "level": 2,
+     "score": 0.7991762757301331
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.46267956495285034
+    },
+    {
+     "id": "https://openalex.org/C77805123",
+     "wikidata": "https://www.wikidata.org/wiki/Q161272",
+     "display_name": "Social psychology",
+     "level": 1,
+     "score": 0.3655396103858948
+    },
+    {
+     "id": "https://openalex.org/C75630572",
+     "wikidata": "https://www.wikidata.org/wiki/Q538904",
+     "display_name": "Applied psychology",
+     "level": 1,
+     "score": 0.32435178756713867
+    },
+    {
+     "id": "https://openalex.org/C70410870",
+     "wikidata": "https://www.wikidata.org/wiki/Q199906",
+     "display_name": "Clinical psychology",
+     "level": 1,
+     "score": 0.22533422708511353
+    }
+   ],
+   "mesh": [],
+   "locations_count": 2,
+   "locations": [
+    {
+     "id": "pmh:oai:esource.dbs.ie:10788/2710",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "http://hdl.handle.net/10788/2710",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306402655",
+      "display_name": "eSource (Dublin Business School)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I3289505",
+      "host_organization_name": "Dublin Business School",
+      "host_organization_lineage": [
+       "https://openalex.org/I3289505"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "",
+     "raw_type": "Final Year Project"
+    },
+    {
+     "id": "mag:2419387984",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://esource.dbs.ie/handle/10788/2710",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    }
+   ],
+   "best_oa_location": null,
+   "sustainable_development_goals": [
+    {
+     "id": "https://metadata.un.org/sdg/3",
+     "score": 0.9074000120162964,
+     "display_name": "Good health and well-being"
+    },
+    {
+     "id": "https://metadata.un.org/sdg/8",
+     "score": 0.833299994468689,
+     "display_name": "Decent work and economic growth"
+    }
+   ],
+   "study_designs": [
+    {
+     "id": "https://openalex.org/study-designs/observational-study",
+     "display_name": "Observational Study"
+    }
+   ],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": false,
+    "grobid_xml": false
+   },
+   "content_urls": null,
+   "referenced_works_count": 0,
+   "referenced_works": [],
+   "related_works": [
+    "https://openalex.org/W2118487843",
+    "https://openalex.org/W2997130535",
+    "https://openalex.org/W3082397940",
+    "https://openalex.org/W7135592145",
+    "https://openalex.org/W1834555827",
+    "https://openalex.org/W4362527553",
+    "https://openalex.org/W6989682260",
+    "https://openalex.org/W6902529417",
+    "https://openalex.org/W2755204007",
+    "https://openalex.org/W7024853462"
+   ],
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     18,
+     37,
+     55
+    ],
+    "aim": [
+     1
+    ],
+    "of": [
+     2,
+     10,
+     26,
+     45
+    ],
+    "the": [
+     3,
+     8,
+     13,
+     24,
+     43,
+     46,
+     52,
+     59,
+     65,
+     69,
+     73,
+     78,
+     97
+    ],
+    "study": [
+     4,
+     19,
+     38
+    ],
+    "was": [
+     5,
+     91,
+     94
+    ],
+    "to": [
+     6,
+     22,
+     41
+    ],
+    "compare": [
+     7,
+     23,
+     42
+    ],
+    "levels": [
+     9,
+     25
+    ],
+    "burnout": [
+     11,
+     48
+    ],
+    "between": [
+     12
+    ],
+    "self": [
+     14,
+     27,
+     98
+    ],
+    "employed": [
+     15,
+     99
+    ],
+    "and": [
+     16,
+     34,
+     77
+    ],
+    "employees.": [
+     17
+    ],
+    "also": [
+     20,
+     39
+    ],
+    "aimed": [
+     21
+    ],
+    "efficacy,": [
+     28
+    ],
+    "perceived": [
+     29
+    ],
+    "stress,": [
+     30
+    ],
+    "optimism,": [
+     31
+    ],
+    "neuroticism,": [
+     32
+    ],
+    "extraversion": [
+     33
+    ],
+    "general": [
+     35
+    ],
+    "health.": [
+     36
+    ],
+    "attempted": [
+     40
+    ],
+    "results": [
+     44
+    ],
+    "three": [
+     47
+    ],
+    "sub": [
+     49
+    ],
+    "scales": [
+     50
+    ],
+    "with": [
+     51
+    ],
+    "aforementioned": [
+     53
+    ],
+    "measures.": [
+     54
+    ],
+    "General": [
+     56
+    ],
+    "Health": [
+     57
+    ],
+    "Questionnaire,": [
+     58
+    ],
+    "Eynsenck": [
+     60
+    ],
+    "Personality": [
+     61
+    ],
+    "Questionnaire": [
+     62
+    ],
+    "Revised": [
+     63
+    ],
+    "Abbreviated,": [
+     64
+    ],
+    "Perceived": [
+     66
+    ],
+    "Stress": [
+     67
+    ],
+    "Scale,": [
+     68
+    ],
+    "Maslach": [
+     70
+    ],
+    "Burnout": [
+     71,
+     93
+    ],
+    "Inventory,": [
+     72
+    ],
+    "Life": [
+     74
+    ],
+    "Orientation": [
+     75
+    ],
+    "Test": [
+     76
+    ],
+    "Self": [
+     79
+    ],
+    "Efficacy": [
+     80
+    ],
+    "Scale": [
+     81
+    ],
+    "were": [
+     82
+    ],
+    "used.": [
+     83,
+     92
+    ],
+    "A": [
+     84
+    ],
+    "quantitative": [
+     85
+    ],
+    "cross": [
+     86
+    ],
+    "section": [
+     87
+    ],
+    "correlation": [
+     88
+    ],
+    "questionnaire": [
+     89
+    ],
+    "design": [
+     90
+    ],
+    "higher": [
+     95
+    ],
+    "in": [
+     96
+    ],
+    "sample.": [
+     100
+    ]
+   },
+   "counts_by_year": [],
+   "updated_date": "2026-09-26T08:19:03.415552",
+   "created_date": "2016-06-24T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/W7117634771",
+   "doi": null,
+   "title": "Risk of burnout syndrome among Polish self - employed osteopaths",
+   "display_name": "Risk of burnout syndrome among Polish self - employed osteopaths",
+   "relevance_score": 82.68064,
+   "publication_year": 2025,
+   "publication_date": "2025-01-01",
+   "ids": {
+    "openalex": "https://openalex.org/W7117634771"
+   },
+   "language": "en",
+   "primary_location": {
+    "id": "pmh:oai:www.theseus.fi:10024/909217",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://www.theseus.fi/handle/10024/909217",
+    "pdf_url": "http://www.theseus.fi/bitstream/10024/909217/2/Klimaszewska_Magdalena.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400928",
+     "display_name": "Theseus (Ammattikorkeakoulujen)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "fi=Ylempi AMK-opinnäytetyö|sv=Högre YH-examensarbete|en=Master's thesis|"
+   },
+   "volume": null,
+   "type": "dissertation",
+   "is_traditional": true,
+   "indexed_in": [],
+   "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "http://www.theseus.fi/bitstream/10024/909217/2/Klimaszewska_Magdalena.pdf",
+    "any_repository_has_fulltext": true
+   },
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5013307885",
+      "display_name": "Magdalena Klimaszewska",
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "institutions": [
+      {
+       "id": "https://openalex.org/I121486552",
+       "display_name": "Helsinki Metropolia University of Applied Sciences",
+       "ror": "https://ror.org/03hdaef25",
+       "country_code": "FI",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I121486552"
+       ]
+      }
+     ],
+     "countries": [
+      "FI"
+     ],
+     "is_corresponding": true,
+     "raw_author_name": "Klimaszewska, Magdalena",
+     "raw_affiliation_strings": [
+      "Metropolia University of Applied Sciences Master of Health Care , Osteopathy"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Metropolia University of Applied Sciences Master of Health Care , Osteopathy",
+       "institution_ids": [
+        "https://openalex.org/I121486552"
+       ]
+      }
+     ]
+    }
+   ],
+   "institutions": [],
+   "countries_distinct_count": 1,
+   "institutions_distinct_count": 1,
+   "corresponding_author_ids": [
+    "https://openalex.org/A5013307885"
+   ],
+   "corresponding_institution_ids": [
+    "https://openalex.org/I121486552"
+   ],
+   "apc_list": null,
+   "apc_paid": null,
+   "fwci": null,
+   "has_fulltext": true,
+   "cited_by_count": 0,
+   "citation_normalized_percentile": null,
+   "cited_by_percentile_year": null,
+   "biblio": {
+    "volume": null,
+    "issue": null,
+    "first_page": null,
+    "last_page": null
+   },
+   "is_retracted": false,
+   "is_paratext": false,
+   "is_xpac": false,
+   "primary_topic": {
+    "id": "https://openalex.org/T10795",
+    "display_name": "Healthcare professionals’ stress and burnout",
+    "score": 0.4690000116825104,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3600",
+     "display_name": "General Health Professions"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/36",
+     "display_name": "Health Professions"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/4",
+     "display_name": "Health Sciences"
+    }
+   },
+   "topics": [
+    {
+     "id": "https://openalex.org/T10795",
+     "display_name": "Healthcare professionals’ stress and burnout",
+     "score": 0.4690000116825104,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3600",
+      "display_name": "General Health Professions"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/36",
+      "display_name": "Health Professions"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12704",
+     "display_name": "Stress and Burnout Research",
+     "score": 0.31349998712539673,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3207",
+      "display_name": "Social Psychology"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/32",
+      "display_name": "Psychology"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12869",
+     "display_name": "Occupational Health and Burnout",
+     "score": 0.2134999930858612,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2739",
+      "display_name": "Public Health, Environmental and Occupational Health"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/27",
+      "display_name": "Medicine"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+     }
+    }
+   ],
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/burnout",
+     "display_name": "burnout",
+     "score": 0.9819999933242798
+    },
+    {
+     "id": "https://openalex.org/keywords/osteopaths",
+     "display_name": "osteopaths",
+     "score": 0.8939999938011169
+    },
+    {
+     "id": "https://openalex.org/keywords/emotional-exhaustion",
+     "display_name": "emotional exhaustion",
+     "score": 0.9670000076293945
+    },
+    {
+     "id": "https://openalex.org/keywords/depersonalization",
+     "display_name": "depersonalization",
+     "score": 1
+    },
+    {
+     "id": "https://openalex.org/keywords/personal-accomplishment",
+     "display_name": "personal accomplishment",
+     "score": 1
+    },
+    {
+     "id": "https://openalex.org/keywords/psychological-self-care",
+     "display_name": "psychological self-care",
+     "score": 0.9070000052452087
+    },
+    {
+     "id": "https://openalex.org/keywords/occupational-stress",
+     "display_name": "occupational stress",
+     "score": 0.7549999952316284
+    }
+   ],
+   "concepts": [
+    {
+     "id": "https://openalex.org/C2779229956",
+     "wikidata": "https://www.wikidata.org/wiki/Q83177",
+     "display_name": "Depersonalization",
+     "level": 4,
+     "score": 0.9441999793052673
+    },
+    {
+     "id": "https://openalex.org/C143916079",
+     "wikidata": "https://www.wikidata.org/wiki/Q2629248",
+     "display_name": "Burnout",
+     "level": 2,
+     "score": 0.8820000290870667
+    },
+    {
+     "id": "https://openalex.org/C88519622",
+     "wikidata": "https://www.wikidata.org/wiki/Q776232",
+     "display_name": "Emotional exhaustion",
+     "level": 3,
+     "score": 0.7545999884605408
+    },
+    {
+     "id": "https://openalex.org/C71924100",
+     "wikidata": "https://www.wikidata.org/wiki/Q11190",
+     "display_name": "Medicine",
+     "level": 0,
+     "score": 0.6222000122070312
+    },
+    {
+     "id": "https://openalex.org/C2993812724",
+     "wikidata": "https://www.wikidata.org/wiki/Q327988",
+     "display_name": "Burnout syndrome",
+     "level": 3,
+     "score": 0.525600016117096
+    },
+    {
+     "id": "https://openalex.org/C70410870",
+     "wikidata": "https://www.wikidata.org/wiki/Q199906",
+     "display_name": "Clinical psychology",
+     "level": 1,
+     "score": 0.49140000343322754
+    },
+    {
+     "id": "https://openalex.org/C2780755674",
+     "wikidata": "https://www.wikidata.org/wiki/Q327988",
+     "display_name": "Occupational burnout",
+     "level": 4,
+     "score": 0.387800008058548
+    },
+    {
+     "id": "https://openalex.org/C2776788475",
+     "wikidata": "https://www.wikidata.org/wiki/Q815298",
+     "display_name": "Occupational stress",
+     "level": 2,
+     "score": 0.3817000091075897
+    },
+    {
+     "id": "https://openalex.org/C512399662",
+     "wikidata": "https://www.wikidata.org/wiki/Q3505712",
+     "display_name": "Family medicine",
+     "level": 1,
+     "score": 0.3522000014781952
+    },
+    {
+     "id": "https://openalex.org/C15744967",
+     "wikidata": "https://www.wikidata.org/wiki/Q9418",
+     "display_name": "Psychology",
+     "level": 0,
+     "score": 0.31700000166893005
+    },
+    {
+     "id": "https://openalex.org/C160735492",
+     "wikidata": "https://www.wikidata.org/wiki/Q31207",
+     "display_name": "Health care",
+     "level": 2,
+     "score": 0.3098999857902527
+    },
+    {
+     "id": "https://openalex.org/C118552586",
+     "wikidata": "https://www.wikidata.org/wiki/Q7867",
+     "display_name": "Psychiatry",
+     "level": 1,
+     "score": 0.2838999927043915
+    },
+    {
+     "id": "https://openalex.org/C159110408",
+     "wikidata": "https://www.wikidata.org/wiki/Q121176",
+     "display_name": "Nursing",
+     "level": 1,
+     "score": 0.27950000762939453
+    },
+    {
+     "id": "https://openalex.org/C2994376976",
+     "wikidata": "https://www.wikidata.org/wiki/Q3500368",
+     "display_name": "Emotional stress",
+     "level": 2,
+     "score": 0.2734000086784363
+    },
+    {
+     "id": "https://openalex.org/C39896193",
+     "wikidata": "https://www.wikidata.org/wiki/Q380344",
+     "display_name": "Descriptive statistics",
+     "level": 2,
+     "score": 0.26489999890327454
+    },
+    {
+     "id": "https://openalex.org/C107130276",
+     "wikidata": "https://www.wikidata.org/wiki/Q133805",
+     "display_name": "Epidemiology",
+     "level": 2,
+     "score": 0.2531000077724457
+    },
+    {
+     "id": "https://openalex.org/C3019806175",
+     "wikidata": "https://www.wikidata.org/wiki/Q11974939",
+     "display_name": "Health professionals",
+     "level": 3,
+     "score": 0.25270000100135803
+    }
+   ],
+   "mesh": [],
+   "locations_count": 1,
+   "locations": [
+    {
+     "id": "pmh:oai:www.theseus.fi:10024/909217",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "http://www.theseus.fi/handle/10024/909217",
+     "pdf_url": "http://www.theseus.fi/bitstream/10024/909217/2/Klimaszewska_Magdalena.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306400928",
+      "display_name": "Theseus (Ammattikorkeakoulujen)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "fi=Ylempi AMK-opinnäytetyö|sv=Högre YH-examensarbete|en=Master's thesis|"
+    }
+   ],
+   "best_oa_location": {
+    "id": "pmh:oai:www.theseus.fi:10024/909217",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://www.theseus.fi/handle/10024/909217",
+    "pdf_url": "http://www.theseus.fi/bitstream/10024/909217/2/Klimaszewska_Magdalena.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400928",
+     "display_name": "Theseus (Ammattikorkeakoulujen)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "fi=Ylempi AMK-opinnäytetyö|sv=Högre YH-examensarbete|en=Master's thesis|"
+   },
+   "sustainable_development_goals": [
+    {
+     "id": "https://metadata.un.org/sdg/3",
+     "score": 0.9763000011444092,
+     "display_name": "Good health and well-being"
+    },
+    {
+     "id": "https://metadata.un.org/sdg/8",
+     "score": 0.833299994468689,
+     "display_name": "Decent work and economic growth"
+    }
+   ],
+   "study_designs": [
+    {
+     "id": "https://openalex.org/study-designs/observational-study",
+     "display_name": "Observational Study"
+    }
+   ],
+   "awards": [],
+   "funders": [],
+   "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+   },
+   "content_urls": {
+    "pdf": "https://content.openalex.org/works/W7117634771.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W7117634771.grobid-xml"
+   },
+   "referenced_works_count": 82,
+   "referenced_works": [
+    "https://openalex.org/W1972107693",
+    "https://openalex.org/W1979517429",
+    "https://openalex.org/W1981453950",
+    "https://openalex.org/W1998420020",
+    "https://openalex.org/W2000691132",
+    "https://openalex.org/W2010135989",
+    "https://openalex.org/W2011730481",
+    "https://openalex.org/W2017668588",
+    "https://openalex.org/W2024228836",
+    "https://openalex.org/W2073015951",
+    "https://openalex.org/W2074637293",
+    "https://openalex.org/W2081955490",
+    "https://openalex.org/W2091378983",
+    "https://openalex.org/W2115242282",
+    "https://openalex.org/W2118999768",
+    "https://openalex.org/W2119200560",
+    "https://openalex.org/W2128670617",
+    "https://openalex.org/W2144850247",
+    "https://openalex.org/W2150357373",
+    "https://openalex.org/W2154467959",
+    "https://openalex.org/W2170168314",
+    "https://openalex.org/W2258687187",
+    "https://openalex.org/W2327209044",
+    "https://openalex.org/W2376809118",
+    "https://openalex.org/W2390503303",
+    "https://openalex.org/W2488757378",
+    "https://openalex.org/W2497416208",
+    "https://openalex.org/W2557192727",
+    "https://openalex.org/W2599374901",
+    "https://openalex.org/W2611197458",
+    "https://openalex.org/W2621535195",
+    "https://openalex.org/W2763205864",
+    "https://openalex.org/W2789303506",
+    "https://openalex.org/W2793350103",
+    "https://openalex.org/W2801288875",
+    "https://openalex.org/W2804409198",
+    "https://openalex.org/W2884698833",
+    "https://openalex.org/W2888229558",
+    "https://openalex.org/W2890627641",
+    "https://openalex.org/W2898088229",
+    "https://openalex.org/W2917100662",
+    "https://openalex.org/W2943403503",
+    "https://openalex.org/W2947120611",
+    "https://openalex.org/W2955771789",
+    "https://openalex.org/W2978849696",
+    "https://openalex.org/W2996115695",
+    "https://openalex.org/W3011614181",
+    "https://openalex.org/W3030255254",
+    "https://openalex.org/W3039445169",
+    "https://openalex.org/W3111044931",
+    "https://openalex.org/W3111736898",
+    "https://openalex.org/W3112057728",
+    "https://openalex.org/W3121125749",
+    "https://openalex.org/W3122734514",
+    "https://openalex.org/W3156830555",
+    "https://openalex.org/W3161113166",
+    "https://openalex.org/W3193313445",
+    "https://openalex.org/W3213143965",
+    "https://openalex.org/W4205384179",
+    "https://openalex.org/W4210314283",
+    "https://openalex.org/W4210727556",
+    "https://openalex.org/W4213284804",
+    "https://openalex.org/W4224936486",
+    "https://openalex.org/W4225550145",
+    "https://openalex.org/W4308590402",
+    "https://openalex.org/W4308873411",
+    "https://openalex.org/W4318477003",
+    "https://openalex.org/W4361280452",
+    "https://openalex.org/W4365135719",
+    "https://openalex.org/W4383670146",
+    "https://openalex.org/W4391424546",
+    "https://openalex.org/W4392714931",
+    "https://openalex.org/W4394995791",
+    "https://openalex.org/W4398161659",
+    "https://openalex.org/W4399654272",
+    "https://openalex.org/W4403184809",
+    "https://openalex.org/W4404159938",
+    "https://openalex.org/W4405592101",
+    "https://openalex.org/W4406437412",
+    "https://openalex.org/W4407765329",
+    "https://openalex.org/W4408800885",
+    "https://openalex.org/W4410745842"
+   ],
+   "related_works": [
+    "https://openalex.org/W2901083150",
+    "https://openalex.org/W2994166551",
+    "https://openalex.org/W3023018497",
+    "https://openalex.org/W1971651756",
+    "https://openalex.org/W6986610739",
+    "https://openalex.org/W7171342580",
+    "https://openalex.org/W7083318538",
+    "https://openalex.org/W3168362556",
+    "https://openalex.org/W3147429333",
+    "https://openalex.org/W2008187503"
+   ],
+   "abstract_inverted_index": {
+    "43": [
+     102
+    ],
+    "50": [
+     86
+    ],
+    "Burnout": [
+     0,
+     73,
+     79
+    ],
+    "syndrome": [
+     1
+    ],
+    "is": [
+     2,
+     195
+    ],
+    "considered": [
+     3
+    ],
+    "an": [
+     4
+    ],
+    "occupational": [
+     5,
+     65
+    ],
+    "phenomenon": [
+     6
+    ],
+    "present": [
+     7
+    ],
+    "among": [
+     8,
+     14,
+     42,
+     191
+    ],
+    "numerous": [
+     9
+    ],
+    "professions.": [
+     10
+    ],
+    "Although": [
+     11
+    ],
+    "widely": [
+     12
+    ],
+    "explored": [
+     13
+    ],
+    "various": [
+     15
+    ],
+    "healthcare": [
+     16
+    ],
+    "professions,": [
+     17
+    ],
+    "limited": [
+     18
+    ],
+    "data": [
+     19
+    ],
+    "exist": [
+     20
+    ],
+    "on": [
+     21,
+     26
+    ],
+    "osteopaths,": [
+     22,
+     45
+    ],
+    "particularly": [
+     23
+    ],
+    "those": [
+     24
+    ],
+    "working": [
+     25
+    ],
+    "a": [
+     27,
+     60
+    ],
+    "self-employed": [
+     28,
+     192
+    ],
+    "terms.": [
+     29
+    ],
+    "This": [
+     30,
+     207
+    ],
+    "master’s": [
+     31
+    ],
+    "thesis": [
+     32
+    ],
+    "purpose": [
+     33
+    ],
+    "was": [
+     34,
+     71,
+     75,
+     111
+    ],
+    "to": [
+     35,
+     47,
+     100,
+     197,
+     214
+    ],
+    "explore": [
+     36
+    ],
+    "the": [
+     37,
+     40,
+     49,
+     57,
+     104,
+     162,
+     186,
+     204,
+     209,
+     216,
+     223
+    ],
+    "risk": [
+     38,
+     74
+    ],
+    "of": [
+     39,
+     51,
+     59,
+     95,
+     119,
+     124,
+     130,
+     141,
+     177,
+     189
+    ],
+    "burnout": [
+     41,
+     142,
+     166,
+     190
+    ],
+    "Polish": [
+     43,
+     87,
+     193
+    ],
+    "selfemployed": [
+     44,
+     88
+    ],
+    "aiming": [
+     46
+    ],
+    "stress": [
+     48
+    ],
+    "importance": [
+     50
+    ],
+    "education": [
+     52
+    ],
+    "and": [
+     53,
+     132,
+     154,
+     218
+    ],
+    "raising": [
+     54
+    ],
+    "awareness": [
+     55,
+     217
+    ],
+    "in": [
+     56,
+     63,
+     158
+    ],
+    "field": [
+     58
+    ],
+    "psychological": [
+     61,
+     220
+    ],
+    "self-care": [
+     62,
+     221
+    ],
+    "this": [
+     64
+    ],
+    "group.": [
+     66,
+     181
+    ],
+    "A": [
+     67
+    ],
+    "quantitative": [
+     68
+    ],
+    "cross-sectional": [
+     69
+    ],
+    "study": [
+     70
+    ],
+    "implemented.": [
+     72
+    ],
+    "assessed": [
+     76
+    ],
+    "using": [
+     77,
+     113
+    ],
+    "Maslach": [
+     78
+    ],
+    "Inventory": [
+     80
+    ],
+    "–": [
+     81
+    ],
+    "Human": [
+     82
+    ],
+    "Services": [
+     83
+    ],
+    "Survey": [
+     84
+    ],
+    "(MBI-HSS).": [
+     85
+    ],
+    "osteopaths": [
+     89,
+     194
+    ],
+    "with": [
+     90
+    ],
+    "at": [
+     91,
+     164
+    ],
+    "least": [
+     92
+    ],
+    "three": [
+     93
+    ],
+    "years": [
+     94,
+     176
+    ],
+    "professional": [
+     96
+    ],
+    "experience": [
+     97
+    ],
+    "were": [
+     98,
+     172
+    ],
+    "invited": [
+     99
+    ],
+    "participate;": [
+     101
+    ],
+    "completing": [
+     103
+    ],
+    "survey": [
+     105
+    ],
+    "(response": [
+     106
+    ],
+    "rate:": [
+     107
+    ],
+    "86%).": [
+     108
+    ],
+    "Statistical": [
+     109
+    ],
+    "analyses": [
+     110
+    ],
+    "done": [
+     112
+    ],
+    "IBM": [
+     114
+    ],
+    "SPSS": [
+     115
+    ],
+    "Statistics": [
+     116
+    ],
+    "30.": [
+     117
+    ],
+    "55.8%": [
+     118
+    ],
+    "participants": [
+     120,
+     201
+    ],
+    "reported": [
+     121
+    ],
+    "low": [
+     122,
+     128,
+     139,
+     157,
+     196
+    ],
+    "levels": [
+     123,
+     129,
+     140,
+     188
+    ],
+    "emotional": [
+     125,
+     148
+    ],
+    "exhaustion,": [
+     126
+    ],
+    "67,4%": [
+     127
+    ],
+    "depersonalization": [
+     131,
+     153
+    ],
+    "62.8%": [
+     133
+    ],
+    "high": [
+     134,
+     147,
+     152
+    ],
+    "personal": [
+     135,
+     159
+    ],
+    "accomplishment,": [
+     136,
+     160
+    ],
+    "indicating": [
+     137,
+     161
+    ],
+    "generally": [
+     138
+    ],
+    "risk.": [
+     143,
+     167
+    ],
+    "However": [
+     144
+    ],
+    "18.6%": [
+     145
+    ],
+    "showed": [
+     146
+    ],
+    "exhaustion": [
+     149
+    ],
+    "levels,": [
+     150
+    ],
+    "14%": [
+     151,
+     155
+    ],
+    "scored": [
+     156
+    ],
+    "subgroup": [
+     163
+    ],
+    "increased": [
+     165
+    ],
+    "No": [
+     168
+    ],
+    "statistically": [
+     169
+    ],
+    "significant": [
+     170
+    ],
+    "differences": [
+     171
+    ],
+    "found": [
+     173
+    ],
+    "across": [
+     174
+    ],
+    "gender,": [
+     175
+    ],
+    "experience,": [
+     178
+    ],
+    "or": [
+     179
+    ],
+    "patient": [
+     180
+    ],
+    "The": [
+     182
+    ],
+    "results": [
+     183
+    ],
+    "indicate": [
+     184
+    ],
+    "that": [
+     185
+    ],
+    "overall": [
+     187
+    ],
+    "moderate,": [
+     198
+    ],
+    "though": [
+     199
+    ],
+    "some": [
+     200
+    ],
+    "fall": [
+     202
+    ],
+    "into": [
+     203
+    ],
+    "high-risk": [
+     205
+    ],
+    "category.": [
+     206
+    ],
+    "highlight": [
+     208
+    ],
+    "need": [
+     210
+    ],
+    "for": [
+     211
+    ],
+    "educational": [
+     212
+    ],
+    "initiatives": [
+     213
+    ],
+    "raise": [
+     215
+    ],
+    "promote": [
+     219
+    ],
+    "within": [
+     222
+    ],
+    "profession.": [
+     224
+    ]
+   },
+   "counts_by_year": [],
+   "updated_date": "2026-11-07T11:25:07.637180",
+   "created_date": "2025-12-30T00:00:00"
+  }
+ ]
+}

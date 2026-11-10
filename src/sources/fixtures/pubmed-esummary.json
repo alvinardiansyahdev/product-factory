@@ -1,0 +1,334 @@
+{
+ "header": {
+  "type": "esummary",
+  "version": "0.3"
+ },
+ "result": {
+  "41726267": {
+   "uid": "41726267",
+   "pubdate": "2026 Jan-Apr",
+   "epubdate": "2026 Jan 19",
+   "source": "Ind Psychiatry J",
+   "authors": [
+    {
+     "name": "Garg S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Srivastava K",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Puar S",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Puar S",
+   "title": "Psychological predictors of positive affect and meaningful work: A cross-sectional study.",
+   "sorttitle": "psychological predictors of positive affect and meaningful work a cross sectional study",
+   "volume": "35",
+   "issue": "1",
+   "pages": "82-87",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101547239",
+   "issn": "0972-6748",
+   "essn": "0976-2795",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "41726267"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC12923234"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC12923234;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.4103/ipj.ipj_32_25"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "IPJ-35-82"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2025/02/01 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2025/05/09 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2025/05/19 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2026/02/23 13:07"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/02/23 13:06"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/02/23 06:22"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2026/01/01 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 41,
+   "fulljournalname": "Industrial psychiatry journal",
+   "elocationid": "doi: 10.4103/ipj.ipj_32_25",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/01/01 00:00",
+   "sortfirstauthor": "Garg S",
+   "vernaculartitle": ""
+  },
+  "42133447": {
+   "uid": "42133447",
+   "pubdate": "2026 Oct",
+   "epubdate": "2026 May 14",
+   "source": "J Agromedicine",
+   "authors": [
+    {
+     "name": "Le Moal M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Torrès O",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Torrès O",
+   "title": "Satisfaction with Work-Life Balance as a Mediator Between Recovery Experiences and Burnout in Agricultural Entrepreneurs.",
+   "sorttitle": "satisfaction with work life balance as a mediator between recovery experiences and burnout in agricultural entrepreneurs",
+   "volume": "31",
+   "issue": "4",
+   "pages": "561-575",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "9421530",
+   "issn": "1059-924X",
+   "essn": "1545-0813",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "42133447"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1080/1059924X.2026.2672146"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "medline",
+     "date": "2026/09/15 11:37"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/05/14 18:36"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/05/14 12:13"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Journal of agromedicine",
+   "elocationid": "doi: 10.1080/1059924X.2026.2672146",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/10/01 00:00",
+   "sortfirstauthor": "Le Moal M",
+   "vernaculartitle": ""
+  },
+  "42247406": {
+   "uid": "42247406",
+   "pubdate": "2026",
+   "epubdate": "2026 Jun 5",
+   "source": "PLoS One",
+   "authors": [
+    {
+     "name": "Jo H",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ahn H",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Ahn H",
+   "title": "Navigating the digital era: The impact of digitalization and work-life harmony on well-being among solo self-employed individuals.",
+   "sorttitle": "navigating the digital era the impact of digitalization and work life harmony on well being among solo self employed individuals",
+   "volume": "21",
+   "issue": "6",
+   "pages": "e0350731",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101285081",
+   "issn": "",
+   "essn": "1932-6203",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "258",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "42247406"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC13240905"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC13240905;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1371/journal.pone.0350731"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "PONE-D-25-37262"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2025/07/22 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2026/05/17 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2026/06/11 05:42"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/06/05 18:36"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/06/05 13:33"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2026/06/05 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 104,
+   "fulljournalname": "PloS one",
+   "elocationid": "doi: 10.1371/journal.pone.0350731",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/06/05 00:00",
+   "sortfirstauthor": "Jo H",
+   "vernaculartitle": ""
+  },
+  "uids": [
+   "42247406",
+   "42133447",
+   "41726267"
+  ]
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "resultList": {
+  "result": [
+   {
+    "id": "42850855",
+    "source": "MED",
+    "pmid": "42850855",
+    "doi": "10.32687/0869-866x-2026-34-4-870-875",
+    "title": "[THE RELATIONSHIP OF PSYCHO-SOCIAL RISKS OF WORKSPACE WITH PROFILE OF PROFESSIONAL BURNING-OUT IN WORKERS OF INDUSTRIAL ENTERPRISES].",
+    "authorString": "Bezrukova GA, Makarevskaya DA, Novikova TA, Kochetova NA.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Bezrukova GA",
+       "lastName": "Bezrukova",
+       "firstName": "G A",
+       "initials": "GA",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "The Saratov Hygiene Medical Research Center of the Federal Budget Scientific Institution \"Federal Scientific Center for Medical and Preventive Health Risk Management Technologies\", 410022, Saratov, Russia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Makarevskaya DA",
+       "lastName": "Makarevskaya",
+       "firstName": "D A",
+       "initials": "DA",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "The Saratov Hygiene Medical Research Center of the Federal Budget Scientific Institution \"Federal Scientific Center for Medical and Preventive Health Risk Management Technologies\", 410022, Saratov, Russia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Novikova TA",
+       "lastName": "Novikova",
+       "firstName": "T A",
+       "initials": "TA",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "The Saratov Hygiene Medical Research Center of the Federal Budget Scientific Institution \"Federal Scientific Center for Medical and Preventive Health Risk Management Technologies\", 410022, Saratov, Russia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Kochetova NA",
+       "lastName": "Kochetova",
+       "firstName": "N A",
+       "initials": "NA",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "The Saratov Hygiene Medical Research Center of the Federal Budget Scientific Institution \"Federal Scientific Center for Medical and Preventive Health Risk Management Technologies\", 410022, Saratov, Russia."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "journalInfo": {
+     "issue": "4",
+     "volume": "34",
+     "journalIssueId": 4287006,
+     "dateOfPublication": "2026 Dec",
+     "monthOfPublication": 12,
+     "yearOfPublication": 2026,
+     "journal": {
+      "medlineAbbreviation": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+      "title": "Problemy sotsial'noi gigieny, zdravookhraneniia i istorii meditsiny",
+      "essn": "2412-2106",
+      "issn": "0869-866X",
+      "nlmid": "101270373",
+      "isoabbreviation": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med"
+     },
+     "printPublicationDate": "2026-12-01"
+    },
+    "pubYear": "2026",
+    "pageInfo": "870-875",
+    "abstractText": "The purpose of the study was to carry out comparative assessment of prevalence of psycho-social risks of occupation environment and their relationship with profile of professional burnout in males employed into working professions at petroleum refinery and metal-working enterprises. Materials and methods. Five hundred and twelve male blue-collered workers aged between 19 and 59 years took part in the research. The sampling included 512 males aged 19-59 years occupied in harmful conditions of work at petroleum refinery (PRP) and bearing production (BPP) plants. The psycho-social risks of occupational environment (PCR) were assessed dichotomically in conformity with GOST R 55914-2013. The intensity of professional burnout was evaluated by using Russian version of the MBI-GS questionnaire. The workers employed at PRP more frequently mentioned irritating effects of work-related psycho-social risks against those employed at BPP. In comparison to PPM staff, the refinery workers were more likely to report irritating effects of work-related PSRs. The common PSRs for both types of workers were heavy workloads and working during weekends and holidays. The main aspect of formation of professional burnout in examined males regardless of enterprise profile, was reduction of personal achievements, statistically significantly associated with social support and interpersonal relationships.Besides, low professional self-esteem of those employed at BPP correlated with organizational factors of PSR. The established structural factors of PSR and their correlation with profile of professional burnout can be claimed at evaluation of intensity of work process in individuals engaged in working professions, as well as under development of targeted measures improving psycho-social working environment.",
+    "affiliation": "The Saratov Hygiene Medical Research Center of the Federal Budget Scientific Institution \"Federal Scientific Center for Medical and Preventive Health Risk Management Technologies\", 410022, Saratov, Russia.",
+    "publicationStatus": "epublish",
+    "language": "rus",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "Journal Article",
+      "English Abstract"
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.32687/0869-866X-2026-34-4-870-875"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2026-10-09",
+    "dateOfCreation": "2026-10-09",
+    "dateOfRevision": "2026-10-09",
+    "electronicPublicationDate": "2026-12-15",
+    "firstPublicationDate": "2026-12-15",
+    "firstIndexDate": "2026-10-16",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1316594",
+    "source": "PPR",
+    "doi": "10.21203/rs.3.rs-10579671/v1",
+    "title": "Effectiveness of a Burnout Prevention Program for Self- Employed Individuals",
+    "authorString": "Raudaschl TV, Kurzthaler I, Stippler-Korp M, Schurr T, Pfeifer C, Frajo-Apor B, Hofer A.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Raudaschl TV",
+       "lastName": "Raudaschl",
+       "firstName": "Theresa V.M.",
+       "initials": "TV"
+      },
+      {
+       "fullName": "Kurzthaler I",
+       "lastName": "Kurzthaler",
+       "firstName": "Ilsemarie",
+       "initials": "I"
+      },
+      {
+       "fullName": "Stippler-Korp M",
+       "lastName": "Stippler-Korp",
+       "firstName": "Maria",
+       "initials": "M"
+      },
+      {
+       "fullName": "Schurr T",
+       "lastName": "Schurr",
+       "firstName": "Timo",
+       "initials": "T",
+       "authorId": {
+        "type": "ORCID",
+        "value": "0000-0002-6757-7862"
+       }
+      },
+      {
+       "fullName": "Pfeifer C",
+       "lastName": "Pfeifer",
+       "firstName": "Christian",
+       "initials": "C"
+      },
+      {
+       "fullName": "Frajo-Apor B",
+       "lastName": "Frajo-Apor",
+       "firstName": "Beatrice",
+       "initials": "B"
+      },
+      {
+       "fullName": "Hofer A",
+       "lastName": "Hofer",
+       "firstName": "Alex",
+       "initials": "A"
+      }
+     ]
+    },
+    "authorIdList": {
+     "authorId": [
+      {
+       "type": "ORCID",
+       "value": "0000-0002-6757-7862"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "<title>Abstract</title>  <p>Background  Burnout syndrome is one of the most significant psychosocial risks in today’s society and has the potential to become chronic. In addition to its considerable economic, public health, and individual costs, burnout syndrome can lead to serious physical and mental health issues and a reduced quality of life. Previous studies have identified self-employed individuals as being at high risk of developing burnout syndrome due to their exposure to high levels of stress. Therefore, early and effective prevention strategies are highly relevant for those at greater risk of burnout. This longitudinal study examined whether self-employed individuals from various professional backgrounds experienced changes in burnout symptoms after participating in a standardized burnout prevention program including regular refresher courses. Additionally, the relationship between various variables, such as workplace quality, and changes in symptoms was examined. Methods  Participants underwent a standardized burnout prevention program consisting of a one-week session and follow-up interventions over two years. Next to sociodemographic variables, current burnout symptoms were evaluated using standardized rating scales, including Burnout Screening Scales I and II (BOSS I and BOSS II). The German version of the self-reported Brief Symptom Inventory (BSI) was used to evaluate the subjective perception of mental distress. Current working conditions and psychological well-being were evaluated using a questionnaire on the subjective work quality. Results  This study enrolled a total of 110 self-employed individuals (52% male), with an average age of 48.5 years. Male participants reported working significantly more hours per week than female participants. Overall, burnout symptoms and mental distress were mild at the beginning of the study and decreased significantly over time. At the same time, the subjective work quality improved over time. Conclusion  These findings suggest that this burnout prevention program yields modest, short-term improvements for self-employed individuals with minimal or no pre-existing symptoms of burnout. However, the sustainability of these beneficial effects is unclear. This underscores the need for more longitudinal research to a better understanding of long-term outcomes.</p>",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "Research Square",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.21203/rs.3.rs-10579671/v1"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-09-11",
+    "firstPublicationDate": "2026-09-10",
+    "firstIndexDate": "2026-09-11",
+    "versionList": {
+     "version": [
+      {
+       "id": "PPR1316594",
+       "source": "PPR",
+       "versionNumber": 1,
+       "firstPublishDate": "2026-09-10",
+       "pubTypeList": {
+        "pubType": [
+         "preprint"
+        ]
+       },
+       "hasEvaluations": "N"
+      }
+     ]
+    },
+    "versionNumber": 1,
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PMC13697401",
+    "source": "PMC",
+    "pmcid": "PMC13697401",
+    "title": "Telework, engagement and burnout: heterogeneous effects from a doubly robust study",
+    "journalInfo": {
+     "issue": "Suppl 5",
+     "volume": "36",
+     "journalIssueId": 4299109,
+     "dateOfPublication": "2026 Oct",
+     "monthOfPublication": 10,
+     "yearOfPublication": 2026,
+     "journal": {
+      "medlineAbbreviation": "Eur J Public Health",
+      "title": "European journal of public health",
+      "essn": "1464-360X",
+      "issn": "1101-1262",
+      "nlmid": "9204966",
+      "isoabbreviation": "Eur J Public Health"
+     },
+     "printPublicationDate": "2026-10-01"
+    },
+    "pubYear": "2026",
+    "language": "eng",
+    "pubModel": "Undetermined",
+    "pubTypeList": {
+     "pubType": [
+      "Abstract"
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "html",
+       "site": "PubMedCentral",
+       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13697401/?tool=EBI"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "pdf",
+       "site": "PubMedCentral",
+       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13697401/pdf/?tool=EBI"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC13697401"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC13697401?pdf=render"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "N",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "license": "cc by-nc",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-10-27",
+    "dateOfRevision": "2026-10-27",
+    "electronicPublicationDate": "2026-10-01",
+    "firstPublicationDate": "2026-10-01",
+    "firstIndexDate": "2026-10-27",
+    "fullTextReceivedDate": "2026-10-27",
+    "hasEvaluations": "N"
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+import { execFile } from "node:child_process";
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { homedir, tmpdir } from "node:os";
+import { join } from "node:path";
+import { promisify } from "node:util";
+import { redact, type Http } from "./http.ts";
+import type { TextSegment } from "./model.ts";
+
+const run = promisify(execFile);
+
+// --- PDF ------------------------------------------------------------------------------
+// pdftotext separates pages with a form feed, so each segment's locator is its page number.
+export async function pdfToSegments(file: string): Promise<TextSegment[]> {
+  const { stdout } = await run("pdftotext", ["-enc", "UTF-8", file, "-"], { maxBuffer: 256 * 1024 * 1024 });
+  return stdout
+    .split("\f")
+    .map((t, i) => ({ locator: `p.${i + 1}`, text: t.replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim() }))
+    .filter((s) => s.text.length > 0);
+}
+
+export async function downloadPdfSegments(http: Http, url: string): Promise<TextSegment[]> {
+  const r = await http.get(url, { accept: "application/pdf" });
+  if (r.status !== 200) throw new Error(`HTTP ${r.status} downloading ${redact(url)}`);
+  if (r.body.subarray(0, 5).toString("latin1") !== "%PDF-") throw new Error(`not a PDF (${r.contentType || "unknown type"}): ${redact(url)}`);
+  const dir = mkdtempSync(join(tmpdir(), "pf-pdf-"));
+  try {
+    const file = join(dir, "doc.pdf");
+    writeFileSync(file, r.body);
+    return await pdfToSegments(file);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+// --- YouTube transcripts via yt-dlp ---------------------------------------------------
+export type Transcript = {
+  video_id: string;
+  title: string;
+  channel?: string;
+  upload_year?: number;
+  duration_s?: number;
+  language: string;
+  automatic: boolean;
+  segments: TextSegment[];
+};
+
+const clock = (s: number) => {
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const sec = Math.floor(s % 60);
+  const mmss = `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+  return h ? `${h}:${mmss}` : mmss;
+};
+
+const toSeconds = (t: string) => {
+  const parts = t.split(":").map(Number);
+  return parts.reduce((acc, p) => acc * 60 + p, 0);
+};
+
+// YouTube's automatic captions repeat each line across rolling cues; keep each line once and
+// group the text into windows so a quote can point to a timestamp.
+export function parseVtt(vtt: string, windowS = 30): TextSegment[] {
+  const out: TextSegment[] = [];
+  let windowStart = -1;
+  let buf: string[] = [];
+  let last = "";
+  const flush = () => {
+    if (buf.length) out.push({ locator: clock(windowStart), text: buf.join(" ") });
+    buf = [];
+  };
+  for (const block of vtt.replace(/\r/g, "").split(/\n\n+/)) {
+    const lines = block.split("\n");
+    const timing = lines.findIndex((l) => l.includes("-->"));
+    if (timing < 0) continue;
+    const start = toSeconds(lines[timing]!.split("-->")[0]!.trim().split(" ")[0]!);
+    for (const raw of lines.slice(timing + 1)) {
+      const line = raw.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&nbsp;/g, " ").trim();
+      if (!line || line === last) continue;
+      last = line;
+      if (windowStart < 0 || start - windowStart >= windowS) {
+        flush();
+        windowStart = start;
+      }
+      buf.push(line);
+    }
+  }
+  flush();
+  return out;
+}
+
+function ytDlpArgs(): string[] {
+  // `uv tool install "yt-dlp[default]" --with deno` puts deno beside yt-dlp, not on PATH.
+  const deno = join(homedir(), ".local/share/uv/tools/yt-dlp/bin/deno");
+  return existsSync(deno) ? ["--js-runtimes", `deno:${deno}`] : [];
+}
+
+export function youtubeId(input: string): string {
+  const m = /(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/.exec(input);
+  if (m) return m[1]!;
+  if (/^[\w-]{11}$/.test(input)) return input;
+  throw new Error(`not a YouTube video id or URL: ${input}`);
+}
+
+export async function fetchTranscript(videoIdOrUrl: string): Promise<Transcript> {
+  const id = youtubeId(videoIdOrUrl);
+  const dir = mkdtempSync(join(tmpdir(), "pf-ytdlp-"));
+  try {
+    const args = [
+      ...ytDlpArgs(),
+      "--skip-download",
+      "--write-subs",
+      "--write-auto-subs",
+      "--sub-langs",
+      "en.*,en",
+      "--sub-format",
+      "vtt",
+      "--write-info-json",
+      "--no-warnings",
+      "-o",
+      join(dir, "%(id)s.%(ext)s"),
+      `https://www.youtube.com/watch?v=${id}`,
+    ];
+    await run("yt-dlp", args, { timeout: 180_000, maxBuffer: 64 * 1024 * 1024 });
+    const files = readdirSync(dir);
+    const info = JSON.parse(readFileSync(join(dir, `${id}.info.json`), "utf8")) as {
+      title: string;
+      channel?: string;
+      upload_date?: string;
+      duration?: number;
+      subtitles?: Record<string, unknown>;
+    };
+    const vtts = files.filter((f) => f.endsWith(".vtt"));
+    const lang = (f: string) => f.slice(id.length + 1, -4);
+    const manual = vtts.find((f) => info.subtitles?.[lang(f)]);
+    const pick = manual ?? vtts.find((f) => lang(f) === "en-orig") ?? vtts.find((f) => lang(f) === "en") ?? vtts[0];
+    if (!pick) throw new Error(`video ${id} has no English captions`);
+    return {
+      video_id: id,
+      title: info.title,
+      ...(info.channel ? { channel: info.channel } : {}),
+      ...(info.upload_date ? { upload_year: Number(info.upload_date.slice(0, 4)) } : {}),
+      ...(info.duration ? { duration_s: info.duration } : {}),
+      language: lang(pick),
+      automatic: !manual,
+      segments: parseVtt(readFileSync(join(dir, pick), "utf8")),
+    };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "split": "test",
+  "cases": 167,
+  "fallback_accuracy": 0.8203592814371258,
+  "with_pubmed_accuracy": 1,
+  "misses": [
+    {
+      "pmid": "41379524",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "systematic-review",
+      "title": "Pityriasis rubra pilaris triggered by vaccination"
+    },
+    {
+      "pmid": "41377804",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "systematic-review",
+      "title": "Best evidence summary for the management of epidermal growth factor receptor inhibitor-induced skin toxicity symptoms in cancer patients"
+    },
+    {
+      "pmid": "40562357",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Directive n° 461 : La prise en charge des fibromes utérins"
+    },
+    {
+      "pmid": "40560659",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Updated Recommendations for Pediatric Surveillance in Hereditary Endocrine Neoplasia Syndromes: Multiple Endocrine Neoplasias, Hyperparathyroidism–Jaw Tumor Syndrome, and Carney Complex"
+    },
+    {
+      "pmid": "40545041",
+      "expected": "T1",
+      "got": "T4",
+      "stratum": "guideline",
+      "title": "Report of the Journal Editor"
+    },
+    {
+      "pmid": "40523834",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Breast cancer germline multigene panel testing in mainstream oncology based on clinical–public health utility: ESMO Precision Oncology Working Group recommendations"
+    },
+    {
+      "pmid": "40499584",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "NCCN Guidelines® Insights: Survivorship, Version 2.2025"
+    },
+    {
+      "pmid": "40498433",
+      "expected": "T1",
+      "got": "T3",
+      "stratum": "guideline",
+      "title": "Summary of the International Society for Heart and Lung Transplantation consensus conference on emerging understanding of antibodies and antibody-mediated rejection in heart transplantation"
+    },
+    {
+      "pmid": "41422956",
+      "expected": "T2",
+      "got": "T3",
+      "stratum": "rct",
+      "title": "Gamma entrainment modulates cognitive impaired subgroup of depression: Evidence from EEG microstate dynamics"
+    },
+    {
+      "pmid": "41421730",
+      "expected": "T2",
+      "got": "T3",
+      "stratum": "rct",
+      "title": "One treatment does not fit all: Indications that spinning therapy benefits only a subgroup of patients with depression characterized by a T memory cell inflation profile"
+    },
+    {
+      "pmid": "41943715",
+      "expected": "T3",
+      "got": "T2",
+      "stratum": "plain-article",
+      "title": "The Effectiveness of High Flow Oxygen Therapy and Noninvasive Mechanical Ventilation Treatment in Acute Respiratory Failure due to Chronic Obstructive Pulmonary Disease – a Randomized Study"
+    },
+    {
+      "pmid": "41940204",
+      "expected": "T3",
+      "got": "T2",
+      "stratum": "plain-article",
+      "title": "Use of a ceramic surgical bur for dental implant uncovering: A pilot randomized controlled trial"
+    },
+    {
+      "pmid": "41940192",
+      "expected": "T3",
+      "got": "T2",
+      "stratum": "plain-article",
+      "title": "Maintenance of oral hygiene with beetroot rinse in gingivitis patients with oral lichen planus: A pilot randomized controlled trial"
+    },
+    {
+      "pmid": "41509092",
+      "expected": "T4",
+      "got": "T1",
+      "stratum": "narrative-review",
+      "title": "Efficacy and safety of low-intensity shockwave therapy on lower urinary tract symptoms in non-prostatic condition: A systematic review and meta-analysis"
+    },
+    {
+      "pmid": "41509007",
+      "expected": "T4",
+      "got": "T1",
+      "stratum": "narrative-review",
+      "title": "The efficacy of adipose-derived stem cell therapy for complex perianal fistulas in Crohn's disease patients: A systematic review"
+    },
+    {
+      "pmid": "41503654",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "narrative-review",
+      "title": "Research Progress in the Roles of Influenza A H1N1 Virus and Its Vaccine in the Pathogenesis of Narcolepsy Type 1."
+    },
+    {
+      "pmid": "41458281",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "case-report",
+      "title": "Disseminated tuberculosis complicated by ARDS in a third-trimester healthcare worker"
+    },
+    {
+      "pmid": "41252268",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Bayesian reappraisal of ACNS0332 and ACNS0334 strengthens subgroup treatment effects in high-risk pediatric Group 3 medulloblastoma"
+    },
+    {
+      "pmid": "41252075",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Loss of lnc-ORA promotes slow myofiber type formation through suppressing ARIH1-MYH7 interaction"
+    },
+    {
+      "pmid": "41251632",
+      "expected": "T4",
+      "got": "T1",
+      "stratum": "letter",
+      "title": "Methodological Considerations in the Meta-Analysis on Helicobacter pylori Eradication for Gastric Cancer Prevention"
+    },
+    {
+      "pmid": "41251399",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "The road to therapy for myeloid sarcoma: navigating the complexities of subclonal MAPK / ERK mutations and clonal evolution"
+    },
+    {
+      "pmid": "41251106",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Clarifying Order and Carry‐Over Effects in Sequential MRgFUS Thalamotomy and Pallidothalamic Tract Ablation"
+    },
+    {
+      "pmid": "41251031",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Impaired physical fitness in pediatric inflammatory bowel disease"
+    },
+    {
+      "pmid": "41250524",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Improving analgesia research after total knee arthroplasty: Objective metrics, opioid monitoring, and operator factors"
+    },
+    {
+      "pmid": "41250094",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Limitations of single spot urine sampling and mixture model assumptions: commentary on Feng et al.’s study of heavy metal exposure and vascular age"
+    },
+    {
+      "pmid": "41249706",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Response to Letter to Editor: Future directions in same-day discharge after transcatheter aortic valve replacement"
+    },
+    {
+      "pmid": "41249549",
+      "expected": "T4",
+      "got": "T1",
+      "stratum": "letter",
+      "title": "Reply to the Letter to the Editor: Whole-body MRI for opportunistic cancer detection in asymptomatic individuals—a systematic review and meta-analysis"
+    },
+    {
+      "pmid": "41249071",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Beyond binding: specialization without segregation"
+    },
+    {
+      "pmid": "41248992",
+      "expected": "T4",
+      "got": "T3",
+      "stratum": "letter",
+      "title": "Sunscreen or smokescreen?"
+    },
+    {
+      "pmid": "40827531",
+      "expected": "T3",
+      "got": "T4",
+      "stratum": "clinical-trial",
+      "title": "Implementing bedside electronic transfusion checks at Barts Health NHS Trust: A study protocol for evaluating the effectiveness and value for money"
+    }
+  ]
+}

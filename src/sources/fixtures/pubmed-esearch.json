@@ -1,0 +1,23 @@
+{
+ "header": {
+  "type": "esearch",
+  "version": "0.3"
+ },
+ "esearchresult": {
+  "count": "23",
+  "retmax": "3",
+  "retstart": "0",
+  "idlist": [
+   "42247406",
+   "42133447",
+   "41726267"
+  ],
+  "translationset": [
+   {
+    "from": "burnout",
+    "to": "\"burnout's\"[All Fields] OR \"burnout, psychological\"[MeSH Terms] OR (\"burnout\"[All Fields] AND \"psychological\"[All Fields]) OR \"psychological burnout\"[All Fields] OR \"burnout\"[All Fields] OR \"burnouts\"[All Fields]"
+   }
+  ],
+  "querytranslation": "\"self-employed\"[All Fields] AND (\"burnout s\"[All Fields] OR \"burnout, psychological\"[MeSH Terms] OR (\"burnout\"[All Fields] AND \"psychological\"[All Fields]) OR \"psychological burnout\"[All Fields] OR \"burnout\"[All Fields] OR \"burnouts\"[All Fields])"
+ }
+}

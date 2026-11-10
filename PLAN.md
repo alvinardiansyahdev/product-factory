@@ -17,8 +17,8 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 | M1 | Runner core | M0 | done |
 | M2 | Toolbox | M1 | done |
 | M3 | Web UI shell | M1 (parallel with M2) | done 2026-11-10 |
-| M4 | Sources | M1 | todo (next) |
-| M5 | Skill Forge (Flow S) | M2, M3, M4 | todo |
+| M4 | Sources | M1 | done 2026-11-10 (fallback tiering open, see M4) |
+| M5 | Skill Forge (Flow S) | M2, M3, M4 | todo (next) |
 | M6 | Flow A — Opportunity Research | M5 | todo |
 | M7 | Flow B — Product Strategist | M6 | todo |
 | M8 | Flow C — Product Build | M7 | todo |
@@ -110,14 +110,18 @@ Findings:
 - The toolbox rule "input files at /work" led the haiku agent to `Read /work/text.json` before the real path (seen live in the activity view). The rule now says files are in the working directory and `/work` exists only inside Tool code; the next run read the right paths first (one observation).
 
 ## M4 — Sources
-- [ ] YouTube Data API (search, metadata, comments)
-- [ ] Reddit: no API in v1 (user decision 2026-11-10); community-analyst input from agent WebSearch/WebFetch of public Reddit pages, recorded as T5 Sources
-- [ ] Scholarly: OpenAlex, PubMed E-utilities, Europe PMC, Semantic Scholar, Crossref
-- [ ] Unpaywall open-access full text; `pdftotext` for PDFs (uploads + public)
-- [ ] yt-dlp transcripts
-- [ ] Google Trends CSV import
-- [ ] Source registry: dedupe, `S###` ids, Evidence Tier classification
-- [ ] **Acceptance**: fixture tests pass; live smoke test with real keys; tiering eval ≥ 95% vs PubMed PublicationType
+- [x] YouTube Data API (search, metadata, comments): `src/sources/youtube.ts`. A video's comment thread is one T5 Source; each comment is a quotable segment.
+- [x] Reddit: no API in v1 (user decision 2026-11-10); community-analyst input from agent WebSearch/WebFetch of public Reddit pages, recorded as T5 Sources (`kind: community_post`)
+- [x] Scholarly: OpenAlex, PubMed E-utilities, Europe PMC, Semantic Scholar, Crossref (`src/sources/scholarly.ts`). Semantic Scholar's keyless pool answered 429 all day; it is optional and reported, not fatal. A free `SEMANTIC_SCHOLAR_API_KEY` fixes it.
+- [x] Unpaywall open-access full text; `pdftotext` for PDFs (uploads + public), one segment per page (`p.N` locators)
+- [x] yt-dlp transcripts: `uv tool install "yt-dlp[default]" --with deno` (YouTube needs a JS runtime now); captions grouped in 30 s windows with `mm:ss` locators
+- [x] Google Trends CSV import (timeline and related queries) as `dataset` Sources
+- [x] Source registry: dedupe across databases (DOI, PMID, PMCID, OpenAlex, S2, YouTube id, normalised URL, long title + year), `S###` ids, Evidence Tier; owner/vetter tiers survive later merges; retracted work marked excluded
+- [x] **Acceptance** (2026-11-10):
+  - Fixture tests: 30 parser/registry/tier tests against recorded real responses (`npm run sources:fixtures` re-records).
+  - Live smoke `npm run spike:sources`: all checks pass. OpenAlex, PubMed, Europe PMC, and Crossref return sources. One paper asked everywhere merges into one Source via 4 databases. Every PMID gets PubMed types. An open-access PDF is fetched and split into 10 pages. YouTube returns 5 videos and 21 comments. A yt-dlp transcript merges into the same video Source. No key or email is written to disk.
+  - Tiering eval: 358 PubMed records, 12 strata, split dev/test by PMID hash (`evals/tiering/`). On the test split, the production pipeline (OpenAlex record → registry → PubMed types by PMID) tiers **167/167 = 100%**, live.
+  - Without PubMed types (title + abstract + OpenAlex type only, what a non-PubMed paper gets), the fallback scores **82.0% on test** (85.9% dev), below 95%. The misses are mostly letters and editorials with research-like titles and no abstract. 19 of 167 were over-tiered, mostly T4 → T3. Open question for the owner: should heuristic tiers (`tier.by = "heuristic"`) need vetter confirmation before backing a claim (M5/M8)?
 
 ## M5 — Skill Forge (Flow S)
 - [ ] Forge agents: skill-architect, source-scout, source-vetter, knowledge-extractor, skill-smith, skill-auditor
