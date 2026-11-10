@@ -38,7 +38,7 @@ const dims = (score: number) =>
 const topic = (id: string) => ({ id, title: id, audience: "a", pillar: "Wealth", motive: "pain", ymyl: null, pain_point_ids: [], source_ids: ["S001"] });
 const INPUT = {
   candidates: { topics: [topic("CT01"), topic("CT02")] },
-  scores: { scores: [{ topic_id: "CT01", dimensions: dims(5) }, { topic_id: "CT02", dimensions: dims(4) }] },
+  scores: { scores: [{ topic_id: "CT01", research_source_ids: [], dimensions: dims(5) }, { topic_id: "CT02", research_source_ids: [], dimensions: dims(4) }] },
   sources: [source("S001", "T1", "paper"), source("S002", "T5", "community_post")],
 };
 

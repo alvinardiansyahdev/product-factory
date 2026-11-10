@@ -50,6 +50,7 @@ export const TopicScores = z.strictObject({
   scores: z.array(
     z.strictObject({
       topic_id: z.string(),
+      research_source_ids: z.array(SourceId).describe("Research Sources from the probe that study this Topic's problem for this audience; [] when none do."),
       dimensions: z.strictObject(Object.fromEntries(AGENT_DIMENSIONS.map((d) => [d, DimensionScore])) as Record<(typeof AGENT_DIMENSIONS)[number], typeof DimensionScore>),
     }),
   ),
@@ -152,10 +153,12 @@ export function scoreTopics(input: { candidates: z.input<typeof CandidateTopics>
       return { topic, skipped_by_filter: null, dimensions: {}, total: null, verdict: "skip" };
     }
     for (const d of AGENT_DIMENSIONS) cite(`${topic.id} ${d}`, agent.dimensions[d].source_ids);
-    const cited = [...new Set([...topic.source_ids, ...AGENT_DIMENSIONS.flatMap((d) => agent.dimensions[d].source_ids)])].map((id) => byId.get(id)).filter(usable);
+    cite(`${topic.id} research_source_ids`, agent.research_source_ids);
+    const backing = [...new Set([...topic.source_ids, ...agent.research_source_ids])];
+    const cited = [...new Set([...backing, ...AGENT_DIMENSIONS.flatMap((d) => agent.dimensions[d].source_ids)])].map((id) => byId.get(id)).filter(usable);
     const dimensions: ScoredTopic["dimensions"] = {
       ...agent.dimensions,
-      research_backing: researchBacking(topic.source_ids.map((id) => byId.get(id)).filter(usable)),
+      research_backing: researchBacking(backing.map((id) => byId.get(id)).filter(usable)),
       evidence_quality: evidenceQuality(cited),
     };
     return { topic, skipped_by_filter: null, dimensions, total: null, verdict: "skip" };

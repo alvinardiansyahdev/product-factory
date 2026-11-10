@@ -34,7 +34,7 @@ describe("hard filter", () => {
   it("skips YMYL, out-of-pillar and pleasure-only Topics before scoring, without needing their scores", () => {
     const r = scoreTopics({
       candidates: { topics: [topic("CT01", { ymyl: "tax" }), topic("CT02", { pillar: "none" }), topic("CT03", { motive: "pleasure" }), topic("CT04", { motive: "both" })] },
-      scores: { scores: [{ topic_id: "CT04", dimensions: dims(4) }] },
+      scores: { scores: [{ topic_id: "CT04", research_source_ids: [], dimensions: dims(4) }] },
       sources: SOURCES,
     });
     expect(r.topics.map((t) => [t.topic.id, t.verdict, t.skipped_by_filter !== null])).toEqual([
@@ -76,10 +76,10 @@ describe("verdict and shortlist", () => {
       },
       scores: {
         scores: [
-          { topic_id: "CT01", dimensions: dims(4, ["S010", "S011", "S012", "S013", "S020"]) },
-          { topic_id: "CT02", dimensions: dims(5, ["S010", "S011", "S012", "S013", "S020"]) },
-          { topic_id: "CT03", dimensions: dims(5, ["S010"]) },
-          { topic_id: "CT04", dimensions: dims(2) },
+          { topic_id: "CT01", research_source_ids: [], dimensions: dims(4, ["S010", "S011", "S012", "S013", "S020"]) },
+          { topic_id: "CT02", research_source_ids: [], dimensions: dims(5, ["S010", "S011", "S012", "S013", "S020"]) },
+          { topic_id: "CT03", research_source_ids: [], dimensions: dims(5, ["S010"]) },
+          { topic_id: "CT04", research_source_ids: [], dimensions: dims(2) },
         ],
       },
       sources: SOURCES,
@@ -98,7 +98,7 @@ describe("verdict and shortlist", () => {
 
   it("uses edited weights", () => {
     const only = { ...Object.fromEntries(Object.keys(DEFAULT_WEIGHTS).map((k) => [k, 0])), research_backing: 1 } as typeof DEFAULT_WEIGHTS;
-    const r = scoreTopics({ candidates: { topics: [topic("CT01")] }, scores: { scores: [{ topic_id: "CT01", dimensions: dims(5) }] }, sources: SOURCES, weights: only });
+    const r = scoreTopics({ candidates: { topics: [topic("CT01")] }, scores: { scores: [{ topic_id: "CT01", research_source_ids: [], dimensions: dims(5) }] }, sources: SOURCES, weights: only });
     expect(r.topics[0]!.total).toBe(3);
   });
 });
@@ -109,7 +109,7 @@ describe("citations", () => {
     try {
       scoreTopics({
         candidates: { topics: [topic("CT01"), topic("CT02")] },
-        scores: { scores: [{ topic_id: "CT01", dimensions: dims(4, ["S999", "S030"]) }, { topic_id: "CT09", dimensions: dims(4) }] },
+        scores: { scores: [{ topic_id: "CT01", research_source_ids: [], dimensions: dims(4, ["S999", "S030"]) }, { topic_id: "CT09", research_source_ids: [], dimensions: dims(4) }] },
         sources: SOURCES,
       });
     } catch (e) {
@@ -121,7 +121,7 @@ describe("citations", () => {
 
 describe("flow script", () => {
   it("reads the step's input files and rejects a malformed Source", async () => {
-    const files = { "candidate-topics.json": { topics: [topic("CT01")] }, "topic-scores.json": { scores: [{ topic_id: "CT01", dimensions: dims(4) }] }, "sources.json": SOURCES };
+    const files = { "candidate-topics.json": { topics: [topic("CT01")] }, "topic-scores.json": { scores: [{ topic_id: "CT01", research_source_ids: [], dimensions: dims(4) }] }, "sources.json": SOURCES };
     expect(((await scoringScripts.scoreTopics!(files)) as { recommended: string }).recommended).toBe("CT01");
     await expect(async () => scoringScripts.scoreTopics!({ ...files, "sources.json": [{ id: "S001" }] })).rejects.toThrow();
   });
@@ -131,7 +131,7 @@ describe("Topic gate decision", () => {
   const scored = () =>
     scoreTopics({
       candidates: { topics: [topic("CT01"), topic("CT02", { source_ids: [] }), topic("CT03", { ymyl: "debt_loans" })] },
-      scores: { scores: [{ topic_id: "CT01", dimensions: dims(4, ["S010", "S020"]) }, { topic_id: "CT02", dimensions: dims(5, ["S010"]) }] },
+      scores: { scores: [{ topic_id: "CT01", research_source_ids: [], dimensions: dims(4, ["S010", "S020"]) }, { topic_id: "CT02", research_source_ids: [], dimensions: dims(5, ["S010"]) }] },
       sources: SOURCES,
     });
 

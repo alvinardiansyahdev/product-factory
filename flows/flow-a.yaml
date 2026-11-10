@@ -1,0 +1,122 @@
+name: flow-a
+description: Opportunity Research. Turns a seed Niche into evidenced Pain Points, at least 30 Candidate Topics, and a scored Shortlist; the owner picks the Topic.
+steps:
+  - id: scout
+    kind: agent
+    agent: market-scout
+    task: Expand the seed Niche in run-input.json into specific audiences and collect open-web demand signals and community places to read.
+    inputs:
+      run-input.json: run.input
+
+  - id: gather-web
+    kind: script
+    script: flowAGatherWeb
+    inputs:
+      run-input.json: run.input
+      web-signals.json: steps.scout.output
+
+  - id: marketplace
+    kind: agent
+    agent: marketplace-analyst
+    task: Record the products already sold to each audience in audiences.json.
+    inputs:
+      audiences.json: steps.gather-web.output.audiences
+
+  - id: check-marketplace
+    kind: script
+    script: flowAMarketplace
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      marketplace-signals.json: steps.marketplace.output
+
+  - id: community
+    kind: agent
+    agent: community-analyst
+    task: Find the recurring questions and frustrations in community-dump.json.
+    inputs:
+      community-dump.json: steps.gather-web.output.community
+
+  - id: signals
+    kind: script
+    script: flowASignals
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      web.json: steps.gather-web.output
+      marketplace.json: steps.check-marketplace.output
+      community-signals.json: steps.community.output
+
+  - id: pain
+    kind: agent
+    agent: pain-analyst
+    task: Turn the signals in signals.json into evidenced Pain Points.
+    inputs:
+      signals.json: steps.signals.output.signals
+      sources.json: steps.signals.output.sources
+
+  - id: check-pain
+    kind: script
+    script: flowAPainPoints
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      pain-point-list.json: steps.pain.output
+
+  - id: generate
+    kind: agent
+    agent: opportunity-generator
+    task: Cluster the Pain Points in pain-points.json into at least 30 Candidate Topics.
+    inputs:
+      pain-points.json: steps.check-pain.output
+
+  - id: candidates
+    kind: script
+    script: flowACandidates
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      candidate-topic-list.json: steps.generate.output
+      pain-points.json: steps.check-pain.output
+
+  - id: competitors
+    kind: agent
+    agent: competitor-analyst
+    task: Map existing products and free alternatives for each Topic in topics.json.
+    inputs:
+      topics.json: steps.candidates.output.open
+
+  - id: check-competitors
+    kind: script
+    script: flowACompetitors
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      competitor-map.json: steps.competitors.output
+      candidates.json: steps.candidates.output.candidates
+
+  - id: score
+    kind: agent
+    agent: topic-scorer
+    task: Score each Topic in topics.json on the five agent dimensions and pick the probe papers that study its problem.
+    inputs:
+      topics.json: steps.candidates.output.open
+      pain-points.json: steps.check-pain.output
+      competitors.json: steps.check-competitors.output.competitors
+      sources.json: steps.check-competitors.output.sources
+
+  - id: rank
+    kind: script
+    script: scoreTopics
+    inputs:
+      candidate-topics.json: steps.candidates.output.candidates
+      topic-scores.json: steps.score.output
+      sources.json: steps.check-competitors.output.sources
+
+  - id: topic-gate
+    kind: gate
+    prompt: Pick the Topic to build. The recommended Topic is first; you may pick any Topic the hard filter did not block, and change the weights.
+    show: steps.rank.output
+    view: topic-shortlist
+
+  - id: confirm
+    kind: script
+    script: confirmTopic
+    inputs:
+      shortlist.json: steps.rank.output
+      decision.json: steps.topic-gate.output
