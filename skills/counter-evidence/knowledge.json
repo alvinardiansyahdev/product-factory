@@ -1,0 +1,290 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S019",
+    "locator": "¶10",
+    "quote": "Instructed to be fair and impartial, participants showed the exact same biases when weighing the evidence as in the original experiment.",
+    "point": "Telling people to be fair does not remove bias",
+    "stance": "supports",
+    "text_sha": "0bfa60047d109ecf"
+  },
+  {
+    "id": "K002",
+    "source_id": "S019",
+    "locator": "¶10",
+    "quote": "The \"consider the opposite\" participants, on the other hand, completely overcame the biased assi",
+    "point": "Considering the opposite overcame biased assimilation",
+    "stance": "supports",
+    "text_sha": "0bfa60047d109ecf"
+  },
+  {
+    "id": "K003",
+    "source_id": "S014",
+    "locator": "00:39",
+    "quote": "you set out to get information that would confirm your unofficial hypothesis that AB C cable company was terrible and sure enough you found the information you were looking for",
+    "point": "Searching only for confirming information finds it",
+    "stance": "supports",
+    "text_sha": "f3609f4a6cc057a7"
+  },
+  {
+    "id": "K004",
+    "source_id": "S014",
+    "locator": "01:09",
+    "quote": "If you were thinking critically what you would have done is just Googled ABC cable company and read all the information about them the good and the bad",
+    "point": "Critical thinking means searching neutrally and reading the good and the bad",
+    "stance": "supports",
+    "text_sha": "f3609f4a6cc057a7"
+  },
+  {
+    "id": "K005",
+    "source_id": "S014",
+    "locator": "01:40",
+    "quote": "we tend to give a lot more weight to the evidence that supports our hypothesis or our belief",
+    "point": "Confirmation bias also weights supporting evidence more heavily",
+    "stance": "supports",
+    "text_sha": "f3609f4a6cc057a7"
+  },
+  {
+    "id": "K006",
+    "source_id": "S001",
+    "locator": "¶32 (§4.2.2 Minimizing bias)",
+    "quote": "Systematic reviews require a thorough, objective and reproducible search of a range of sources to identify as many eligible studies as possible (within resource limits).",
+    "point": "Search as many sources as possible; one database is not adequate",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K007",
+    "source_id": "S001",
+    "locator": "¶33 (§4.2.2 Minimizing bias)",
+    "quote": "Relying exclusively on a MEDLINE search may retrieve a set of reports unrepresentative of all reports that would have been identified through a wider or more extensive search of several sources.",
+    "point": "Relying on one database gives an unrepresentative set",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K008",
+    "source_id": "S001",
+    "locator": "¶7",
+    "quote": "Trials registers should be searched for all Cochrane reviews and other sources such as regulatory agencies and clinical study reports (CSRs) are increasingly important for identifying study results.",
+    "point": "Search trials registers and regulatory sources too",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K009",
+    "source_id": "S001",
+    "locator": "¶74 (§4.3.2 Ongoing studies and unpublished data sources)",
+    "quote": "An association between 'statistically significant' results and publication has been documented across a number of studies",
+    "point": "Statistically significant results are more likely to be published; find unpublished studies",
+    "stance": "supports",
+    "text_sha": "9670db850b39a85f"
+  },
+  {
+    "id": "K010",
+    "source_id": "S009",
+    "locator": "00:32",
+    "quote": "say we're only including studies in english then there's a big chance that we've missed relevant studies",
+    "point": "Restricting to English misses relevant studies",
+    "stance": "supports",
+    "text_sha": "cb14c6cfc7eca09d"
+  },
+  {
+    "id": "K011",
+    "source_id": "S005",
+    "locator": "¶47 (§Rationale for selection of items)",
+    "quote": "4. Did the review authors use a comprehensive literature search strategy?",
+    "point": "Appraisal checks for a comprehensive search",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K012",
+    "source_id": "S010",
+    "locator": "00:34",
+    "quote": "so if um studies that show that a particular product or intervention didn't work preferentially are not there our opinions will be biased towards the conclusion that it does work when perhaps it doesn't",
+    "point": "Unpublished studies effectively do not exist, and that distorts conclusions toward 'it works'",
+    "stance": "supports",
+    "text_sha": "3f550e032f52d3ac"
+  },
+  {
+    "id": "K013",
+    "source_id": "S010",
+    "locator": "01:04",
+    "quote": "the vast majority of studies that are not published are not published because the investigator simply hasn't prepared it for publication",
+    "point": "Most non-publication is neglect, not suppression",
+    "stance": "qualifies",
+    "text_sha": "3f550e032f52d3ac"
+  },
+  {
+    "id": "K014",
+    "source_id": "S012",
+    "locator": "01:03",
+    "quote": "As a results of publication bias published studies are usually not representative of all research already carried out on a subject. This can mean, that the studied effects are overrated.",
+    "point": "Published studies are not representative, so effects look larger",
+    "stance": "supports",
+    "text_sha": "a7b05710f25a6fe1"
+  },
+  {
+    "id": "K015",
+    "source_id": "S007",
+    "locator": "¶3",
+    "quote": "Dickersin and Min define publication bias as the failure to publish the results of a study 'on the basis of the direction or strength of the study findings'.",
+    "point": "Publication bias is non-publication based on direction or strength of findings",
+    "stance": "supports",
+    "text_sha": "0ce8a1e51e618f61"
+  },
+  {
+    "id": "K016",
+    "source_id": "S006",
+    "locator": "¶3 (§Background)",
+    "quote": "The Cochrane Handbook states it arises \"when the dissemination of research findings is influenced by the nature and direction of results.",
+    "point": "Reporting bias: dissemination influenced by the nature and direction of results",
+    "stance": "supports",
+    "text_sha": "8842e3eca0127e30"
+  },
+  {
+    "id": "K017",
+    "source_id": "S006",
+    "locator": "¶5 (§Background)",
+    "quote": "Researchers have previously described seven types of reporting biases, including publication bias, time-lag bias, multiple (duplicate) publication bias, location bias, citation",
+    "point": "Reporting biases include several types beyond non-publication",
+    "stance": "supports",
+    "text_sha": "8842e3eca0127e30"
+  },
+  {
+    "id": "K018",
+    "source_id": "S002",
+    "locator": "¶4 (§Key Points:)",
+    "quote": "Risk of bias in a meta-analysis result can arise when either an entire study report or a particular study result is unavailable selectively (e.g. because the P value, magnitude or direction of the results were considered unfavourable by the investigators). In each case, available evidence differs systematically from missing evidence.",
+    "point": "Missing evidence differs systematically from available evidence",
+    "stance": "supports",
+    "text_sha": "2332581a1d8c67e9"
+  },
+  {
+    "id": "K019",
+    "source_id": "S020",
+    "locator": "¶11",
+    "quote": "comparing the study outcomes listed in the clinical trial protocol or registry entries with the study publication to see whether the study authors reported the outcomes fully and correctly.",
+    "point": "Outcome switching: reported outcomes differ from registered ones",
+    "stance": "supports",
+    "text_sha": "9cb4911dcbbe7158"
+  },
+  {
+    "id": "K020",
+    "source_id": "S002",
+    "locator": "¶7 (§Key Points:)",
+    "quote": "When there is evidence of funnel plot asymmetry, non-reporting biases should be considered as only one of a number of possible explanations.",
+    "point": "Funnel asymmetry has several possible explanations",
+    "stance": "supports",
+    "text_sha": "2332581a1d8c67e9"
+  },
+  {
+    "id": "K021",
+    "source_id": "S013",
+    "locator": "01:06",
+    "quote": "And what that implies is not absolute proof, but it is a hint, It is exploratory evidence that that there is publication bias going on here.",
+    "point": "A missing side of the funnel is a hint, not proof",
+    "stance": "supports",
+    "text_sha": "feedf4a838cdf947"
+  },
+  {
+    "id": "K022",
+    "source_id": "S011",
+    "locator": "09:04",
+    "quote": "asymmetrical funnel plots indicates that studies with no significant result were not published or were excluded from the meta-analysis",
+    "point": "Asymmetric funnel suggests missing small non-significant studies",
+    "stance": "supports",
+    "text_sha": "9cbc4e0757fabda5"
+  },
+  {
+    "id": "K023",
+    "source_id": "S003",
+    "locator": "¶351 (§5.2.2 Inconsistency of results)",
+    "quote": "Inconsistency refers to an unexplained heterogeneity of results.",
+    "point": "Inconsistency is unexplained heterogeneity",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K024",
+    "source_id": "S003",
+    "locator": "¶386 (§5.2.2 Inconsistency of results)",
+    "quote": "If inconsistency can be explained by differences in populations, interventions or outcomes, review authors should offer different estimates across patient groups, interventions, or outcomes.",
+    "point": "Explained differences become separate estimates",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K025",
+    "source_id": "S003",
+    "locator": "¶387 (§5.2.2 Inconsistency of results)",
+    "quote": "If large variability in magnitude of effect remains unexplained and authors fail to attribute it to differences in one of these four variables, then the quality of evidence decreases.",
+    "point": "Unexplained variability lowers certainty",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K026",
+    "source_id": "S005",
+    "locator": "¶38 (§Comparison with the original instrument)",
+    "quote": "One of the other new domains-discussion of possible causes and significance of heterogeneity-is an elaboration of content in the original AMSTAR tool.",
+    "point": "Appraisal includes discussing causes of heterogeneity",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K027",
+    "source_id": "S004",
+    "locator": "¶37 (§How to use PRISMA 2020)",
+    "quote": "recommend authors present full search strategies for all databases, registers and websites searched, not just at least one database",
+    "point": "Report the full search for every database, register and website",
+    "stance": "supports",
+    "text_sha": "558e634b36afe19b"
+  },
+  {
+    "id": "K028",
+    "source_id": "S005",
+    "locator": "¶53 (§Rationale for selection of items)",
+    "quote": "7. Did the review authors provide a list of excluded studies and justify the exclusions?",
+    "point": "List excluded studies and justify exclusions",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K029",
+    "source_id": "S012",
+    "locator": "01:03",
+    "quote": "Miss Miller recommends mentioning publication bias in her systematic literature",
+    "point": "Mention and discuss publication bias in the review",
+    "stance": "supports",
+    "text_sha": "a7b05710f25a6fe1"
+  },
+  {
+    "id": "K030",
+    "source_id": "S013",
+    "locator": "01:37",
+    "quote": "small trials of Rottapharm that are really effective, it showed that it's really effective",
+    "point": "One manufacturer's small trials were the positive outliers",
+    "stance": "supports",
+    "text_sha": "feedf4a838cdf947"
+  },
+  {
+    "id": "K031",
+    "source_id": "S009",
+    "locator": "01:04",
+    "quote": "say we've got a funded study that has produced non-significant results the funders of that study may suppress",
+    "point": "Funders may suppress non-significant results",
+    "stance": "supports",
+    "text_sha": "cb14c6cfc7eca09d"
+  },
+  {
+    "id": "K032",
+    "source_id": "S020",
+    "locator": "¶4",
+    "quote": "Criticism of pharmaceutical industry sponsored clinical trials tends to fall into two main areas",
+    "point": "The critique of trial non-reporting comes from industry-sponsored trial context",
+    "stance": "qualifies",
+    "text_sha": "9cb4911dcbbe7158"
+  }
+]

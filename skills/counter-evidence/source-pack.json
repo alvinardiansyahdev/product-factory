@@ -1,1 +1,553 @@
-[]
+[
+  {
+    "kind": "guideline",
+    "title": "Chapter 4: Searching for and selecting studies",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-04"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook ch.4: official methodological guidance",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-04"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis",
+    "ids": {
+      "url": "https://training.cochrane.org/handbook/current/chapter-13"
+    },
+    "authors": [],
+    "venue": "training.cochrane.org",
+    "signals": {},
+    "id": "S002",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane Handbook ch.13: official methodological guidance",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://training.cochrane.org/handbook/current/chapter-13"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "GRADE handbook",
+    "ids": {
+      "url": "https://gdt.gradepro.org/app/handbook/handbook.html"
+    },
+    "authors": [],
+    "venue": "gdt.gradepro.org",
+    "signals": {},
+    "id": "S003",
+    "tier": {
+      "tier": "T1",
+      "reason": "GRADE Working Group handbook: methodological standard",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://gdt.gradepro.org/app/handbook/handbook.html"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "ids": {
+      "doi": "10.1136/bmj.n71",
+      "pmid": "33782057",
+      "pmcid": "PMC8005924"
+    },
+    "authors": [
+      "Page MJ",
+      "McKenzie JE",
+      "Bossuyt PM",
+      "Boutron I",
+      "Hoffmann TC",
+      "Mulrow CD",
+      "Shamseer L",
+      "Tetzlaff JM",
+      "Akl EA",
+      "Brennan SE",
+      "Chou R",
+      "Glanville J",
+      "Grimshaw JM",
+      "Hróbjartsson A",
+      "Lalu MM",
+      "Li T",
+      "Loder EW",
+      "Mayo-Wilson E",
+      "McDonald S",
+      "McGuinness LA",
+      "Stewart LA",
+      "Thomas J",
+      "Tricco AC",
+      "Welch VA",
+      "Whiting P",
+      "Moher D"
+    ],
+    "year": 2021,
+    "venue": "BMJ (Clinical research ed.)",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T1",
+      "reason": "PRISMA 2020: consensus reporting guideline (BMJ)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "pubmed:PRISMA 2020 statement updated guideline for reporting systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both",
+    "ids": {
+      "doi": "10.1136/bmj.j4008",
+      "pmid": "28935701",
+      "pmcid": "PMC5833365"
+    },
+    "authors": [
+      "Shea BJ",
+      "Reeves BC",
+      "Wells G",
+      "Thuku M",
+      "Hamel C",
+      "Moran J",
+      "Moher D",
+      "Tugwell P",
+      "Welch V",
+      "Kristjansson E",
+      "Henry DA"
+    ],
+    "year": 2017,
+    "venue": "BMJ (Clinical research ed.)",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T1",
+      "reason": "AMSTAR 2: consensus-developed appraisal instrument (BMJ)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "pubmed:AMSTAR 2 critical appraisal tool for systematic reviews"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Reporting biases | Catalog of Bias",
+    "ids": {
+      "url": "https://catalogofbias.org/?p=10207"
+    },
+    "authors": [],
+    "venue": "catalogofbias.org",
+    "signals": {},
+    "id": "S006",
+    "tier": {
+      "tier": "T4",
+      "reason": "Catalogue of Bias (Oxford CEBM): expert reference entry",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://catalogofbias.org/?p=10207"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Catalogue of bias: publication bias. | Bennett Institute for Applied Data Science",
+    "ids": {
+      "url": "https://www.bennett.ox.ac.uk/papers/29"
+    },
+    "authors": [],
+    "venue": "bennett.ox.ac.uk",
+    "signals": {},
+    "id": "S007",
+    "tier": {
+      "tier": "T4",
+      "reason": "Bennett Institute (Oxford) summary of a published review: expert summary",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.bennett.ox.ac.uk/papers/29"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "The Case for Facts",
+    "ids": {
+      "url": "https://niemanreports.org/fact-checking-meta-poynter-media-bias/"
+    },
+    "authors": [
+      "megan_cattel@harvard.edu"
+    ],
+    "year": 2025,
+    "venue": "Nieman Reports",
+    "signals": {},
+    "id": "S008",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "opinion essay on fact-checking politics; no method content used",
+    "found_via": [
+      "web:https://niemanreports.org/fact-checking-meta-poynter-media-bias/"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "What is publication bias?",
+    "ids": {
+      "youtube": "7LQpx4jcUGk",
+      "url": "https://www.youtube.com/watch?v=7LQpx4jcUGk"
+    },
+    "authors": [
+      "JBI"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "Ask JBI...\n\nOur JBI experts, Assoc Prof Zac Munn and Dr Tim Barker discuss some of the effects that publication bias has when authors search for the evidence to include in a systematic review.\n\nResources:\nhttps://synthesismanual.jbi.global (Chapter 3)\nhttps://jbi.global/education/systematic-review-training\n\nhttps://jbi.global/\nJBI is an international research organisation based in the Faculty of Health and Medical Sciences at the University of Adelaide, South Australia. JBI develops and delivers unique evidence-based information, software, education and training designed to improve healthcare practice and health outcomes.\n\n#jbiebhc",
+    "signals": {},
+    "metrics": {
+      "views": 957,
+      "likes": 18,
+      "comments": 0
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T4",
+      "reason": "JBI (Joanna Briggs Institute) methods video: expert explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:publication bias explained",
+      "yt-dlp:7LQpx4jcUGk"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Prof. Steven Goodman on \"publication bias\"",
+    "ids": {
+      "youtube": "Wxg_nlE4qdI",
+      "url": "https://www.youtube.com/watch?v=Wxg_nlE4qdI"
+    },
+    "authors": [
+      "Stanford Medicine"
+    ],
+    "year": 2014,
+    "venue": "YouTube",
+    "abstract": "The Meta-Research Innovation Center at Stanford (METRICS) is a research-to-action center whose purpose is to advance excellence in scientific research. In this short video, Steven Goodman, METRICS Co-Director, discusses the activities of this new center.\nFor more see: http://med.stanford.edu/metrics/\n\nProducer: Stanford Video",
+    "signals": {},
+    "metrics": {
+      "views": 2540,
+      "likes": 17,
+      "comments": 0
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T4",
+      "reason": "Stanford Medicine, Prof. Steven Goodman (meta-research): expert explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:publication bias explained",
+      "yt-dlp:Wxg_nlE4qdI"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Funnel plot publication bias meta analysis",
+    "ids": {
+      "youtube": "k1mdzmBVCjk",
+      "url": "https://www.youtube.com/watch?v=k1mdzmBVCjk"
+    },
+    "authors": [
+      "Dr. Mahmoud Omar (Statistics)"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "statistically significant, effect sizes, published, overestimate, Egger’s regression test, Scatter plot displays studies effect size estimates plotted against, Standard error, Inverse se, variance, inverse Variance, Sample size, Inverse sample size, SQRT sample size, Log sample size, Continuous outcome, Mean difference (MD), Standardized mean difference (SMD), Hedges' g, Cohens’ d, Glass’s delta, Correlation (r), Binary outcome, Odds ratio (OR), Risk ratio (RR), Hazard ratio (HR), Proportion, Horizontal axis, Prop., rate, Vertical axis, Measure, precision, Asymmetrical funnel plot, Unequal distribution, overall effect size, non-significant results, excluded from the meta-analysis, Symmetrical funnel shape",
+    "signals": {},
+    "metrics": {
+      "views": 25361,
+      "likes": 402,
+      "comments": 9
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T5",
+      "reason": "Independent statistics tutor channel; content is standard but expertise unverified",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:publication bias explained",
+      "yt-dlp:k1mdzmBVCjk"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Understanding publication bias (03:09 min)",
+    "ids": {
+      "youtube": "z6E4vljXrNU",
+      "url": "https://www.youtube.com/watch?v=z6E4vljXrNU"
+    },
+    "authors": [
+      "Die Bibliothek Wirtschaft & Management"
+    ],
+    "year": 2016,
+    "venue": "YouTube",
+    "abstract": "This video describes the publication bias and how it influences a systematic literature review, giving some hints how to deal with it. The publication bias is a distorted representation of empirical data on a subject.",
+    "signals": {},
+    "metrics": {
+      "views": 12222,
+      "likes": 148,
+      "comments": 5
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T4",
+      "reason": "University library (TU Berlin) explainer: librarian",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:publication bias explained",
+      "yt-dlp:z6E4vljXrNU"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Understanding Publication Bias in Research",
+    "ids": {
+      "youtube": "DSlye63OlCE",
+      "url": "https://www.youtube.com/watch?v=DSlye63OlCE"
+    },
+    "authors": [
+      "Physiotutors"
+    ],
+    "year": 2018,
+    "venue": "YouTube",
+    "abstract": "Enroll in our online course: http://bit.ly/PTMSK An Excerpt from Neil O'Connell's presentation at the 2018 San Diego Pain summit discussing flaws in research, how to critically appraise papers and what should be done for it to be better.\nGet full access here: http://bit.ly/SDPS2018\n\nGET OUR ASSESSMENT BOOK ▶︎▶︎ http://bit.ly/GETPT ◀︎◀︎\nDOWNLOAD OUR APP: 📱 iPhone & Android: https://app.physiotutors.com\n🚨 HELP TRANSLATE THIS VIDEO 🚨\nIf you liked this video, help people in other countries enjoy it too by creating subtitles for it. Spread the love and impact. Here is how to do it: https://youtu.be/_3MMKHqoZrs\n\n👉🏼  SUPPORT THIS CHANNEL 😊 : http://bit.ly/SPPRTPT 👈🏼\n\n📚 ARTICLES:\n\nVisit our Website: http://bit.ly/web_PT\nLike us on Facebook: http://bit.ly/like_PT\nFollow on Instagram: http://bit.ly/IG_PT\nFollow on Twitter: http://bit.ly/Tweet_PT\nSnapchat: http://bit.ly/Snap_PT\n\n------\nThis is not medical advice! The content is intended to be educational only for health professionals and students. If you are a patient, seek care of a health care professional.\n\nThumbnail credit: https://www.geckoboard.com/learn/data-literacy/statistical-fallacies/publication-bias/",
+    "signals": {},
+    "metrics": {
+      "views": 6979,
+      "likes": 79,
+      "comments": 3
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T4",
+      "reason": "Clip of Ben Goldacre talk on glucosamine funnel plot: expert explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:publication bias explained",
+      "yt-dlp:DSlye63OlCE"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Confirmation Bias",
+    "ids": {
+      "youtube": "B_YkdMwEO5U",
+      "url": "https://www.youtube.com/watch?v=B_YkdMwEO5U"
+    },
+    "authors": [
+      "Bo Bennett"
+    ],
+    "year": 2014,
+    "venue": "YouTube",
+    "abstract": "The confirmation bias applies to how we seek, interpret, and remember information.  When we want to believe something, we tend to only seek evidence that confirms our desired belief and ignore the rest.  When we do come across disconfirming evidence, we are more likely to dismiss the evidence and not critically evaluate it (Nickerson, 1998).  If two people have the same information, the information is generally interpreted in such a way that supports one's existing beliefs (Lord, Ross, & Lepper, 1979).  People who seek and interpret information critically and systematically, without bias, can still later recall the information selectively based on existing beliefs (Hamilton, 2005).",
+    "signals": {},
+    "metrics": {
+      "views": 134144,
+      "likes": 698,
+      "comments": 36
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T4",
+      "reason": "Bo Bennett, author on logical fallacies: practitioner explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:confirmation bias seeking disconfirming evidence",
+      "yt-dlp:B_YkdMwEO5U"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "The Confirmation Bias",
+    "ids": {
+      "youtube": "hCg-WWPk9O8",
+      "url": "https://www.youtube.com/watch?v=hCg-WWPk9O8"
+    },
+    "authors": [
+      "Explified Labs"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "This YouTube video explores the science of confirmation bias, which is the tendency to seek out and accept information that confirms our existing beliefs while dismissing contradictory information. The video examines the consequences of confirmation bias, how our brains work, and ways to overcome it. By being aware of our biases, seeking out diverse viewpoints, and evaluating evidence objectively, we can make more informed decisions.\n\n#theory #confirmationbias #decisionmaking \n\nReferences and citations:\n\nHere are some references related to the science of confirmation bias that were used to inform this YouTube video:\n\nNickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. Review of General Psychology, 2(2), 175-220.\n\nKlayman, J., & Ha, Y. W. (1987). Confirmation, disconfirmation, and information in hypothesis testing. Psychological Review, 94(2), 211-228.\n\nPlous, S. (1993). The psychology of judgment and decision making. McGraw-Hill.\n\nStanovich, K. E., & West, R. F. (2008). On the relative independence of thinking biases and cognitive ability. Journal of Personality and Social Psychology, 94(4), 672-695.\n\nKahneman, D., & Tversky, A. (1973). On the psychology of prediction. Psychological Review, 80(4), 237-251.\n\nBaron, J. (1994). Thinking and deciding. Cambridge University Press.\n\nI hope you find these references helpful!",
+    "signals": {},
+    "metrics": {
+      "views": 261,
+      "likes": 1,
+      "comments": 0
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise",
+    "found_via": [
+      "youtube:confirmation bias seeking disconfirming evidence"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Confirmation Bias: Why Your Brain Only Sees What It Already Believes | Termologia",
+    "ids": {
+      "youtube": "KwcwTxcogQQ",
+      "url": "https://www.youtube.com/watch?v=KwcwTxcogQQ"
+    },
+    "authors": [
+      "Termologia"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Confirmation bias is your brain's tendency to seek out, notice, and remember proof for what it already believes, while ignoring evidence that challenges it. This creates echo chambers, where the same views are repeated back to us and our beliefs feel stronger than ever. To counter it, actively seek disconfirming evidence, listen to opposing arguments, and ask what would change your mind.\n\nSubscribe to Termologia for one new psychology or philosophy term every day.\n#ConfirmationBias #Psychology #Termologia",
+    "signals": {},
+    "metrics": {
+      "views": 2,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise, 2 views",
+    "found_via": [
+      "youtube:confirmation bias seeking disconfirming evidence"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Confirmation Bias | Why You Only Notice Evidence That Fits | Mind Mastery",
+    "ids": {
+      "youtube": "J-WY_UsrzwM",
+      "url": "https://www.youtube.com/watch?v=J-WY_UsrzwM"
+    },
+    "authors": [
+      "Mind Mastery"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Ever wondered why your research kept agreeing with you? Here's the psychology behind it.\n\n🧠 The Concept: We search for, notice and remember evidence that fits what we already think, and test our beliefs weakly.\n✅ The Benefit: Run the test that could actually prove you wrong.\n📋 Action Plan:\n1. Define your disconfirming evidence upfront\n2. Deliberately test where you expect a no\n3. Compare across people, not just within one\n4. Watch how differently you explain behaviour\n5. Engage the best version of the other side\n\nKey takeaway: You weren't looking for the answer. You were looking for the confirmation.\n\nResources & further reading:\n- Wason, P. - the 2-4-6 rule discovery task\n- Research on selective exposure and biased assimilation\n\nSubscribe for weekly psychology lessons that change how you think.",
+    "signals": {},
+    "metrics": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise",
+    "found_via": [
+      "youtube:confirmation bias seeking disconfirming evidence"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Why You Only Notice the News That Agrees With You: Confirmation Bias and the Wason Selection Task",
+    "ids": {
+      "youtube": "wXNqp1fAChk",
+      "url": "https://www.youtube.com/watch?v=wXNqp1fAChk"
+    },
+    "authors": [
+      "Knicname"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Confirmation bias doesn't just distort old memories—it's running right now, every time you scroll, deciding which article gets a click and which gets ignored. In 1960, psychologist Peter Wason ran a deceptively simple experiment: four cards, one rule, and a test to see whether people would actually try to prove themselves wrong. Almost nobody did. This video walks through Wason's card task in detail, then follows the same blind spot into the real world via Lord, Ross, and Lepper's 1979 study, where death penalty supporters and opponents read the identical evidence and both walked away more convinced of their original position. From there it gets into why disconfirming evidence feels so much more costly to process than confirming evidence, and how modern feeds quietly do the filtering for you before you even get the chance. It ends with the one habit Wason's test points to as a fix: deliberately going looking for the card that could prove you wrong.\r\n\r\nThis video includes AI-generated narration and visuals.",
+    "signals": {},
+    "metrics": {
+      "views": 4,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S018",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise",
+    "found_via": [
+      "youtube:confirmation bias seeking disconfirming evidence"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "How to overcome bias",
+    "ids": {
+      "url": "https://mindhacks.com/2017/02/07/how-to-overcome-bias/"
+    },
+    "authors": [],
+    "year": 2017,
+    "venue": "Mind Hacks",
+    "signals": {},
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "Tom Stafford (cognitive scientist) summarising Lord et al. 1984: expert summary",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://mindhacks.com/2017/02/07/how-to-overcome-bias/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "The Truth, the Whole Truth, or “About Half” of the Truth: AllTrials and TrialsTracker",
+    "ids": {
+      "url": "https://www.ismpp-newsletter.com/2017/05/30/the-truth-the-whole-truth-or-about-half-of-the-truth-alltrials-and-trialstracker/"
+    },
+    "authors": [],
+    "year": 2017,
+    "venue": "ISMPP Insider",
+    "signals": {},
+    "id": "S020",
+    "tier": {
+      "tier": "T4",
+      "reason": "ISMPP newsletter (medical publication professionals, industry-linked): practitioner opinion with conflict of interest",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.ismpp-newsletter.com/2017/05/30/the-truth-the-whole-truth-or-about-half-of-the-truth-alltrials-and-trialstracker/"
+    ]
+  }
+]
