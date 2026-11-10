@@ -1,6 +1,6 @@
 ---
 name: source-discovery
-status: draft
+status: approved
 generation: 0
 summary: Finding Sources of every needed type, including practitioner material
 source_directions: Information-retrieval and systematic-search methods;

@@ -126,8 +126,8 @@ Findings:
 ## M5 — Skill Forge (Flow S)
 - [ ] Forge agents: skill-architect, source-scout, source-vetter, knowledge-extractor, skill-smith, skill-auditor
   - [x] Gen-0 playbooks and role prompts (draft); output schemas SkillScope, SourceCandidates, VettedSourcePack, KnowledgeItems, SkillDraft, SkillAudit
-  - [x] Gen-0 forge skills: all 10 drafted and passing the sourcing bar; owner review pending
-- [ ] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user. Owner decision 2026-11-10: gen-0 meets the full sourcing bar (≥ 10 sources, ≥ 3 types, ≥ 2 quotes per rule), not a lighter one
+  - [x] Gen-0 forge skills: all 10 drafted and passing the sourcing bar; owner approved 2026-11-11
+- [x] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user (approved 2026-11-11; status `approved`). Owner decision 2026-11-10: gen-0 meets the full sourcing bar (≥ 10 sources, ≥ 3 types, ≥ 2 quotes per rule), not a lighter one
 - [ ] Heuristic tiers need source-vetter or owner confirmation before backing a claim (ADR 0002 amendment, owner approved 2026-11-10)
 - [x] `flows/flow-s.yaml`: scope → gate → discover → gather (script) → vet → Source Pack gate → extract → verbatim check (script) → draft → render + bar (script) → audit → owner review gate → publish (script); end-to-end test with fake agents and network. Pilot input: `flows/flow-s.evidence-tiers.json`
 - [x] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`; T5 Sources never count as backing
@@ -192,8 +192,8 @@ Findings:
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
 - [ ] Owner tasks queued 2026-11-10 (M5 acceptance waits on these; `npm run web`, then the pages named):
   - [ ] Evals page, `source-vetter` › `pubmed-abstracts-1`: label the 3 tiers where the agent and PubMed disagree (S004 Practice Guideline: agent T4, PubMed T1; S007 "systematic review and meta-analysis" typed Review: agent T1, PubMed T4; S011 cross-sectional analysis of RCT data: agent T3, PubMed T2)
-  - [ ] Review the 10 gen-0 forge skills (`skills/*/SKILL.md` + `trace.md`); known thin spots: knowledge-extraction has 1 practitioner_written source, skill-scoping research sits at the minimum with one weak study
-  - [ ] Review the 6 forge playbooks (`agents/{skill-architect,source-scout,source-vetter,knowledge-extractor,skill-smith,skill-auditor}/playbook.md`)
+  - [x] (2026-11-11) Review the 10 gen-0 forge skills (`skills/*/SKILL.md` + `trace.md`); known thin spots: knowledge-extraction has 1 practitioner_written source, skill-scoping research sits at the minimum with one weak study
+  - [x] (2026-11-11) Review the 6 forge playbooks (`agents/{skill-architect,source-scout,source-vetter,knowledge-extractor,skill-smith,skill-auditor}/playbook.md`)
   - [ ] Pilot run `evidence-tiers` (Runs page): approve or edit at the 4 gates, scope → Source Pack → review → publish
 - [x] Gmail outreach account + OAuth client (Desktop, In production, unverified personal use); homepage/privacy at https://alvinardiansyahdev.github.io/pf-legal/ (2026-11-10)
 - [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Composio checked 2026-11-10: Instagram Login only, no Business Discovery. Decision P29: Instagram v1 is manual input + creator-supplied material; the Meta app is optional later. IG account `gopin_418` is already a Creator account.

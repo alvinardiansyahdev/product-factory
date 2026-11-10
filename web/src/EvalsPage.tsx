@@ -132,7 +132,7 @@ function Expectation({ row, onSave }: { row: LabelRow; onSave: (row: LabelRow, v
       <div className="expect-head">
         <code className="mono">{row.path}</code>
         <span className="muted small">{row.op.replace(/_/g, " ")}</span>
-        <Result pass={row.failures === undefined ? undefined : row.failures.length === 0} />
+        <Result pass={row.failures === undefined ? undefined : row.op === "equals" && row.observed?.length === 1 ? json(row.observed[0]) === json(row.value) : row.failures.length === 0} />
         {row.labelled_by && <span className="badge s-stable">your label</span>}
       </div>
       <p className="muted small">{row.why}</p>

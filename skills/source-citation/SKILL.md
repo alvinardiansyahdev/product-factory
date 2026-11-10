@@ -1,6 +1,6 @@
 ---
 name: source-citation
-status: draft
+status: approved
 generation: 0
 summary: Citing source_ids so every statement can be checked
 source_directions: PRISMA 2020 reporting; HOUSE protocol

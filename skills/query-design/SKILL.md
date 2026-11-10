@@ -1,6 +1,6 @@
 ---
 name: query-design
-status: draft
+status: approved
 generation: 0
 summary: Building search queries that find the evidence that exists
 source_directions: Cochrane Handbook ch. 4; PICO; PubMed/MeSH help

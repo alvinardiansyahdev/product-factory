@@ -1,6 +1,6 @@
 ---
 name: evidence-tiers
-status: draft
+status: approved
 generation: 0
 summary: Classifying Sources T1-T5 and judging certainty
 source_directions: OCEBM Levels of Evidence 2011; GRADE handbook
