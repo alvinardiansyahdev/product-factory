@@ -1,0 +1,353 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S001",
+    "locator": "¶8 (§Summary points)",
+    "quote": "has an overall rating based on weaknesses in critical domains",
+    "point": "AMSTAR 2: overall rating based on weaknesses in critical domains",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K002",
+    "source_id": "S001",
+    "locator": "¶10 (§Summary points)",
+    "quote": "AMSTAR 2 is not intended to generate an overall score",
+    "point": "Not intended to produce an overall score",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K003",
+    "source_id": "S001",
+    "locator": "¶104 (§Box 2 Rating overall confidence in the results of the review)",
+    "quote": "One critical flaw with or without non-critical weaknesses: the review has a critical flaw and may not provide an accurate and comprehensive summary of the available studies that address the question of interest",
+    "point": "One critical flaw: may not give an accurate summary",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K004",
+    "source_id": "S001",
+    "locator": "¶108 (§Box 2 Rating overall confidence in the results of the review)",
+    "quote": "the review has more than one critical flaw and should not be relied on to provide an accurate and comprehensive summary of the available studies",
+    "point": "More than one critical flaw: should not be relied on",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K005",
+    "source_id": "S001",
+    "locator": "¶44 (§Rationale for selection of items)",
+    "quote": "Adherence to a well developed protocol reduces the risk of bias in the review.",
+    "point": "Check for a protocol set before the work",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K006",
+    "source_id": "S001",
+    "locator": "¶53 (§Rationale for selection of items)",
+    "quote": "7. Did the review authors provide a list of excluded studies and justify the exclusions?",
+    "point": "Check excluded studies are listed and justified",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K007",
+    "source_id": "S001",
+    "locator": "¶49 (§Rationale for selection of items)",
+    "quote": "5. Did the review authors perform study selection in duplicate?",
+    "point": "Check that selection was done in duplicate",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K008",
+    "source_id": "S001",
+    "locator": "¶65 (§Rationale for selection of items)",
+    "quote": "13. Did the review authors account for RoB in primary studies when interpreting/discussing the results of the review?",
+    "point": "Check bias of studies is accounted for in conclusions",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K009",
+    "source_id": "S001",
+    "locator": "¶67 (§Rationale for selection of items)",
+    "quote": "14. Did the review authors provide a satisfactory explanation for, and discussion of, any heterogeneity observed in the results of the review?",
+    "point": "Check heterogeneity is explained",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K010",
+    "source_id": "S001",
+    "locator": "¶71 (§Rationale for selection of items)",
+    "quote": "16. Did the review authors report any potential sources of conflict of interest, including any funding they received for conducting the review?",
+    "point": "Check conflicts of interest are reported",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K011",
+    "source_id": "S001",
+    "locator": "¶93 (§Applying AMSTAR 2 to systematic reviews)",
+    "quote": "This is advisory and appraisers should decide which items are most important for the reviews under consideration.",
+    "point": "Appraisers decide which items are critical for the context",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K012",
+    "source_id": "S001",
+    "locator": "¶89 (§Identification of critical domains)",
+    "quote": "Flaws in the items that we have identified as critical may not be fatal if further information (eg, directly from the review authors) indicates that the original response option was wrong.",
+    "point": "A critical flaw may be resolved with more information from the authors",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K013",
+    "source_id": "S006",
+    "locator": "¶6 (§Abstract)",
+    "quote": "The most common types of spin were 'claiming treatment benefit despite high risk of bias in included studies' (21/70, 30.0%) and 'selective reporting on outcomes to overemphasize treatment effect' (11/70, 15.7%).",
+    "point": "Spin common: benefit claimed despite high risk of bias; selective outcome reporting",
+    "stance": "supports",
+    "text_sha": "5dcc71c7e6c74c91"
+  },
+  {
+    "id": "K014",
+    "source_id": "S006",
+    "locator": "¶6 (§Abstract)",
+    "quote": "Spin was observed in 26/70 included studies (37.1%), with 12 (17.1%) exhibiting severe spin.",
+    "point": "Spin found in over a third of reviews",
+    "stance": "supports",
+    "text_sha": "5dcc71c7e6c74c91"
+  },
+  {
+    "id": "K015",
+    "source_id": "S006",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Included studies were assessed in duplicate to identify the nine most commonly reported types of spin.",
+    "point": "Spin assessed in duplicate",
+    "stance": "supports",
+    "text_sha": "5dcc71c7e6c74c91"
+  },
+  {
+    "id": "K016",
+    "source_id": "S005",
+    "locator": "¶11 (§Introduction)",
+    "quote": "By generating text only from author-supplied sources and verifying every sentence against its original, the method is designed to close the two pathways through which hallucination arises",
+    "point": "Verify every sentence against its original source",
+    "stance": "supports",
+    "text_sha": "e56e2704e8faaa88"
+  },
+  {
+    "id": "K017",
+    "source_id": "S005",
+    "locator": "¶2 (§Abstract)",
+    "quote": "unsupervised use introduces citation hallucination (the confident fabrication or misattribution of references), which threatens research integrity.",
+    "point": "Fabrication and misattribution threaten integrity",
+    "stance": "supports",
+    "text_sha": "e56e2704e8faaa88"
+  },
+  {
+    "id": "K018",
+    "source_id": "S005",
+    "locator": "¶22 (§Stage 3: The AS Method (Core))",
+    "quote": "Each unit must satisfy 3 criteria: semantic completeness (understandable without surrounding text), independent readability",
+    "point": "Units must be source-traceable and readable alone",
+    "stance": "supports",
+    "text_sha": "e56e2704e8faaa88"
+  },
+  {
+    "id": "K019",
+    "source_id": "S004",
+    "locator": "¶17 (§Challenges to using sources to craft and position claims)",
+    "quote": "approaches to positioning claims-i.e., choosing how you describe a study and its results to convey your opinion of its importance, credibility, and relevance-are often not discussed in training programs.",
+    "point": "How a study is described positions the claim",
+    "stance": "supports",
+    "text_sha": "6026f772a2d997d8"
+  },
+  {
+    "id": "K020",
+    "source_id": "S009",
+    "locator": "¶9 (§How we check)",
+    "quote": "We don't only fact check the evidence used in a claim, but also the underlying assumption. Factually correct information can be used to make a point which is misleading or incorrect",
+    "point": "Check the underlying assumption, not only the evidence",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K021",
+    "source_id": "S009",
+    "locator": "¶11 (§How we check)",
+    "quote": "We always try and gather a wide range of sources of evidence relating to a claim.",
+    "point": "Gather a wide range of evidence",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K022",
+    "source_id": "S009",
+    "locator": "¶8 (§How we check)",
+    "quote": "We use the same approach whatever claim we are checking and whoever is making it.",
+    "point": "Same approach whatever the claim and whoever makes it",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K023",
+    "source_id": "S009",
+    "locator": "¶15 (§How we check)",
+    "quote": "Everything we publish on our website is reviewed by another researcher before publication in order to make sure that it is correct, impartial and engaging.",
+    "point": "Everything reviewed by another researcher before publishing",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K024",
+    "source_id": "S010",
+    "locator": "¶25 (§Editing)",
+    "quote": "A fact-checker goes through the story line by line, word by word, to make sure that every fact is correct and every statement we make and conclusion we draw is accurate and based on the evidence.",
+    "point": "Fact-checker goes line by line, every statement based on evidence",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K025",
+    "source_id": "S010",
+    "locator": "¶26 (§Editing)",
+    "quote": "the story will have been reviewed in most cases by four people who were not involved in the writing and the reporting of that story",
+    "point": "Reviewed by people not involved in writing",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K026",
+    "source_id": "S010",
+    "locator": "¶23 (§Editing)",
+    "quote": "A line editor reviews the story for content. Is context missing?",
+    "point": "Line editor checks for missing context",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K027",
+    "source_id": "S010",
+    "locator": "¶32 (§Correction Policy)",
+    "quote": "we will clarify, correct or update our story and provide a note to readers that explains the change, why it was made and the date it was made.",
+    "point": "Correct and note the change when new information appears",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K028",
+    "source_id": "S011",
+    "locator": "¶10 (§What was really said?)",
+    "quote": "our next step is to check if they actually said what is credited to them - and if they did, what was the context?",
+    "point": "Check the source actually said it, and the context",
+    "stance": "supports",
+    "text_sha": "163ff4fa31658f1d"
+  },
+  {
+    "id": "K029",
+    "source_id": "S011",
+    "locator": "¶18 (§Find the original source – and check it)",
+    "quote": "Another step is to double-check any evidence against the most recent and reliable information; is material simply old and no longer directly relevant?",
+    "point": "Check evidence is recent and still relevant",
+    "stance": "supports",
+    "text_sha": "163ff4fa31658f1d"
+  },
+  {
+    "id": "K030",
+    "source_id": "S011",
+    "locator": "¶28 (§Check with other sources)",
+    "quote": "We always look for at least two independent sources that will help us reach a conclusion before we establish a verdict, and these sources should be clearly identifiable",
+    "point": "At least two independent identifiable sources before a verdict",
+    "stance": "supports",
+    "text_sha": "163ff4fa31658f1d"
+  },
+  {
+    "id": "K031",
+    "source_id": "S011",
+    "locator": "¶11 (§What was really said?)",
+    "quote": "Sometimes, statements are invented or misattributed online.",
+    "point": "Statements are invented or misattributed",
+    "stance": "supports",
+    "text_sha": "163ff4fa31658f1d"
+  },
+  {
+    "id": "K032",
+    "source_id": "S013",
+    "locator": "23:03",
+    "quote": "so it's poor reporting I think",
+    "point": "Unreported step is judged as poor reporting",
+    "stance": "supports",
+    "text_sha": "22f1962a601b4abe"
+  },
+  {
+    "id": "K033",
+    "source_id": "S013",
+    "locator": "02:07",
+    "quote": "it's contains of 16 items and you have to answer yes though or partial yes",
+    "point": "Answer each item yes, partial yes, or no with guidance",
+    "stance": "supports",
+    "text_sha": "22f1962a601b4abe"
+  },
+  {
+    "id": "K034",
+    "source_id": "S014",
+    "locator": "01:33",
+    "quote": "if these four um components of pico uh are are very reported it is yes and if one of these four is missing it should be no",
+    "point": "Missing PICO component means no",
+    "stance": "supports",
+    "text_sha": "8379401cefd78968"
+  },
+  {
+    "id": "K035",
+    "source_id": "S016",
+    "locator": "01:32",
+    "quote": "We need to show that we understand what the study is about before we start criticizing it.",
+    "point": "Orient first: understand before criticising",
+    "stance": "supports",
+    "text_sha": "e19b365d758603ae"
+  },
+  {
+    "id": "K036",
+    "source_id": "S016",
+    "locator": "12:16",
+    "quote": "are the author's conclusions justified by their data and the study design. Have they acknowledged the main limitations",
+    "point": "Are conclusions justified by the data; limitations acknowledged",
+    "stance": "supports",
+    "text_sha": "e19b365d758603ae"
+  },
+  {
+    "id": "K037",
+    "source_id": "S021",
+    "locator": "05:16",
+    "quote": "he won't read the rest of the sentence",
+    "point": "Cherry-pickers quote a phrase without reading the paper",
+    "stance": "supports",
+    "text_sha": "495069dfd669d25d"
+  },
+  {
+    "id": "K038",
+    "source_id": "S021",
+    "locator": "05:47",
+    "quote": "a couple of sentences or a paragraph or two later the paper absolutely contradicts his position",
+    "point": "Read the paper: later text contradicts the cherry-picked line",
+    "stance": "supports",
+    "text_sha": "495069dfd669d25d"
+  },
+  {
+    "id": "K039",
+    "source_id": "S021",
+    "locator": "06:17",
+    "quote": "now this is a very abnormal situation",
+    "point": "Cherry-picking presents an exceptional case as typical",
+    "stance": "supports",
+    "text_sha": "495069dfd669d25d"
+  }
+]

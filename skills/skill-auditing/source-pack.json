@@ -1,1 +1,704 @@
-[]
+[
+  {
+    "kind": "paper",
+    "title": "AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both",
+    "ids": {
+      "doi": "10.1136/bmj.j4008",
+      "pmid": "28935701",
+      "pmcid": "PMC5833365"
+    },
+    "authors": [
+      "Shea BJ",
+      "Reeves BC",
+      "Wells G",
+      "Thuku M",
+      "Hamel C",
+      "Moran J",
+      "Moher D",
+      "Tugwell P",
+      "Welch V",
+      "Kristjansson E",
+      "Henry DA"
+    ],
+    "year": 2017,
+    "venue": "BMJ (Clinical research ed.)",
+    "signals": {
+      "pubmed_types": [
+        "other",
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 7637
+    },
+    "id": "S001",
+    "tier": {
+      "tier": "T1",
+      "reason": "AMSTAR 2 appraisal standard (BMJ 2017), widely adopted",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:AMSTAR 2: a critical appraisal tool for systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Methodological Quality of Heart Failure Systematic Reviews and Meta-Analyses in the Era of AMSTAR-2 (a Measurement Tool to Assess Systematic Reviews): A Pre-registered Repeat Cross-Sectional Survey",
+    "ids": {
+      "doi": "10.7759/cureus.117099",
+      "pmid": "42953577",
+      "pmcid": "PMC13716480"
+    },
+    "authors": [
+      "Shakib MS",
+      "Sadia R"
+    ],
+    "year": 2026,
+    "venue": "Cureus",
+    "abstract": "Background Systematic reviews and meta-analyses guide heart failure (HF) practice, yet their methodological quality has been questioned. An AMSTAR-2 (A Measurement Tool to Assess Systematic Reviews) appraisal of HF reviews in 11 high-impact journals during 2009-2019 rated 79 of 81 as critically low confidence. Whether quality has changed in the era of routine protocol registration and PRISMA 2020 is unknown. Methods In a pre-registered repeat cross-sectional survey, we replicated that sampling frame for 2021-2025: HF systematic reviews with a meta-analysis of an intervention, in the same 11 journals. Two reviewers independently applied all 16 AMSTAR-2 items to each review; disagreements were resolved by consensus. Item-level compliance (the proportion rated Yes or Partial Yes) and overall confidence were compared with the 2009-2019 figures. Results Of 751 records screened, 26 reviews were included (median of eight primary studies). Overall confidence was critically low in 16, low in seven, and moderate in three; none was high. A total of 10 of 26 (38%) reached low confidence or better, versus two of 81 (2%) in 2009-2019. Compliance was higher for an a priori protocol (5% to 88%), the provision of an excluded-studies list (5% to 46%), and the specification of population, intervention, comparison, and outcome (PICO) (65% to 100%). Conversely, accounting for the risk of bias when interpreting results was lower (88% to 35%). Reporting the funding of individual included studies remained rare in both eras (4%). Inter-rater agreement was moderate (kappa = 0.47). Conclusions The AMSTAR-2 compliance of high-impact HF systematic reviews was higher in 2021-2025 than in 2009-2019, most markedly for protocol reporting, though most reviews remained critically low. Reviews were less likely to carry risk-of-bias findings into their interpretation; one interpretation is that registration has become routine while substantive appraisal has not.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13716480?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or duplicate",
+    "found_via": [
+      "europepmc:AMSTAR 2: a critical appraisal tool for systematic reviews"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Language and context in cyberbullying research: bibliometric mapping and conceptual integration of lexical, pragmatic, and media-psychological perspectives (2010-2025)",
+    "ids": {
+      "doi": "10.3389/fpsyg.2026.1963458",
+      "pmid": "42985227",
+      "pmcid": "PMC13731407"
+    },
+    "authors": [
+      "Deng S",
+      "Shaari AH",
+      "Sha'ari AAH",
+      "Ismail IN"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in psychology",
+    "abstract": "Cyberbullying is a media-psychological phenomenon enacted through language, interpreted within relationships, and conditioned by platform affordances. Yet linguistic and pragmatic research remains fragmented across psychology, communication, media studies, pragmatics, and computational detection. This bibliometric review maps the development and intellectual structure of this research from 2010 to 2025 using 345 English-language records from the Web of Science Core Collection. Annual output increased from 1 publication in 2010 to 51 in 2025, and 218 records (63.2%) were published after 2020. The mapping identified prominent psychosocial and computational knowledge structures, while explicitly pragmatic constructs remained comparatively less consolidated in high-frequency keyword and burst patterns. To interpret these mapped patterns, the second half of the review is organized through four non-mutually exclusive analytical lenses: psychosocial victimization, lexical-semantic harm, pragmatics and discourse, and computational detection. Drawing on the bibliometric findings and theory-informed interpretation, we propose a conceptual language-to-harm framework linking platform affordances, linguistic cues, pragmatic interpretation, psychological appraisal, behavioral and social responses, and cumulative harm. The framework is presented as a theory-informed synthesis and future research model rather than as a causal structure empirically validated by the bibliometric data.",
+    "signals": {
+      "pubmed_types": [
+        "Systematic Review",
+        "systematic-review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13731407?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or duplicate",
+    "found_via": [
+      "europepmc:citation accuracy quotation errors systematic review meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Building better citation practices in public health research: Practical considerations for student researchers, from source discovery to crafting and positioning claims",
+    "ids": {
+      "doi": "10.1371/journal.pgph.0007257",
+      "pmid": "42715176",
+      "pmcid": "PMC13557352"
+    },
+    "authors": [
+      "August E",
+      "Mahieu A",
+      "Brouwer AF"
+    ],
+    "year": 2026,
+    "venue": "PLOS global public health",
+    "abstract": "Discovering, selecting, and citing sources to craft claims is fundamental to public health research and writing. Sources influence our research questions, shape our methodological approaches, connect our work to the broader public health literature, and affect how successfully our writing persuades readers that our research is valuable and that our arguments are sound. Despite the importance of source and citation practices to successful scientific writing, many student researchers receive limited or no formal training on these practices, particularly on drawing from sources to build persuasive arguments. Without specific training, many student researchers struggle to use sources effectively and often encounter pitfalls such as citation bias, quotation errors, and academic plagiarism. In this article, we provide practical considerations for effective source use and citation practices for academic papers. We highlight best practices for source discovery, from strategies for conducting comprehensive literature searches to active reading and synthesis techniques that inform academic thinking and writing. Given the rise of AI, including generative AI and AI-powered research tools, we address both the potential benefits such tools can offer and the potential pitfalls arising from uncritical use. Finally, we discuss selecting and using sources to craft and position claims, including choosing sources to support different types of claims, building credible arguments, and framing citations to reflect a stance or judgment. In this article, we offer practical introductory advice for student researchers to strengthen their source use and citation practices. Using this guidance as a starting point, student researchers can improve the quality of their publications and refine their reading, critical thinking, and writing skills which will serve them throughout their research careers.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13557352?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practical-guidance commentary on citation practice (public health journal)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:citation accuracy quotation errors systematic review meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Teaching the Atomic Sentence Method for Source-Verified, AI-Assisted Literature Synthesis to Clinical Health Care Professionals: Single-Cohort Feasibility and Acceptability Study",
+    "ids": {
+      "doi": "10.2196/98343",
+      "pmid": "42684317",
+      "pmcid": "PMC13521503"
+    },
+    "authors": [
+      "Liu SW",
+      "Chu SY",
+      "Wang HC",
+      "Lee MS"
+    ],
+    "year": 2026,
+    "venue": "JMIR formative research",
+    "abstract": "Background Generative AI can reduce the academic-writing burden on clinical health care professionals, but unsupervised use introduces citation hallucination (the confident fabrication or misattribution of references), which threatens research integrity. When a machine invents a source, it is termed \"hallucination,\" and when a person does it, it is termed \"fabrication,\" yet both are equally unacceptable. Existing health professions education writing workshops have rarely translated this concern into a concrete, reproducible source-verification procedure. Objective This study aimed to describe the development and delivery of a 2-day workshop teaching the Atomic Sentence method, a source-anchored knowledge-modeling technique for AI-assisted literature synthesis, and evaluate its feasibility, acceptability, and short-term effect on research-idea development among clinical health care professionals. Methods We conducted a single-cohort educational program evaluation of a 2-day workshop (≈16 contact hours) for 18 health care professionals across 4 campuses of a Buddhist medical network in Taiwan. Curriculum development used the ADDIE (Analysis, Design, Development, Implementation, and Evaluation) model; outcomes were framed with the Kirkpatrick model (levels 1-2). The workshop implemented a published 7-step AI-assisted research workflow (topic exploration, literature search, knowledge-base management, reading, synthesis, writing, and peer-review simulation). Citation integrity was protected by confining citation generation to a source-grounded tool (NotebookLM) combined with atomic-sentence extraction and mandatory cross-reference verification; other, nongrounded tools supported discovery, reading, and writing. Feasibility was assessed by the workshop completion rate and the questionnaire response rate. Outcomes were an acceptability questionnaire covering 5 domains (usefulness of instructional materials, curriculum planning, time allocation, personal-goal attainment, and administrative support; each rated 0-10) and a pre/post research-topic-transformation analysis (4 categories; 2 independent coders, Cohen κ); responses to an open-ended item on improvement suggestions were analyzed by qualitative content analysis. Reporting follows the GAMER (Guidance for AI Use in Medical Education Reporting) guidance for AI use in medical education. Results All 18 (100%) participants completed the workshop and evaluation. Acceptability was high across all 5 domains (each median 10; overall median 10, IQR 9.3-10). The most variable domain was time allocation (range 5-10). Short-term improvement in the research topic (substantial transformation or refinement) occurred in 11 (61%; κ=0.77) participants; 2 (11%) had no structured question before or after. All 18 (100%) would recommend the workshop. Conclusions A short workshop teaching the Atomic Sentence method was feasible and well accepted and was associated with short-term research-idea development in a multidisciplinary clinical cohort. Whether the method reduces citation hallucination or improves citation accuracy was not tested and requires controlled studies with objective outcomes, blinded raters, and longitudinal follow-up.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13521503?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T3",
+      "reason": "Single-cohort educational evaluation of the Atomic Sentence method",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:citation accuracy quotation errors systematic review meta-analysis"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Assessment of 'spin' in the abstracts of systematic reviews in leading orthopaedic surgery journals over the past 10 years: a cross-sectional methodological study",
+    "ids": {
+      "doi": "10.1530/eor-2025-0242",
+      "pmid": "42684946",
+      "pmcid": "PMC13548304"
+    },
+    "authors": [
+      "Sritharan P",
+      "Jain V",
+      "Cecere M",
+      "Lameire DL",
+      "Chahal J",
+      "Wasserstein D",
+      "Atrey A",
+      "Khoshbin A"
+    ],
+    "year": 2026,
+    "venue": "EFORT open reviews",
+    "abstract": "Aim Methods Results Conclusion Level of evidence IV.",
+    "signals": {
+      "pubmed_types": [
+        "systematic-review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13548304?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "Cross-sectional methodological study of spin in 70 systematic reviews",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:spin in abstracts reporting misrepresentation of results systematic review"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Evaluation of spin bias in systematic reviews and meta-analyses comparing Bankart repair with remplissage versus the Latarjet procedure",
+    "ids": {
+      "doi": "10.1016/j.jse.2026.06.027",
+      "pmid": "42457076"
+    },
+    "authors": [
+      "Olaonipekun E",
+      "Abdou M",
+      "Ade-Conde M",
+      "McCay S",
+      "Kruse C",
+      "Bouchard MD",
+      "Ahmed AF",
+      "Hantouly A",
+      "Khan M"
+    ],
+    "year": 2026,
+    "venue": "Journal of shoulder and elbow surgery",
+    "abstract": "Background Anterior shoulder instability is common in young, active patients and, when managed surgically, is typically treated with either Bankart repair with remplissage or a bony procedure such as Latarjet. Both procedures have demonstrated favorable clinical outcomes, but differences in recurrent instability, complications, functional outcomes, and return-to-sport rates continue to be debated. In the setting of ongoing clinical equipoise and heterogeneous evidence, systematic reviews and meta-analyses may help guide treatment decisions. The aim of this study was to assess the prevalence of spin bias, defined as misrepresentation or overinterpretation of study findings, in the abstracts of systematic reviews comparing these procedures, and its potential influence on clinical decision-making. Methods A systematic review of systematic reviews and meta-analyses comparing arthroscopic Bankart repair with remplissage to the Latarjet procedure for anterior shoulder instability was conducted according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines and the Cochrane Handbook. MEDLINE and EMBASE were searched from inception to October 29, 2025. Eligible studies were published in English and reported ≥1 clinical outcome. Abstracts were assessed independently in duplicate for 15 domains of spin while the methodological quality of included studies was evaluated using A Measurement Tool to Assess Systematic Reviews 2 (AMSTAR 2). Descriptive statistics were calculated, and exploratory comparisons were performed for studies with versus without the most common spin types. Results Thirteen systematic reviews were included, 7 of which incorporated meta-analyses, with a median of 16 primary studies and 778 shoulders per review. Spin was identified in 12 of 13 abstracts (92.3%), most related to misleading reporting (51.2%) and misleading interpretation (41.5%). Spin Types 5 (claims of benefit despite high risk of bias) and 12 (claims of equivalence despite non-significant results with wide confidence intervals) were most frequent (each 46.2%). No significant associations were identified between the presence of Type 5 or Type 12 spin and study characteristics. AMSTAR-2 assessments revealed 10 systematic reviews with \"critically low\" and 3 with \"low\" methodological quality, primarily due to failure to report funding sources, assess the impact of risk of bias, and justify included study designs. Conclusion Spin is highly prevalent in abstracts of systematic reviews and meta-analyses comparing Bankart repair with remplissage to the Latarjet procedure. Most included systematic reviews were rated as low or critically low quality by AMSTAR-2, with abstract conclusions frequently overstating benefit or equivalence despite limited evidence. Clinicians should interpret these findings with caution when using systematic reviews to guide management of anterior shoulder instability.",
+    "signals": {
+      "pubmed_types": [
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or duplicate",
+    "found_via": [
+      "europepmc:spin in abstracts reporting misrepresentation of results systematic review"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Assessment of \"Spin\" in the abstracts of systematic reviews in leading upper extremity surgery journals over the past 10 years: A cross-sectional methodological study",
+    "ids": {
+      "doi": "10.1177/17585732261472066",
+      "pmid": "42523798",
+      "pmcid": "PMC13407678"
+    },
+    "authors": [
+      "Balogun OT",
+      "Jain V",
+      "Sritharan P",
+      "Param A",
+      "Shah A",
+      "Lameire DL",
+      "Sheth U"
+    ],
+    "year": 2026,
+    "venue": "Shoulder & elbow",
+    "abstract": "Introduction Practice guidelines in upper extremity surgery are heavily influenced by systematic reviews (SRs). SRs are prone to \"spin\"; misleading reporting that can distort interpretation, such as omitting individual study risk of bias when formulating study conclusions. This study aimed to assess the prevalence and types of spin employed in abstracts of SRs from leading upper extremity surgical journals. Methods A cross-sectional analysis of SRs published between 2015 and 2025 was conducted across the three highest impact factor upper extremity journals. Included study abstracts were assessed for nine types of spin using a published framework by Yavchitz et al. (2016). Descriptive statistics were used to evaluate the prevalence of spin and its associations with study bibliometric characteristics. Results Spin was found in 28/54 included articles (51.9%). 21/54 (38.9%) studies demonstrated more than one type of spin. The most common type of spin employed was type 9 (claims of benefit despite reporting bias) (27/54, 50.0%). Conclusion Over 50% of SRs published in leading upper extremity surgical journals demonstrated at least one form of spin in their abstracts. Claiming benefits despite a high risk of bias was most commonly employed. These findings highlight the need for robust reporting frameworks to ensure SRs are interpreted effectively. Level of evidence IV.",
+    "signals": {
+      "pubmed_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13407678?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic or duplicate",
+    "found_via": [
+      "europepmc:spin in abstracts reporting misrepresentation of results systematic review"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "How we fact check – Full Fact",
+    "ids": {
+      "url": "https://fullfact.org/how-we-fact-check/"
+    },
+    "authors": [],
+    "venue": "fullfact.org",
+    "signals": {},
+    "id": "S009",
+    "tier": {
+      "tier": "T4",
+      "reason": "Full Fact methodology page; IFCN signatory",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://fullfact.org/how-we-fact-check/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Our Process - FactCheck.org",
+    "ids": {
+      "url": "https://www.factcheck.org/our-process"
+    },
+    "authors": [],
+    "venue": "FactCheck.org",
+    "signals": {},
+    "id": "S010",
+    "tier": {
+      "tier": "T4",
+      "reason": "FactCheck.org process page; IFCN signatory",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.factcheck.org/our-process"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "How we check the facts",
+    "ids": {
+      "url": "https://www.aap.com.au/factcheck-resources/how-we-check-the-facts/"
+    },
+    "authors": [],
+    "venue": "AAP",
+    "signals": {},
+    "id": "S011",
+    "tier": {
+      "tier": "T4",
+      "reason": "AAP FactCheck methodology page; IFCN signatory",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.aap.com.au/factcheck-resources/how-we-check-the-facts/"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "AMSTAR 2 Explained: How to Critically Appraise Systematic Reviews",
+    "ids": {
+      "youtube": "syMBmrfczVM",
+      "url": "https://www.youtube.com/watch?v=syMBmrfczVM"
+    },
+    "authors": [
+      "Bright Science"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "This video explains AMSTAR 2 (A Measurement Tool to Assess Systematic Reviews), a critical appraisal tool designed to evaluate the methodological quality of systematic reviews in healthcare.\n\nBased on the BMJ article “AMSTAR 2: a critical appraisal tool for systematic reviews”, this video clarifies how AMSTAR 2 can be used to assess reviews that include randomized and non-randomized studies of interventions.\n\n🔍 In this video, you will learn:\n- What AMSTAR 2 is and why it was developed\n- How AMSTAR 2 differs from the original AMSTAR tool\n- Why AMSTAR 2 focuses on critical domains instead of numerical scores\n- How the tool helps identify risk of bias and methodological weaknesses\n- How AMSTAR 2 supports evidence-based decision-making in healthcare\n\n📚 Source article:\nShea, B. J., Reeves, B. C., Wells, G., Thuku, M., Hamel, C., Moran, J., et al. (2017). AMSTAR 2: a critical appraisal tool for systematic reviews.\nBMJ, 358, j4008.\n\nThis video is based on peer-reviewed methodological guidance and is intended for anyone involved in evidence synthesis, appraisal, or policy decision-making.\n\nIdeal for:\n- Systematic review authors\n- Health researchers and clinicians\n- Policymakers and guideline developers\n- Graduate students learning evidence appraisal",
+    "signals": {},
+    "metrics": {
+      "views": 812,
+      "likes": 9,
+      "comments": 1
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, low reach, or off-focus",
+    "found_via": [
+      "youtube:AMSTAR 2 critical appraisal systematic review tutorial"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to use AMSTAR 2 - an example from physical therapy",
+    "ids": {
+      "youtube": "KCrpk9_lYsA",
+      "url": "https://www.youtube.com/watch?v=KCrpk9_lYsA"
+    },
+    "authors": [
+      "Wim Grooten"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "How to use the AMSTAR-2 tool. One example of a paper by de Labra et al 2015. BMC Geriatrics (2015) 15:154. DOI 10.1186/s12877-015-0155-4\n\nAMSTAR 2 tool, checklist and guidance document, and more information can be found here:\n\nhttps://amstar.ca/index.php",
+    "signals": {},
+    "metrics": {
+      "views": 4262,
+      "likes": 69,
+      "comments": 23
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T4",
+      "reason": "Wim Grooten, physiotherapy researcher, worked AMSTAR 2 example",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:AMSTAR 2 critical appraisal systematic review tutorial",
+      "yt-dlp:KCrpk9_lYsA"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "AMSTAR 2 tool",
+    "ids": {
+      "youtube": "viDvosWObzU",
+      "url": "https://www.youtube.com/watch?v=viDvosWObzU"
+    },
+    "authors": [
+      "Lisandra Almeida"
+    ],
+    "year": 2021,
+    "venue": "YouTube",
+    "abstract": "Learn step-by-step how to critically appraise systematic reviews",
+    "signals": {},
+    "metrics": {
+      "views": 5411,
+      "likes": 68,
+      "comments": 2
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T5",
+      "reason": "Lecture channel with no stated affiliation",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:AMSTAR 2 critical appraisal systematic review tutorial",
+      "yt-dlp:viDvosWObzU"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "AMSTER 2 - How to use it?",
+    "ids": {
+      "youtube": "44L00sddFQk",
+      "url": "https://www.youtube.com/watch?v=44L00sddFQk"
+    },
+    "authors": [
+      "Lisandra Almeida"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "This video will give you a brief overview of AMSTER 2, which is a critical appraisal tool for systematic reviews that include randomized or non-randomized studies of healthcare interventions, or both.\n\nHope this helps you to identify high-quality systematic reviews out there!",
+    "signals": {},
+    "metrics": {
+      "views": 836,
+      "likes": 14,
+      "comments": 3
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, low reach, or off-focus",
+    "found_via": [
+      "youtube:AMSTAR 2 critical appraisal systematic review tutorial"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Critically Appraise A Research Paper: A Simple 10-Minute Framework",
+    "ids": {
+      "youtube": "rro1atBl12Q",
+      "url": "https://www.youtube.com/watch?v=rro1atBl12Q"
+    },
+    "authors": [
+      "Dr Ollie Burton"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "In this video, I walk you through a clear, structured method for critically appraising any clinical paper in about ten minutes, using the ARISTOTLE trial as a real example. Whether you're preparing for an ACF interview or just want to improve your evidence-based practice, this framework will help you approach research with confidence and clarity.\n\n0:00 – Introduction  \n0:22 – What This Video Covers  \n0:50 – Why Practice Matters  \n1:19 – The Critical Appraisal Framework  \n1:31 – Understanding the Study (PICO & Question)  \n2:31 – Example: Applying the Framework to ARISTOTLE  \n3:40 – Importance & Relevance  \n5:02 – Methods & Internal Validity  \n10:40 – Results & Statistics  \n12:19 – Interpretation & Applicability  \n13:41 – Overall Bottom Line  \n14:31 – Conclusion\n\nRead the ARISTOTLE trial here: https://www.nejm.org/doi/full/10.1056/NEJMoa1107039\nDownload by step by step checklist here: https://drive.google.com/file/d/1X5vR015T0aMsk91hEnXP19sFNQMlQ-v6/view?pli=1\n\nWant to read more or contact me?\nHead over to www.ollieburton.com!\nIf you like my content and want to help me make more, you can buy me a coffee at https://ko-fi.com/ollieburton\n\nSocial Links:\n\nFacebook ► http://www.facebook.com/ollieburton\nTwitter/X ► @ollieburtonmed\nInstagram ► https://www.instagram.com/ollieburtonmed/\nTikTok ► @ollieburtonmed\n\nVIDEOS:\n\nGetting SHOCKED in the labs! (for SCIENCE) ► https://www.youtube.com/watch?v=Q6wCKv9JbiY\nMy First Week At Med School! https://www.youtube.com/watch?v=fBbBXZEKRqk\n\nUKCAT / INTERVIEWS:\n\n5 Top QR Tips: https://www.youtube.com/watch?v=pNE6LxAlVqY\n4 Great VR Tips: https://www.youtube.com/watch?v=QwtpqMP2Jzg\nAbstract Reasoning For Beginners: https://www.youtube.com/watch?v=isKQ4y7CuAA",
+    "signals": {},
+    "metrics": {
+      "views": 19956,
+      "likes": 483,
+      "comments": 16
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T4",
+      "reason": "Dr Ollie Burton, physician teaching critical appraisal",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:how to peer review a paper checklist reviewer",
+      "yt-dlp:rro1atBl12Q"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Review a Research Paper: A Peer Reviewer's Checklist",
+    "ids": {
+      "youtube": "efp2vi22oc4",
+      "url": "https://www.youtube.com/watch?v=efp2vi22oc4"
+    },
+    "authors": [
+      "Dr. Lokender Kumar"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "How to review a research paper step by step: a practical peer review checklist from research question and abstract to methods, results, references and your final recommendation.\n\nBeing invited to review a manuscript is a responsibility, and many early-career researchers are never taught how to do it. This video walks through what to check in each section, from the research question to references and novelty, and how to decide between reject, major and minor revision with constructive feedback.\n\n⏱️ Chapters\n00:00 Introduction\n01:28 Consensus: AI research search\n02:53 Your responsibility as a reviewer\n03:05 The research question\n04:21 Relevance & journal scope\n05:18 Title & abstract\n06:53 Introduction\n07:32 Research gap & similar studies\n09:22 Materials & methods\n10:47 Reproducibility\n11:30 Results\n12:16 Figures, tables & statistics\n13:11 Discussion\n13:29 Language & clarity\n15:08 References\n16:16 Novelty & significance\n17:51 Decision: reject or revise\n18:26 Constructive feedback\n\n🔬 What you will learn\n• What editors expect from a peer reviewer\n• How to judge the research question, relevance and journal fit\n• What a good title, abstract and introduction look like\n• How to check methods for reproducibility and results for clarity\n• How to assess references, novelty and significance\n• How to choose reject, major or minor revision and write useful comments\n\n📖 Key terms\nPeer review: evaluation of a manuscript by independent experts before publication\nResearch gap: a question that previous studies have not answered, which the paper should address\nMajor revision: a decision asking authors for substantial changes or new experiments before reconsideration\n\n❓ Frequently asked questions\nHow do I start reviewing a research paper?\nRead the title, abstract and research question first, check the fit with the journal, then go section by section and note strengths and weaknesses.\n\nWhat should a peer review report include?\nA short summary, major concerns, minor points, comments on figures and references, and a clear recommendation.\n\nWhat is the difference between major and minor revision?\nMajor revision needs substantial new work or analysis; minor revision needs small corrections and clarifications.\n\n🎓 Who this video is for\nPhD scholars, postdocs and early-career faculty who are starting to review manuscripts, and authors who want to understand what reviewers look for.\n\n📚 Research Goal\nReview Paper Writing Research Project: https://www.researchgoal.com/goal/courses/58987d65-9e11-4a0d-a1e2-612797a76cef\nAll courses: https://www.researchgoal.com/goal/courses\n\n▶️ Related videos on this channel\nQ1, Q2, Q3, Q4 Journals on Google Scholar: https://youtu.be/0hLz5h9Etg0\nConsensus vs ChatGPT and Google for Research: https://youtu.be/hKaT6tYWAZg\n\n🇮🇳 Watch in Hindi: Dr. Lokender Kumar हिन्दी\nhttps://www.youtube.com/channel/UCn7x53hfvjGgvD9vSQ71Qxw\n\n🔔 Don’t forget to like, share, and subscribe for more insightful videos and beyond!\n\nLinkedIn (Dr. Kumar): https://www.linkedin.com/in/dr-lokender-kumar-58525945/\nWhatsApp (Biology Goal): https://whatsapp.com/channel/0029Vas8Hal8qIzpCZovR43f\nFacebook (Biology Goal) https://www.facebook.com/groups/742235929758671\nLinkedIn (Research goal): https://www.linkedin.com/company/106690524/\nWhatsApp (Research Goal): https://whatsapp.com/channel/0029Vb6MCKyBFLgOSeVJpY3E\nFacebook (Lokender Kumar): https://www.facebook.com/lokenderkumar.sharma\nFacebook (Microbe Goal): https://www.facebook.com/groups/409349399629712 \n\nMore links:\nTwitter (Basic Science Series): https://twitter.com/basic_series\nLinkedIn (Basic Science Series): https://www.linkedin.com/in/basic-science-series-a54439208/\nInstagram: https://www.instagram.com/basic_science_series/\nSupport my work (Patreon): https://www.patreon.com/user?u=37177596\nConsensus (AI research search, discount code BASICSCIENCE30): https://consensus.app/search/ Premium: https://consensus.app/subscription/\n\nDisclaimer: The information provided is for educational purposes only. The content of this channel should not be considered as medical advice of any kind. Use this information at your own risk. We hold no responsibility for any issue, concerns, or damage arising from the content of the video. Under no circumstances this channel be responsible or liable in any way for any content, including but not limited to, any errors or omissions in the content, any loss, any damage of any kind incurred as a result of any content communicated in this video, whether by this channel or a third party. In no event shall this channel be liable for any special indirect or consequential damages of any damages whatsoever resulting from the content of the channel.\n\n#PeerReview #AcademicWriting #PhDLife",
+    "signals": {},
+    "metrics": {
+      "views": 2181,
+      "likes": 38,
+      "comments": 4
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "sponsored segment; generic abstract-structure advice",
+    "found_via": [
+      "youtube:how to peer review a paper checklist reviewer",
+      "yt-dlp:efp2vi22oc4"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "What to do before submitting your journal paper for review | Pre-Submission Checklist",
+    "ids": {
+      "youtube": "-FRdewYNVDo",
+      "url": "https://www.youtube.com/watch?v=-FRdewYNVDo"
+    },
+    "authors": [
+      "Vidy Potdar"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Before submitting your journal paper for review, it's crucial to take certain steps to maximize your chances of acceptance. \r\n\r\nIn this informative video, I will emphasize the importance of thorough preparation, highlighting that even excellent research may face revisions or rejections during the review process. Discover how to write clearly, format correctly, and offer valuable insights to enhance your paper's acceptance prospects. Avoid common pitfalls, such as submitting incomplete papers, and safeguard your credibility as a researcher. \r\n\r\nI also introduced a comprehensive course on publishing in top journals, featuring six modules and over 60 lessons, designed to help authors increase their chances of success. \r\nJoin now : https://bit.ly/3g42tHY  \r\n\r\nIf you're gearing up to submit your journal paper for review, this video is a must-watch to ensure you're well-equipped for the journey ahead.\r\n\r\nThis Video is Must Watch for :\r\n✅ Researchers and academics seeking guidance on preparing their papers for journal submission.\r\n✅ Authors aiming to enhance their acceptance chances and navigate the review process effectively.\r\n✅ PhD students looking to publish their research in reputable journals.\r\n✅ Anyone interested in learning from an experienced academic about the intricacies of journal paper submission and publication.\r\n\r\n📚 Get all the recommended books here : https://amzn.to/3VUYVgJ\r\n  \r\n✍️ Get writing superpowers with an AI writing partner today : https://shortlyai.com?fp_ref=vidy-30\r\n\r\n🗣️Build your public speaking skills to become a confident and effective speaker with Speeko : www.speeko.co/subscriptions?via=vidy\r\n\r\n🗂️ Get 75% off on Google Drive storage : https://one.google.com/referral/redeem/WFFSCQBQ?g1_landing_page=5  \r\n \r\n🌐 Exclusive offer link of Sciscape - An AI-based platform that is designed for researchers to help them do fast literature reviews : https://bit.ly/Vidy-SciSpace  \r\nUse Code: VIDY20 and VIDY40 to get an offer price!  \r\n \r\nSpecial Offers for Australian Audience 🇦🇺   \r\n \r\n📣 Discover amazing stays and unique experiences on Airbnb!  \r\nUse my affiliate link https://www.airbnb.com.au/r/drvidyasagarp to book your next adventure and receive special discounts. Happy travels!  \r\n \r\n📣 Powerdrill : https://powerdrill.ai/?via=vidy \r\n \r\n😋 Spice up your meals with HelloFresh! Click the link to unlock your FREE meals today 🎁  \r\nhttps://shorturl.at/brwJU  \r\n \r\nConnect With Us:  \r\n📩 Email: contact@vidypotdar.com  \r\n🌐 Website: https://www.vidypotdar.com/  \r\n \r\n📱 Social Media:   \r\nFacebook: https://www.facebook.com/professor.vidy.potdar  \r\nInstagram: https://www.instagram.com/vidy.potdar/  \r\nLinkedIn : https://www.linkedin.com/in/vidy-potdar/  \r\nYouTube: https://youtube.com/vidypotdar  \r\nTwitter : https://twitter.com/vidypotdar  \r\nTrust Pilot : https://au.trustpilot.com/review/vidypotdar.com  \r\nWhatsApp : https://chat.whatsapp.com/I8nyYCwrSC3IR5Yv9qLVD0  \r\nTelegram : https://t.me/+Sct0H0zBGTJa9dya  \r\n \r\nWant to create live streams like this? Check out StreamYard: https://streamyard.com/pal/d/5780783533391872",
+    "signals": {},
+    "metrics": {
+      "views": 691,
+      "likes": 10,
+      "comments": 2
+    },
+    "id": "S018",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, low reach, or off-focus",
+    "found_via": [
+      "youtube:how to peer review a paper checklist reviewer"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "JOURNAL PAPER REVIEWS - Why do them as a university academic? #universityresearch",
+    "ids": {
+      "youtube": "wChqQ-ezkfI",
+      "url": "https://www.youtube.com/watch?v=wChqQ-ezkfI"
+    },
+    "authors": [
+      "Dr CST"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "As university researchers we spend a lot of time writing papers and submitting them to journals for peer review... but who reviews them? Other academics do! In this video I chat about the peer review process and why as a lecturer I review papers for journals.\n\nAll views are my own. #drcst #academiclife #university \nMusic | Star Dust Infinite",
+    "signals": {},
+    "metrics": {
+      "views": 419,
+      "likes": 20,
+      "comments": 8
+    },
+    "id": "S019",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, low reach, or off-focus",
+    "found_via": [
+      "youtube:how to peer review a paper checklist reviewer"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Friday Fallacy - Cherry-Picking",
+    "ids": {
+      "youtube": "3K2xdDBv60k",
+      "url": "https://www.youtube.com/watch?v=3K2xdDBv60k"
+    },
+    "authors": [
+      "Harry Ray"
+    ],
+    "year": 2014,
+    "venue": "YouTube",
+    "abstract": "Each Friday I look at a different logical fallacy and discuss when it does and doesn't apply. This week it's \"pay-no-attention-to-the-evidence-behind-the-screen\" fallacy.",
+    "signals": {},
+    "metrics": {
+      "views": 981,
+      "likes": 17,
+      "comments": 1
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, low reach, or off-focus",
+    "found_via": [
+      "youtube:cherry picking evidence how to spot"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Cherry-Picking Evidence: How Science Denial Protects a Conclusion",
+    "ids": {
+      "youtube": "BKKlZYm_zVQ",
+      "url": "https://www.youtube.com/watch?v=BKKlZYm_zVQ"
+    },
+    "authors": [
+      "Bob the Science Guy"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "Cherry-picking occurs when evidence that appears to support a belief is emphasized while conflicting evidence is ignored. This video places that tactic within a broader science-denial framework that also includes conspiracy thinking, anxiety, identity, and overconfidence, showing why isolated examples can feel persuasive even when the full body of evidence points elsewhere.",
+    "signals": {},
+    "metrics": {
+      "views": 7950,
+      "likes": 622,
+      "comments": 129
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T4",
+      "reason": "Science educator channel; illustrates cherry-picking with worked cases",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:cherry picking evidence how to spot",
+      "yt-dlp:BKKlZYm_zVQ"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Misleading Information, Cherry-Picked Data & Questionable Statistics: Do Numbers Lie?",
+    "ids": {
+      "youtube": "FbKpfJK78Ss",
+      "url": "https://www.youtube.com/watch?v=FbKpfJK78Ss"
+    },
+    "authors": [
+      "One Minute Economics"
+    ],
+    "year": 2017,
+    "venue": "YouTube",
+    "abstract": "A one minute rant about how ridiculously easy it is to manipulate and mislead by doing things like cherry-picking data, putting questionable statistics on the table and so on.\n\nDo numbers lie?\n\nMaybe not but people sure do lie using numbers!\n\nMisleading information is all around us, cherry-picked data is frequently propagated recklessly and questionable statistics are all around us.\n\nFinding clarity in a sea of misleading data is anything but easy but... well, there's just no other option. Ultimately, it all boils down to raising a proverbial eyebrow whenever people present misleading information, questionable statistics and/or cherry-picked data as well as of course, doing your best to educate yourself and those around you.\n\nPlease like, comment and subscribe if you've enjoyed this video.\n\nIf you'd like to follow me on social media, use one of the links below:\n\nhttps://www.facebook.com/oneminuteeco...\n\nhttps://twitter.com/andreipolgar\n\nhttps://ro.linkedin.com/in/andrei-pol...\n\nTo support the channel, please visit OneMinuteEconomics.com to buy my book, donate via PayPal/Bitcoin or become a patron on Patreon.",
+    "signals": {},
+    "metrics": {
+      "views": 2179,
+      "likes": 30,
+      "comments": 4
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, low reach, or off-focus",
+    "found_via": [
+      "youtube:cherry picking evidence how to spot"
+    ]
+  }
+]
