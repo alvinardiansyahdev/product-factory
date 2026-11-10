@@ -1,1 +1,1475 @@
-[]
+[
+  {
+    "kind": "paper",
+    "title": "Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information",
+    "ids": {
+      "doi": "10.1177/016146811912101102",
+      "openalex": "W3093401944"
+    },
+    "authors": [
+      "Sam Wineburg",
+      "Sarah McGrew"
+    ],
+    "year": 2017,
+    "venue": "Teachers College Record The Voice of Scholarship in Education",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.2139/ssrn.3048994",
+    "metrics": {
+      "citations": 732
+    },
+    "id": "S001",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "openalex:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Teaching Young People to Evaluate Information in the Digital Age",
+    "ids": {
+      "doi": "10.5281/zenodo.23963660",
+      "openalex": "W7225435419"
+    },
+    "authors": [
+      "Zilola Abdivakhitova",
+      "Worldly Knowledge Publishing Centre"
+    ],
+    "year": 2026,
+    "venue": "International Journal of Literature and Language Studies",
+    "abstract": "This article examines the importance of information literacy among young people in the digital age. It argues that easy access to information does not necessarily guarantee access to accurate or reliable information. Drawing on Media and Information Literacy, civic online reasoning, digital-literacy research, critical-thinking scholarship, and survey data from 100 young respondents in Uzbekistan, the article explores misinformation, critical thinking, fact-checking, verification habits, credibility judgments, and the role of education in preparing responsible digital citizens. Previous performance-based research shows that students can struggle to evaluate online claims, sources, and evidence, while research on professional fact-checkers demonstrates the value of lateral reading and cross-source verification. The present exploratory survey provides a complementary perspective by examining young respondents' self-reported information practices and perceived educational needs in Uzbekistan.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://jiujournal.org/index.php/index/article/view/1268",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "openalex:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Web Literacy for Student Fact Checkers",
+    "ids": {
+      "openalex": "W2927467162"
+    },
+    "authors": [
+      "Michael A. Caulfield"
+    ],
+    "year": 2017,
+    "venue": "Digital Commons (Liberty University)",
+    "abstract": "The web gives us many such strategies and tactics and tools, which, properly used, can get students closer to the truth of a statement or image within seconds. For some reason we have decided not to teach students these specific techniques. As many people have noted, the web is both the largest propaganda machine ever created and the most amazing fact-checking tool ever invented. But if we haven't taught our students those capabilities is it any surprise that propaganda is winning? This is an unabashedly practical guide for the student fact-checker. It supplements generic information literacy with the specific web-based techniques that can get you closer to the truth on the web more quickly.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://digitalcommons.liberty.edu/cgi/viewcontent.cgi?article=1004&context=textbooks",
+    "metrics": {
+      "citations": 57
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "openalex:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Lateral reading: College students learn to critically evaluate internet sources in an online course",
+    "ids": {
+      "doi": "10.37016/mr-2020-56",
+      "openalex": "W3131046007"
+    },
+    "authors": [
+      "Joel Breakstone",
+      "Mark D. Smith",
+      "Priscilla Connors",
+      "Teresa Ortega",
+      "Darby Kerr",
+      "Sam Wineburg"
+    ],
+    "year": 2021,
+    "venue": "Harvard Kennedy School Misinformation Review",
+    "abstract": "The COVID-19 pandemic has forced college students to spend more time online. Yet many studies show that college students struggle to discern fact from fiction on the Internet. A small body of research suggests that students in face-to-face settings can improve at judging the credibility of online sources. But what about asynchronous remote instruction? In an asynchronous college nutri-tion course at a large state university, we embedded modules that taught students how to vet web-sites using fact checkers’ strategies. Chief among these strategies was lateral reading, the act of leaving an unknown website to consult other sources to evaluate the original site. Students im-proved significantly from pretest to posttest, engaging in lateral reading more often post interven-tion. These findings inform efforts to scale this type of intervention in higher education.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.37016/mr-2020-56",
+    "metrics": {
+      "citations": 135
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "openalex:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Making moves: Lateral reading and strategic thinking during digital source evaluation",
+    "ids": {
+      "doi": "10.23860/jmle-2021-13-1-9",
+      "openalex": "W3165369439"
+    },
+    "authors": [
+      "Elizabeth Walsh‐Moorman",
+      "Kristine E. Pytash"
+    ],
+    "year": 2021,
+    "venue": "Journal of Media Literacy Education",
+    "abstract": "Using screencasting videos as think-alouds, this case study explores the process three high school seniors used when tasked with evaluating digital sources. Drawing from dual level theory of literacy, the study explores the complexities involved when students are asked to conduct informal research of their source (a strategy called lateral reading) in order to improve their ability to uncover potential bias in digital sources. Results indicate that lateral reading encouraged healthy reader skepticism and slowed readers down in the review, but students lacked sophisticated online reading and research strategies.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=1480&context=jmle",
+    "metrics": {
+      "citations": 15
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "openalex:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Empowering Third-Year Medical Students to Detect Bias and Medical Misinformation Online via Experiential Learning of \"Lateral Reading,\" A Fact-Checker's Technique",
+    "ids": {
+      "doi": "10.1080/10401334.2024.2405542",
+      "pmid": "39329433",
+      "pmcid": "PMC12003029"
+    },
+    "authors": [
+      "McKinney ZJ",
+      "Tessier KM",
+      "Shaheen ZR",
+      "Schwitzer G",
+      "Olson APJ",
+      "Scheurer JM",
+      "Krohn KM"
+    ],
+    "year": 2025,
+    "venue": "Teaching and learning in medicine",
+    "abstract": "Problem : Misleading health information is detrimental to public health. Even physicians can be misled by biased health information; however, medical students and physicians are not taught some of the most effective techniques for identifying bias and misinformation online. Intervention : Using the stages of Kolb's experiential learning cycle as a framework, we aimed to teach 117 third-year students at a United States medical school to apply a fact-checking technique for identifying bias and misinformation called \"lateral reading\" through a 50-minute learning cycle in a 90-minute class. Each student's concrete experience was to independently read a biased article and rate its credibility, demonstrating their baseline skills at identifying bias. Students were given structured opportunities for reflective observation through individual and large group discussion. Students were guided through abstract conceptualization to determine techniques and frameworks utilized by fact checkers, specifically \"lateral reading\"-utilizing the internet to research the background of the author, organization, and citations using independent sources before exploring the article itself in depth. Students' active experimentation included re-rating the credibility of the same article and discussing further implications with classmates and instructors. Context : In January 2020, sessions were offered to third-year medical students during their required, longitudinal transition-to-residency course. Impact : Compared to baseline, when using lateral reading, students deemed the article less credible. Students' active experimentation changed whether they identified the organization and sources behind the article as credible. Notably, 86% (53/62) of students who viewed the organization positively pre-intervention did not describe the organization positively post intervention. Similarly, 66% (36/55) of students who cited the sources as positive pre-exercise changed their assessment after the exercise. While three students mentioned the author negatively pre-intervention, none of the 21 students who described the author in a negative fashion post-intervention described the author negatively pre-intervention. Positively describing the organization, author, or sources pre-intervention correlated with differences in credibility rating after the intervention. These findings indicate that teaching students to read laterally may increase their ability to detect bias in online medical information. Lessons Learned : Further research is needed to determine whether students who learned lateral reading via experiential learning will apply this skill in their education and career. Additionally, research should assess whether this skill helps future physicians counter bias and misinformation in ways that improve health.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12003029?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "europepmc:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Investigating the long-term impact of misinformation interventions in upper secondary education",
+    "ids": {
+      "doi": "10.1371/journal.pone.0326928",
+      "pmid": "40632724",
+      "pmcid": "PMC12240385"
+    },
+    "authors": [
+      "Nygren T",
+      "Efimova E"
+    ],
+    "year": 2025,
+    "venue": "PloS one",
+    "abstract": "This study examines the long-term effects of educational interventions aimed at improving upper-secondary students' ability to identify and evaluate (mis)information. Using an experimental design with 459 students in authentic classroom settings, we tested three types of interventions: prebunking through the Bad News game, fact-checking skills via the News Evaluator workshop, and subject-specific disciplinary literacy interventions. Additionally, we investigated factors influencing students' abilities to identify credible and misleading news, including credibility importance, democratic ideals, actively open-minded thinking (AOT), self-rated fact-checking skills, and educational orientation. Neither the Bad News game nor the News Evaluator workshop significantly improved students' ability to evaluate credible and misleading news. Although students in the News Evaluator workshop slightly improved in evaluating a difficult-to-fact-check item, this effect was marginal. Furthermore, students did not report increased use of digital verification tools three months after the intervention, suggesting that isolated fact-checking instruction may be insufficient for fostering lasting behavioural change. The subject-specific interventions also failed to yield significant long-term effects. Students who rated access to credible information as important were better at identifying accurate news, while those who valued democracy were better at recognising false news. AOT was not associated with better discernment but increased scepticism toward both true and false news. Self-rated confidence in news evaluation did not predict actual performance, and students in vocational programs performed worse in identifying trustworthy news. While interventions promoting prebunking, fact-checking, and disciplinary literacy provide promising frameworks for misinformation education, their effects may diminish without sustained reinforcement. This study underscores the need for more embedded, repeated, and adaptive approaches that integrate retrieval practice, spaced learning, and digital tools to foster long-term engagement with credible information. Future research should explore how to enhance the impact of classroom-based misinformation education and investigate scalable strategies for reinforcing digital source evaluation skills over time.",
+    "signals": {
+      "pubmed_types": [
+        "Research Support, Non-U.S. Gov't",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12240385?pdf=render",
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "europepmc:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Emotional responses and engagement with misinformation in adolescents",
+    "ids": {
+      "doi": "10.3389/fpsyg.2026.1858557",
+      "pmid": "42592527",
+      "pmcid": "PMC13464128"
+    },
+    "authors": [
+      "Ilis E",
+      "Ilis R",
+      "Molek-Kozakowska K",
+      "Terian SM"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in psychology",
+    "abstract": "Adolescents are increasingly exposed to misinformation in social media environments where emotionally salient content competes with verified information. While prior research has focused on credibility judgments, less is known about how emotional responses shape engagement with such content. This study examines how emotional responses influence adolescents' engagement with misinformation in a simulated social media context. A within-subject experiment was conducted with 44 Romanian high-school students (ages 16-19), who evaluated 18 war-related headlines presented in a feed-like format. Participants rated credibility, emotional responses, and their willingness to share and comment. Data were analyzed using mixed-effects models. Participants demonstrated baseline sensitivity to veracity, rating real headlines as more credible than false ones. However, engagement was more strongly associated with emotional responses than with perceived accuracy. High-arousal negative emotions-particularly fear and anger-predicted increased intentions to share and comment, whereas neutral responses were associated with minimal engagement. These findings show that adolescents' online behavior reflects a dissociation between credibility judgments and engagement, with emotional responses playing a catalysing role. The study contributes to misinformation research by integrating cognitive and affective processes within a single experimental framework and highlights the importance of addressing not only cognitive but also emotional responses in media literacy interventions.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13464128?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "europepmc:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The impact of interventions against science disinformation in high school students",
+    "ids": {
+      "doi": "10.1038/s41598-025-16565-6",
+      "pmid": "41034382",
+      "pmcid": "PMC12488950"
+    },
+    "authors": [
+      "Martini C",
+      "Floris M",
+      "Ronzani P",
+      "Ausili L",
+      "Pennacchioni G",
+      "Adorno G",
+      "Panizza F"
+    ],
+    "year": 2025,
+    "venue": "Scientific reports",
+    "abstract": "This work studies the effectiveness of three educational interventions (Civic Online Reasoning (COR), Cognitive Biases (CB), and Inoculation (INOC)) in helping high school students identify science disinformation. We conducted the experiments in classrooms in Northern Italy, the study employed an ecological design with real-world stimuli and a digital cellphone-based platform, engaging 2,288 students. Participants evaluated Instagram posts containing scientific and pseudoscientific content before and after the interventions. While previous research shows the efficacy of these techniques in controlled environments, this study found no significant improvement in students' ability to discern accurate information. However, COR indirectly enhanced accuracy by promoting lateral reading and click restraint, albeit among a small subset. Conversely, the INOC approach increased generalised skepticism, leading to reduced trust in scientifically valid content. We observe that unlike in non-ecological environments, the classroom environment poses challenges, including distractions and varied engagement, highlighting the difficulty of scaling interventions from controlled to real-world settings. Despite these results, the study underscores the importance of refining educational strategies and adapting them to dynamic, real-world contexts to enhance digital literacy.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12488950?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "europepmc:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "When the source is a bot: How people adapt their evaluation strategies to assess AI-generated content",
+    "ids": {
+      "doi": "10.1371/journal.pone.0345300",
+      "pmid": "41911240",
+      "pmcid": "PMC13035123"
+    },
+    "authors": [
+      "Dabran-Zivan S",
+      "Klein-Avraham I",
+      "Baram-Tsabari A"
+    ],
+    "year": 2026,
+    "venue": "PloS one",
+    "abstract": "Generative artificial intelligence (GenAI) blurs the boundaries between expert and non-expert sources, as it increasingly distributes and creates scientific content. This study examines how individuals adapt evaluation strategies, including content and source evaluation, and corroboration, when using GenAI versus a search engine. Based on performance tasks in which participants evaluated science-related socio-scientific dilemmas and follow-up interviews with 30 adult participants from diverse educational backgrounds, findings reveal that users employed these strategies on both platforms but adapted them in distinct ways. We identified two evaluation strategies that emerged as analytical constructs from the qualitative data. First, to corroborate output, participants frequently used a strategy we titled 'representation evaluation,' assessing whether GenAI accurately summarized its sources rather than verifying source agreement independently. Second, participants also applied 'meta source evaluation,' relying on their familiarity with sources provided by GenAI instead of directly evaluating the sources themselves. Although all participants engaged in dialogue with the chat, they did not leverage the bot's dialogue capabilities to assess credibility, and many relied on a \"machine heuristic\", assuming GenAI's inherent correctness, reflecting a well-documented over-trust in automated systems. This research underscores the importance of developing and assessing critical evaluation skills for navigating AI-generated scientific information. Specifically, it extends existing models of online information evaluation to contexts mediated by artificial intelligence.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13035123?pdf=render",
+    "metrics": {
+      "citations": 2
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "europepmc:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Perceived Disinformation, Anxiety, and Depressive Symptoms in the Czech Population: Age-Specific Associations",
+    "ids": {
+      "doi": "10.1155/da/3938343",
+      "pmid": "42813067",
+      "pmcid": "PMC13621817"
+    },
+    "authors": [
+      "Moravec V",
+      "Gavurova B",
+      "Rigelsky M",
+      "Miovsky M"
+    ],
+    "year": 2026,
+    "venue": "Depression and anxiety",
+    "abstract": "The main goal of the study was to examine the relationship between anxiety and depressive symptoms and the perception of disinformation in the Czech population. The research was performed on a sample of 2867 respondents. Analytical processing was carried out through quasi-Poisson regression analysis separately for the three age groups (aged 16-39, 40-64, and 65-90). The dependent variables were the GAD-7 (Generalised Anxiety Disorder) and PHQ-9 (Patient Health Questionnaire) total scores, measuring anxiety and depressive symptoms, respectively. The independent variables were represented by the subjective perception of exposure, severity of disinformation, and credibility of specific disinformation in the Czech Republic. The 11 narratives, verified by a fact-checking organisation, were examined, of which eight were disinformation claims and three were factual reports. The outcomes demonstrated that 69.3% of the population experienced no or minimal anxiety, 19.0% mild, 7.2% moderate, and 4.5% severe anxiety. In the case of depression, 43.0% of the population demonstrated minimal symptoms, 25.4% mild, 9.9% moderate, and 14.3% no symptoms. After Benjamini-Hochberg false-discovery-rate (FDR) adjustment, perceived exposure to disinformation remained positively associated with GAD-7 and PHQ-9 scores across all three age groups. Among the 66 narrative-specific tests, 20 of 33 GAD-7 associations and 17 of 33 PHQ-9 associations remained statistically significant after FDR correction. The retained associations varied by narrative and age group rather than indicating a uniform age gradient. Because the data are cross-sectional, these associations do not establish causal direction.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13621817?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "europepmc:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Teaching lateral reading: Interventions to help people read like fact checkers",
+    "ids": {
+      "doi": "10.1016/j.copsyc.2023.101737"
+    },
+    "authors": [
+      "Sarah McGrew"
+    ],
+    "year": 2024,
+    "venue": "Current Opinion in Psychology",
+    "signals": {
+      "crossref_type": "journal-article"
+    },
+    "metrics": {
+      "citations": 42
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "crossref:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "From professional fact-checkers to the crowd: can Meta’s Community Notes survive the Digital Services Act (DSA)?",
+    "ids": {
+      "doi": "10.1080/13600834.2025.2570974"
+    },
+    "authors": [
+      "Afroditi Papathanasopoulou"
+    ],
+    "year": 2025,
+    "venue": "Information &amp; Communications Technology Law",
+    "signals": {
+      "crossref_type": "journal-article"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "crossref:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Emotional Atyachar (Trauma): Professional Identity Performance and Emotional Labour of Fact-checkers in India",
+    "ids": {
+      "doi": "10.15581/003.39.1.035"
+    },
+    "authors": [
+      "Anumita Goswami",
+      "Anne Soronen",
+      "Kaarina Nikunen"
+    ],
+    "year": 2026,
+    "venue": "Communication &amp; Society",
+    "abstract": "This study explores the emotional labour incurred by Indian fact-checkers as part of maintaining their professional identity online. It demonstrates the connection between the theories of professional identity performance and emotional labour. Semi-structured interviews were conducted with 11 fact-checkers from various fact-checking organisations in India. The findings highlight that though fact-checkers identify themselves as journalists they have emerging professional identity. It is much more restrictive compared to the journalists and dictated by IFCN Code of Principles. Due to the restrictive nature of the identity the fact-checkers have to incur emotional labour while performing it online. The cost of emotional labour is pronounced with respect to minority identity, fact-checking violent content and fear of persecution. It can be said that emotional labour has become part of Indian fact-checkers' professional identity and a way to protect themselves from the difficult aspects of the job, such as online hate speech. The study contributes to the existing literature on emotional labour in media work and particularly in fact-checking in the Global South.",
+    "signals": {
+      "crossref_type": "journal-article"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "crossref:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Who Checks the Fact-Checkers? Studying the Work of External Assessors Behind Fact-Checking Organizations",
+    "ids": {
+      "doi": "10.1080/21670811.2026.2686381"
+    },
+    "authors": [
+      "Marília Gehrke",
+      "Ansgard Heinrich"
+    ],
+    "year": 2026,
+    "venue": "Digital Journalism",
+    "signals": {
+      "crossref_type": "journal-article"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "crossref:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Beyond Political Fact-Checking: An Exploration of Fact-Checkers’ Professional Roles and Their Challenges in India",
+    "ids": {
+      "doi": "10.1080/17512786.2025.2561644"
+    },
+    "authors": [
+      "Anoop Kumar"
+    ],
+    "year": 2025,
+    "venue": "Journalism Practice",
+    "signals": {
+      "crossref_type": "journal-article"
+    },
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "crossref:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Characteristics of Facebook’s third-party medical fact checkers",
+    "ids": {
+      "doi": "10.1177/20552076221120318"
+    },
+    "authors": [
+      "Alyson Haslam",
+      "Vinay Prasad"
+    ],
+    "year": 2022,
+    "venue": "DIGITAL HEALTH",
+    "abstract": "Social media websites, such as Facebook, have made an effort to monitor and label news stories and op-eds that could be false or misleading. As such, we sought to evaluate fact checkers for news stories and op-eds that circulate on Facebook. We searched all articles on HealthFeedback.org for names of reviewers and other quoted individuals cited in the article and their professional titles. We searched Twitter on March 10, 2021, to see whether the reviewers and quoted individuals had an account and noted the number of Twitter followers. The median number of followers on Twitter for reviewers was 10,000 (since January 2020) versus 1012 (prior to January 2020; p = 0.007). The median number of followers on Twitter for quoted individuals was 153,050 (since January 2020) versus 314 (prior to January 2020; p = 0.04). Current fact-checking processes appear to be strongly associated with large Twitter followings. Greater transparency in the process of determining misinformation is needed.",
+    "signals": {
+      "crossref_type": "journal-article"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "crossref:lateral reading professional fact checkers evaluate digital information"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Systemic Immunomodulatory Treatments for Atopic Dermatitis: Living Systematic Review and Network Meta-Analysis Update",
+    "ids": {
+      "doi": "10.1001/jamadermatol.2024.2192",
+      "pmid": "39018058",
+      "pmcid": "PMC11255974"
+    },
+    "authors": [
+      "Drucker AM",
+      "Lam M",
+      "Prieto-Merino D",
+      "Malek R",
+      "Ellis AG",
+      "Yiu ZZN",
+      "Rochwerg B",
+      "Di Giorgio S",
+      "Arents BWM",
+      "Mohan T",
+      "Burton T",
+      "Spuls PI",
+      "Schmitt J",
+      "Flohr C"
+    ],
+    "year": 2024,
+    "venue": "JAMA dermatology",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis"
+      ]
+    },
+    "id": "S018",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Systematic Review, Network Meta-Analysis",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "pubmed:conflict of interest industry funding research outcomes systematic review"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Surviving sepsis campaign international guidelines for the management of septic shock and sepsis-associated organ dysfunction in children",
+    "ids": {
+      "doi": "10.1007/s00134-019-05878-6",
+      "pmid": "32030529",
+      "pmcid": "PMC7095013"
+    },
+    "authors": [
+      "Weiss SL",
+      "Peters MJ",
+      "Alhazzani W",
+      "Agus MSD",
+      "Flori HR",
+      "Inwald DP",
+      "Nadel S",
+      "Schlapbach LJ",
+      "Tasker RC",
+      "Argent AC",
+      "Brierley J",
+      "Carcillo J",
+      "Carrol ED",
+      "Carroll CL",
+      "Cheifetz IM",
+      "Choong K",
+      "Cies JJ",
+      "Cruz AT",
+      "De Luca D",
+      "Deep A",
+      "Faust SN",
+      "De Oliveira CF",
+      "Hall MW",
+      "Ishimine P",
+      "Javouhey E",
+      "Joosten KFM",
+      "Joshi P",
+      "Karam O",
+      "Kneyber MCJ",
+      "Lemson J",
+      "MacLaren G",
+      "Mehta NM",
+      "Møller MH",
+      "Newth CJL",
+      "Nguyen TC",
+      "Nishisaki A",
+      "Nunnally ME",
+      "Parker MM",
+      "Paul RM",
+      "Randolph AG",
+      "Ranjit S",
+      "Romer LH",
+      "Scott HF",
+      "Tume LN",
+      "Verger JT",
+      "Williams EA",
+      "Wolf J",
+      "Wong HR",
+      "Zimmerman JJ",
+      "Kissoon N",
+      "Tissieres P"
+    ],
+    "year": 2020,
+    "venue": "Intensive care medicine",
+    "signals": {
+      "pubmed_types": [
+        "Consensus Statement",
+        "Journal Article",
+        "Practice Guideline"
+      ]
+    },
+    "id": "S019",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Practice Guideline",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "pubmed:conflict of interest industry funding research outcomes systematic review"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Psilocybin-assisted therapy for depression: A systematic review and meta-analysis",
+    "ids": {
+      "doi": "10.1016/j.psychres.2023.115531",
+      "pmid": "37844352"
+    },
+    "authors": [
+      "Haikazian S",
+      "Chen-Li DCJ",
+      "Johnson DE",
+      "Fancy F",
+      "Levinta A",
+      "Husain MI",
+      "Mansur RB",
+      "McIntyre RS",
+      "Rosenblat JD"
+    ],
+    "year": 2023,
+    "venue": "Psychiatry research",
+    "signals": {
+      "pubmed_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis, Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "pubmed:conflict of interest industry funding research outcomes systematic review"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Efficacy and Safety of Antidepressants in Patients With Comorbid Depression and Medical Diseases: An Umbrella Systematic Review and Meta-Analysis",
+    "ids": {
+      "doi": "10.1001/jamapsychiatry.2023.2983",
+      "pmid": "37672261",
+      "pmcid": "PMC10483387"
+    },
+    "authors": [
+      "Köhler-Forsberg O",
+      "Stiglbauer V",
+      "Brasanac J",
+      "Chae WR",
+      "Wagener F",
+      "Zimbalski K",
+      "Jefsen OH",
+      "Liu S",
+      "Seals MR",
+      "Gamradt S",
+      "Correll CU",
+      "Gold SM",
+      "Otte C"
+    ],
+    "year": 2023,
+    "venue": "JAMA psychiatry",
+    "signals": {
+      "pubmed_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis, Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "off-topic for source vetting method",
+    "found_via": [
+      "pubmed:conflict of interest industry funding research outcomes systematic review"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Industry sponsorship and research outcome",
+    "ids": {
+      "doi": "10.1002/14651858.mr000033.pub3",
+      "pmid": "28207928",
+      "pmcid": "PMC8132492"
+    },
+    "authors": [
+      "Lundh A",
+      "Lexchin J",
+      "Mintzes B",
+      "Schroll JB",
+      "Bero L"
+    ],
+    "year": 2017,
+    "venue": "The Cochrane database of systematic reviews",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Research Support, Non-U.S. Gov't",
+        "Systematic Review"
+      ]
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis, Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "pubmed:Industry sponsorship and research outcome Lundh"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Industry sponsorship and research outcome: systematic review with meta-analysis",
+    "ids": {
+      "doi": "10.1007/s00134-018-5293-7",
+      "pmid": "30132025"
+    },
+    "authors": [
+      "Lundh A",
+      "Lexchin J",
+      "Mintzes B",
+      "Schroll JB",
+      "Bero L"
+    ],
+    "year": 2018,
+    "venue": "Intensive care medicine",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ]
+    },
+    "id": "S023",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis, Systematic Review",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no open-access text could be fetched; replaced by summaries or later sources",
+    "found_via": [
+      "pubmed:Industry sponsorship and research outcome Lundh"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Lateral reading: College students learn to critically evaluate internet sources in an online course | HKS Misinformation Review",
+    "ids": {
+      "url": "https://misinforeview.hks.harvard.edu/article/lateral-reading-college-students-learn-to-critically-evaluate-internet-sources-in-an-online-course/"
+    },
+    "authors": [
+      "Vicky Gabriel"
+    ],
+    "year": 2021,
+    "venue": "Misinformation Review",
+    "signals": {},
+    "id": "S024",
+    "tier": {
+      "tier": "T3",
+      "reason": "Pre/post intervention study, HKS Misinformation Review (peer reviewed)",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://misinforeview.hks.harvard.edu/article/lateral-reading-college-students-learn-to-critically-evaluate-internet-sources-in-an-online-course/"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Industry sponsorship and research outcome",
+    "ids": {
+      "url": "https://www.cochrane.org/MR000033/METHOD_industry-sponsorship-and-research-outcome"
+    },
+    "authors": [
+      "Cochrane"
+    ],
+    "year": 2017,
+    "venue": "Cochrane Library",
+    "signals": {},
+    "id": "S025",
+    "tier": {
+      "tier": "T1",
+      "reason": "Cochrane methodology systematic review (Lundh 2017) summary",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.cochrane.org/MR000033/METHOD_industry-sponsorship-and-research-outcome"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Rethinking CRAAP: Getting students thinking like fact-checkers in evaluating web sources",
+    "ids": {
+      "url": "https://crln.acrl.org/index.php/crlnews/article/view/24195/32005"
+    },
+    "authors": [
+      "Jennifer A. Fielding"
+    ],
+    "venue": "crln.acrl.org",
+    "signals": {},
+    "id": "S026",
+    "tier": {
+      "tier": "T4",
+      "reason": "C&RL News practitioner article by academic librarian",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://crln.acrl.org/index.php/crlnews/article/view/24195/32005"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Impact of Industry Sponsorship on Research Outcomes",
+    "ids": {
+      "url": "https://www.aafp.org/pubs/afp/issues/2013/1201/p746.html"
+    },
+    "authors": [
+      "Author disclosure: No relevant financial affiliations."
+    ],
+    "year": 2013,
+    "venue": "AFP",
+    "signals": {},
+    "id": "S027",
+    "tier": {
+      "tier": "T4",
+      "reason": "AAFP evidence summary of the 2012 Cochrane review; SOR C",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://www.aafp.org/pubs/afp/issues/2013/1201/p746.html"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "SIFT for fact-checking - Media Helping Media",
+    "ids": {
+      "url": "https://mediahelpingmedia.org/basics/sift-for-fact-checking/"
+    },
+    "authors": [
+      "Media Helping Media"
+    ],
+    "year": 2025,
+    "venue": "Media Helping Media - FREE TRAINING RESOURCES FOR JOURNALISTS AND MANAGERS",
+    "signals": {},
+    "id": "S028",
+    "tier": {
+      "tier": "T4",
+      "reason": "Media Helping Media journalism-training explainer",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://mediahelpingmedia.org/basics/sift-for-fact-checking/"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Checking if you are a bot:",
+    "ids": {
+      "url": "https://www.lib.sfu.ca/node/38957"
+    },
+    "authors": [],
+    "venue": "lib.sfu.ca",
+    "signals": {},
+    "id": "S029",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "bot-check page, no content",
+    "found_via": [
+      "web:https://www.lib.sfu.ca/node/38957"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Check Yourself with Lateral Reading: Crash Course Navigating Digital Information #3",
+    "ids": {
+      "youtube": "GoQG6Tin-1E",
+      "url": "https://www.youtube.com/watch?v=GoQG6Tin-1E"
+    },
+    "authors": [
+      "CrashCourse"
+    ],
+    "year": 2019,
+    "venue": "YouTube",
+    "abstract": "Look to your left. Look to your right. Look at this video. Today, John Green is going to teach you how to read laterally, using multiple tabs in your browser to look stuff up and fact check as you read. Real-time fact-checking an help you figure out what's real and what's not on the internet.\n\n\nSpecial thanks to our partners from MediaWise who helped create this series:\nThe Poynter Institute\nThe Stanford History Education Group (sheg.stanford.edu)\n\nFollow MediaWise and their fact-checking work across social:\nhttps://www.instagram.com/mediawise/\nhttps://www.youtube.com/mediawise\nhttps://twitter.com/mediawise\nhttps://www.facebook.com/MediaWise/\n\nMediaWise is supported by Google.\n\nCrash Course is on Patreon! You can support us directly by signing up at http://www.patreon.com/crashcourse\n\nThanks to the following Patrons for their generous monthly contributions that help keep Crash Course free for everyone forever:\n\nEric Prestemon, Sam Buck, Mark Brouwer, Naman Goel, Patrick Wiener II, Nathan Catchings, Efrain R. Pedroza, Brandon Westmoreland, dorsey, Indika Siriwardena, James Hughes, Kenneth F Penttinen, Trevin Beattie, Satya Ridhima Parvathaneni, Erika & Alexa Saur, Glenn Elliott, Justin Zingsheim, Jessica Wode, Kathrin Benoit, Tom Trval, Jason Saslow, Nathan Taylor, Brian Thomas Gossett, Khaled El Shalakany, SR Foxley, Yasenia Cruz, Eric Koslow, Caleb Weeks, Tim Curwick, D.A. Noe, Shawn Arnold, Malcolm Callis, Advait Shinde, William McGraw, Andrei Krishkevich, Rachel Bright, Jirat, Ian Dundore\n--\n\nWant to find Crash Course elsewhere on the internet?\nFacebook - http://www.facebook.com/YouTubeCrashCourse\nTwitter - http://www.twitter.com/TheCrashCourse\nTumblr - http://thecrashcourse.tumblr.com \nSupport Crash Course on Patreon: http://patreon.com/crashcourse\n\nCC Kids: http://www.youtube.com/crashcoursekids",
+    "signals": {},
+    "metrics": {
+      "views": 1110659,
+      "likes": 11260,
+      "comments": 389
+    },
+    "id": "S030",
+    "tier": {
+      "tier": "T4",
+      "reason": "CrashCourse series produced with MediaWise/Stanford History Education Group",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:lateral reading",
+      "yt-dlp:GoQG6Tin-1E"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Lateral Reading",
+    "ids": {
+      "youtube": "GZvsGKvqzDs",
+      "url": "https://www.youtube.com/watch?v=GZvsGKvqzDs"
+    },
+    "authors": [
+      "UofL Research Assistance & Instruction (University of Louisville)"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "For more videos in this series, see our Citizen Literacy toolkit: https://library.louisville.edu/citizen-literacy/home",
+    "signals": {},
+    "metrics": {
+      "views": 167328,
+      "likes": 473
+    },
+    "id": "S031",
+    "tier": {
+      "tier": "T4",
+      "reason": "University of Louisville library instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:lateral reading",
+      "yt-dlp:GZvsGKvqzDs"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Sort Fact from Fiction Online with Lateral Reading",
+    "ids": {
+      "youtube": "SHNprb2hgzU",
+      "url": "https://www.youtube.com/watch?v=SHNprb2hgzU"
+    },
+    "authors": [
+      "Digital Inquiry Group"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "Free Civic Online Reasoning lessons, assessments and videos are available at https://cor.inquirygroup.org/\n\nLateral reading is a powerful digital literacy strategy to combat fake news. Based on research with professional fact checkers, the Civic Online Reasoning curriculum from the Digital Inquiry Group provides resources to help students become better consumers of digital information.",
+    "signals": {},
+    "metrics": {
+      "views": 324378,
+      "likes": 1010,
+      "comments": 44
+    },
+    "id": "S032",
+    "tier": {
+      "tier": "T4",
+      "reason": "Digital Inquiry Group (Wineburg, formerly SHEG): researchers explaining their own study",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:lateral reading",
+      "yt-dlp:SHNprb2hgzU"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Intro to Lateral Reading - Teaching Online Fact-Checking",
+    "ids": {
+      "youtube": "as1IzVljNAw",
+      "url": "https://www.youtube.com/watch?v=as1IzVljNAw"
+    },
+    "authors": [
+      "icivics"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "The internet is filled with information, and it can be hard to determine what’s trustworthy. In this video, students learn about lateral reading, a strategy used by fact-checkers and skilled internet searchers to verify information online.\n\nLearning Objectives:\n- Define lateral reading\n- Explain the process of lateral reading\n- Engage in direct discussion\n- Analyze the topic of the video and connect it to current events\n\nThis video is part of the Civic Digital Literacy Project from iCivics and the Digital Inquiry Group. Civic Digital Literacy equips students with evidence-based strategies to discern online information, find trustworthy sources, and be better-informed citizens within the rapidly changing online environment. \n\nExplore the full collection of Civic Digital Literacy resources:  icivics.org/civic-digital-literacy",
+    "signals": {},
+    "metrics": {
+      "views": 18311,
+      "likes": 50
+    },
+    "id": "S033",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic",
+    "found_via": [
+      "youtube:lateral reading"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Evaluating Sources: Lateral Reading",
+    "ids": {
+      "youtube": "i1ZVzeIOeeM",
+      "url": "https://www.youtube.com/watch?v=i1ZVzeIOeeM"
+    },
+    "authors": [
+      "University of Alabama Libraries"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Part of the Roll Tide Research series module, “Evaluating Sources”, this video will demonstrate how to evaluate sources through lateral reading.  \n\nAccess the video transcript here: https://tinyurl.com/5n83r9vs.",
+    "signals": {},
+    "metrics": {
+      "views": 1057,
+      "likes": 3,
+      "comments": 0
+    },
+    "id": "S034",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic, kept higher-quality library videos",
+    "found_via": [
+      "youtube:lateral reading"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "The Trick Professional Fact-Checkers Use (Lateral Reading)",
+    "ids": {
+      "youtube": "L8-k41kDVKc",
+      "url": "https://www.youtube.com/watch?v=L8-k41kDVKc"
+    },
+    "authors": [
+      "FASHIONY-MAGAZINE"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Fact-checkers don't read a dubious page more carefully. They leave it. How lateral reading works, and why six short lessons doubled students' ability to spot bad sources. From our video \"Fluent, Not Literate\". #FactCheck #MediaLiteracy",
+    "signals": {},
+    "metrics": {
+      "views": 12,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S035",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "no identified expertise, 12 views",
+    "found_via": [
+      "youtube:lateral reading"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Using SIFT to Evaluate Sources for Credibility Tutorial",
+    "ids": {
+      "youtube": "qsrXJGpxwIE",
+      "url": "https://www.youtube.com/watch?v=qsrXJGpxwIE"
+    },
+    "authors": [
+      "Vanderbilt Libraries Teaching & Learning"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "This tutorial explores evaluating sources for credibility using Mike Caulfield's SIFT method of source evaluation. Use this method to find credible sources and to avoid misinformation and disinformation.\n\nAdapted from Mike Caulfield's SIFT method of source evaluation.\n\nBert gif used with gracious permission of the artist, Lisa Vertudaches\n\nThis video is licensed with the Creative Commons license Attribution-NonCommercial\n\n#evaluating #evaluatingsources #libraries #crediblenews #reliability #reliablesources #research #researchtips #qualityeducation #tutorial  #disinformation #misinformation_buster #factchecking #factcheckers",
+    "signals": {},
+    "metrics": {
+      "views": 29923,
+      "likes": 107,
+      "comments": 5
+    },
+    "id": "S036",
+    "tier": {
+      "tier": "T4",
+      "reason": "Vanderbilt Libraries instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:SIFT method evaluate sources",
+      "yt-dlp:qsrXJGpxwIE"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Evaluating Sources Using the SIFT Method",
+    "ids": {
+      "youtube": "FJ-d2s-Ugjo",
+      "url": "https://www.youtube.com/watch?v=FJ-d2s-Ugjo"
+    },
+    "authors": [
+      "shapirolibrary"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "In this short video, you’ll learn how to evaluate web sources effectively using the SIFT Method—Stop and Reflect, Investigate the Source, Find Reliable Coverage, and Trace the Claim.",
+    "signals": {},
+    "metrics": {
+      "views": 48594,
+      "likes": 91,
+      "comments": 0
+    },
+    "id": "S037",
+    "tier": {
+      "tier": "T4",
+      "reason": "Shapiro Library instruction video",
+      "by": "gen0"
+    },
+    "found_via": [
+      "youtube:SIFT method evaluate sources",
+      "yt-dlp:FJ-d2s-Ugjo"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Evaluating Sources: SIFT Method",
+    "ids": {
+      "youtube": "1Rergitk6qs",
+      "url": "https://www.youtube.com/watch?v=1Rergitk6qs"
+    },
+    "authors": [
+      "UNCP Library"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "This video covers how to evaluate information on a website using the SIFT method.",
+    "signals": {},
+    "metrics": {
+      "views": 4211,
+      "likes": 16,
+      "comments": 1
+    },
+    "id": "S038",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic",
+    "found_via": [
+      "youtube:SIFT method evaluate sources"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "SIFT Method: Evaluating Sources",
+    "ids": {
+      "youtube": "tJDcNuk3400",
+      "url": "https://www.youtube.com/watch?v=tJDcNuk3400"
+    },
+    "authors": [
+      "UVU Fulton Library Instruction"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Learn how to evaluate sources using the SIFT method.",
+    "signals": {},
+    "metrics": {
+      "views": 6094,
+      "comments": 0
+    },
+    "id": "S039",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "excluded_reason": "duplicate topic",
+    "found_via": [
+      "youtube:SIFT method evaluate sources"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Why retracted articles can have an influential afterlife-and what to do about it",
+    "ids": {
+      "doi": "10.1093/stcltm/szag080",
+      "pmid": "42706687",
+      "pmcid": "PMC13549933"
+    },
+    "authors": [
+      "Snyder J",
+      "Turner L"
+    ],
+    "year": 2026,
+    "venue": "Stem cells translational medicine",
+    "abstract": "Retractions of published journal articles are an increasingly common means by which the research community ensures the quality and integrity of publications and addresses research misconduct missed during pre-publication peer review. Retractions are intended to notify the public of issues that undermine the integrity of these publications so that readers will not rely on their findings and conclusions. Continued citation and other uses of these publications without acknowledging their retracted status are therefore problematic and suggest shortcomings in retraction processes. In this commentary, we use the examples of retracted articles published in this journal to outline ways in which retracted articles can maintain an influential afterlife in the academic literature, online materials from non-profit organizations and private businesses, and responses from generative artificial intelligence. Given that this ongoing influence compounds the harms of these publications, we recommend changes in how publishers manage article retractions. These changes include ensuring that article retraction notices are maintained when journal publishing agreements change, increasing the visibility of retractions, and notifying scholars and members of the public when an article they reference is retracted. While these changes will make article retractions more effective, there is a continued need to limit the publication of studies that violate the requirements of research integrity.",
+    "signals": {
+      "pubmed_types": [
+        "article-commentary",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13549933?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S040",
+    "tier": {
+      "tier": "T4",
+      "reason": "Peer-reviewed commentary on retracted articles",
+      "by": "gen0"
+    },
+    "found_via": [
+      "europepmc:continued citation of retracted publications after retraction"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Retractions of publications on central nervous system tumors based on the Retraction Watch Database",
+    "ids": {
+      "doi": "10.1186/s41016-026-00444-8",
+      "pmid": "42576247",
+      "pmcid": "PMC13455306"
+    },
+    "authors": [
+      "Gao X",
+      "Mao R",
+      "Lin F",
+      "Shang J",
+      "Wu J",
+      "Chen L",
+      "Wang H"
+    ],
+    "year": 2026,
+    "venue": "Chinese neurosurgical journal",
+    "abstract": "Background Retraction serves as a critical mechanism for correcting flawed publications and preserving the integrity of the scientific literature. Systematic analysis focused on retractions in Central Nervous System (CNS) tumor research is still lacking. This study characterized retracted CNS tumor publications regarding temporal trends, geographic distribution, retraction reasons, citation patterns, and retraction lag. Methodology Retraction data were downloaded from the Crossref/Retraction Watch Database on December 31, 2025. CNS tumor‑related retractions were identified using tumor terms derived from the 2021 WHO Classification of Tumors of the Central Nervous System. Eligible records were screened manually, and tumor type, article type, retraction reason, first-author country, author count and time to retraction were extracted. Citation data were retrieved from Web of Science, and journal impact factor (JIF) and quartile were obtained from the 2024 Journal Citation Reports. Descriptive statistics, the Mann-Kendall test and Kruskal‑Wallis test were used. Results 582 CNS tumor articles were included. CNS tumor retractions increased over time and peaked in 2023. \"Gliomas, glioneuronal tumors, and neuronal tumors\" accounted for 74.57% (434/582). 80.58% (469/582) were retracted due to misconduct. In terms of absolute numbers, China was the leading first‑author country, followed by USA and India. Basic research accounted for 75.26% (438/582). The median time to retraction was 805.5 days (IQR: 423.25-1,711 days). A total of 515 articles received at least one citation (total citations 12,151), and 89.71% (462/515) had citation after retraction. The median pre‑retraction, post‑retraction, and total citations were 5 (IQR: 1-17), 3 (IQR: 1-7), and 10 (IQR: 3-24), respectively. Significant differences were observed in normalized citation counts and retraction lag across most retraction reason categories, JIF and quartiles, article types, author counts, and first‑author countries. Conclusions CNS tumor retractions have increased markedly as the primary driver. The persistent post-retraction citation of flawed research highlights a critical gap threatening evidence-based neuro-oncology.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13455306?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S041",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "narrow field-specific retraction study",
+    "found_via": [
+      "europepmc:continued citation of retracted publications after retraction"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "From publication to retraction: A systematic analysis of retraction dynamics in multiple sclerosis and related demyelinating diseases",
+    "ids": {
+      "doi": "10.1016/j.clineuro.2026.109578",
+      "pmid": "42456313"
+    },
+    "authors": [
+      "Altunisik E"
+    ],
+    "year": 2026,
+    "venue": "Clinical neurology and neurosurgery",
+    "abstract": "Background The aim of this study was to comprehensively evaluate the bibliometric and analytical characteristics of retracted publications on multiple sclerosis (MS) and other demyelinating diseases of the central nervous system. Methods The PubMed and Web of Science databases were searched for retracted publications. A total of 80 publications met the inclusion criteria and were included in the analysis. The reasons for retraction were classified by two independent researchers into a primary reason (one per paper) and additional contributing factors (multiple allowed). Bibliometric parameters, citation dynamics, and journal metrics were analyzed. Non-parametric statistical tests were used for intergroup comparisons. Results The most common primary reason for retraction was research misconduct, while unreliable conclusions and unreliable data were among the most frequent contributing factors. The median retraction time was 25 months; the duration was significantly longer for publications retracted due to reliability concerns (p = 0.045). Citation counts after retraction were significantly lower but ongoing (p Conclusion Retractions in the field of MS and related demyelinating diseases of the central nervous system are primarily due to research misconduct and data reliability issues. The retraction period exceeding 2 years and the continued citation of retracted publications indicate that problematic publications can remain in circulation for long periods. Post-publication oversight and enhanced data transparency should be prioritized in publication.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S042",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "no text available",
+    "found_via": [
+      "europepmc:continued citation of retracted publications after retraction"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Integrity and trust in anesthesiology research: recognizing and combating scientific misconduct",
+    "ids": {
+      "doi": "10.1016/j.bjane.2026.844843",
+      "pmid": "42860189",
+      "pmcid": "PMC13734885"
+    },
+    "authors": [
+      "Schmidt AP",
+      "Bilotta F",
+      "Carmona MJC",
+      "Azi LMTA"
+    ],
+    "year": 2026,
+    "venue": "Brazilian journal of anesthesiology (Elsevier)",
+    "signals": {
+      "pubmed_types": [
+        "Editorial"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13734885?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S043",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Editorial",
+      "by": "pubmed"
+    },
+    "excluded_reason": "narrow field-specific retraction study",
+    "found_via": [
+      "europepmc:continued citation of retracted publications after retraction"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Orthodontic literature maintains strong scientific and editorial integrity: a cross-sectional study of orthodontic publication retractions",
+    "ids": {
+      "doi": "10.2319/081525-693.1",
+      "pmid": "41956482",
+      "pmcid": "PMC13693009"
+    },
+    "authors": [
+      "Hassan MG",
+      "Khalifa AR",
+      "Hassan DG",
+      "Abdelrahman HH"
+    ],
+    "year": 2026,
+    "venue": "The Angle orthodontist",
+    "abstract": "Objectives To determine the rate, characteristics, and reasons for retraction of orthodontic publications, and how often these articles continued to be cited after retraction. Materials and methods Retracted orthodontic publications were identified via PubMed and the Retraction Watch Database up to January 2025. Each article was screened and categorized using standardized taxonomy. Data collected included journal type, publisher, research design, study theme, country, and gender of the corresponding author, reasons for retraction, and post-retraction citation counts. Retraction rates were calculated using orthodontic output indexed in Scopus from 2010 to 2024. Results A total of 39 retracted articles were identified, yielding a retraction rate of 0.08%. Nearly 28% (n = 11) occurred in 2023. Most retractions (66.7%, n = 26) came from multidisciplinary journals; only 15.4% appeared in orthodontic (n = 5) or dental journals (n = 5). Authors from Asian countries contributed to 76.9% (n = 30) of the retractions, with male corresponding authors making up 80% (n = 32). Clinical and in vitro/in vivo studies were the most affected. Retractions were primarily related to data integrity and editorial misconduct. About 60% (n = 23) continued to be cited after retraction. Conclusions Orthodontic journals show relatively strong integrity but require continued vigilance. Although retractions in orthodontics are rare, they are increasing, particularly in multidisciplinary journals. Persistent citation of retracted research highlights the need for better editorial oversight and researcher awareness.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13693009?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S044",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "excluded_reason": "narrow field-specific retraction study",
+    "found_via": [
+      "europepmc:continued citation of retracted publications after retraction"
+    ]
+  },
+  {
+    "kind": "guideline",
+    "title": "Retractions: Guidance from the Committee on Publication Ethics (COPE)",
+    "ids": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2802086"
+    },
+    "authors": [],
+    "year": 2009,
+    "venue": "PubMed Central (PMC)",
+    "signals": {},
+    "id": "S045",
+    "tier": {
+      "tier": "T1",
+      "reason": "COPE official guidance on retractions, published in a journal",
+      "by": "gen0"
+    },
+    "found_via": [
+      "web:https://pmc.ncbi.nlm.nih.gov/articles/PMC2802086"
+    ]
+  }
+]

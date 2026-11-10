@@ -1,0 +1,281 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S026",
+    "locator": "¶9 (§The Stanford Study)",
+    "quote": "Fact-checkers, on the other hand, almost immediately began an independent verification process, a strategy the researchers dubbed \"lateral reading\"-opening multiple tabs, and searching for independent information on the publishing organization, funding sources, and other factors",
+    "point": "Fact-checkers leave the page and search for independent information on publisher and funders",
+    "stance": "supports",
+    "text_sha": "773a9027b5be248b"
+  },
+  {
+    "id": "K002",
+    "source_id": "S026",
+    "locator": "¶8 (§The Stanford Study)",
+    "quote": "They found that faculty (arguably information-savvy critical thinkers) performed barely better than undergraduates in assessing the credibility of web content, primarily because they used the deep-dive type of assessment endorsed by methods like CRAAP-thoroughly examining the site itself.",
+    "point": "Deep-dive on the site itself left faculty barely better than students",
+    "stance": "supports",
+    "text_sha": "773a9027b5be248b"
+  },
+  {
+    "id": "K003",
+    "source_id": "S026",
+    "locator": "¶23 (§Conclusions)",
+    "quote": "While it is clear that each of CRAAP's individual assessments have ongoing value, it has become vitally important to place information into a wider context",
+    "point": "CRAAP checks still have value but need wider context",
+    "stance": "qualifies",
+    "text_sha": "773a9027b5be248b"
+  },
+  {
+    "id": "K004",
+    "source_id": "S026",
+    "locator": "¶5",
+    "quote": "The CRAAP method encourages the user to perform an in-depth analysis of the website to determine its credibility, often by finding and analyzing the \"About Us\" section",
+    "point": "CRAAP examines About Us, authors, credentials, recency, domain type",
+    "stance": "supports",
+    "text_sha": "773a9027b5be248b"
+  },
+  {
+    "id": "K005",
+    "source_id": "S024",
+    "locator": "¶40 (§Findings)",
+    "quote": "The remaining 84 students focused exclusively on features that were either irrelevant or could be easily manipulated. Most importantly, students never consulted the broader Web.",
+    "point": "Students judged by surface features like the .org domain",
+    "stance": "supports",
+    "text_sha": "04badc6fa24b7e36"
+  },
+  {
+    "id": "K006",
+    "source_id": "S024",
+    "locator": "¶26 (§Essay Summary)",
+    "quote": "At pretest, only 3 of 87 students engaged in lateral reading by leaving the original site and consulting at least one other source. At posttest, 67 of 87 did so.",
+    "point": "Lateral reading can be taught: 3 of 87 to 67 of 87",
+    "stance": "supports",
+    "text_sha": "04badc6fa24b7e36"
+  },
+  {
+    "id": "K007",
+    "source_id": "S024",
+    "locator": "¶30 (§Implications)",
+    "quote": "We based our intervention on strategies culled from observations of professional fact checkers recruited from leading fact-checking organizations and prominent news outlets",
+    "point": "Method was drawn from observing professional fact checkers",
+    "stance": "supports",
+    "text_sha": "04badc6fa24b7e36"
+  },
+  {
+    "id": "K008",
+    "source_id": "S032",
+    "locator": "01:35",
+    "quote": "Landing on an unfamiliar site, they didn't waste precious time engaged in close reading. Instead, they opened new tabs in their browser and read laterally.",
+    "point": "Fact checkers opened new tabs and read laterally instead of close reading",
+    "stance": "supports",
+    "text_sha": "48318f5d0825621d"
+  },
+  {
+    "id": "K009",
+    "source_id": "S032",
+    "locator": "01:35",
+    "quote": "They clicked on a New York Times article about the Employment Policies Institute entitled Fight Over Minimum Wage Illustrates Web of Industry Ties.",
+    "point": "Lateral reading revealed the industry ties behind a think tank",
+    "stance": "supports",
+    "text_sha": "48318f5d0825621d"
+  },
+  {
+    "id": "K010",
+    "source_id": "S031",
+    "locator": "01:05",
+    "quote": "websites will not say: \"I was designed by a biased political organization with an intent to manipulate you.",
+    "point": "Sites will not announce their bias or lack of expertise",
+    "stance": "supports",
+    "text_sha": "cb4053c5fb8db054"
+  },
+  {
+    "id": "K011",
+    "source_id": "S031",
+    "locator": "00:00",
+    "quote": "Many of us have been taught to explore the features of a website to assess its credibility. Is the site a .com or a .org? Does the site incorporate advertisements?",
+    "point": "Traditional checks look at domain, ads, author expertise, citations, currency",
+    "stance": "supports",
+    "text_sha": "cb4053c5fb8db054"
+  },
+  {
+    "id": "K012",
+    "source_id": "S030",
+    "locator": "03:39",
+    "quote": "just by looking at the website, you wouldn't have been able to tell who was really behind that campaign, because it didn't name names or list its leadership.",
+    "point": "A professional-looking site hid that a commercial competitor was behind it",
+    "stance": "supports",
+    "text_sha": "7793f073b23a3b92"
+  },
+  {
+    "id": "K013",
+    "source_id": "S030",
+    "locator": "05:17",
+    "quote": "That's called lateral reading. It's lateral because, instead of moving up and down, you're moving from tab to tab.",
+    "point": "Lateral reading means moving tab to tab",
+    "stance": "supports",
+    "text_sha": "7793f073b23a3b92"
+  },
+  {
+    "id": "K014",
+    "source_id": "S030",
+    "locator": "02:37",
+    "quote": "None of those motivations negates any of the others. But of course, understanding who is actually behind a project can be difficult, especially online.",
+    "point": "Motives can be mixed; one motive does not negate the others",
+    "stance": "supports",
+    "text_sha": "7793f073b23a3b92"
+  },
+  {
+    "id": "K015",
+    "source_id": "S036",
+    "locator": "01:01",
+    "quote": "helpful to do a simple Google search of what others say about a source of information.",
+    "point": "Investigate by searching what others say about the source",
+    "stance": "supports",
+    "text_sha": "008265922cc98385"
+  },
+  {
+    "id": "K016",
+    "source_id": "S036",
+    "locator": "01:01",
+    "quote": "This is a good start for identifying if an organization has an agenda -- something you need to be aware of to accurately evaluate a piece of information.",
+    "point": "Check whether the organization has an agenda",
+    "stance": "supports",
+    "text_sha": "008265922cc98385"
+  },
+  {
+    "id": "K017",
+    "source_id": "S037",
+    "locator": "01:07",
+    "quote": "Look up information about the author and or organization. Are they experts on the topic? When was it published? Is it reviewed by an editor?",
+    "point": "Investigate author/organization expertise, date, editing, agenda",
+    "stance": "supports",
+    "text_sha": "b7e816c9c4b2b7ff"
+  },
+  {
+    "id": "K018",
+    "source_id": "S037",
+    "locator": "01:39",
+    "quote": "See what other coverage is available on the same topic to confirm or challenge what you read. What is the expert consensus on the topic?",
+    "point": "Find better coverage: check expert consensus",
+    "stance": "supports",
+    "text_sha": "b7e816c9c4b2b7ff"
+  },
+  {
+    "id": "K019",
+    "source_id": "S037",
+    "locator": "02:17",
+    "quote": "Most of the information you see in the web is not original reporting or research. Trace the claim back to the original source of the information.",
+    "point": "Trace the claim to its original source; most web content is not original",
+    "stance": "supports",
+    "text_sha": "b7e816c9c4b2b7ff"
+  },
+  {
+    "id": "K020",
+    "source_id": "S028",
+    "locator": "¶7 (§Fact-checking)",
+    "quote": "SIFT teaches students how to critically evaluate information online through four steps: Stop, Investigate the source, Find better coverage, and Trace claims, quotes, and media back to the original context.",
+    "point": "SIFT: stop, investigate, find better coverage, trace to original context",
+    "stance": "supports",
+    "text_sha": "9c8a92cb3ff92e0f"
+  },
+  {
+    "id": "K021",
+    "source_id": "S028",
+    "locator": "¶18 (§Fact-checking)",
+    "quote": "Tracing claims to their original context enables the journalist to make sure that information is not being taken out of context and misrepresented.",
+    "point": "Tracing guards against claims taken out of context",
+    "stance": "supports",
+    "text_sha": "9c8a92cb3ff92e0f"
+  },
+  {
+    "id": "K022",
+    "source_id": "S028",
+    "locator": "¶13 (§Fact-checking)",
+    "quote": "This step advises seeking out more reliable and trustworthy sources that provide better coverage of the claim or topic. It encourages journalists to look for consensus and expert analysis.",
+    "point": "Look for consensus and expert analysis",
+    "stance": "supports",
+    "text_sha": "9c8a92cb3ff92e0f"
+  },
+  {
+    "id": "K023",
+    "source_id": "S025",
+    "locator": "¶3",
+    "quote": "Industry sponsored drug and device studies more often had efficacy results that were favorable to the sponsors' products",
+    "point": "Industry-sponsored studies more often have favourable results and conclusions",
+    "stance": "supports",
+    "text_sha": "cc6ad5743b20836a"
+  },
+  {
+    "id": "K024",
+    "source_id": "S025",
+    "locator": "¶13 (§Authors' conclusions)",
+    "quote": "Our analyses suggest the existence of an industry bias that cannot be explained by standard 'Risk of bias' assessments.",
+    "point": "Industry bias is not captured by standard risk-of-bias checks",
+    "stance": "supports",
+    "text_sha": "cc6ad5743b20836a"
+  },
+  {
+    "id": "K025",
+    "source_id": "S027",
+    "locator": "¶2 (§Evidence-Based Answer)",
+    "quote": "The source of funding should be considered when evaluating the implications of any clinical trial.",
+    "point": "Funding source should be considered when evaluating a trial",
+    "stance": "supports",
+    "text_sha": "ae1ec145961687b7"
+  },
+  {
+    "id": "K026",
+    "source_id": "S040",
+    "locator": "¶2",
+    "quote": "Continued use of retracted articles without acknowledging their retracted status signifies shortcomings in how retractions are communicated",
+    "point": "Retracted articles keep being cited without noting retraction",
+    "stance": "supports",
+    "text_sha": "6949648fdf80c2d9"
+  },
+  {
+    "id": "K027",
+    "source_id": "S040",
+    "locator": "¶4",
+    "quote": "correcting the literature and alerting readers to articles that have such seriously flawed or erroneous content or data that their findings and conclusions cannot be relied upon",
+    "point": "Retracted findings cannot be relied upon",
+    "stance": "supports",
+    "text_sha": "6949648fdf80c2d9"
+  },
+  {
+    "id": "K028",
+    "source_id": "S040",
+    "locator": "¶8 (§The afterlife of retracted articles)",
+    "quote": "part of an indirect referencing network where one pre-retraction reference to an article is used by another organization without seemingly noticing the retraction.",
+    "point": "References to retracted work spread through indirect citation chains",
+    "stance": "supports",
+    "text_sha": "6949648fdf80c2d9"
+  },
+  {
+    "id": "K029",
+    "source_id": "S045",
+    "locator": "¶2 (§Summary)",
+    "quote": "they have clear evidence that the findings are unreliable, either as a result of misconduct (eg, data fabrication) or honest error (eg, miscalculation or experimental error)",
+    "point": "Papers are retracted when findings are unreliable, from misconduct or honest error",
+    "stance": "supports",
+    "text_sha": "5f123cbf4239abe6"
+  },
+  {
+    "id": "K030",
+    "source_id": "S045",
+    "locator": "¶27 (§The purpose of retraction)",
+    "quote": "The main purpose of retractions is to correct the literature and ensure its integrity rather than to punish authors who misbehave.",
+    "point": "Retraction corrects the literature; it is not only about misconduct",
+    "stance": "supports",
+    "text_sha": "5f123cbf4239abe6"
+  },
+  {
+    "id": "K031",
+    "source_id": "S045",
+    "locator": "¶17 (§Summary)",
+    "quote": "be linked to the retracted article wherever possible (ie, in all electronic versions)",
+    "point": "Retraction notices are linked to the article, so check the publisher page",
+    "stance": "supports",
+    "text_sha": "5f123cbf4239abe6"
+  }
+]

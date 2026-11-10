@@ -140,7 +140,9 @@ export async function fetchTranscript(videoIdOrUrl: string): Promise<Transcript>
       "--write-subs",
       "--write-auto-subs",
       "--sub-langs",
-      "en.*,en",
+      // Not "en.*": that also matches every machine-translated track (en-pt, en-de, ...),
+      // one request each, which trips YouTube's 429 rate limit.
+      "en,en-US,en-GB,en-orig",
       "--sub-format",
       "vtt",
       "--write-info-json",
