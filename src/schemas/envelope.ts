@@ -3,7 +3,7 @@ import { z } from "zod";
 // Every agent call returns this envelope. `playbook_trace` is how the runner verifies the
 // agent followed its Playbook; `blocked` is the only allowed answer to missing inputs.
 export const PlaybookStep = z.strictObject({
-  step: z.string().min(1),
+  step: z.string().min(1).describe("The step id exactly as the Playbook writes it, e.g. S1; not its title."),
   status: z.enum(["done", "skipped"]),
   reason: z.string().min(1).optional(),
   evidence_ids: z.array(z.string()),
@@ -52,7 +52,8 @@ export function parseEnvelope<T extends z.ZodType>(result: T, raw: unknown) {
 export type PlaybookStep = z.infer<typeof PlaybookStep>;
 
 // Returns the mandatory steps that are missing or were skipped.
+// A step reported as "S1. Read each Source" counts as S1: models sometimes copy the heading.
 export function missingMandatorySteps(trace: readonly PlaybookStep[], mandatory: readonly string[]): string[] {
-  const done = new Set(trace.filter((s) => s.status === "done").map((s) => s.step));
-  return mandatory.filter((step) => !done.has(step));
+  const done = trace.filter((s) => s.status === "done").map((s) => s.step.trim());
+  return mandatory.filter((id) => !done.some((step) => step === id || step.startsWith(`${id}.`) || step.startsWith(`${id} `) || step.startsWith(`${id}:`)));
 }

@@ -5,6 +5,7 @@ job: Finds and fetches the web sources a research brief asks for that the
   scholarly APIs do not cover.
 model: sonnet
 tools:
+  - Read
   - WebSearch
   - WebFetch
 web_reason: Finds guidelines, expert articles, courses, and videos the scholarly APIs miss.

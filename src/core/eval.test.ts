@@ -81,7 +81,7 @@ describe("runEval", () => {
     expect(report.pass_rate).toBeCloseTo(1 / 3);
     expect(report.stable).toEqual({ scope: false });
     expect(Object.keys(report.hashes)).toEqual(["agents/toy-summarizer/agent.md", "agents/toy-summarizer/playbook.md", "skills/toy-plain-summary/SKILL.md"]);
-    expect(saveReport(root, report)).toMatch(/evals\/toy-summarizer\/results\/2026-11-10-claude-haiku-5-5-[0-9a-f]{8}\.json$/);
+    expect(saveReport(root, report)).toMatch(/evals\/toy-summarizer\/results\/2026-11-10T1200-claude-haiku-5-5-[0-9a-f]{8}\.json$/);
   });
 
   it("refuses a case whose inputs do not match the agent contract", async () => {

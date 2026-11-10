@@ -62,4 +62,12 @@ describe("agent envelope", () => {
     ];
     expect(missingMandatorySteps(trace, ["check-inputs", "classify", "deliver"])).toEqual(["classify", "deliver"]);
   });
+
+  it("counts a step reported with its heading as that step, but not a longer id", () => {
+    const trace = [
+      { step: "S1. Read each Source for the scope's questions", status: "done" as const, evidence_ids: [] },
+      { step: "S10. Something else", status: "done" as const, evidence_ids: [] },
+    ];
+    expect(missingMandatorySteps(trace, ["S1", "S2"])).toEqual(["S2"]);
+  });
 });

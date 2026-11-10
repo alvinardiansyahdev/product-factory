@@ -219,7 +219,7 @@ export function saveReport(root: string, report: EvalReport): string {
   const dir = join(root, "evals", report.agent, "results");
   mkdirSync(dir, { recursive: true });
   const h = createHash("sha256").update(JSON.stringify(report.hashes)).digest("hex").slice(0, 8);
-  const file = join(dir, `${report.started_at.slice(0, 10)}-${report.model}-${h}.json`);
+  const file = join(dir, `${report.started_at.slice(0, 16).replace(":", "")}-${report.model}-${h}.json`);
   writeFileSync(file, `${JSON.stringify(report, null, 2)}\n`);
   return file;
 }

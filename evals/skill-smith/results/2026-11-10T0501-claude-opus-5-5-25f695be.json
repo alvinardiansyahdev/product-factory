@@ -1,0 +1,329 @@
+{
+  "agent": "skill-smith",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-10T05:01:27.087Z",
+  "hashes": {
+    "agents/skill-smith/agent.md": "bb86e35335ff",
+    "agents/skill-smith/playbook.md": "5af64e9bf1fc",
+    "skills/skill-writing/SKILL.md": "f5cbb7e25254",
+    "skills/counter-evidence/SKILL.md": "7dd80c02876b"
+  },
+  "cases": 2,
+  "runs": [
+    {
+      "case_id": "source-discovery-draft",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "counter_examples",
+        "disagreements",
+        "intro",
+        "rules",
+        "summary",
+        "unanswered_questions",
+        "worked_examples"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            {
+              "id": "R1",
+              "title": "Before searching, decide what kinds of information you need and who would publish them",
+              "text": "First list the types of information the scope needs (research findings, data/statistics, government reports, guidelines, practitioner how-to). Then, for each type, list who would produce or care about it: scholars, organisations, governments, industries, practitioners, including parties with a vested interest. Pick databases, websites and channels from that list, not from habit.",
+              "evidence": [
+                "K016",
+                "K017",
+                "K027",
+                "K028"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R2",
+              "title": "Cover all three Source types for every Skill and Product",
+              "text": "Every source-pack must hold research, written practitioner material and practitioner video. Search for each type, following the scope's `source_directions`. If a type yields nothing usable, say so in the source-pack rather than leaving it silently empty. This is a Product Factory convention. The evidence behind it is that grey and practitioner material completes the picture (K015) and that complex evidence cannot come from protocol database searches alone (K002).",
+              "evidence": [
+                "K015",
+                "K002"
+              ],
+              "tags": [
+                "HOUSE"
+              ]
+            },
+            {
+              "id": "R3",
+              "title": "Never rely on one database or search engine",
+              "text": "Search several scholarly databases and engines for each question. A single bibliographic database is not considered adequate (K009). The size and scope of academic search engines are often unknown or out of date (K013), so you cannot assume any one of them covers the field. Even the largest engine by one count (K012) is still only one route. In one audit, the protocol searches (databases plus hand searching) found only about 30% of the Sources and were slow per useful paper (K001, K003).",
+              "evidence": [
+                "K009",
+                "K013",
+                "K001",
+                "K003"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R4",
+              "title": "Chase citations backward and forward from key Sources",
+              "text": "Once you have a few strong Sources, do two things. Backward: read their reference lists, and the reference lists of earlier reviews on the topic. Forward: find newer work that cites them. Backward chaining drifts toward older work, so check recency and use forward chaining to bring the set up to date. In one audit of a complex-evidence review, about half the Sources came from snowballing (K001).",
+              "evidence": [
+                "K005",
+                "K007",
+                "K019",
+                "K020",
+                "K021",
+                "K001",
+                "K002"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R5",
+              "title": "Search grey literature, not only journals",
+              "text": "Include material published outside commercial publishing: reports, theses and dissertations, conference proceedings and abstracts, government documents, practice guidelines, working papers and white papers. It fills gaps the journal record leaves, such as recent results and data.",
+              "evidence": [
+                "K006",
+                "K022",
+                "K015",
+                "K024"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R6",
+              "title": "Use several complementary routes for grey and practitioner material",
+              "text": "Grey-literature searches tend to be less systematic than database searches (K011), so plan more than one route. Use grey-literature databases, custom or domain-restricted web searches (for example limited to .gov, .edu or .org sites), targeted websites of the publishers you listed under R1, and contact with experts. The routes complement each other and lower the risk of missing relevant Sources.",
+              "evidence": [
+                "K010",
+                "K011",
+                "K024",
+                "K025"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R7",
+              "title": "Ask people and browse, as one route among several",
+              "text": "Contact researchers and experts in the field, browse, and act on Sources you come across by chance. In one audit, these informal routes added a large share of Sources (24% from personal knowledge or contacts) and made the search more efficient (K001, K004). Asking researchers for unpublished studies has not always been fruitful (K008), so treat contacts as an addition to database, citation and web searching, never as a replacement.",
+              "evidence": [
+                "K004",
+                "K001",
+                "K026",
+                "K010",
+                "K008"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R8",
+              "title": "Evaluate grey and practitioner Sources critically before use",
+              "text": "Grey literature often skips peer review, or gets a less rigorous one, so its quality varies. Evaluate each Source critically, as you would any Source: who produced it, on what evidence, and with what interest. Do not let the way you found a Source raise its tier. Tiers are assigned by vetting, not by the discovery route.",
+              "evidence": [
+                "K014",
+                "K023"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R9",
+              "title": "Record how every Source was found, and why you stopped",
+              "text": "For every Source in `source-pack.json`, fill `found_via` with the route and query (database, citation chase, web or domain search, targeted site, contact, browsing). Record contacts and browsing as methods too, not as untraceable finds. List excluded Sources with an `excluded_reason`. Record where the search stopped and why. There is no one perfect way to search grey literature (K018), so the record is what lets a reviewer judge coverage. This is a Product Factory convention.",
+              "evidence": [
+                "K018",
+                "K011"
+              ],
+              "tags": [
+                "HOUSE"
+              ]
+            }
+          ]
+        ],
+        [
+          [
+            "Scope: a Skill on onboarding freelance clients. R1: the agent lists the information types needed (studies of client relationships, industry survey data, practitioner how-to guides and talks) and their likely publishers (researchers, freelancer platforms and professional associations, experienced freelancers). R2: it plans one search per Source type. R3: it runs the research queries in at least two scholarly databases plus an academic search engine. R6: for written practitioner material it uses a domain-restricted web search and the websites of the organisations it listed. Every hit gets a `found_via` entry (R9).",
+            "The agent has three strong T3 papers for a scope. It takes their reference lists (backward) and runs a cited-by search on each (forward). Two older backward hits are kept only after it checks that newer forward hits do not supersede them. Each new Source is recorded as `found_via: citation:<seed id>` (R4, R9)."
+          ]
+        ]
+      ]
+    },
+    {
+      "case_id": "counter-evidence-draft",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "counter_examples",
+        "disagreements",
+        "intro",
+        "rules",
+        "summary",
+        "unanswered_questions",
+        "worked_examples"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            {
+              "id": "R1",
+              "title": "Run a separate search for the opposite claim",
+              "text": "Telling yourself to be fair is not enough: people told to be impartial showed the same bias. For every claim you plan to support, write the opposite claim ('X does not help Y', 'X harms Y') and search for it with its own queries, or search the topic neutrally and read the good and the bad. Read what that search returns before you decide. One classic study found that 'consider the opposite' overcame biased assimilation. Use it as a procedure; do not claim it removes bias.",
+              "evidence": [
+                "K001",
+                "K002",
+                "K003",
+                "K004"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R2",
+              "title": "Weigh both sides by the same standard",
+              "text": "We give supporting evidence more weight than it deserves, even when told to be fair. Rate counter-evidence and supporting evidence with the same tiers and the same certainty checks. Do not ask more of the side you disagree with.",
+              "evidence": [
+                "K005",
+                "K001"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R3",
+              "title": "Search wide enough to find what disagrees",
+              "text": "One database gives an unrepresentative set. Search several sources: scholarly databases, trials registers and regulatory sources where they apply, and practitioner sources. Do not restrict to English when the topic has non-English research. Appraisal tools check for a comprehensive search.",
+              "evidence": [
+                "K006",
+                "K007",
+                "K008",
+                "K010",
+                "K011"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R4",
+              "title": "Assume the published record leans positive",
+              "text": "Studies with significant or favourable results are more likely to be published, so the published record is not representative and effects tend to look larger than they are. Missing evidence differs systematically from available evidence. Treat a lack of negative studies as a gap in the record, not as proof that X works, and look for unpublished or registered-but-unreported studies.",
+              "evidence": [
+                "K009",
+                "K012",
+                "K014",
+                "K015",
+                "K016",
+                "K018"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R5",
+              "title": "Report missing evidence as a limitation, not as an accusation",
+              "text": "Tagged [HOUSE] because only one Source supports the 'neglect' view (K013: most unpublished studies were simply never written up), and another says funders may suppress non-significant results (K031). Our convention: report missing evidence as a limitation of the record. Name suppression only when a Source gives direct evidence of it for the studies in question.",
+              "evidence": [
+                "K013",
+                "K031"
+              ],
+              "tags": [
+                "HOUSE"
+              ]
+            },
+            {
+              "id": "R6",
+              "title": "Check reporting, not only publication",
+              "text": "Reporting bias covers more than non-publication. It includes time-lag, duplicate publication, location and citation bias, and results left out of an otherwise published study. Where a protocol or registry entry exists, compare its outcomes with the published ones to catch outcome switching.",
+              "evidence": [
+                "K017",
+                "K018",
+                "K019"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R7",
+              "title": "Treat a lopsided funnel plot as a hint, not proof",
+              "text": "Funnel-plot asymmetry suggests that small non-significant studies are missing, but non-reporting is only one of several possible explanations. Call it a possible sign of publication bias and look for other signals before you conclude.",
+              "evidence": [
+                "K020",
+                "K021"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R8",
+              "title": "Explain disagreement between studies before averaging it away",
+              "text": "When results disagree, look for a reason: a different population, intervention, comparison or outcome. If a reason explains the disagreement, report separate results for each group. If it stays unexplained, lower certainty for inconsistency. Appraisal tools expect the causes of heterogeneity to be discussed.",
+              "evidence": [
+                "K023",
+                "K024",
+                "K025",
+                "K026"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R9",
+              "title": "Note who paid and who benefits",
+              "text": "Check funding and the author's interest for supporting and contradicting Sources alike. A cluster of positive small trials from one manufacturer is a warning sign, and funders may hold back unfavourable results. A Source with an industry link that argues the other way still has a stake. Record its conflict instead of either dismissing it or taking it at face value.",
+              "evidence": [
+                "K030",
+                "K031",
+                "K032"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R10",
+              "title": "Report the search, including what you excluded",
+              "text": "Write down the full search for every database, register and website you used, not just one. List the Sources you excluded and say why. Mention possible publication bias even when you could not test for it.",
+              "evidence": [
+                "K027",
+                "K028",
+                "K029"
+              ],
+              "tags": []
+            },
+            {
+              "id": "R11",
+              "title": "Every claim carries a counter-evidence note",
+              "text": "For each claim a Product makes, record four things: the opposite-claim queries, where they were run, the Sources found (with tiers), and a verdict. The verdict is one of `none_found`, `weaker_than_support`, `mixed` (soften the claim), or `stronger_than_support` (drop or reverse the claim). A claim with no note fails the fact check.",
+              "evidence": [],
+              "tags": [
+                "HOUSE"
+              ]
+            }
+          ]
+        ],
+        [
+          [
+            "Claim: 'Time-blocking increases freelancer output.' Opposite queries: 'time blocking no effect productivity' and 'time blocking harms output', run in two scholarly databases and in practitioner sources. Found one small T3 study with no effect and two T4 practitioner critiques, rated on the same tiers as the supporting studies. Verdict `mixed`, so the Product says 'may help some people' (R1, R2, R11).",
+            "A meta-analysis of 20 small positive trials, most from one manufacturer, with an asymmetric funnel plot. The note says the asymmetry is a possible sign of publication bias with other explanations not ruled out, flags the sponsor concentration, lowers certainty, and records 'missing studies' as a limitation without alleging suppression (R5, R7, R9).",
+            "Two trials disagree on a sleep intervention: one in shift workers, one in students. The draft reports a separate result for each population instead of a pooled average. The counter-evidence note lists the registries searched and the three studies excluded, each with a reason (R8, R10)."
+          ]
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "source-discovery-draft": true,
+    "counter-evidence-draft": true
+  }
+}

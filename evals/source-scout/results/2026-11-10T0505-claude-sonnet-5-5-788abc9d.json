@@ -1,0 +1,35 @@
+{
+  "agent": "source-scout",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-10T05:05:05.074Z",
+  "hashes": {
+    "agents/source-scout/agent.md": "81358d073ab6",
+    "agents/source-scout/playbook.md": "4fe4a14f3e3d",
+    "skills/query-design/SKILL.md": "58070314535e",
+    "skills/source-discovery/SKILL.md": "d2e27d5857cf"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "freelancer-late-payment",
+      "repeat": 1,
+      "pass": false,
+      "failures": [
+        "blocked: skill-scope.json could not be read: no file-reading tool is available in this session, and WebFetch rejected the local file path as an invalid URL. Without the scope I cannot take question IDs or concepts from it, and I will not guess them."
+      ],
+      "steps_done": [],
+      "result_keys": [],
+      "observed": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ],
+  "pass_rate": 0,
+  "stable": {
+    "freelancer-late-payment": true
+  }
+}

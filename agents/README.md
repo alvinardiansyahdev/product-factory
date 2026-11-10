@@ -12,7 +12,7 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 | skill-architect | Scopes a Skill or Playbook as the questions a practitioner must be able to answer and the source types needed to answer them. | Read | skill-scoping | claude-opus-5-5 | SkillScope | draft |
 | skill-auditor | Audits a Skill draft: every rule traced, no unsupported or cherry-picked rule, disagreements handled openly. | Read | skill-auditing, evidence-tiers | claude-opus-5-5 | SkillAudit | draft |
 | skill-smith | Drafts a Skill or Playbook from Knowledge Items only, with a Trace for every rule. | Read | skill-writing, counter-evidence | claude-opus-5-5 | SkillDraft | draft |
-| source-scout | Finds candidate Sources of every required type for a scoped Skill. | WebSearch, WebFetch | query-design, source-discovery | claude-sonnet-5-5 | SourceCandidates | draft |
+| source-scout | Finds candidate Sources of every required type for a scoped Skill. | Read, WebSearch, WebFetch | query-design, source-discovery | claude-sonnet-5-5 | SourceCandidates | draft |
 | source-vetter | Judges each candidate Source for credibility, Evidence Tier, recency, and conflicts of interest, and assembles the Source Pack. | Read | source-vetting, evidence-tiers | claude-opus-5-5 | VettedSourcePack | draft |
 
 ## Flow A — Opportunity Research
@@ -20,9 +20,9 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 | Agent | Job | Tools | Skills | Model | Output | Playbook |
 |---|---|---|---|---|---|---|
 | community-analyst | Finds recurring questions and frustrations in collected Reddit and YouTube data. | Read | buyer-language, pain-framework, source-citation | claude-haiku-5-5 | CommunitySignals | stub |
-| competitor-analyst | Maps existing products and free alternatives for each Topic and names the gaps and differentiation opportunities. | WebSearch, WebFetch | marketplace-reading, positioning, source-citation | claude-sonnet-5-5 | CompetitorMap | stub |
-| market-scout | Expands seed Niches into specific audiences inside the Wealth, Health, and Relationship pillars and collects open-web demand signals. | WebSearch, WebFetch | pain-framework, specificity, query-design, source-citation | claude-sonnet-5-5 | WebSignals | stub |
-| marketplace-analyst | Records products already sold for each audience: visible price, positioning, and weaknesses buyers mention. | WebSearch, WebFetch | marketplace-reading, buyer-language, source-citation | claude-sonnet-5-5 | MarketplaceSignals | stub |
+| competitor-analyst | Maps existing products and free alternatives for each Topic and names the gaps and differentiation opportunities. | Read, WebSearch, WebFetch | marketplace-reading, positioning, source-citation | claude-sonnet-5-5 | CompetitorMap | stub |
+| market-scout | Expands seed Niches into specific audiences inside the Wealth, Health, and Relationship pillars and collects open-web demand signals. | Read, WebSearch, WebFetch | pain-framework, specificity, query-design, source-citation | claude-sonnet-5-5 | WebSignals | stub |
+| marketplace-analyst | Records products already sold for each audience: visible price, positioning, and weaknesses buyers mention. | Read, WebSearch, WebFetch | marketplace-reading, buyer-language, source-citation | claude-sonnet-5-5 | MarketplaceSignals | stub |
 | opportunity-generator | Clusters Pain Points into at least 30 Candidate Topics, each for a reasonably specific audience. | Read | pain-framework, specificity | claude-opus-5-5 | CandidateTopicList | stub |
 | pain-analyst | Turns collected signals into evidenced Pain Points with pillar, Pain Level, frequency, and buying intent. | Read | pain-framework, buyer-language, source-citation | claude-sonnet-5-5 | PainPointList | stub |
 | topic-scorer | Scores each Topic from 1 to 5 on Pain Intensity, Buying Intent, Market Demand, Competition Gap, and Specificity, citing evidence for every score. | Read | scoring-rubric, pain-framework, source-citation | claude-opus-5-5 | TopicScores | stub |
@@ -43,7 +43,7 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 | fact-checker | Checks every claim in a Section draft against the text of its cited source and the Evidence Tier rules. | Read | evidence-tiers, source-citation, fact-check-protocol | claude-opus-5-5 | FactCheckReport | stub |
 | research-planner | Writes a Section's research brief: questions, scholarly and web queries, tier filters, and counter-evidence queries. | Read | query-design, evidence-tiers, counter-evidence | claude-sonnet-5-5 | ResearchBrief | stub |
 | section-writer | Writes one Section from its claims table only, in the buyer's terms, as short as the job allows. | Read | dense-writing, buyer-language, source-citation | claude-sonnet-5-5 | SectionDraft | stub |
-| web-researcher | Finds and fetches the web sources a research brief asks for that the scholarly APIs do not cover. | WebSearch, WebFetch | evidence-tiers, source-citation | claude-sonnet-5-5 | WebSources | stub |
+| web-researcher | Finds and fetches the web sources a research brief asks for that the scholarly APIs do not cover. | Read, WebSearch, WebFetch | evidence-tiers, source-citation | claude-sonnet-5-5 | WebSources | stub |
 
 ## Flow P1 — Creator Outreach
 

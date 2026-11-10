@@ -4,6 +4,7 @@ flow: S
 job: Finds candidate Sources of every required type for a scoped Skill.
 model: sonnet
 tools:
+  - Read
   - WebSearch
   - WebFetch
 web_reason: Discovers papers, guidelines, books, courses, and practitioner videos.

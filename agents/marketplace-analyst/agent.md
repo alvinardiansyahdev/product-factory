@@ -5,6 +5,7 @@ job: "Records products already sold for each audience: visible price,
   positioning, and weaknesses buyers mention."
 model: sonnet
 tools:
+  - Read
   - WebSearch
   - WebFetch
 web_reason: Reads public Whop, Etsy, and Gumroad listings and their reviews.

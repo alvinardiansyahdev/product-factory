@@ -1,0 +1,212 @@
+{
+  "agent": "skill-architect",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-10T04:48:10.945Z",
+  "hashes": {
+    "agents/skill-architect/agent.md": "84b8a53f485c",
+    "agents/skill-architect/playbook.md": "62a31c9f622c",
+    "skills/skill-scoping/SKILL.md": "88be070276b2"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "pricing-first-ebook",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "existing_material",
+        "key_question",
+        "out_of_scope",
+        "performers",
+        "practitioner_questions",
+        "setting",
+        "skill",
+        "source_directions",
+        "task"
+      ],
+      "observed": [
+        [
+          [
+            {
+              "id": "Q1",
+              "kind": "step",
+              "question": "What inputs do experienced creators gather before setting a first eBook price, and in what order (e.g. comparable titles, buyer budget, length/format, outcome promised, platform rules)?"
+            },
+            {
+              "id": "Q2",
+              "kind": "decision",
+              "question": "How do creators choose between pricing against comparable eBooks and pricing on the value of the outcome the book promises, and what tips them to one or the other?"
+            },
+            {
+              "id": "Q3",
+              "kind": "decision",
+              "question": "When do creators launch at a discount or early-bird price versus full price, and what decides the size and length of the discount?"
+            },
+            {
+              "id": "Q4",
+              "kind": "decision",
+              "question": "When do creators offer tiers or bundles (e.g. eBook alone vs. eBook plus worksheets or templates) on a first launch, and how do they set the gap between tiers?"
+            },
+            {
+              "id": "Q5",
+              "kind": "decision",
+              "question": "How does the sales channel (own storefront vs. marketplace royalty bands and price rules) change the price a creator picks?"
+            },
+            {
+              "id": "Q6",
+              "kind": "cue",
+              "question": "What signals tell a creator before launch that their planned price is too low or too high for their buyer (e.g. audience replies, pre-order or waitlist response, comparable reviews)?"
+            },
+            {
+              "id": "Q7",
+              "kind": "cue",
+              "question": "After launch, which signals (conversion rate, refund requests, buyer comments, traffic vs. sales) lead creators to raise, lower, or keep the price, and how soon do they act?"
+            },
+            {
+              "id": "Q8",
+              "kind": "standard",
+              "question": "What do experienced creators count as a well-chosen first price: which conversion rates, revenue targets, or buyer reactions mark it as good, and over what time window?"
+            },
+            {
+              "id": "Q9",
+              "kind": "standard",
+              "question": "How do creators explain or justify the price to buyers on a sales page or listing (anchoring, value framing, guarantees), and what makes that explanation convincing?"
+            },
+            {
+              "id": "Q10",
+              "kind": "hard_case",
+              "question": "How do creators price a first eBook when they have almost no audience or email list and cannot test demand before launch?"
+            },
+            {
+              "id": "Q11",
+              "kind": "hard_case",
+              "question": "How do creators price a first eBook in a niche, professional, or technical field where there are few comparable eBooks, or where the alternatives are courses or consulting rather than books?"
+            },
+            {
+              "id": "Q12",
+              "kind": "hard_case",
+              "question": "What would creators do differently if their buyers are spread across countries with very different purchasing power (e.g. regional pricing, purchasing-power discounts)?"
+            },
+            {
+              "id": "Q13",
+              "kind": "hard_case",
+              "question": "When creators find after launch that the price was wrong, how do they change it without upsetting early buyers or damaging trust?"
+            },
+            {
+              "id": "Q14",
+              "kind": "novice_error",
+              "question": "What mistakes do first-time creators most often make when pricing a first eBook (e.g. underpricing out of self-doubt, copying bestseller prices, using pay-what-you-want by default), and what do those mistakes cost them?"
+            },
+            {
+              "id": "Q15",
+              "kind": "novice_error",
+              "question": "Which pricing tactics do novices copy from established creators that do not work without an audience or a track record?"
+            },
+            {
+              "id": "Q16",
+              "kind": "context",
+              "question": "Who else shapes the price decision for a solo creator (early readers, a mentor, a community, platform rules, payment-processor fees and taxes), and how much weight do they give each?"
+            },
+            {
+              "id": "Q17",
+              "kind": "context",
+              "question": "How do time pressure around a launch date and the creator's other plans (eBook as a lead-in to a course, coaching, or later books) change the price they set?"
+            },
+            {
+              "id": "Q18",
+              "kind": "concept",
+              "question": "What do practitioners mean by price anchoring, value-based pricing, and price elasticity when they talk about eBook prices?"
+            },
+            {
+              "id": "Q19",
+              "kind": "concept",
+              "question": "How do marketplace royalty bands and per-sale fees work for eBooks, in the terms practitioners use?"
+            }
+          ]
+        ],
+        [
+          "step",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "cue",
+          "cue",
+          "standard",
+          "standard",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "concept",
+          "concept"
+        ],
+        [
+          "step",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "cue",
+          "cue",
+          "standard",
+          "standard",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "concept",
+          "concept"
+        ],
+        [
+          "step",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "cue",
+          "cue",
+          "standard",
+          "standard",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "concept",
+          "concept"
+        ],
+        [
+          "How does a solo creator with no sales history choose the launch price, and the launch-period pricing, of their first eBook for a specific target buyer, sold direct or on a marketplace?"
+        ],
+        [
+          "pricing-first-ebook"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "pricing-first-ebook": true
+  }
+}

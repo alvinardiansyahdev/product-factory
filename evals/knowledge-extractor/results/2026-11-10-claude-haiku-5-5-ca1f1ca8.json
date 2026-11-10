@@ -1,0 +1,381 @@
+{
+  "agent": "knowledge-extractor",
+  "model": "claude-haiku-5-5",
+  "started_at": "2026-11-10T04:59:50.231Z",
+  "hashes": {
+    "agents/knowledge-extractor/agent.md": "8f84f7e482c8",
+    "agents/knowledge-extractor/playbook.md": "38c52d8fa196",
+    "skills/knowledge-extraction/SKILL.md": "a05df9187726",
+    "skills/source-citation/SKILL.md": "c33515c91578"
+  },
+  "cases": 2,
+  "runs": [
+    {
+      "case_id": "skill-writing-extract",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "items",
+        "unanswered_questions"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            {
+              "source_id": "S013",
+              "locator": "¶1 (opening, no heading)",
+              "quote": "A procedure is a sequence of numbered steps for accomplishing a task.",
+              "point": "Google's style guide defines a procedure as a sequence of numbered steps for a task.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶44 (§Multi-action procedures)",
+              "quote": "In general, use one step for each action. However, you can combine small actions into one step by using angle brackets (>) for sequential menu selections.",
+              "point": "Google's guide says to use one step per action in general, with an exception: small actions may be combined into one step for sequential menu selections.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶10 (§Single-step procedures)",
+              "quote": "When a procedure consists of only one step, you can write it as a normal sentence, or you can format it as a single bullet with its own introductory sentence.",
+              "point": "Google's guide says a one-step procedure may be written as a normal sentence or as a single bullet, so the numbered form is not required for one step.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶15 (§Sub-steps in numbered procedures)",
+              "quote": "In a numbered procedure, sub-steps are labeled with lowercase letters, and sub-sub-steps get lowercase Roman numerals.",
+              "point": "Google's guide sets the numbering convention for sub-steps: lowercase letters, then lowercase Roman numerals for sub-sub-steps.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶49 (§Multi-action procedures)",
+              "quote": "Don't make the steps too long. If they feel too long, consider splitting them into multiple steps.",
+              "point": "Google's guide says to split a step into several steps when it feels too long, which keeps each step to one action.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶98 (§Summary of guidelines for writing procedures)",
+              "quote": "Make sure that the first sentence in a procedural step includes an imperative verb.",
+              "point": "Google's guide asks that the first sentence of each procedural step open with an imperative verb, which gives the steps a consistent wording.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶102 (§Summary of guidelines for writing procedures)",
+              "quote": "Use parallel structure and consistent verb form.",
+              "point": "Google's guide asks for parallel structure and a consistent verb form across steps.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶149 (§Summary of guidelines for writing procedures)",
+              "quote": "Focus on one reader decision at a time. Separate each instruction by making each instruction a separate list item.",
+              "point": "Google's guide says each instruction should be its own list item and that each step should focus on one reader decision.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S014",
+              "locator": "¶9 (§Multiple-step procedures)",
+              "quote": "Use a separate step for each instruction. It's OK to combine short steps that occur in the same place in the UI.",
+              "point": "Microsoft's guide says to give each instruction its own step, but short steps in the same place in the UI may be combined.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S014",
+              "locator": "¶15 (§Single-step procedures)",
+              "quote": "A single step might not require list formatting.",
+              "point": "Microsoft's guide says a single step might not need list formatting, and it may use a bullet in place of a number to match the surrounding instructions.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S014",
+              "locator": "¶18 (§Tips for writing steps)",
+              "quote": "Use a complete sentence. Capitalize the first word and use a period at the end.",
+              "point": "Microsoft's guide asks for each step to be a complete sentence, with a capitalized first word and a final period.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S014",
+              "locator": "¶19 (§Tips for writing steps)",
+              "quote": "The rest of the time, start each sentence with an imperative verb.",
+              "point": "Microsoft's guide says each step should start with an imperative verb, except when a brief opening phrase is needed to set the starting place.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S026",
+              "locator": "[02:00]",
+              "quote": "when you do this you must say hey team this is step one this is step two this is step three",
+              "point": "The practitioner says to speak each step by number ('step one', 'step two') when recording an SOP walkthrough, so the steps are numbered in the recording.",
+              "stance": "supports",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶74 (§Steps with goals)",
+              "quote": "For some steps, it's useful to state the goal that the step accomplishes.",
+              "point": "Google's guide says that for some steps, but not all, it is useful to state the goal the step accomplishes.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S013",
+              "locator": "¶117 (§Summary of guidelines for writing procedures)",
+              "quote": "State the purpose or goal of the action before stating the action.",
+              "point": "Google's guide says to state the purpose or goal of an action before the action. This applies to individual steps, not to the procedure as a whole.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S014",
+              "locator": "¶6 (§Scannability)",
+              "quote": "If you use a sentence to introduce a procedure, make sure that the information is necessary.",
+              "point": "Microsoft's guide says an introductory sentence for a procedure should be included only when its information is needed; it does not require a stated purpose.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S026",
+              "locator": "[00:30]",
+              "quote": "Sops will tell your people how to properly execute they will ensure your team does the job the right way the first time around",
+              "point": "The practitioner says an SOP's purpose is to tell staff how to carry out a task correctly so the job is done right the first time. The claim is practitioner opinion, not evidence.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S026",
+              "locator": "[02:32]",
+              "quote": "step two is every good sop should have a vision right what is the vision and purpose of this operating procedure and why do we need it",
+              "point": "The practitioner says every good SOP should state its vision and purpose, and why the procedure is needed.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S026",
+              "locator": "[02:32]",
+              "quote": "number four is definition of done this one for me is actually the most important task in the SOP because you you need to Define when an sop is done how do you",
+              "point": "The practitioner calls the definition of done the most important part of an SOP and says the SOP must define when the task is finished. Only this video covers definition of done; the two style guides do not address it.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S026",
+              "locator": "[03:03]",
+              "quote": "you need to Define when a task is done so they do not mince your standards",
+              "point": "The practitioner says the definition of done is needed so that contractors and employees do not lower the business's standards. The claim is practitioner opinion.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            }
+          ]
+        ],
+        [
+          "S013",
+          "S013",
+          "S013",
+          "S013",
+          "S013",
+          "S013",
+          "S013",
+          "S013",
+          "S014",
+          "S014",
+          "S014",
+          "S014",
+          "S026",
+          "S013",
+          "S013",
+          "S014",
+          "S026",
+          "S026",
+          "S026",
+          "S026"
+        ]
+      ]
+    },
+    {
+      "case_id": "source-citation-extract",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "items",
+        "unanswered_questions"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            {
+              "source_id": "S006",
+              "locator": "¶15 (§Principle #2 A commitment to Standards and Transparency of Sources)",
+              "quote": "Signatories want their readers to be able to verify findings themselves. Signatories provide all sources in enough detail that readers can replicate their work, except in cases where a source's personal security could be compromised.",
+              "point": "The IFCN Code expects signatories to give enough source detail that readers can replicate their work, with an exception where a source's personal security could be compromised.",
+              "stance": "supports",
+              "question_ids": [
+                "Q1"
+              ]
+            },
+            {
+              "source_id": "S006",
+              "locator": "¶16 (§Principle #2 A commitment to Standards and Transparency of Sources)",
+              "quote": "The applicant identifies the source of all significant evidence used in their fact checks, providing relevant links where the source is available online, in such a way that users can replicate their work if they wish.",
+              "point": "The IFCN applicant standard requires identifying the source of all significant evidence, with links where available online, so users can replicate the work.",
+              "stance": "supports",
+              "question_ids": [
+                "Q1"
+              ]
+            },
+            {
+              "source_id": "S023",
+              "locator": "¶18 (§Results)",
+              "quote": "ChatGPT generally followed the primary prompt instructions, providing in-text citations for 87% (26/30) of papers and at least three references for 97% (29/30).",
+              "point": "In this study, generated papers often included in-text citations (26 of 30, 87%), but 4 of 30 had none, so citation was not present in every paper by default.",
+              "stance": "supports",
+              "question_ids": [
+                "Q1"
+              ]
+            },
+            {
+              "source_id": "S023",
+              "locator": "¶29 (§Discussion)",
+              "quote": "It is plausible that the high inaccuracy rate found within ChatGPT-generated references may not necessarily translate to the associated text, which is a topic that warrants further study.",
+              "point": "The authors say the high reference-inaccuracy rate may not carry over to the text of the papers, and they did not verify that text; the reference finding should not be read as a finding about the text.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S023",
+              "locator": "¶29 (§Discussion)",
+              "quote": "Second, this research was conducted in April 2023 using ChatGPT-3.5.",
+              "point": "The study's results apply to ChatGPT-3.5 as used in April 2023; the authors note that newer versions were not tested, so the findings cannot be extended to them without checking.",
+              "stance": "qualifies",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "source_id": "S023",
+              "locator": "¶16 (§Materials and methods)",
+              "quote": "Next, two researchers with expertise in systematic reviews independently searched Medline, Google Scholar, and the Directory of Open Access Journals to verify the authenticity and accuracy of references provided by ChatGPT.",
+              "point": "Two researchers checked each generated reference against Medline, Google Scholar and the Directory of Open Access Journals, and resolved disagreements by discussion, which is the check needed before a reference is cited.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S023",
+              "locator": "¶16 (§Materials and methods)",
+              "quote": "In the context of this study, authentic references were confirmed to exist, authentic but inaccurate references contained incorrect information despite their existence, and fabricated references were completely nonexistent and fabricated by the ChatGPT model.",
+              "point": "The study defines a fabricated reference as one that does not exist at all, and an authentic but inaccurate reference as one that exists but has incorrect details.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "source_id": "S023",
+              "locator": "¶6 (§Abstract)",
+              "quote": "Among these references, 47% were fabricated, 46% were authentic but inaccurate, and only 7% were authentic and accurate.",
+              "point": "Of 115 ChatGPT-generated references, 47% were fabricated and 7% were authentic and accurate, so unchecked model-generated references are often not real or not correct. The same figures are repeated in the Results (¶19) of this one paper and do not count as separate evidence.",
+              "stance": "supports",
+              "question_ids": [
+                "Q4"
+              ]
+            }
+          ]
+        ],
+        [
+          "S006",
+          "S006",
+          "S023",
+          "S023",
+          "S023",
+          "S023",
+          "S023",
+          "S023"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "skill-writing-extract": true,
+    "source-citation-extract": true
+  }
+}

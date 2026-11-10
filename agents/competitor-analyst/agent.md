@@ -5,6 +5,7 @@ job: Maps existing products and free alternatives for each Topic and names the
   gaps and differentiation opportunities.
 model: sonnet
 tools:
+  - Read
   - WebSearch
   - WebFetch
 web_reason: Searches for existing products and free alternatives for each Topic.

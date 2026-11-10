@@ -1,0 +1,456 @@
+{
+  "agent": "skill-architect",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-10T05:07:01.591Z",
+  "hashes": {
+    "agents/skill-architect/agent.md": "84b8a53f485c",
+    "agents/skill-architect/playbook.md": "62a31c9f622c",
+    "skills/skill-scoping/SKILL.md": "88be070276b2"
+  },
+  "cases": 2,
+  "runs": [
+    {
+      "case_id": "pricing-first-ebook",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "existing_material",
+        "key_question",
+        "out_of_scope",
+        "performers",
+        "practitioner_questions",
+        "setting",
+        "skill",
+        "source_directions",
+        "task"
+      ],
+      "observed": [
+        [
+          [
+            {
+              "id": "Q1",
+              "kind": "step",
+              "question": "What steps does a solo creator go through to arrive at a launch price for a first eBook, and in what order?"
+            },
+            {
+              "id": "Q2",
+              "kind": "step",
+              "question": "Which inputs do practitioners check first (comparable titles, buyer budget signals, platform royalty bands, length/format, audience size), and where do they get each one?"
+            },
+            {
+              "id": "Q3",
+              "kind": "decision",
+              "question": "How do practitioners decide between a discounted or introductory launch price and launching at the intended full price, and what criteria tip the decision?"
+            },
+            {
+              "id": "Q4",
+              "kind": "decision",
+              "question": "How do creators choose which comparable titles count as true competitors for price benchmarking, and how do they position against them (below, at, or above)?"
+            },
+            {
+              "id": "Q5",
+              "kind": "decision",
+              "question": "When is pricing from the buyer's perceived value or outcome (e.g. a professional how-to) chosen over pricing from genre or market norms, and what signals justify a higher price?"
+            },
+            {
+              "id": "Q6",
+              "kind": "decision",
+              "question": "How does the choice of sales channel (marketplace vs direct sale vs both) change the price decision, including royalty thresholds, exclusivity programmes, and fees?"
+            },
+            {
+              "id": "Q7",
+              "kind": "decision",
+              "question": "When do creators offer free, pay-what-you-want, bundles, or tiered packages (e.g. eBook plus extras) instead of a single price, and why?"
+            },
+            {
+              "id": "Q8",
+              "kind": "cue",
+              "question": "What signals tell a creator that their launch price is too low or too high (conversion rate, page-view-to-sale ratio, refund rate, reader comments, review content)?"
+            },
+            {
+              "id": "Q9",
+              "kind": "cue",
+              "question": "What signs in the target buyer's situation (professional vs hobbyist, problem urgency, existing spend on similar resources) do practitioners read to judge willingness to pay?"
+            },
+            {
+              "id": "Q10",
+              "kind": "standard",
+              "question": "What counts as a good launch pricing outcome for a first eBook (sales volume, revenue, reviews gained, list growth), and over what time frame do practitioners judge it?"
+            },
+            {
+              "id": "Q11",
+              "kind": "standard",
+              "question": "After launch, when and how do practitioners decide to change the price, how much data do they wait for, and how do they test alternatives?"
+            },
+            {
+              "id": "Q12",
+              "kind": "hard_case",
+              "question": "How do practitioners price when there are almost no comparable titles in the niche, or when comparables are priced very differently from one another?"
+            },
+            {
+              "id": "Q13",
+              "kind": "hard_case",
+              "question": "How does the launch price decision change when the creator has no audience at all compared with an existing email list or social following?"
+            },
+            {
+              "id": "Q14",
+              "kind": "hard_case",
+              "question": "What do creators do when a launch at their chosen price produces few or no sales: lower the price, change the positioning, or change the marketing, and how do they tell which is the problem?"
+            },
+            {
+              "id": "Q15",
+              "kind": "hard_case",
+              "question": "How do creators handle the eBook being a lead-in to a higher-priced offer (course, coaching, series), and when is it worth pricing the eBook low or free on purpose?"
+            },
+            {
+              "id": "Q16",
+              "kind": "novice_error",
+              "question": "What pricing mistakes do first-time eBook creators most commonly make, and how do experienced creators spot and avoid them?"
+            },
+            {
+              "id": "Q17",
+              "kind": "novice_error",
+              "question": "How do first-time creators misjudge the effect of a low price on how buyers see quality, or on their ability to raise prices later?"
+            },
+            {
+              "id": "Q18",
+              "kind": "context",
+              "question": "Which platform rules and tools constrain or inform the price (royalty bands, minimum/maximum prices, regional pricing, price-matching, promotion tools, analytics), and how do practitioners work within them?"
+            },
+            {
+              "id": "Q19",
+              "kind": "context",
+              "question": "How do launch-timing factors (pre-orders, launch promotions, review copies, seasonal timing) interact with the launch price?"
+            },
+            {
+              "id": "Q20",
+              "kind": "context",
+              "question": "How do regional currencies, taxes (e.g. VAT), and pricing in different markets affect the price a solo creator sets?"
+            },
+            {
+              "id": "Q21",
+              "kind": "concept",
+              "question": "What is the difference between cost-based, competitor-based, and value-based pricing as applied to digital products?"
+            },
+            {
+              "id": "Q22",
+              "kind": "concept",
+              "question": "What is charm or psychological pricing (e.g. prices ending in .99), and what does price anchoring mean?"
+            },
+            {
+              "id": "Q23",
+              "kind": "concept",
+              "question": "What are royalty tiers and price elasticity in the context of eBook sales?"
+            }
+          ]
+        ],
+        [
+          "step",
+          "step",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "cue",
+          "cue",
+          "standard",
+          "standard",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "context",
+          "concept",
+          "concept",
+          "concept"
+        ],
+        [
+          "step",
+          "step",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "cue",
+          "cue",
+          "standard",
+          "standard",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "context",
+          "concept",
+          "concept",
+          "concept"
+        ],
+        [
+          "step",
+          "step",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "decision",
+          "cue",
+          "cue",
+          "standard",
+          "standard",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "context",
+          "concept",
+          "concept",
+          "concept"
+        ],
+        [
+          "How does a solo creator with no sales history set the launch price of their first eBook for a specific target buyer, when selling through a self-publishing marketplace or their own direct-sale channel?"
+        ],
+        [
+          "pricing-first-ebook"
+        ]
+      ]
+    },
+    {
+      "case_id": "buyer-language",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "existing_material",
+        "key_question",
+        "out_of_scope",
+        "performers",
+        "practitioner_questions",
+        "setting",
+        "skill",
+        "source_directions",
+        "task"
+      ],
+      "observed": [
+        [
+          [
+            {
+              "id": "Q1",
+              "kind": "step",
+              "question": "What steps do practitioners follow, in what order, to go from 'we have a product and a buyer segment' to a usable list of buyer phrases?"
+            },
+            {
+              "id": "Q2",
+              "kind": "decision",
+              "question": "How do practitioners decide which sources to mine first (own-product reviews, competitor reviews, adjacent-product reviews, forums, interviews), and what criteria make one source more valuable than another for problem language?"
+            },
+            {
+              "id": "Q3",
+              "kind": "cue",
+              "question": "When reading a review or forum post, what signals tell a practitioner that a phrase is 'gold' worth capturing (for example emotional intensity, specificity, repetition across buyers, before/after framing) rather than generic filler?"
+            },
+            {
+              "id": "Q4",
+              "kind": "decision",
+              "question": "Which kinds of buyer statements do practitioners deliberately capture (pain, trigger moment, failed alternatives, objections, desired outcome, identity), and how do they decide which categories matter for a given page section?"
+            },
+            {
+              "id": "Q5",
+              "kind": "standard",
+              "question": "How do practitioners record a captured phrase (verbatim text, source link, buyer context, category tag, frequency), and what makes a capture sheet good enough for someone else to write from?"
+            },
+            {
+              "id": "Q6",
+              "kind": "step",
+              "question": "How do practitioners search reviews and forums efficiently: which star ratings, sort orders, search terms, or thread types do they target, and why?"
+            },
+            {
+              "id": "Q7",
+              "kind": "step",
+              "question": "In customer interviews, what question wording and probing techniques do practitioners use to get buyers to describe the problem in their own words rather than echoing the interviewer's terms?"
+            },
+            {
+              "id": "Q8",
+              "kind": "decision",
+              "question": "How do practitioners group and rank captured phrases into themes, and what criteria decide which phrases section-writer should reuse verbatim, which it should paraphrase, and which it should drop?"
+            },
+            {
+              "id": "Q9",
+              "kind": "standard",
+              "question": "How do practitioners decide they have collected enough: what saturation signals or minimum counts do they use, and how long does a competent pass usually take?"
+            },
+            {
+              "id": "Q10",
+              "kind": "cue",
+              "question": "What signals show that a phrase reflects the target buyer segment rather than a different audience (for example experts versus beginners, or a different job-to-be-done)?"
+            },
+            {
+              "id": "Q11",
+              "kind": "hard_case",
+              "question": "What do practitioners do when a product is new or niche and there are few or no reviews or forum threads for it?"
+            },
+            {
+              "id": "Q12",
+              "kind": "hard_case",
+              "question": "How do practitioners handle conflicting vocabularies, where different buyer groups name the same problem in different words, and how do they choose which wording leads a section?"
+            },
+            {
+              "id": "Q13",
+              "kind": "hard_case",
+              "question": "How do practitioners spot and discount fake, incentivised, or vendor-written reviews, as well as sarcasm, and avoid capturing their language as genuine buyer voice?"
+            },
+            {
+              "id": "Q14",
+              "kind": "hard_case",
+              "question": "How should the approach change for B2B versus consumer buyers, or for buyers writing in a second language or using slang and jargon?"
+            },
+            {
+              "id": "Q15",
+              "kind": "novice_error",
+              "question": "What mistakes do novices typically make when capturing buyer language (for example paraphrasing instead of quoting, cherry-picking one vivid quote, mining only their own product's fans, or replacing buyer terms with industry jargon)?"
+            },
+            {
+              "id": "Q16",
+              "kind": "novice_error",
+              "question": "What mistakes do novices make when reusing captured phrases in copy, such as overstuffing quotes, losing context, or using language that only some buyers relate to?"
+            },
+            {
+              "id": "Q17",
+              "kind": "context",
+              "question": "What legal, ethical, and platform rules govern copying review or forum text and quoting interviewees (consent, anonymisation, attribution, terms of service), and how do they limit verbatim reuse on a sales page?"
+            },
+            {
+              "id": "Q18",
+              "kind": "context",
+              "question": "What tools do practitioners use to collect and organise buyer language (spreadsheets, tagging tools, scrapers, transcript search), and what do they do manually even when tools are available?"
+            },
+            {
+              "id": "Q19",
+              "kind": "context",
+              "question": "How does the downstream writer (section-writer) best receive the captured language: in what format, how many phrases per theme, and what context does it need to use them correctly?"
+            },
+            {
+              "id": "Q20",
+              "kind": "concept",
+              "question": "What do practitioners mean by 'voice of customer', 'review mining', and 'message mining', and how do these terms differ?"
+            },
+            {
+              "id": "Q21",
+              "kind": "concept",
+              "question": "What job-to-be-done or awareness-stage frameworks, if any, do practitioners use to classify buyer statements?"
+            }
+          ]
+        ],
+        [
+          "step",
+          "decision",
+          "cue",
+          "decision",
+          "standard",
+          "step",
+          "step",
+          "decision",
+          "standard",
+          "cue",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "context",
+          "concept",
+          "concept"
+        ],
+        [
+          "step",
+          "decision",
+          "cue",
+          "decision",
+          "standard",
+          "step",
+          "step",
+          "decision",
+          "standard",
+          "cue",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "context",
+          "concept",
+          "concept"
+        ],
+        [
+          "step",
+          "decision",
+          "cue",
+          "decision",
+          "standard",
+          "step",
+          "step",
+          "decision",
+          "standard",
+          "cue",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "hard_case",
+          "novice_error",
+          "novice_error",
+          "context",
+          "context",
+          "context",
+          "concept",
+          "concept"
+        ],
+        [
+          "How does a copywriter or product researcher pull the exact words buyers use to describe their problem out of reviews, forums, and interview transcripts, and select which phrases to reuse when writing a section of a product or sales page for a specific buyer?"
+        ],
+        [
+          "buyer-language"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "pricing-first-ebook": true,
+    "buyer-language": true
+  }
+}

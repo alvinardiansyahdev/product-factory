@@ -27,6 +27,11 @@ describe("agent contracts", () => {
     expect(missing).toEqual([]);
   });
 
+  // Inputs arrive as files in the step dir; without Read an agent cannot see them.
+  it.each(agents.map((a) => [a.contract.name, a] as const))("%s: can read its input files", (_, agent) => {
+    expect(agent.contract.tools).toContain("Read");
+  });
+
   it.each(agents.map((a) => [a.contract.name, a] as const))("%s: output schema is registered", (_, agent) => {
     expect(Object.hasOwn(OUTPUT_SCHEMAS, agent.contract.output_schema)).toBe(true);
   });

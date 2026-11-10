@@ -5,6 +5,7 @@ job: Expands seed Niches into specific audiences inside the Wealth, Health, and
   Relationship pillars and collects open-web demand signals.
 model: sonnet
 tools:
+  - Read
   - WebSearch
   - WebFetch
 web_reason: Finds discussions, tutorials, and complaints on the open web.

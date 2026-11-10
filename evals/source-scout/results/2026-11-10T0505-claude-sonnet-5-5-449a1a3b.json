@@ -1,0 +1,395 @@
+{
+  "agent": "source-scout",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-10T05:05:29.996Z",
+  "hashes": {
+    "agents/source-scout/agent.md": "427a6d04e329",
+    "agents/source-scout/playbook.md": "4fe4a14f3e3d",
+    "skills/query-design/SKILL.md": "58070314535e",
+    "skills/source-discovery/SKILL.md": "d2e27d5857cf"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "freelancer-late-payment",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "candidates",
+        "gaps",
+        "owner_requests",
+        "queries"
+      ],
+      "observed": [
+        [
+          "support",
+          "support",
+          "counter",
+          "support",
+          "counter",
+          "support",
+          "counter",
+          "support",
+          "support",
+          "support",
+          "support",
+          "support",
+          "support",
+          "counter",
+          "support",
+          "support",
+          "support",
+          "support",
+          "support",
+          "support"
+        ],
+        [
+          "openalex",
+          "openalex",
+          "openalex",
+          "pubmed",
+          "pubmed",
+          "europepmc",
+          "europepmc",
+          "youtube",
+          "youtube",
+          "youtube",
+          "youtube",
+          "youtube",
+          "youtube",
+          "youtube",
+          "web",
+          "web",
+          "web",
+          "web",
+          "web",
+          "web"
+        ],
+        [
+          [
+            {
+              "route": "openalex",
+              "query": "(freelance* OR \"self-employed\" OR \"sole trader\" OR \"independent contractor\" OR \"small supplier\") AND (\"late payment\" OR \"payment delay\" OR \"overdue invoice\" OR \"trade credit\" OR nonpayment)",
+              "purpose": "support",
+              "question_ids": [
+                "Q1",
+                "Q2",
+                "Q5"
+              ]
+            },
+            {
+              "route": "openalex",
+              "query": "(freelance* OR \"self-employed\" OR \"sole trader\" OR \"small firm\") AND (\"payment reminder\" OR \"credit control\" OR \"debt collection\" OR dunning OR \"late fee\" OR \"payment terms\")",
+              "purpose": "support",
+              "question_ids": [
+                "Q1",
+                "Q3",
+                "Q4"
+              ]
+            },
+            {
+              "route": "openalex",
+              "query": "(\"late payment\" OR \"payment terms\" OR \"credit control\") AND (\"customer relationship\" OR \"relationship damage\" OR \"customer retention\" OR \"supplier power\") AND (\"small firm\" OR freelance* OR \"self-employed\")",
+              "purpose": "counter",
+              "question_ids": [
+                "Q1",
+                "Q3",
+                "Q4"
+              ]
+            },
+            {
+              "route": "pubmed",
+              "query": "(freelance*[tiab] OR \"self-employed\"[tiab] OR \"Self Employment\"[MeSH]) AND (\"late payment\"[tiab] OR nonpayment[tiab] OR \"unpaid invoice*\"[tiab] OR \"payment delay*\"[tiab])",
+              "purpose": "support",
+              "question_ids": [
+                "Q2",
+                "Q5"
+              ]
+            },
+            {
+              "route": "pubmed",
+              "query": "(freelance*[tiab] OR \"self-employed\"[tiab] OR \"independent contractor*\"[tiab]) AND (\"payment terms\"[tiab] OR invoic*[tiab] OR \"payment reminder*\"[tiab] OR \"debt collection\"[tiab])",
+              "purpose": "counter",
+              "question_ids": [
+                "Q1",
+                "Q3"
+              ]
+            },
+            {
+              "route": "europepmc",
+              "query": "(TITLE_ABS:\"late payment\" OR TITLE_ABS:\"payment delay\" OR TITLE_ABS:nonpayment OR TITLE_ABS:\"overdue invoice\") AND (TITLE_ABS:freelance* OR TITLE_ABS:\"self-employed\" OR TITLE_ABS:\"small business\" OR TITLE_ABS:\"sole trader\")",
+              "purpose": "support",
+              "question_ids": [
+                "Q1",
+                "Q2",
+                "Q4"
+              ]
+            },
+            {
+              "route": "europepmc",
+              "query": "(TITLE_ABS:\"payment terms\" OR TITLE_ABS:invoic* OR TITLE_ABS:\"credit control\") AND (TITLE_ABS:freelance* OR TITLE_ABS:\"self-employed\") AND (TITLE_ABS:\"no effect\" OR TITLE_ABS:ineffective OR TITLE_ABS:\"client loss\" OR TITLE_ABS:\"lost client\")",
+              "purpose": "counter",
+              "question_ids": [
+                "Q1",
+                "Q3"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "freelancer client not paying invoice what to do accountant",
+              "purpose": "support",
+              "question_ids": [
+                "Q3",
+                "Q4"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "how to chase late invoices politely freelance payment reminder email",
+              "purpose": "support",
+              "question_ids": [
+                "Q3"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "freelance contract payment terms deposit net 30 late fee explained",
+              "purpose": "support",
+              "question_ids": [
+                "Q1"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "freelancer invoicing mistakes beginners make getting paid",
+              "purpose": "support",
+              "question_ids": [
+                "Q5"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "client ghosting unpaid invoice freelancer letter before action small claims",
+              "purpose": "support",
+              "question_ids": [
+                "Q4"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "red flags client will pay late freelancer warning signs",
+              "purpose": "support",
+              "question_ids": [
+                "Q2"
+              ]
+            },
+            {
+              "route": "youtube",
+              "query": "late fees chasing clients ruined relationship freelancer lost client over invoice",
+              "purpose": "counter",
+              "question_ids": [
+                "Q3",
+                "Q4"
+              ]
+            },
+            {
+              "route": "web",
+              "query": "freelancers union late payment survey Freelance Isn't Free",
+              "purpose": "support",
+              "question_ids": [
+                "Q5"
+              ]
+            },
+            {
+              "route": "web",
+              "query": "gov.uk late payment of commercial debt guidance small businesses statutory interest",
+              "purpose": "support",
+              "question_ids": [
+                "Q1",
+                "Q4"
+              ]
+            },
+            {
+              "route": "web",
+              "query": "how to chase late invoice payment freelancer reminder schedule unresponsive client",
+              "purpose": "support",
+              "question_ids": [
+                "Q3",
+                "Q4"
+              ]
+            },
+            {
+              "route": "web",
+              "query": "late payment small businesses cause study trade credit payment delays peer-reviewed",
+              "purpose": "support",
+              "question_ids": [
+                "Q2"
+              ]
+            },
+            {
+              "route": "web",
+              "query": "Freelance Isn't Free Act New York written contract 30 days payment text",
+              "purpose": "support",
+              "question_ids": [
+                "Q1"
+              ]
+            },
+            {
+              "route": "web",
+              "query": "freelancer chasing unpaid invoice accountant YouTube late paying clients",
+              "purpose": "support",
+              "question_ids": [
+                "Q3",
+                "Q4"
+              ]
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "title": "IPSE: Why clients pay late and what you can actually do about it (Fred Hicks, 15 May 2025)",
+              "url": "https://www.ipse.co.uk/articles/why-freelancers-dont-get-paid-and-what-you-can-actually-do-about-it",
+              "kind": "web_page",
+              "publisher": "IPSE (Association of Independent Professionals and the Self-Employed)",
+              "found_via": "web search: freelancer chasing unpaid invoice accountant YouTube late paying clients",
+              "question_ids": [
+                "Q1",
+                "Q2",
+                "Q3",
+                "Q4"
+              ],
+              "why": "Professional body advice on payment terms wording (net 30 EOM, what counts as completed), risks, a reminder cadence of 1 week and 2 weeks, and escalation."
+            },
+            {
+              "title": "IPSE: Late payment guide",
+              "url": "https://www.ipse.co.uk/member-benefits/ipse-advice/financial-wellbeing/late-payment-guide.html",
+              "kind": "guideline",
+              "publisher": "IPSE",
+              "found_via": "web search: freelancer chasing unpaid invoice accountant YouTube late paying clients",
+              "question_ids": [
+                "Q3",
+                "Q4"
+              ],
+              "why": "Staged process from prevention to reminders to letter before claim to small claims for debts under £10,000. UK-specific."
+            },
+            {
+              "title": "Sage Advice: Your client still hasn't paid your freelance invoice. Now what?",
+              "url": "https://www.sage.com/en-gb/blog/?p=32716",
+              "kind": "web_page",
+              "publisher": "Sage (accounting software vendor)",
+              "found_via": "web search: how to chase late invoice payment freelancer reminder schedule unresponsive client",
+              "question_ids": [
+                "Q3",
+                "Q4",
+                "Q5"
+              ],
+              "why": "Three-message sequence, record keeping, a written payment plan, and when to escalate. Vendor with an interest in selling software."
+            },
+            {
+              "title": "GOV.UK: Charging interest on late commercial debt",
+              "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt",
+              "kind": "guideline",
+              "publisher": "UK Government (GOV.UK)",
+              "found_via": "web search: gov.uk late payment of commercial debt guidance small businesses statutory interest",
+              "question_ids": [
+                "Q1",
+                "Q4"
+              ],
+              "why": "Primary source on statutory interest (8% over base rate). A contract rate overrides it, and added interest needs a new invoice. It does not cover fixed compensation."
+            },
+            {
+              "title": "UK Small Business Commissioner: Interest calculator guidance",
+              "url": "https://www.smallbusinesscommissioner.gov.uk/interest-calculator-guidance-page/",
+              "kind": "guideline",
+              "publisher": "Office of the Small Business Commissioner (UK)",
+              "found_via": "web search: gov.uk late payment of commercial debt guidance small businesses statutory interest",
+              "question_ids": [
+                "Q1",
+                "Q4"
+              ],
+              "why": "Official guidance on interest and fixed compensation claims, the 6-year limit, and invoicing for interest."
+            },
+            {
+              "title": "Freelancers Union blog: The costs of nonpayment (Sara Horowitz, Dec 2015)",
+              "url": "https://blog.freelancersunion.org/2015/12/10/costs-nonpayment/",
+              "kind": "web_page",
+              "publisher": "Freelancers Union",
+              "found_via": "web search: Freelancers Union late payment survey Freelance Isn't Free",
+              "question_ids": [
+                "Q5"
+              ],
+              "why": "Summarises a survey of over 5,000 US freelancers: 71% had trouble collecting at least once, and losses averaged about $6,000 a year. Union with an advocacy interest, and the date is old."
+            },
+            {
+              "title": "Remote: Reversing late payment culture (Rachel Mantock, Feb 2025)",
+              "url": "https://remote.com/blog/contractor-management/reversing-late-payment-culture",
+              "kind": "web_page",
+              "publisher": "Remote (contractor payments vendor)",
+              "found_via": "web search: Freelancers Union late payment survey Freelance Isn't Free",
+              "question_ids": [
+                "Q5"
+              ],
+              "why": "Cites Remote's 2025 report: 85% of freelancers are paid late at least sometimes. Vendor with a vested interest and secondhand data."
+            },
+            {
+              "title": "NY Governor: Governor Hochul signs legislation to protect the rights of freelance workers",
+              "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protect-rights-freelance-workers",
+              "kind": "web_page",
+              "publisher": "Office of the Governor of New York",
+              "found_via": "web search: Freelance Isn't Free Act New York written contract 30 days payment text",
+              "question_ids": [
+                "Q1"
+              ],
+              "why": "Official summary of the written contract and timely payment rights (work of $800 or more). The statute text itself was not opened."
+            },
+            {
+              "title": "Late payments research: understanding variations in payment performance and practices across business sectors and sizes",
+              "url": "https://assets.publishing.service.gov.uk/media/66eb01e7ba4b4b3f945016c8/late-payments-research-understanding-variations-in-payment-performance-and-practices-across-business-sectors-and-sizes.pdf",
+              "kind": "paper",
+              "publisher": "UK Department for Business and Trade (2024)",
+              "found_via": "web search: late payment small businesses cause study trade credit payment delays peer-reviewed",
+              "question_ids": [
+                "Q2"
+              ],
+              "why": "Government research on payment behaviour by sector and size. Only metadata could be read (the PDF was binary), so the findings are unverified and the text needs a script to extract it."
+            }
+          ]
+        ],
+        [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4",
+          "Q3",
+          "Q4",
+          "Q3",
+          "Q4",
+          "Q5",
+          "Q1",
+          "Q4",
+          "Q1",
+          "Q4",
+          "Q5",
+          "Q5",
+          "Q1",
+          "Q2"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "freelancer-late-payment": true
+  }
+}
