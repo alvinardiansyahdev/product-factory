@@ -147,14 +147,17 @@ async function execSteps(steps: Step[], prefix: string, scope: Scope, ctx: Ctx):
 }
 
 function writeInputs(dir: string, inputs: Record<string, string>, scope: Scope): Record<string, unknown> {
-  const values: Record<string, unknown> = {};
-  for (const [file, ref] of Object.entries(inputs)) {
-    const value = resolveRef(ref, scope);
-    values[file] = value;
+  const values = Object.fromEntries(Object.entries(inputs).map(([file, ref]) => [file, resolveRef(ref, scope)]));
+  materializeInputs(dir, values);
+  return values;
+}
+
+// Writes step inputs into a step dir: JSON for `.json`, text for other names, a folder for `name/`.
+export function materializeInputs(dir: string, values: Record<string, unknown>): void {
+  for (const [file, value] of Object.entries(values)) {
     if (file.endsWith("/")) writeDirInput(join(dir, file), value, file);
     else writeFileSync(join(dir, file), typeof value === "string" && !file.endsWith(".json") ? value : `${JSON.stringify(value, null, 2)}\n`);
   }
-  return values;
 }
 
 // An input named `name/` is a folder: its value maps plain file names to text contents.

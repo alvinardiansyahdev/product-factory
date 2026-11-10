@@ -10,11 +10,16 @@
 //   pf toolbox promote <agent>/<tool>[@vN] [--root <dir>]
 //   pf sources search | youtube | transcript | fulltext | pdf | web | html | trends | list  (src/sources/cli.ts)
 //   pf forge grep | quote | vet | lint | trace | verify  (src/forge/cli.ts)
+//   pf eval <agent> [--case <id>] [--repeat <n>]
 import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { depsFor as loadDeps, spawnDriver } from "./core/driver.ts";
+import { claudeInvoker } from "./core/agent-call.ts";
+import { runEval, saveReport } from "./core/eval.ts";
+import { forgeEvalChecks, forgeInputResolver } from "./forge/evals.ts";
+import { OUTPUT_SCHEMAS } from "./schemas/registry.ts";
 import { decideGate, rerunFrom, resumeRun, startRun, type RunnerDeps } from "./core/runner.ts";
 import { RunStore } from "./core/state.ts";
 import { forgeCli } from "./forge/cli.ts";
@@ -54,6 +59,8 @@ async function main(): Promise<void> {
       note: { type: "string" },
       "allow-drift": { type: "boolean" },
       detach: { type: "boolean" },
+      case: { type: "string" },
+      repeat: { type: "string" },
     },
   });
   const [command, a, b] = positionals;
@@ -101,6 +108,20 @@ async function main(): Promise<void> {
       if (!a || !b) throw new Error("usage: pf rerun <runId> <stepPath>");
       console.log(`reset: ${rerunFrom({ workspace }, a, b).join(", ")}\ncontinue with: pf resume ${a}`);
       return;
+    case "eval": {
+      if (!a) throw new Error("usage: pf eval <agent> [--case <id>] [--repeat <n>]");
+      const report = await runEval(
+        a,
+        { root: repo, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(repo, workspace), checks: forgeEvalChecks },
+        { ...(values.case ? { caseId: values.case } : {}), ...(values.repeat ? { repeat: Number(values.repeat) } : {}) },
+      );
+      for (const r of report.runs) console.log(`${r.pass ? "PASS" : "FAIL"} ${r.case_id}#${r.repeat}${r.failures.map((f) => `\n  - ${f}`).join("")}`);
+      const unstable = Object.entries(report.stable).filter(([, ok]) => !ok).map(([id]) => id);
+      console.log(`\n${a} on ${report.model}: ${Math.round(report.pass_rate * 100)}% of ${report.runs.length} runs passed${unstable.length ? `; unstable: ${unstable.join(", ")}` : ""}`);
+      console.log(`saved ${saveReport(repo, report)}`);
+      if (report.pass_rate < 1) process.exitCode = 1;
+      return;
+    }
     case "toolbox": {
       const root = resolve(values.root ?? repo);
       const out =

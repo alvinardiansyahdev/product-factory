@@ -132,7 +132,7 @@ Findings:
 - [x] `flows/flow-s.yaml`: scope → gate → discover → gather (script) → vet → Source Pack gate → extract → verbatim check (script) → draft → render + bar (script) → audit → owner review gate → publish (script); end-to-end test with fake agents and network. Pilot input: `flows/flow-s.evidence-tiers.json`
 - [x] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`; T5 Sources never count as backing
 - [x] Playbook trace lint: every Procedure step cites rules of Skills the agent owns, or `[HOUSE]`
-- [ ] Eval harness `pf eval <agent>`; results by date, model, and content hashes
+- [x] Eval harness `pf eval <agent> [--case] [--repeat n]`; results in `evals/<agent>/results/<date>-<model>-<hash>.json` with content hashes and per-case stability. Cases for all six forge agents built by `evals/forge-build.ts` from gen-0 Skills and the PubMed tiering set: skill-auditor has 10 seeded flaws (swapped evidence, overstated numbers, hidden qualifying items), source-vetter 24 PubMed-labelled tiers. Not yet run against the real models
 - [ ] Labelling screen for user ground truth
 - [ ] **Acceptance**: pilot skill `evidence-tiers` forged end to end, meets the sourcing bar, its evals pass, user approved
 

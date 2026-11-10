@@ -1,0 +1,89 @@
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { z } from "zod";
+import type { EvalCheck, InputResolver } from "../core/eval.ts";
+import { KnowledgeItems, SkillDraft } from "../schemas/forge.ts";
+import { Source, type TextSegment } from "../sources/model.ts";
+import { renderSourceText } from "./flow-s.ts";
+import { findQuote, KnowledgeItem, skillRegistry } from "./skillpack.ts";
+
+// Eval inputs can point at a gen-0 Skill's files instead of copying them into the case:
+//   {"$file": "path/in/repo.json"}                       the parsed file
+//   {"$pack": {"skill": "x", "ids": ["S001"]}}           those Sources from skills/x/source-pack.json
+//   {"$texts": {"skill": "x", "ids": ["S001"]}}          their stored texts as source-texts/ files
+//   {"$knowledge": {"skill": "x", "ids": ["K001"]}}      those Knowledge Items from skills/x/knowledge.json
+// Stored texts live in workspace/forge/<skill>/text (not in git); a case needing a missing text fails loudly.
+const Pick = z.strictObject({ skill: z.string(), ids: z.array(z.string()).optional() });
+
+export function forgeInputResolver(root: string, workspace: string): InputResolver {
+  const pick = <T extends { id: string }>(xs: T[], ids?: string[]) => (ids ? ids.map((id) => xs.find((x) => x.id === id) ?? missing(id)) : xs);
+  const missing = (id: string): never => {
+    throw new Error(`eval input refers to unknown id ${id}`);
+  };
+  return (value) => {
+    if (value === null || typeof value !== "object" || Array.isArray(value)) return value;
+    const v = value as Record<string, unknown>;
+    if ("$file" in v) {
+      const text = readFileSync(join(root, String(v.$file)), "utf8");
+      return String(v.$file).endsWith(".json") ? JSON.parse(text) : text;
+    }
+    if ("$pack" in v) {
+      const p = Pick.parse(v.$pack);
+      const pack = z.array(Source).parse(JSON.parse(readFileSync(join(root, "skills", p.skill, "source-pack.json"), "utf8")));
+      return pick(pack, p.ids);
+    }
+    if ("$knowledge" in v) {
+      const p = Pick.parse(v.$knowledge);
+      const items = z.array(KnowledgeItem).parse(JSON.parse(readFileSync(join(root, "skills", p.skill, "knowledge.json"), "utf8")));
+      return pick(items, p.ids);
+    }
+    if ("$texts" in v) {
+      const p = Pick.parse(v.$texts);
+      const reg = skillRegistry(root, workspace, p.skill);
+      const ids = p.ids ?? reg.list().filter((s) => !s.excluded_reason).map((s) => s.id);
+      return Object.fromEntries(
+        ids.map((id) => {
+          const s = reg.get(id) ?? missing(id);
+          const t = reg.text(id);
+          if (!t) throw new Error(`no stored text for ${p.skill} ${id} under ${join(workspace, "forge", p.skill, "text")}`);
+          return [`${id}.md`, renderSourceText(s, t)];
+        }),
+      );
+    }
+    return value;
+  };
+}
+
+// Reads the `[locator] text` lines written by renderSourceText back into segments.
+export function segmentsFromRendered(md: string): TextSegment[] {
+  return [...md.matchAll(/^\[([^\]\n]+)\] (.*)$/gm)].map((m) => ({ locator: m[1]!, text: m[2]! }));
+}
+
+export const forgeEvalChecks: Record<string, EvalCheck> = {
+  // Every extracted quote is in the Source text it names.
+  verbatim_quotes: (result, inputs) => {
+    const r = KnowledgeItems.safeParse(result);
+    if (!r.success) return ["result is not KnowledgeItems"];
+    const texts = (inputs["source-texts/"] ?? {}) as Record<string, string>;
+    return r.data.items.flatMap((k, i) => {
+      const md = texts[`${k.source_id}.md`];
+      if (!md) return [`items[${i}] names ${k.source_id}, which is not in source-texts/`];
+      return findQuote(segmentsFromRendered(md), k.quote) ? [] : [`items[${i}] quote not found verbatim in ${k.source_id}: "${k.quote.slice(0, 80)}"`];
+    });
+  },
+  // Every untagged rule cites two Knowledge Items from two different T1-T4 Sources.
+  rules_backed: (result, inputs) => {
+    const r = SkillDraft.safeParse(result);
+    if (!r.success) return ["result is not a SkillDraft"];
+    const items = new Map(z.array(KnowledgeItem.extend({ question_ids: z.array(z.string()).optional() })).parse(inputs["knowledge-items.json"]).map((k) => [k.id, k]));
+    const tiers = new Map(z.array(Source).parse(inputs["source-pack.json"]).map((s) => [s.id, s.tier.tier]));
+    return r.data.rules.flatMap((rule) => {
+      if (rule.tags.length) return [];
+      const unknown = rule.evidence.filter((id) => !items.has(id));
+      const sources = new Set(rule.evidence.flatMap((id) => items.get(id)?.source_id ?? []).filter((s) => tiers.get(s) !== "T5"));
+      return [...unknown.map((id) => `${rule.id} cites unknown item ${id}`), ...(sources.size < 2 ? [`${rule.id} is backed by ${sources.size} T1-T4 Source(s)`] : [])];
+    });
+  },
+};
+
+export const hasStoredTexts = (workspace: string, skill: string) => existsSync(join(workspace, "forge", skill, "text"));
