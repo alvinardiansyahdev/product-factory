@@ -102,7 +102,7 @@ export class RunStore {
     return readJson(join(this.dir, "run.json"), RunRecord);
   }
 
-  updateRun(patch: Partial<Pick<RunRecord, "state" | "error" | "resume_after">>): void {
+  updateRun(patch: Partial<Pick<RunRecord, "state" | "error" | "resume_after" | "pins">>): void {
     const next: Record<string, unknown> = { ...this.run(), ...patch, updated_at: now() };
     for (const key of ["error", "resume_after"] as const) if (patch[key] === undefined && key in patch) delete next[key];
     writeJsonAtomic(join(this.dir, "run.json"), next);

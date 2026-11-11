@@ -163,6 +163,15 @@ describe("runner", () => {
     appendFileSync(join(root, "skills", "toy-plain-summary", "SKILL.md"), "\nA new rule. [HOUSE]\n");
     await expect(resumeRun(runId, deps())).rejects.toThrow(/skills\/toy-plain-summary\/SKILL.md/);
   });
+
+  it("pins the new versions once a drift is allowed, so the next resume needs no flag", async () => {
+    script = [{ kind: "ok", output: good }];
+    const runId = startRun(flowPath(), { text: TEXT }, deps());
+    appendFileSync(join(root, "skills", "toy-plain-summary", "SKILL.md"), "\nA new rule. [HOUSE]\n");
+    expect(await resumeRun(runId, deps(), { allowDrift: true })).toBe("waiting_for_gate");
+    decideGate(deps(), runId, "approve", { approve: true });
+    expect(await resumeRun(runId, deps())).toBe("done");
+  });
 });
 
 describe("validateFlow", () => {

@@ -109,7 +109,8 @@ export async function resumeRun(runId: string, deps: RunnerDeps, opts: { allowDr
   }
   const release = store.acquireLock();
   try {
-    store.updateRun({ state: "running", error: undefined, resume_after: undefined });
+    // An accepted drift becomes the new pin, so later resumes (e.g. after a gate) need no flag.
+    store.updateRun({ state: "running", error: undefined, resume_after: undefined, ...(drift.length ? { pins } : {}) });
     const skills = loadSkills(deps.root);
     const scope: Scope = { input: run.input, outputs: new Map() };
     try {

@@ -174,10 +174,10 @@ describe("forgeGather carry_sources_from", () => {
   it("carries the vetted Sources and texts of an earlier forge run into a new pack", async () => {
     let t = 0;
     const env = { root, workspace, http: () => http, keys: () => ({ contactEmail: "test@example.org" }), transcript, now: () => new Date(Date.UTC(2026, 10, 10, 0, 0, t++)) };
-    const g = forgeScripts(env).forgeGather;
+    const g = forgeScripts(env).forgeGather!;
     const cand = (urls: string[]) => ({ queries: [], candidates: urls.map((url) => ({ title: url, url, kind: "web_page", publisher: null, found_via: "web", question_ids: ["Q1"], why: "x" })), owner_requests: [], gaps: [] });
     const first = (await g({ "skill-scope.json": scope, "source-candidates.json": cand([pages[0]!.url, pages[1]!.url]) })) as { work_dir: string };
-    forgeScripts(env).forgeApplyVetting({ "work.json": first.work_dir, "vetted-source-pack.json": { decisions: [{ source_id: "S002", decision: "exclude", tier: "T5", who: "x", lateral_check: "x", conflicts: null, recency: null, reason: "off topic" }], gaps: [] } });
+    forgeScripts(env).forgeApplyVetting!({ "work.json": first.work_dir, "vetted-source-pack.json": { decisions: [{ source_id: "S002", decision: "exclude", tier: "T5", who: "x", lateral_check: "x", conflicts: null, recency: null, reason: "off topic" }], gaps: [] } });
     const name = first.work_dir.split("/").pop()!;
     const second = (await g({ "skill-request.json": { carry_sources_from: [name, "missing-run"] }, "skill-scope.json": scope, "source-candidates.json": cand([pages[2]!.url, pages[0]!.url]) })) as {
       pack: { title: string; found_via: string[] }[];
