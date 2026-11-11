@@ -1,6 +1,6 @@
 ---
 name: skill-scoping
-status: draft
+status: approved
 generation: 0
 summary: Turning a Skill request into the questions a practitioner must answer
 source_directions: Knowledge-elicitation and cognitive task analysis literature

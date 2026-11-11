@@ -1,6 +1,6 @@
 ---
 name: skill-auditing
-status: draft
+status: approved
 generation: 0
 summary: Auditing a Skill draft for traceability and cherry-picking
 source_directions: Systematic-review appraisal (AMSTAR 2); fact-checking methods

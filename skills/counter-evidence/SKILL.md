@@ -1,6 +1,6 @@
 ---
 name: counter-evidence
-status: draft
+status: approved
 generation: 0
 summary: Searching for and reporting contradicting evidence
 source_directions: Cochrane Handbook; PRISMA 2020; AMSTAR 2

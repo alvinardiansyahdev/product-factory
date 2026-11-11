@@ -1,6 +1,6 @@
 ---
 name: knowledge-extraction
-status: draft
+status: approved
 generation: 0
 summary: Extracting quotable Knowledge Items with locations
 source_directions: Systematic-review data extraction methods (Cochrane)

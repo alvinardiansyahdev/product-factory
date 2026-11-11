@@ -13,6 +13,9 @@ inputs:
   - skill-scope.json
   - knowledge-items.json
   - source-pack.json
+optional_inputs:
+  - skill-draft.json
+  - skill-audit.json
 output_schema: SkillDraft
 never:
   - Write a rule without two Knowledge Items or a [USER]/[HOUSE] tag.
@@ -28,3 +31,8 @@ from Knowledge Items; you add nothing from memory except Product Factory convent
 `[HOUSE]`. Write for a capable agent: short, specific, the most important rules first. Where
 Sources disagree, say so and say which way we go and why. Leave a gap visible rather than fill
 it.
+
+When skill-draft.json and skill-audit.json are given, you are revising your earlier draft. Fix
+every critical flaw and every rule the audit rated unsupported, overstated, cherry_picked or
+misquoted, using only the Knowledge Items; drop a rule you cannot back. Keep traced rules as they
+are. Address each weakness or say in the rule why it stands.

@@ -1,6 +1,8 @@
 import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
+import { loadAgents, skillFromMarkdown, type Skill } from "../core/agents.ts";
+import { latestReport, scoreReport, type EvalReport } from "../core/eval.ts";
 import { parseFrontmatter } from "../core/frontmatter.ts";
 import type { CheckFn, ScriptFn } from "../core/registry.ts";
 import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "../schemas/forge.ts";
@@ -11,7 +13,7 @@ import type { Http } from "../sources/http.ts";
 import type { Source, SourceText } from "../sources/model.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { checkSourcingBar, renderTrace, type BarReport } from "./lint.ts";
-import { findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
+import { evalFixtureDir, evalFixtureTextDir, findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
 
 // Flow S scripts. Agents judge and write; these do everything that must be exact: running
 // queries, fetching texts, assigning ids, checking quotes verbatim, rendering, publishing.
@@ -24,6 +26,14 @@ export type ForgeEnv = {
   keys?: () => SourceKeys;
   transcript?: (id: string) => Promise<Transcript>;
   now?: () => Date;
+  // Runs an agent's eval cases with the given Skills in place of the published ones.
+  evalAgent?: (agent: string, skills: Record<string, Skill>) => Promise<EvalReport>;
+};
+
+export type DraftEval = {
+  eval_verdict: string;
+  worse: boolean;
+  agents: { agent: string; passed: number; total: number; published: { passed: number; total: number } | null; failures: string[] }[];
 };
 
 const PER_QUERY = { scholarly: 8, youtube: 4 } as const;
@@ -124,10 +134,33 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       }
       for (const c of found.candidates) {
         try {
-          if (c.kind === "video") await addTranscript(reg, youtubeId(c.url), transcript);
+          // A course or webinar page is labelled video by the scout but is read as a web page.
+          const video = c.kind === "video" ? (() => { try { return youtubeId(c.url); } catch { return undefined; } })() : undefined;
+          if (video) await addTranscript(reg, video, transcript);
+          else if (c.kind === "video") await addWebPage(http(), reg, c.url, "web_page", `scout: ${c.found_via}`);
           else await addWebPage(http(), reg, c.url, c.kind as WebKind, `scout: ${c.found_via}`);
         } catch (e) {
           errors.push(`${c.url}: ${err(e)}`);
+        }
+      }
+      // Owner option: carry the vetted Sources (with their texts) of earlier forge runs of
+      // this Skill, so a redone discovery adds to a pack instead of replacing it.
+      const request = (inputs["skill-request.json"] ?? {}) as { carry_sources_from?: string[] };
+      let carried = 0;
+      for (const name of request.carry_sources_from ?? []) {
+        const dir = join(env.workspace, "forge-runs", scope.skill, name);
+        if (!existsSync(join(dir, "source-pack.json"))) {
+          errors.push(`carry ${name}: no forge run with that name for ${scope.skill}`);
+          continue;
+        }
+        const old = registryAt(dir);
+        for (const s of old.list()) {
+          const t = old.text(s.id);
+          if (s.excluded_reason || !t) continue;
+          const { id: _id, tier: _tier, excluded_reason: _x, found_via, ...rest } = s;
+          const r = reg.add({ ...rest, found_via: `carried from forge run ${name} (${found_via.join("; ")})` });
+          if (!reg.text(r.id)) reg.saveText({ ...t, source_id: r.id });
+          carried++;
         }
       }
       reg.save();
@@ -142,7 +175,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       }
       reg.save();
       writeFileSync(join(work, "gather-errors.json"), `${JSON.stringify(errors, null, 2)}\n`);
-      return { work_dir: work, ...packView(reg), registered: reg.list().length, errors };
+      return { work_dir: work, ...packView(reg), registered: reg.list().length, carried, errors };
     },
 
     // Writes the vetter's tiers and exclusions into the run's registry; summarises coverage
@@ -226,26 +259,65 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       return { work_dir: work, skill: scope.skill, markdown, bar };
     },
 
+    // Scores the draft on the eval cases of every agent that uses the Skill, next to the
+    // published Skill's last score. The audit checks tracing; this checks the Skill still works.
+    forgeEvalDraft: async (inputs): Promise<DraftEval> => {
+      const rendered = inputs["rendered.json"] as { work_dir: string; skill: string; markdown: string };
+      const users = loadAgents(env.root).filter((a) => a.contract.skills.includes(rendered.skill) && existsSync(join(env.root, "evals", a.contract.name, "cases.jsonl")));
+      if (!env.evalAgent || !users.length) return { eval_verdict: "NOT RUN: no agent with eval cases uses this Skill", worse: false, agents: [] };
+      const draft = skillFromMarkdown(rendered.markdown, rendered.work_dir);
+      const agents: DraftEval["agents"] = [];
+      for (const a of users) {
+        const name = a.contract.name;
+        const report = await env.evalAgent(name, { [rendered.skill]: draft });
+        const failures = report.runs.flatMap((r) => r.failures.map((f) => `${r.case_id}: ${f}`));
+        const broken = failures.find((f) => f.includes("agent call failed"));
+        if (broken) throw new Error(`eval of ${name} did not finish; ${broken}`);
+        writeFileSync(join(rendered.work_dir, `eval-${name}.json`), `${JSON.stringify(report, null, 2)}\n`);
+        const base = latestReport(env.root, a);
+        agents.push({ agent: name, ...scoreReport(report), published: base ? scoreReport(base) : null, failures: failures.slice(0, 30) });
+      }
+      const rate = (s: { passed: number; total: number }) => (s.total ? s.passed / s.total : 0);
+      const worse = agents.some((a) => a.published && rate(a) < rate(a.published));
+      const line = agents.map((a) => `${a.agent} ${a.passed}/${a.total} (published: ${a.published ? `${a.published.passed}/${a.published.total}` : "no saved eval"})`).join("; ");
+      return { eval_verdict: `${worse ? "WORSE" : agents.every((a) => a.published) ? "NOT WORSE" : "NO BASELINE"}: ${line}`, worse, agents };
+    },
+
     // What the owner sees at the final gate.
     forgeReviewBundle: (inputs) => {
       const rendered = inputs["rendered.json"] as { skill: string; markdown: string; bar: BarReport };
       const audit = SkillAudit.parse(inputs["audit.json"]);
-      return { skill: rendered.skill, markdown: rendered.markdown, bar: rendered.bar, audit };
+      const first = inputs["first-audit.json"] ? SkillAudit.parse(inputs["first-audit.json"]) : undefined;
+      const flaws = audit.critical_flaws.length;
+      const auditor_verdict = `${audit.verdict.toUpperCase()}: ${flaws} critical flaw${flaws === 1 ? "" : "s"}, ${audit.rules.filter((r) => !["traced", "house"].includes(r.verdict)).length} of ${audit.rules.length} rules not fully backed${first ? ` (first draft: ${first.verdict}, ${first.critical_flaws.length} critical)` : ""}`;
+      const evals = inputs["eval.json"] as DraftEval | undefined;
+      return { auditor_verdict, ...(evals ? { eval_verdict: evals.eval_verdict } : {}), skill: rendered.skill, bar: rendered.bar, audit, ...(evals ? { evals } : {}), markdown: rendered.markdown };
     },
 
     // After owner approval: replaces the Skill in skills/<skill>/ and its stored texts.
     forgePublish: (inputs) => {
       const work = String(inputs["work.json"]);
-      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string } };
+      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string }; evals?: DraftEval };
+      const decision = inputs["decision.json"] as { note?: string | null } | undefined;
+      if (review.audit.verdict === "reject" && !decision?.note?.trim())
+        throw new Error("not published; the auditor rejected this draft. Reject the gate, or approve with a note saying why you accept it");
+      if (review.evals?.worse && !decision?.note?.trim())
+        throw new Error(`not published; the draft scores worse than the published Skill (${review.evals.eval_verdict}). Reject the gate, or approve with a note saying why you accept it`);
       const { bar, trace } = barFor(work, review.skill, review.markdown);
       if (bar.problems.length) throw new Error(`not published; the sourcing bar fails:\n- ${bar.problems.join("\n- ")}`);
       const dir = join(env.root, "skills", review.skill);
+      const texts = forgeTextDir(env.workspace, review.skill);
+      const frozen = evalFixtureDir(env.root, review.skill);
+      if (existsSync(join(dir, "source-pack.json")) && !existsSync(frozen)) {
+        mkdirSync(frozen, { recursive: true });
+        for (const f of ["source-pack.json", "knowledge.json"]) if (existsSync(join(dir, f))) cpSync(join(dir, f), join(frozen, f));
+        if (existsSync(texts)) cpSync(texts, evalFixtureTextDir(env.workspace, review.skill), { recursive: true });
+      }
       mkdirSync(dir, { recursive: true });
       writeFileSync(join(dir, "SKILL.md"), review.markdown);
       writeFileSync(join(dir, "trace.md"), trace);
       cpSync(join(work, "knowledge.json"), join(dir, "knowledge.json"));
       cpSync(join(work, "source-pack.json"), join(dir, "source-pack.json"));
-      const texts = forgeTextDir(env.workspace, review.skill);
       if (existsSync(texts)) renameSync(texts, `${texts}.before-${now().toISOString().replace(/[:.]/g, "-")}`);
       mkdirSync(join(texts, ".."), { recursive: true });
       cpSync(join(work, "text"), texts, { recursive: true });

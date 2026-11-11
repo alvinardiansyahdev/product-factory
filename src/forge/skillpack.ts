@@ -58,6 +58,18 @@ export function skillRegistry(root: string, workspace: string, skill: string): S
   return new SourceRegistry(join(root, "skills", skill), { file: "source-pack.json", textDir: forgeTextDir(workspace, skill) });
 }
 
+// Eval cases name Sources and Knowledge Items of a Skill by id. A new generation reuses those ids
+// for other content, so the generation the cases were written against is frozen here on publish.
+export const evalFixtureDir = (root: string, skill: string) => join(root, "evals", "fixtures", skill);
+export const evalFixtureTextDir = (workspace: string, skill: string) => join(workspace, "eval-fixtures", skill, "text");
+
+// Where eval cases read a Skill's pack from: the frozen generation if there is one, else the published Skill.
+export function evalPack(root: string, workspace: string, skill: string): { dir: string; registry: SourceRegistry } {
+  const frozen = evalFixtureDir(root, skill);
+  if (!existsSync(join(frozen, "source-pack.json"))) return { dir: join(root, "skills", skill), registry: skillRegistry(root, workspace, skill) };
+  return { dir: frozen, registry: new SourceRegistry(frozen, { file: "source-pack.json", textDir: evalFixtureTextDir(workspace, skill) }) };
+}
+
 export function loadKnowledge(skillDir: string): KnowledgeItem[] {
   const f = join(skillDir, "knowledge.json");
   return existsSync(f) ? z.array(KnowledgeItem).parse(JSON.parse(readFileSync(f, "utf8"))) : [];

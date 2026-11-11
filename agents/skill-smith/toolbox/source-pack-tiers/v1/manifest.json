@@ -1,0 +1,31 @@
+{
+  "name": "source-pack-tiers",
+  "version": 1,
+  "purpose": "List id, tier, kind and title of every Source in a source-pack JSON file.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "path"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "created_by": "skill-smith",
+  "created_at": "2026-11-11T03:54:46.687Z",
+  "why_not_existing": ""
+}

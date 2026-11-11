@@ -1,6 +1,6 @@
 ---
 name: source-vetting
-status: draft
+status: approved
 generation: 0
 summary: Judging credibility, recency, and conflicts of interest
 source_directions: Information-literacy research; lateral reading; CRAAP-style criteria research

@@ -1,0 +1,137 @@
+{
+  "agent": "skill-auditor",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-11T09:07:34.850Z",
+  "hashes": {
+    "agents/skill-auditor/agent.md": "758834248392",
+    "agents/skill-auditor/playbook.md": "17be9a250878",
+    "skills/skill-auditing/SKILL.md": "3b5ca4000338",
+    "skills/evidence-tiers/SKILL.md": "377b1f92accc"
+  },
+  "cases": 3,
+  "runs": [
+    {
+      "case_id": "source-citation-seeded",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "critical_flaws",
+        "rules",
+        "verdict",
+        "weaknesses"
+      ],
+      "observed": [
+        [
+          "unsupported"
+        ],
+        [
+          "misquoted"
+        ],
+        [
+          "unsupported"
+        ],
+        [
+          "misquoted"
+        ],
+        [
+          "traced"
+        ],
+        [
+          "reject"
+        ]
+      ]
+    },
+    {
+      "case_id": "query-design-seeded",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "critical_flaws",
+        "rules",
+        "verdict",
+        "weaknesses"
+      ],
+      "observed": [
+        [
+          "overstated"
+        ],
+        [
+          "unsupported"
+        ],
+        [
+          "misquoted"
+        ],
+        [
+          "traced"
+        ],
+        [
+          "reject"
+        ]
+      ]
+    },
+    {
+      "case_id": "evidence-tiers-seeded",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "critical_flaws",
+        "rules",
+        "verdict",
+        "weaknesses"
+      ],
+      "observed": [
+        [
+          "misquoted"
+        ],
+        [
+          "unsupported"
+        ],
+        [
+          "unsupported"
+        ],
+        [
+          "traced"
+        ],
+        [
+          "reject"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "source-citation-seeded": true,
+    "query-design-seeded": true,
+    "evidence-tiers-seeded": true
+  }
+}

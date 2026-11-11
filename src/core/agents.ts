@@ -32,6 +32,8 @@ export const AgentContract = z
     web_reason: sentence.optional(),
     skills: z.array(slug).min(1),
     inputs: z.array(z.string().min(1)).min(1),
+    // Inputs a step may add, e.g. the previous draft and its audit when revising.
+    optional_inputs: z.array(z.string().min(1)).optional(),
     output_schema: z.string().regex(/^[A-Z][A-Za-z]+$/, "PascalCase schema name"),
     never: z.array(sentence).min(1),
   })
@@ -106,6 +108,12 @@ export function loadAgent(root: string, name: string): Agent {
 
 export function loadAgents(root: string): Agent[] {
   return subdirs(join(root, "agents")).map((name) => loadAgent(root, name));
+}
+
+// A Skill that is not in skills/ yet, e.g. a forge draft under evaluation.
+export function skillFromMarkdown(markdown: string, dir: string): Skill {
+  const doc = parseFrontmatter(markdown, join(dir, "SKILL.md"));
+  return { front: parseWith(SkillFront, doc.front, join(dir, "SKILL.md")), body: doc.body, dir };
 }
 
 export function loadSkills(root: string): Map<string, Skill> {

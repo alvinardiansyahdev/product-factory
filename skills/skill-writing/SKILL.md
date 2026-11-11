@@ -1,6 +1,6 @@
 ---
 name: skill-writing
-status: draft
+status: approved
 generation: 0
 summary: Writing traced, testable Skill and Playbook rules
 source_directions: Instructional-design and procedure-writing research; HOUSE format
