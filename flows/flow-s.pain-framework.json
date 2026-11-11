@@ -1,0 +1,16 @@
+{
+  "skill": "pain-framework",
+  "purpose": "M6: forge generation 1 for the Flow A agents.",
+  "used_by": [
+    "market-scout",
+    "community-analyst",
+    "pain-analyst",
+    "opportunity-generator",
+    "topic-scorer"
+  ],
+  "request": "How to judge whether a problem is a buyer's pain worth selling a fix for: pain versus pleasure, the Wealth/Health/Relationship pillars, consistent versus worsening problems, how often the pain hits, and what a person feels, fears, and avoids at Point A. Covers the owner's product framework plus research on loss aversion and Jobs-to-be-Done forces of progress, and practitioner material on finding painful problems.",
+  "existing_material": [],
+  "owner_material": [
+    "docs/sources/user-framework.md#U5"
+  ]
+}

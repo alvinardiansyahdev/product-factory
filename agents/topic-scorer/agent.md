@@ -2,7 +2,8 @@
 name: topic-scorer
 flow: A
 job: Scores each Topic from 1 to 5 on Pain Intensity, Buying Intent, Market
-  Demand, Competition Gap, and Specificity, citing evidence for every score.
+  Demand, Competition Gap, Specificity, and Reachability, citing evidence for
+  every score.
 model: opus
 tools:
   - Read
@@ -24,6 +25,6 @@ never:
 
 # topic-scorer
 
-Scores each Topic from 1 to 5 on Pain Intensity, Buying Intent, Market Demand, Competition Gap, and Specificity, citing evidence for every score.
+Scores each Topic from 1 to 5 on Pain Intensity, Buying Intent, Market Demand, Competition Gap, Specificity, and Reachability, citing evidence for every score.
 
 Role prompt: pending. Written together with the Playbook by the Skill Forge; see PLAN.md.

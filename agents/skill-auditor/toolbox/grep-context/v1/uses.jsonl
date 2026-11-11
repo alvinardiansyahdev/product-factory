@@ -49,3 +49,10 @@
 {"at":"2026-11-11T09:11:26.410Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/evals/skill-auditor/2026-11-11T09-07-34-850Z/evidence-tiers-seeded-1","ok":true,"ms":356}
 {"at":"2026-11-11T09:11:29.982Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/evals/skill-auditor/2026-11-11T09-07-34-850Z/evidence-tiers-seeded-1","ok":true,"ms":356}
 {"at":"2026-11-11T09:11:38.202Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/evals/skill-auditor/2026-11-11T09-07-34-850Z/evidence-tiers-seeded-1","ok":true,"ms":372}
+{"at":"2026-11-11T16:03:23.184Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/audit","ok":true,"ms":403}
+{"at":"2026-11-11T16:05:04.904Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/audit","ok":true,"ms":364}
+{"at":"2026-11-11T23:13:32.920Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/re-audit","ok":true,"ms":506}
+{"at":"2026-11-11T23:13:39.897Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/re-audit","ok":true,"ms":356}
+{"at":"2026-11-11T23:13:48.644Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/re-audit","ok":true,"ms":360}
+{"at":"2026-11-11T23:13:54.383Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/re-audit","ok":true,"ms":366}
+{"at":"2026-11-11T23:13:57.787Z","agent":"skill-auditor","step_dir":"/home/gopin/Projects/product-factory/workspace/runs/20261111T151159-flow-s-c477/steps/re-audit","ok":true,"ms":334}

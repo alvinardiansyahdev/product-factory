@@ -7,7 +7,7 @@ import type { Registry } from "../core/registry.ts";
 import { createApp } from "../server/app.ts";
 import type { StepDetail } from "../server/api-types.ts";
 import type { Source } from "../sources/model.ts";
-import { DEFAULT_WEIGHTS, scoringScripts } from "./topic.ts";
+import { AGENT_DIMENSIONS, DEFAULT_WEIGHTS, scoringScripts } from "./topic.ts";
 
 const FLOW = `name: topic-gate
 description: score, let the owner choose, confirm
@@ -34,7 +34,7 @@ steps:
 
 const source = (id: string, tier: "T1" | "T5", kind: Source["kind"]): Source => ({ id, kind, title: id, ids: { url: `https://example.org/${id}` }, authors: [], signals: {}, found_via: ["t"], tier: { tier, reason: "t", by: "t" } });
 const dims = (score: number) =>
-  Object.fromEntries(["pain_intensity", "buying_intent", "market_demand", "competition_gap", "specificity"].map((d) => [d, { score, source_ids: ["S002"], reason: "r" }]));
+  Object.fromEntries(AGENT_DIMENSIONS.map((d) => [d, { score, source_ids: ["S002"], reason: "r" }]));
 const topic = (id: string) => ({ id, title: id, audience: "a", pillar: "Wealth", motive: "pain", ymyl: null, pain_point_ids: [], source_ids: ["S001"] });
 const INPUT = {
   candidates: { topics: [topic("CT01"), topic("CT02")] },

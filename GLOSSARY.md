@@ -49,6 +49,10 @@ _Avoid_: Research job, session
 How much high-tier evidence exists to support a Topic's content.
 _Avoid_: Expertise fit, research depth
 
+**Reachability**:
+Whether named creators, communities, or channels can put a product in front of a Topic's buyers.
+_Avoid_: Distribution, audience size, traffic
+
 **Evidence Quality**:
 How strong and varied the Sources behind a Topic's Pain Points and scores are.
 _Avoid_: Confidence, reliability

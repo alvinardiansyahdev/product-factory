@@ -10,6 +10,7 @@ const DIMENSIONS: [Dimension, string][] = [
   ["market_demand", "Market Demand"],
   ["competition_gap", "Competition Gap"],
   ["specificity", "Specificity"],
+  ["reachability", "Reachability"],
   ["research_backing", "Research Backing"],
   ["evidence_quality", "Evidence Quality"],
 ];

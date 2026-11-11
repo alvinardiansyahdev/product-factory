@@ -8,7 +8,7 @@ import { loadFlow } from "../core/flow.ts";
 import { decideGate, resumeRun, startRun, validateFlow, type RunnerDeps } from "../core/runner.ts";
 import { RunStore } from "../core/state.ts";
 import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
-import { scoringScripts, type Shortlist } from "../scoring/topic.ts";
+import { AGENT_DIMENSIONS, scoringScripts, type Shortlist } from "../scoring/topic.ts";
 import type { Http } from "../sources/http.ts";
 import { researchScripts } from "./flow-a.ts";
 
@@ -90,7 +90,7 @@ const topic = (i: number, over: Record<string, unknown> = {}) => ({
   ...over,
 });
 const dims = (score: number, ids: string[]) =>
-  Object.fromEntries(["pain_intensity", "buying_intent", "market_demand", "competition_gap", "specificity"].map((d) => [d, { score, source_ids: ids, reason: "r" }]));
+  Object.fromEntries(AGENT_DIMENSIONS.map((d) => [d, { score, source_ids: ids, reason: "r" }]));
 
 describe("Flow A", () => {
   it("is not runnable while its agents' playbooks and skills are stubs", () => {

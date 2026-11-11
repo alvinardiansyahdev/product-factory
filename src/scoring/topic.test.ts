@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Source, SourceKind, Tier } from "../sources/model.ts";
-import { confirmTopic, DEFAULT_WEIGHTS, evidenceQuality, researchBacking, scoreTopics, scoringScripts, type CandidateTopic } from "./topic.ts";
+import { AGENT_DIMENSIONS, confirmTopic, DEFAULT_WEIGHTS, evidenceQuality, researchBacking, scoreTopics, scoringScripts, type CandidateTopic } from "./topic.ts";
 
 const src = (n: number, tier: Tier, kind: SourceKind = "paper", excluded?: string): Source => ({
   id: `S${String(n).padStart(3, "0")}`,
@@ -25,7 +25,7 @@ const topic = (id: string, over: Partial<CandidateTopic> = {}): CandidateTopic =
   ...over,
 });
 const dims = (score: number, ids = ["S010"]) =>
-  Object.fromEntries(["pain_intensity", "buying_intent", "market_demand", "competition_gap", "specificity"].map((d) => [d, { score, source_ids: ids, reason: "r" }])) as never;
+  Object.fromEntries(AGENT_DIMENSIONS.map((d) => [d, { score, source_ids: ids, reason: "r" }])) as never;
 
 // S001-S004 research (T1, T2, T3, T4), S010-S017 community posts (T5), S020 web page T4.
 const SOURCES = [src(1, "T1"), src(2, "T2", "guideline"), src(3, "T3"), src(4, "T4", "book"), ...Array.from({ length: 8 }, (_, i) => src(10 + i, "T5", "community_post")), src(20, "T4", "web_page"), src(30, "T2", "paper", "retracted")];
@@ -64,7 +64,7 @@ describe("script dimensions", () => {
 });
 
 describe("verdict and shortlist", () => {
-  it("weights the seven dimensions, rates strong Topics with weak evidence as needs-more-evidence, and recommends the best build", () => {
+  it("weights the eight dimensions, rates strong Topics with weak evidence as needs-more-evidence, and recommends the best build", () => {
     const r = scoreTopics({
       candidates: {
         topics: [

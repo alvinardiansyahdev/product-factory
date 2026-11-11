@@ -1,0 +1,13 @@
+{
+  "skill": "specificity",
+  "purpose": "M6: forge generation 1 for the Flow A agents.",
+  "used_by": [
+    "market-scout",
+    "opportunity-generator"
+  ],
+  "request": "How to choose an audience that is specific enough to feel written for, but still large enough to sell to (the owner's 'about 1 in 1,000, not 1 in 1,000,000'): how to narrow a Niche by situation, stage, and problem; how to check the narrowed audience still has volume; and the signs an audience is too broad or too narrow.",
+  "existing_material": [],
+  "owner_material": [
+    "docs/sources/user-framework.md#U5"
+  ]
+}

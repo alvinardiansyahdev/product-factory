@@ -1,0 +1,13 @@
+{
+  "skill": "scoring-rubric",
+  "purpose": "M6: forge generation 1 for the Flow A agents.",
+  "used_by": [
+    "topic-scorer"
+  ],
+  "request": "1-5 anchors for the six agent-scored Topic dimensions (Pain Intensity, Buying Intent, Market Demand, Competition Gap, Specificity, Reachability): what evidence earns each score, what caps a score when evidence is thin, and how to keep scores consistent across Topics and runs. Reachability means named creators, communities, newsletters, or search channels that can put the product in front of this audience. Include evidence on how digital products such as eBooks actually sell: how much of sales comes from a seller's or partner's own audience versus marketplace discovery, typical conversion from an audience, and the spread of sales across sellers on Gumroad, Whop, and Etsy. The weights and verdict rules are the owner's; the anchors come from opportunity-assessment practice, creator-economy data, and research on rating consistency.",
+  "existing_material": [],
+  "owner_material": [
+    "docs/adr/0003-hybrid-topic-scoring.md",
+    "docs/sources/user-framework.md#U5"
+  ]
+}

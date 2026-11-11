@@ -1,0 +1,45 @@
+{
+  "name": "grep-context",
+  "version": 2,
+  "purpose": "List files in a directory under /work and return lines matching regex patterns with surrounding context lines.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "dir": {
+        "type": "string"
+      },
+      "patterns": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "context": {
+        "type": "integer"
+      },
+      "base": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "dir",
+      "patterns"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "files": {
+        "type": "array"
+      },
+      "matches": {
+        "type": "array"
+      }
+    }
+  },
+  "created_by": "skill-auditor",
+  "created_at": "2026-11-11T15:27:09.349Z",
+  "why_not_existing": "",
+  "based_on": "skill-auditor/grep-context@v1"
+}

@@ -36,7 +36,7 @@ export const CandidateTopic = z.strictObject({
 export type CandidateTopic = z.infer<typeof CandidateTopic>;
 export const CandidateTopics = z.strictObject({ topics: z.array(CandidateTopic).min(1) });
 
-export const AGENT_DIMENSIONS = ["pain_intensity", "buying_intent", "market_demand", "competition_gap", "specificity"] as const;
+export const AGENT_DIMENSIONS = ["pain_intensity", "buying_intent", "market_demand", "competition_gap", "specificity", "reachability"] as const;
 export const SCRIPT_DIMENSIONS = ["research_backing", "evidence_quality"] as const;
 export type Dimension = (typeof AGENT_DIMENSIONS)[number] | (typeof SCRIPT_DIMENSIONS)[number];
 
@@ -64,9 +64,10 @@ export type Weights = z.infer<typeof Weights>;
 export const DEFAULT_WEIGHTS: Weights = {
   pain_intensity: 25,
   buying_intent: 20,
-  market_demand: 15,
-  competition_gap: 15,
-  specificity: 10,
+  market_demand: 10,
+  competition_gap: 10,
+  specificity: 5,
+  reachability: 15,
   research_backing: 10,
   evidence_quality: 5,
 };
