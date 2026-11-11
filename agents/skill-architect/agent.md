@@ -10,6 +10,8 @@ skills:
   - skill-scoping
 inputs:
   - skill-request.json
+optional_inputs:
+  - owner-material/
 output_schema: SkillScope
 never:
   - Write Skill rules.

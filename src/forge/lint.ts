@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { z } from "zod";
 import type { Skill } from "../core/agents.ts";
 import { Source } from "../sources/model.ts";
-import { loadKnowledge, parseRules, REQUIRED_TYPES, SOURCE_TYPE, type KnowledgeItem, type Rule, type SourceType } from "./skillpack.ts";
+import { isOwnerMaterial, loadKnowledge, parseRules, REQUIRED_TYPES, SOURCE_TYPE, type KnowledgeItem, type Rule, type SourceType } from "./skillpack.ts";
 
 export const BAR = { sources: 10, types: REQUIRED_TYPES, quotesPerRule: 2, sourcesPerRule: 2 } as const;
 
@@ -34,19 +34,26 @@ export function checkSourcingBar(a: SkillArtifact): BarReport {
   const problems: string[] = [];
   const items = new Map(a.knowledge.map((k) => [k.id, k]));
   const sources = new Map(a.pack.map((s) => [s.id, s]));
-  const counts = (sourceId: string) => sources.get(sourceId)?.tier.tier !== "T5";
+  const counts = (sourceId: string) => {
+    const s = sources.get(sourceId);
+    return s?.tier.tier !== "T5" && !(s && isOwnerMaterial(s));
+  };
 
   for (const k of a.knowledge) {
     const s = sources.get(k.source_id);
     if (!s) problems.push(`${k.id}: source ${k.source_id} is not in source-pack.json`);
     else if (s.excluded_reason) problems.push(`${k.id}: source ${k.source_id} is excluded (${s.excluded_reason})`);
   }
+  const ownerInPack = a.pack.some(isOwnerMaterial);
   if (!a.rules.length) problems.push("no rules under '## Rules' (### R1. Title ... Evidence: K001, K002)");
   const ruleIds = new Set<string>();
   for (const r of a.rules) {
     if (ruleIds.has(r.id)) problems.push(`${r.id}: duplicate rule id`);
     ruleIds.add(r.id);
     for (const id of r.evidence) if (!items.has(id)) problems.push(`${r.id}: cites unknown knowledge item ${id}`);
+    // When the owner's framework is in the pack, a [USER] rule must point at what the owner wrote.
+    if (r.tags.includes("USER") && ownerInPack && !r.evidence.some((id) => { const s = sources.get(items.get(id)?.source_id ?? ""); return s && isOwnerMaterial(s); }))
+      problems.push(`${r.id}: tagged [USER] but cites no Knowledge Item from the owner's material`);
     if (r.tags.length) continue;
     // T5 (community) Sources may illustrate a rule but never count as its backing (ADR 0002).
     const cited = r.evidence.flatMap((id) => items.get(id) ?? []).filter((k) => counts(k.source_id));

@@ -10,10 +10,10 @@ import { loadSourceKeys, sourceHttp, type SourceKeys } from "../sources/config.t
 import { fetchTranscript, youtubeId, type Transcript } from "../sources/fulltext.ts";
 import { addTranscript, addWebPage, fetchFullText, gatherYoutube, searchScholarly, type WebKind } from "../sources/gather.ts";
 import type { Http } from "../sources/http.ts";
-import type { Source, SourceText } from "../sources/model.ts";
+import type { Source, SourceText, TextSegment } from "../sources/model.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { checkSourcingBar, renderTrace, type BarReport } from "./lint.ts";
-import { evalFixtureDir, evalFixtureTextDir, findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
+import { evalFixtureDir, evalFixtureTextDir, findQuote, forgeTextDir, isOwnerMaterial, OWNER_MATERIAL, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
 
 // Flow S scripts. Agents judge and write; these do everything that must be exact: running
 // queries, fetching texts, assigning ids, checking quotes verbatim, rendering, publishing.
@@ -53,6 +53,28 @@ function packView(reg: SourceRegistry) {
   const texts = Object.fromEntries(pack.map((s) => [`${s.id}.md`, renderSourceText(s, reg.text(s.id)!)]));
   return { pack, texts };
 }
+
+// Owner material is listed in a skill request as "path/in/repo.md#Heading start", e.g.
+// "docs/sources/user-framework.md#U5": the section under the `## ` heading that starts that way.
+export function readOwnerMaterial(root: string, entry: string): { title: string; file: string; segments: TextSegment[] } {
+  const [path, start] = entry.split("#") as [string, string | undefined];
+  const lines = readFileSync(join(root, path), "utf8").split("\n");
+  let from = 0;
+  let to = lines.length;
+  let title = path;
+  if (start) {
+    from = lines.findIndex((l) => l.startsWith(`## ${start}`));
+    if (from < 0) throw new Error(`owner material ${entry}: no "## ${start}" heading in ${path}`);
+    title = lines[from]!.slice(3).trim();
+    const next = lines.findIndex((l, i) => i > from && l.startsWith("## "));
+    if (next > 0) to = next;
+    from++;
+  }
+  const paragraphs = lines.slice(from, to).map((l) => l.replace(/^>\s?/, "")).join("\n").split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim()).filter(Boolean);
+  if (!paragraphs.length) throw new Error(`owner material ${entry} is empty`);
+  return { title: `Owner framework: ${title}`, file: entry, segments: paragraphs.map((text, i) => ({ locator: `¶${i + 1}`, text })) };
+}
+const ownerEntries = (request: unknown) => ((request ?? {}) as { owner_material?: string[] }).owner_material ?? [];
 
 const err = (e: unknown) => (e as Error).message.split("\n")[0]!.slice(0, 200);
 
@@ -108,6 +130,16 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
   const now = env.now ?? (() => new Date());
 
   return {
+    // The owner's material as files for the skill-architect, so the scope covers the owner's terms.
+    forgeOwnerMaterial: (inputs) => ({
+      texts: Object.fromEntries(
+        ownerEntries(inputs["skill-request.json"]).map((entry, i) => {
+          const m = readOwnerMaterial(env.root, entry);
+          return [`owner-${i + 1}.md`, [`# ${m.title}`, "", `From: ${m.file}`, "", ...m.segments.map((x) => `[${x.locator}] ${x.text}\n`)].join("\n")];
+        }),
+      ),
+    }),
+
     // Runs the scout's queries, adds the pages it located, and fetches every text it can.
     forgeGather: async (inputs) => {
       const scope = SkillScope.parse(inputs["skill-scope.json"]);
@@ -163,6 +195,12 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
           carried++;
         }
       }
+      for (const entry of ownerEntries(inputs["skill-request.json"])) {
+        const m = readOwnerMaterial(env.root, entry);
+        const r = reg.add({ kind: "pdf_upload", title: m.title, ids: { file: m.file }, authors: ["Product Factory owner"], signals: {}, found_via: OWNER_MATERIAL });
+        reg.setTier(r.id, { tier: "T4", reason: "The owner's framework. Backs [USER] rules only.", by: "owner" });
+        reg.saveText({ source_id: r.id, origin: m.file, segments: m.segments, });
+      }
       reg.save();
       for (const s of reg.list()) {
         if (s.excluded_reason || reg.text(s.id)) continue;
@@ -185,13 +223,14 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       const vetted = VettedSourcePack.parse(inputs["vetted-source-pack.json"]);
       const reg = registryAt(work);
       for (const d of vetted.decisions) {
-        if (!reg.get(d.source_id)) continue;
+        const s = reg.get(d.source_id);
+        if (!s || isOwnerMaterial(s)) continue;
         reg.setTier(d.source_id, { tier: d.tier, reason: d.reason, by: "vetter" });
         if (d.decision === "exclude") reg.exclude(d.source_id, d.reason);
       }
       reg.save();
       const view = packView(reg);
-      const counted = view.pack.filter((s) => s.tier.tier !== "T5");
+      const counted = view.pack.filter((s) => s.tier.tier !== "T5" && !isOwnerMaterial(s));
       const coverage = { research: 0, practitioner_written: 0, practitioner_video: 0 } as Record<string, number>;
       for (const s of counted) coverage[SOURCE_TYPE[s.kind]] = (coverage[SOURCE_TYPE[s.kind]] ?? 0) + 1;
       const shortfall = [

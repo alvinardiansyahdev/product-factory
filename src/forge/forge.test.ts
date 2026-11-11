@@ -91,6 +91,18 @@ describe("sourcing bar", () => {
     expect(r.problems.join("\n")).toMatch(/R1: needs >= 2 quotes from >= 2 different T1-T4 sources \(has 1 from 1\)/);
     expect(r.cited_sources).toBe(1);
   });
+
+  it("counts owner material only as backing for [USER] rules, and requires it there once it is in the pack", () => {
+    const owner: Source = { ...src(11, "pdf_upload"), found_via: ["owner material"], tier: { tier: "T4", reason: "owner", by: "owner" } };
+    const knowledge = [...pack.map((_, i) => ki(i + 1, i + 1)), ki(11, 11)];
+    const plain = Array.from({ length: 5 }, (_, i) => ({ id: `R${i + 1}`, title: "t", text: "", evidence: [`K${String(2 * i + 1).padStart(3, "0")}`, `K${String(2 * i + 2).padStart(3, "0")}`], tags: [] as ("USER" | "HOUSE")[] }));
+    const ok = checkSourcingBar({ skill, knowledge, pack: [...pack, owner], rules: [...plain, { id: "R6", title: "t", text: "", evidence: ["K011"], tags: ["USER"] }] });
+    expect(ok).toMatchObject({ problems: [], cited_sources: 10 });
+
+    const bad = checkSourcingBar({ skill, knowledge, pack: [...pack, owner], rules: [{ id: "R1", title: "t", text: "", evidence: ["K001", "K011"], tags: [] }, { id: "R2", title: "t", text: "", evidence: ["K001"], tags: ["USER"] }] });
+    expect(bad.problems.join("\n")).toMatch(/R1: needs >= 2 quotes .* \(has 1 from 1\)/);
+    expect(bad.problems.join("\n")).toMatch(/R2: tagged \[USER\] but cites no Knowledge Item from the owner's material/);
+  });
 });
 
 describe("web pages", () => {

@@ -21,14 +21,15 @@ write questions only; answers come later from Sources.
 
 - `skill-request.json` with the Skill name, what the requester wants it for, and which agent will
   use it. Missing or empty: return `blocked`.
-- Any files the request lists as existing material (owner notes, uploads). Listed but
-  unreadable: return `blocked` naming the file.
+- Files in `owner-material/`, when the request lists owner material: the owner's own framework.
+  Listed in the request but not readable: return `blocked` naming the file.
 
 ## Procedure
 
 ### S1. Read the request and the existing material
-Read the request and every listed file. Note the field's own terms and what the material already
-covers. Do not add knowledge from memory.
+Read the request and every file in `owner-material/`. Note the field's own terms and what the
+material already covers. The owner's terms and distinctions are part of the task: make sure the
+questions ask about each of them. Do not add knowledge from memory.
 Uses: skill-scoping R7
 Output: `existing_material`.
 

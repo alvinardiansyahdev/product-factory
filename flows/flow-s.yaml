@@ -1,12 +1,19 @@
 name: flow-s
 description: Skill Forge. Scopes a Skill, finds and vets Sources, extracts verbatim Knowledge Items, drafts and audits the Skill, and publishes it after owner review.
 steps:
+  - id: owner-material
+    kind: script
+    script: forgeOwnerMaterial
+    inputs:
+      skill-request.json: run.input
+
   - id: scope
     kind: agent
     agent: skill-architect
-    task: Scope the Skill described in skill-request.json.
+    task: Scope the Skill described in skill-request.json. Files in owner-material/, if any, are the owner's own framework for this Skill.
     inputs:
       skill-request.json: run.input
+      owner-material/: steps.owner-material.output.texts
 
   - id: approve-scope
     kind: gate
