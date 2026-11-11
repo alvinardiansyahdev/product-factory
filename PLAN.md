@@ -18,7 +18,7 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 | M2 | Toolbox | M1 | done |
 | M3 | Web UI shell | M1 (parallel with M2) | done 2026-11-10 |
 | M4 | Sources | M1 | done 2026-11-10 |
-| M5 | Skill Forge (Flow S) | M2, M3, M4 | in progress |
+| M5 | Skill Forge (Flow S) | M2, M3, M4 | done |
 | M6 | Flow A — Opportunity Research | M5 | todo |
 | M7 | Flow B — Product Strategist | M6 | todo |
 | M8 | Flow C — Product Build | M7 | todo |
@@ -124,11 +124,11 @@ Findings:
   - Without PubMed types (title + abstract + OpenAlex type only, what a non-PubMed paper gets), the fallback scores **82.0% on test** (85.9% dev), below 95%. The misses are mostly letters and editorials with research-like titles and no abstract. 19 of 167 were over-tiered, mostly T4 → T3. Resolved 2026-11-10: heuristic tiers need vetter or owner confirmation before backing a claim (ADR 0002 amendment).
 
 ## M5 — Skill Forge (Flow S)
-- [ ] Forge agents: skill-architect, source-scout, source-vetter, knowledge-extractor, skill-smith, skill-auditor
+- [x] Forge agents: skill-architect, source-scout, source-vetter, knowledge-extractor, skill-smith, skill-auditor
   - [x] Gen-0 playbooks and role prompts (draft); output schemas SkillScope, SourceCandidates, VettedSourcePack, KnowledgeItems, SkillDraft, SkillAudit
   - [x] Gen-0 forge skills: all 10 drafted and passing the sourcing bar; owner approved 2026-11-11
 - [x] Generation-0 forge skills and playbooks, built by hand with full traces, reviewed by user (approved 2026-11-11; status `approved`). Owner decision 2026-11-10: gen-0 meets the full sourcing bar (≥ 10 sources, ≥ 3 types, ≥ 2 quotes per rule), not a lighter one
-- [ ] Heuristic tiers need source-vetter or owner confirmation before backing a claim (ADR 0002 amendment, owner approved 2026-11-10)
+- [ ] Heuristic tiers need source-vetter or owner confirmation before backing a claim (ADR 0002 amendment, owner approved 2026-11-10). Done here: each Source records who set its tier, and vetter or owner decisions survive later tiering. The fact-checker enforcement moves to M8
 - [x] `flows/flow-s.yaml`: scope → gate → discover → gather (script) → vet → Source Pack gate → extract → verbatim check (script) → draft → render + bar (script) → audit → owner review gate → publish (script); end-to-end test with fake agents and network. Pilot input: `flows/flow-s.evidence-tiers.json`
 - [x] Sourcing-bar lint: ≥ 10 sources, ≥ 3 source types, every rule ≥ 2 quotes or `[USER]`/`[HOUSE]`; T5 Sources never count as backing
 - [x] Playbook trace lint: every Procedure step cites rules of Skills the agent owns, or `[HOUSE]`
@@ -136,7 +136,9 @@ Findings:
 - [x] Labelling screen for user ground truth: web Evals page lists each agent's cases, shows expected next to what the latest eval observed, and saves the owner's label (marked `labelled_by: owner`) back to `cases.jsonl`
 - [x] Pilot attempt 1 (2026-11-11, run `20261110T073558-flow-s-edbb`): end to end through all gates. Pack 1 lacked practitioner-written Sources (scout found none open); discovery redone, then both packs merged (`carry_sources_from`): 50 vetted Sources with text, 10 T1. 155 Knowledge Items, 16 rules, bar passed. Auditor rejected (R2 cherry-picked, R13 misquoted, 3 overstated); the owner published it, and source-vetter fell from 24/24 (gen-0) to 20/24 (`evals/source-vetter/results/2026-11-11T0207-*`). Gen-0 restored. Fixes: a revision round (skill-smith revises from the audit, auditor re-checks), the review gate leads with the auditor's verdict, publish refuses an auditor-rejected draft without an owner note. Rule: gen-1 replaces gen-0 only if its evals are at least as good
 - [x] Pilot attempt 2 (2026-11-11, same run, rerun from `draft`): the revision round worked as designed. First audit `revise` (1 critical, R4 misquoted), re-audit `pass` (0 critical, 15 of 18 rules traced, 1 overstated); bar passed with 23 cited Sources. The owner approved. source-vetter then scored 9/24 (`evals/source-vetter/results/2026-11-11T0415-*`), with 14 of 15 misses one or more tiers too low. Gen-0 restored again; the gen-1 draft is kept in `workspace/forge-runs/evidence-tiers/gen1-revised-2026-11-11T04-15`. Open finding: the auditor checks that rules trace to Sources, not that the skill still does its job, so a well-traced skill can fail its evals. Likely cause (not verified): gen-1 teaches GRADE rating-down, and the vetter applies it to the design tier the eval labels
-- [ ] **Acceptance**: pilot skill `evidence-tiers` forged end to end, meets the sourcing bar, its evals pass, user approved
+- [x] Pilot attempt 3 (2026-11-11, rerun from `draft`): cause of attempt 2 verified. The scope and rule R11 told the vetter to lower the tier for certainty weaknesses. Scope corrected: the tier names the study design only, and certainty is recorded separately. New step `eval-draft` scores the draft on the agents that use the Skill before the review gate, and publish refuses a draft that scores worse than the published Skill without an owner note. Result: auditor `revise` (1 critical), source-vetter 22/24; the owner rejected it
+- [x] Pilot attempt 4 (2026-11-11, rerun from `draft`): house mapping added to the scope (case reports and narrative reviews are T4). Auditor `pass` (0 critical, 16 of 16 rules traced), bar passed with 23 cited Sources, source-vetter 24/24, skill-auditor 16/16. The owner approved; gen-1 published. Publish now freezes the replaced generation under `evals/fixtures/<skill>` because eval cases name its Sources and Knowledge Items by id. Open: skill-smith playbook has no revision procedure yet (needs owner review)
+- [x] **Acceptance**: pilot skill `evidence-tiers` forged end to end, meets the sourcing bar, its evals pass, user approved (2026-11-11: gen-1 published, auditor `pass`, source-vetter 24/24, skill-auditor 16/16)
 
 ## M6 — Flow A: Opportunity Research
 - [ ] Forge skills and playbooks for A's agents; user labels pain-analyst cases
@@ -152,6 +154,7 @@ Findings:
 
 ## M8 — Flow C: Product Build
 - [ ] Forge skills/playbooks for C's agents; evals pass
+- [ ] Fact-checker refuses a claim backed by a Source whose tier is still heuristic (ADR 0002 amendment)
 - [ ] Section foreach: brief → search → synthesis → writer → fact check → editor
 - [ ] Asset designer: worksheets, checklists, templates
 - [ ] References list; Markdown → HTML/CSS → PDF (puppeteer-core + installed Chrome)
@@ -192,11 +195,11 @@ Findings:
 - [ ] Optional: `NCBI_API_KEY` (raises PubMed limit from 3 to 10 requests/s; adapter rate-limits either way)
 - [ ] Upload practitioner PDFs / course notes when Flow S asks
 - [ ] Label pain-analyst cases; review `[USER]` skills, gen-0 forge skills, playbooks
-- [ ] Owner tasks queued 2026-11-10 (M5 acceptance waits on these; `npm run web`, then the pages named):
+- [x] Owner tasks queued 2026-11-10 (M5 acceptance waits on these; `npm run web`, then the pages named):
   - [x] (2026-11-11, owner sided with the agent on all 3; re-run 24/24) Evals page, `source-vetter` › `pubmed-abstracts-1`: label the 3 tiers where the agent and PubMed disagree (S004 Practice Guideline: agent T4, PubMed T1; S007 "systematic review and meta-analysis" typed Review: agent T1, PubMed T4; S011 cross-sectional analysis of RCT data: agent T3, PubMed T2)
   - [x] (2026-11-11) Review the 10 gen-0 forge skills (`skills/*/SKILL.md` + `trace.md`); known thin spots: knowledge-extraction has 1 practitioner_written source, skill-scoping research sits at the minimum with one weak study
   - [x] (2026-11-11) Review the 6 forge playbooks (`agents/{skill-architect,source-scout,source-vetter,knowledge-extractor,skill-smith,skill-auditor}/playbook.md`)
-  - [ ] Pilot run `evidence-tiers` (Runs page): approve or edit at the 4 gates, scope → Source Pack → review → publish
+  - [x] (2026-11-11) Pilot run `evidence-tiers` (Runs page): approve or edit at the 4 gates, scope → Source Pack → review → publish
 - [x] Gmail outreach account + OAuth client (Desktop, In production, unverified personal use); homepage/privacy at https://alvinardiansyahdev.github.io/pf-legal/ (2026-11-10)
 - [ ] Before M9: Instagram professional account linked to a Facebook Page; Meta developer app (Business Discovery); then `npm run spike:instagram -- <usernames>`. Blocked 2026-11-10: Meta refuses Page/app creation from a device it does not recognise ("You can't make this change at the moment"); retry from the usual Facebook device or after using this one for a while. Composio checked 2026-11-10: Instagram Login only, no Business Discovery. Decision P29: Instagram v1 is manual input + creator-supplied material; the Meta app is optional later. IG account `gopin_418` is already a Creator account.
 - [x] Sender name + postal address for email footers in `.env` (2026-11-10)

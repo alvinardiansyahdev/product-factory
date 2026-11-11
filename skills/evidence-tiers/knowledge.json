@@ -1,326 +1,1397 @@
 [
   {
     "id": "K001",
-    "source_id": "S001",
-    "locator": "¶259 (§5.1.1 Study design)",
-    "quote": "randomized trials without important limitations provide high quality evidence",
-    "point": "Trials without important limitations start as high quality",
+    "source_id": "S002",
+    "locator": "p.7",
+    "quote": "If the relevant studies are randomized trials, the body of evidence begins as high certainty. If the relevant studies are observational, the body of evidence begins as low certainty.",
+    "point": "Under current GRADE guidance a body of evidence starts high if its studies are randomised trials and low if they are observational.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K002",
-    "source_id": "S001",
-    "locator": "¶260 (§5.1.1 Study design)",
-    "quote": "observational studies without special strengths or important limitations provide low quality evidence",
-    "point": "Observational studies start as low quality",
+    "source_id": "S002",
+    "locator": "p.7",
+    "quote": "This initial rating is followed by consideration of eight domains, five of which may result in rating down certainty, and three in rating up.",
+    "point": "After the starting rating, GRADE considers eight domains: five can lower certainty and three can raise it.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K003",
-    "source_id": "S001",
-    "locator": "¶229 (§5.1 Factors determining the quality of evidence)",
-    "quote": "The GRADE approach to rating the quality of evidence begins with the study design (trials or observational studies) and then addresses five reasons to possibly rate down the quality of evidence and three to possibly rate up the quality.",
-    "point": "Certainty starts from study design, then five reasons to rate down and three to rate up",
+    "source_id": "S002",
+    "locator": "p.7",
+    "quote": "GRADE's approach to rating the certainty of the evidence is based on a four-level system: high, moderate, low and very low (Table 1).",
+    "point": "GRADE rates certainty on four levels: high, moderate, low and very low.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K004",
-    "source_id": "S001",
-    "locator": "¶615 (§5.3. Factors that can increase the quality of the evidence)",
-    "quote": "The decision to rate up should only rarely be made if serious limitations are present in any of these areas.",
-    "point": "Rate down before considering rating up; rating up is rare when limitations exist",
-    "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "source_id": "S002",
+    "locator": "p.8",
+    "quote": "The choice of starting observational studies at low rather than moderate or very low certainty followed intense discussion in the GRADE working group's early days",
+    "point": "The low starting point for observational studies was a debated choice within the GRADE working group.",
+    "stance": "qualifies",
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K005",
-    "source_id": "S001",
-    "locator": "¶221 (§5. Quality of evidence)",
-    "quote": "We are very confident that the true effect lies close to that of the estimate of the effect.",
-    "point": "High certainty means the true effect lies close to the estimate",
+    "source_id": "S002",
+    "locator": "p.5",
+    "quote": "GRADE accounted for issues that mitigate concerns about confounding and selection bias by introducing the upgrading domains: large effects, dose-effect relations, and when plausible residual confounders or other biases increase certainty.",
+    "point": "GRADE's upgrading domains (large effect, dose-response, plausible residual confounding) are its response to confounding concerns in observational studies.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K006",
-    "source_id": "S001",
-    "locator": "¶227 (§5. Quality of evidence)",
-    "quote": "We have very little confidence in the effect estimate: The true effect is likely to be substantially different from the estimate of effect",
-    "point": "Very low certainty means the true effect is likely substantially different",
+    "source_id": "S002",
+    "locator": "p.14",
+    "quote": "GRADE suggests that large effects and dose-response relations mitigate concerns regarding residual confounding.",
+    "point": "GRADE suggests large effects and dose-response relations reduce concern about residual confounding.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K007",
-    "source_id": "S001",
-    "locator": "¶30 (§1. Overview of the GRADE Approach)",
-    "quote": "The GRADE approach is a system for rating the quality of a body of evidence in systematic reviews and other evidence syntheses",
-    "point": "GRADE rates a body of evidence, not a single study",
+    "source_id": "S002",
+    "locator": "p.15",
+    "quote": "GRADE guidance suggests the possibility of rating up one level for a large effect if the relative effect is greater than 2.0.",
+    "point": "Rating up one level for a large effect is suggested when the relative effect exceeds 2.0.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K008",
-    "source_id": "S001",
-    "locator": "¶252 (§5.1 Factors determining the quality of evidence)",
-    "quote": "grading the quality of evidence involves judgements which are not exclusive. Therefore, GRADE is not a quantitative system for grad",
-    "point": "Grading is judgement, not arithmetic",
+    "source_id": "S002",
+    "locator": "p.24",
+    "quote": "Criteria for upgrading the quality are usually only applicable to observational studies without any reason for rating down.",
+    "point": "Rating up is usually limited to observational studies that have no reason to be rated down.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K009",
     "source_id": "S002",
-    "locator": "¶6 (§Key Points:)",
-    "quote": "GRADE assessments of certainty are determined through consideration of five domains: risk of bias, inconsistency, indirectness, imprecision and publication bias. For evidence from non-randomized studies and rarely randomized studies, assessments can then be upgraded through consideration of three further domains.",
-    "point": "Five downgrading domains; upgrading mainly for non-randomized evidence",
+    "locator": "p.9",
+    "quote": "ROBINS-I evaluates risk of bias in estimates of the effects (harm or benefit) of one or more interventions from studies that did not use randomization to allocate units (individuals or clusters of individuals) to comparison groups",
+    "point": "ROBINS-I assesses risk of bias in non-randomised intervention studies, judged against a target randomised trial.",
     "stance": "supports",
-    "text_sha": "c33c0023990e4178"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K010",
     "source_id": "S002",
-    "locator": "¶319 (§14.2.1 The GRADE approach)",
-    "quote": "Usually, certainty rating will fall by one level for each factor, up to a maximum of three levels for all factors.",
-    "point": "Usually one level down per serious problem, up to three levels",
+    "locator": "p.9",
+    "quote": "Signaling questions in the ROBINS-I instrument ask respondents to rate RoB in domains of 1) Bias due to confounding, 2) Bias in selection of participants into the study",
+    "point": "ROBINS-I rates seven bias domains via signalling questions, starting with confounding and selection.",
     "stance": "supports",
-    "text_sha": "c33c0023990e4178"
+    "text_sha": "4f7d48a67f7025a1"
   },
   {
     "id": "K011",
     "source_id": "S002",
-    "locator": "¶368 (§14.2.2 Domains that can lead to decreasing the certainty level of a body of evid)",
-    "quote": "One could imagine a situation in which randomized trials were available, but all or virtually all of these limitations would be present, and in serious form.",
-    "point": "Even randomized evidence can end very low when limitations are severe",
+    "locator": "p.16",
+    "quote": "Furthermore, ROBINS-I will facilitate assessment of a study that has been described as randomized but when assessed in detail is found to be not appropriately randomized.",
+    "point": "ROBINS-I lets appraisers judge a study described as randomised by its actual design features instead of its label.",
+    "stance": "supports",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K012",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "interrupted time series with multiple periods and measurements during each period and no other limitations may constitute moderate quality evidence without meeting any of the criteria for rating up",
+    "point": "Some designs, such as well-run interrupted time series, may warrant more than the default low rating, though no body of evidence has been found yet that meets this.",
+    "stance": "qualifies",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K013",
+    "source_id": "S002",
+    "locator": "p.10",
+    "quote": "First, users of GRADE may inappropriately double count the risk of confounding and selection bias",
+    "point": "A known novice error is counting confounding and selection bias twice, once in the starting rating and again in downgrading.",
+    "stance": "supports",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K014",
+    "source_id": "S002",
+    "locator": "p.17",
+    "quote": "Evaluators of evidence may rate the risk of bias from a group of NRS as moderate risk of bias if they are not appropriately cautious about the impact of confounding and selection bias",
+    "point": "Appraisers who are not cautious may rate a group of non-randomised studies as moderate risk of bias when it should be serious.",
+    "stance": "supports",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K015",
+    "source_id": "S002",
+    "locator": "p.18",
+    "quote": "available evidence suggests publication bias is a greater problem in NRS than in RCTs",
+    "point": "Publication bias is considered more of a problem for non-randomised studies than for trials.",
+    "stance": "supports",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K016",
+    "source_id": "S002",
+    "locator": "p.19",
+    "quote": "Currently GRADE has only three labels for risk of bias: not serious, serious or very serious on the risk of bias domain levels.",
+    "point": "GRADE's current risk-of-bias labels are not serious, serious and very serious, which limits how finely a rating can be graded.",
+    "stance": "supports",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K017",
+    "source_id": "S002",
+    "locator": "p.19",
+    "quote": "In practice this will generally lead to rating down by at least two levels to low or very low certainty for NRS.",
+    "point": "With ROBINS-I, non-randomised studies generally fall by at least two levels, though large effects or dose-response may lessen this.",
+    "stance": "supports",
+    "text_sha": "4f7d48a67f7025a1"
+  },
+  {
+    "id": "K018",
+    "source_id": "S056",
+    "locator": "¶6 (§Summary points)",
+    "quote": "The tool views each study as an attempt to emulate (mimic) a hypothetical pragmatic randomised trial, and covers seven distinct domains through which bias might be introduced",
+    "point": "ROBINS-I treats each non-randomised study as an attempt to emulate a target trial and covers seven bias domains.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K019",
+    "source_id": "S056",
+    "locator": "¶29 (§Domains of bias)",
+    "quote": "For the first three domains, risk of bias assessments for NRSI are mainly distinct from assessments of randomised trials because randomisation, if properly implemented, protects against biases that arise before the start of intervention.",
+    "point": "The first three ROBINS-I domains differ from trial assessment because randomisation protects only against pre-intervention bias.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K020",
+    "source_id": "S056",
+    "locator": "¶50 (§Assessing a specific study)",
+    "quote": "Only exceptionally will an NRSI be assessed as at low risk of bias due to confounding.",
+    "point": "ROBINS-I rarely rates a non-randomised study as low risk of bias for confounding.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K021",
+    "source_id": "S056",
+    "locator": "¶50 (§Assessing a specific study)",
+    "quote": "concerns should be expressed only about issues that are likely to affect the ability to draw valid conclusions from the study",
+    "point": "Risk of bias is judged as risk of material bias, so only concerns that could change valid conclusions count.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K022",
+    "source_id": "S056",
+    "locator": "¶51 (§Assessing a specific study)",
+    "quote": "means the effect estimate from the study is at serious risk of bias or worse, even if the risk of bias is judged to be lower in the other domains.",
+    "point": "One domain at serious risk makes the study's overall risk serious, whatever the other domains show.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K023",
+    "source_id": "S056",
+    "locator": "¶48 (§Assessing a specific study)",
+    "quote": "The signalling questions are broadly factual in nature and aim to facilitate judgements about the risk of bias.",
+    "point": "Signalling questions are meant to be mostly factual, with judgement reserved for the domain-level rating.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K024",
+    "source_id": "S056",
+    "locator": "¶57 (§Discussion)",
+    "quote": "Nonetheless, we expect that the technical difficulty in making risk of bias judgements will limit reliability.",
+    "point": "The ROBINS-I authors expected that risk-of-bias judgements would have limited reliability.",
+    "stance": "qualifies",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K025",
+    "source_id": "S056",
+    "locator": "¶61 (§Discussion)",
+    "quote": "ROBINS-I provides a thorough assessment of risk of bias in relation to a hypothetical randomised trial",
+    "point": "ROBINS-I compares non-randomised study bias with a hypothetical randomised trial, not with the study's own design label.",
+    "stance": "supports",
+    "text_sha": "26f1d1ae16e4d27e"
+  },
+  {
+    "id": "K026",
+    "source_id": "S019",
+    "locator": "¶41 (§Results)",
+    "quote": "Inter-rater agreement within each tool was fair for NOS (Gwet's AC1 0.25; 95% CI 0.15 to 0.34), ROBINS-I (0.38; 95% CI 0.28 to 0.47) and QUADAS-2 (0.35; 95% CI 0.27 to 0.43), but almost perfect for QUIPS (0.85; 95% CI 0.73 to 0.93).",
+    "point": "In one 2026 prognostic-cohort study, inter-rater agreement was fair for NOS, ROBINS-I and QUADAS-2, and almost perfect for QUIPS.",
+    "stance": "supports",
+    "text_sha": "d832b0e0edba5dac"
+  },
+  {
+    "id": "K027",
+    "source_id": "S019",
+    "locator": "¶57 (§Discussion)",
+    "quote": "ROBINS-I exhibited the highest concordance with expert judgement and showed a relatively balanced distribution of ratings.",
+    "point": "In this study ROBINS-I agreed most closely with expert judgement, though agreement was only fair.",
+    "stance": "supports",
+    "text_sha": "d832b0e0edba5dac"
+  },
+  {
+    "id": "K028",
+    "source_id": "S019",
+    "locator": "¶59 (§Discussion)",
+    "quote": "This finding further highlights that structured assessment tools do not eliminate subjectivity and that methodological expertise and reviewer training and experience remain important determinants of reproducibility.",
+    "point": "Structured tools do not remove subjectivity; reviewer expertise and training still shape reproducibility.",
+    "stance": "supports",
+    "text_sha": "d832b0e0edba5dac"
+  },
+  {
+    "id": "K029",
+    "source_id": "S019",
+    "locator": "¶61 (§Discussion)",
+    "quote": "each included study was assessed by a single expert acting as the reference comparator; therefore, formal assessment of inter-expert agreement was not feasible.",
+    "point": "The expert benchmark used one rater per study, so inter-expert agreement could not be measured.",
+    "stance": "qualifies",
+    "text_sha": "d832b0e0edba5dac"
+  },
+  {
+    "id": "K030",
+    "source_id": "S116",
+    "locator": "¶73 (§Identification of critical domains)",
+    "quote": "All steps in the conduct of a systematic review and meta-analysis are important, but we believe that seven domains can critically affect the validity of a review and its conclusions",
+    "point": "AMSTAR 2 treats seven domains as critical to a review's validity, so weaknesses there matter most.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K031",
+    "source_id": "S116",
+    "locator": "¶74 (§Box 1 AMSTAR 2 critical domains)",
+    "quote": "Protocol registered before commencement of the review (item 2)",
+    "point": "A registered protocol before the review starts is one of AMSTAR 2's critical domains.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K032",
+    "source_id": "S116",
+    "locator": "¶92 (§Applying AMSTAR 2 to systematic reviews)",
+    "quote": "We strongly recommend that individual item ratings are not combined to create an overall score.",
+    "point": "AMSTAR 2 advises against adding item ratings into an overall score for a review.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K033",
+    "source_id": "S116",
+    "locator": "¶115 (§Discussion)",
+    "quote": "We accept that an overall score may disguise critical weaknesses that should diminish confidence in the results of a systematic review",
+    "point": "An overall score can hide critical weaknesses that should lower confidence in a review.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K034",
+    "source_id": "S116",
+    "locator": "¶90 (§Applying AMSTAR 2 to systematic reviews)",
+    "quote": "If one or more systematic reviews will be the basis of important practice and policy decisions we recommend that the appraisal team agree on how the AMSTAR 2 items should be applied.",
+    "point": "When a review will drive important decisions, the appraisal team should agree beforehand how the items are applied.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K035",
+    "source_id": "S116",
+    "locator": "¶39 (§Comparison with the original instrument)",
+    "quote": "If no information is provided to rate an item, the review authors should not be given the benefit of doubt and the item should be rated as a \"No.",
+    "point": "Missing information is rated No in AMSTAR 2, not given the benefit of the doubt.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K036",
+    "source_id": "S116",
+    "locator": "¶58 (§Rationale for selection of items)",
+    "quote": "In AMSTAR 2 we ask whether the review authors made an adequate assessment of study level efforts to avoid, control, or adjust for baseline confounding, selection biases, bias in measurement of exposures and outcomes, and selective reporting of analyses or outcomes, or both.",
+    "point": "AMSTAR 2 checks whether a review assessed confounding, selection, measurement and reporting bias in its included studies.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K037",
+    "source_id": "S116",
+    "locator": "¶112 (§Inter-rater reliability of AMSTAR 2)",
+    "quote": "There were no large differences between raters, and those who had been involved in the development of AMSTAR 2 did not have higher levels of agreement than the rater who was not involved.",
+    "point": "In AMSTAR 2 testing, rater agreement did not depend on whether the rater helped develop the tool.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K038",
+    "source_id": "S116",
+    "locator": "¶124 (§Discussion)",
+    "quote": "We did not expect perfect agreement, and differences between raters reflect the demanding nature of some item level judgments and should prompt group discussion of their causes and importance",
+    "point": "Imperfect agreement on AMSTAR 2 items is expected and should prompt group discussion.",
+    "stance": "supports",
+    "text_sha": "5b107f2e5d59dff1"
+  },
+  {
+    "id": "K039",
+    "source_id": "S112",
+    "locator": "¶53 (§1.1 Purpose and advantages of the GRADE approach)",
+    "quote": "Although the GRADE approach makes judgments about quality of evidence, that is confidence in the effect estimates, and strength of recommendations in a systematic and transparent manner, it does not eliminate the need for judgments.",
+    "point": "GRADE makes judgements explicit but does not remove the need for judgement.",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K040",
+    "source_id": "S112",
+    "locator": "¶54 (§1.1 Purpose and advantages of the GRADE approach)",
+    "quote": "Although evidence suggests that these judgments, after appropriate methodological training, lead to reliable assessment of the quality of evidence",
+    "point": "Cited evidence suggests that trained raters give reliable GRADE judgements, which depends on training.",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K041",
+    "source_id": "S112",
+    "locator": "¶54 (§1.1 Purpose and advantages of the GRADE approach)",
+    "quote": "There will be cases in which those making judgments will have legitimate disagreement about the interpretation of evidence.",
+    "point": "Raters are expected to disagree legitimately on some GRADE judgements.",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K042",
+    "source_id": "S112",
+    "locator": "¶10",
+    "quote": "we interpret and will use the phrases quality of evidence, strength of evidence, certainty in evidence or confidence in estimates interchangeably.",
+    "point": "GRADE treats quality of evidence, strength of evidence, certainty and confidence as interchangeable terms.",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K043",
+    "source_id": "S112",
+    "locator": "¶6",
+    "quote": "Please note that this Handbook is being replaced by the GRADE Book, accessible since 2024 via book.gradepro.org.",
+    "point": "The 2013 GRADE handbook is being replaced by the GRADE Book, so its wording may be outdated.",
+    "stance": "qualifies",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K044",
+    "source_id": "S112",
+    "locator": "¶35 (§1. Overview of the GRADE Approach)",
+    "quote": "The quality of evidence for each outcome across all the studies (i.e. the body of evidence for an outcome) is rated according to the factors outlined in the GRADE approach",
+    "point": "Certainty is rated per outcome across the body of studies, not per study.",
+    "stance": "supports",
+    "text_sha": "845181550d1f9cd9"
+  },
+  {
+    "id": "K045",
+    "source_id": "S106",
+    "locator": "¶30 (§Essential Items:)",
+    "quote": "Provide an explanation of reasons for rating down (or rating up) the certainty of evidence (such as in footnotes to an evidence summary table).",
+    "point": "Each certainty judgement should come with a written reason for rating down or up.",
+    "stance": "supports",
+    "text_sha": "4ac5bc8205e68e79"
+  },
+  {
+    "id": "K046",
+    "source_id": "S106",
+    "locator": "¶31 (§Essential Items:)",
+    "quote": "When interpreting results in \"summary of findings\" tables or conclusions, certainty might be communicated implicitly using standard phrases",
+    "point": "Certainty can be conveyed in standard phrases such as probably or may in summary tables and conclusions.",
+    "stance": "supports",
+    "text_sha": "4ac5bc8205e68e79"
+  },
+  {
+    "id": "K047",
+    "source_id": "S106",
+    "locator": "¶29 (§Essential Items:)",
+    "quote": "Report the overall level of certainty in the body of evidence (such as high, moderate, low, or very low) for each important outcome",
+    "point": "Each important outcome should carry its own overall certainty level.",
+    "stance": "supports",
+    "text_sha": "4ac5bc8205e68e79"
+  },
+  {
+    "id": "K048",
+    "source_id": "S106",
+    "locator": "¶28 (§Describe how the strength of the body of evidence will be assessed... (Item 17))",
+    "quote": "plan for assessing the risk of bias across studies, inconsistency, imprecision, indirectness, publication bias, and factors that increase the confidence in an effect",
+    "point": "Review guidance lists the same certainty factors to plan for before the review is done.",
+    "stance": "supports",
+    "text_sha": "4ac5bc8205e68e79"
+  },
+  {
+    "id": "K049",
+    "source_id": "S107",
+    "locator": "¶1 (§What makes evidence less certain?)",
+    "quote": "For each of risk of bias, imprecision, inconsistency, indirectness, and publication bias, authors have the option of decreasing their level of certainty one or two levels (e.g., from high to moderate).",
+    "point": "Each of the five rate-down domains can lower certainty by one or two levels.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K050",
+    "source_id": "S107",
+    "locator": "¶2 (§What makes evidence less certain?)",
+    "quote": "In practice, it is difficult to know to what degree potential biases influence the results and therefore certainty is lower in the estimated effect if the studies informing the estimated effect could be biased.",
+    "point": "Risk of bias lowers certainty when the studies could be biased, even if the degree of bias is unclear.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K051",
+    "source_id": "S107",
+    "locator": "¶5 (§What makes evidence less certain?)",
+    "quote": "Certainty is lower if the clinical decision is likely to be different if the true effect was at the upper versus the lower end of the confidence interval.",
+    "point": "Imprecision is judged by whether the decision would change across the confidence interval.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K052",
+    "source_id": "S107",
+    "locator": "¶6 (§What makes evidence less certain?)",
+    "quote": "Certainty in a body of evidence is highest when there are several studies that show consistent effects.",
+    "point": "Inconsistency is judged by how similar the effects are across studies.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K053",
+    "source_id": "S107",
+    "locator": "¶7 (§What makes evidence less certain?)",
+    "quote": "Evidence is most certain when studies directly compare the interventions of interest in the population of interest, and report the outcome(s) critical for decision-making.",
+    "point": "Indirectness is about how closely the evidence matches the population, interventions and outcomes asked about.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K054",
+    "source_id": "S107",
+    "locator": "¶8 (§What makes evidence less certain?)",
+    "quote": "Publication bias is more common with observational data and when most of the published studies are funded by industry.",
+    "point": "Publication bias is more likely with observational data and when most published studies are industry funded.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K055",
+    "source_id": "S107",
+    "locator": "¶9 (§What increases confidence in the evidence?)",
+    "quote": "In rare circumstances, certainty in the evidence can be rated up (see table 2). First, when there is a very large magnitude of effect, we might be more certain that there is at least a small effect.",
+    "point": "Certainty can be rated up in rare cases, starting with a very large effect.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K056",
+    "source_id": "S107",
+    "locator": "¶9 (§What increases confidence in the evidence?)",
+    "quote": "Third, when residual confounding is likely to decrease rather than increase the magnitude of effect.",
+    "point": "Certainty can be rated up when residual confounding would bias the effect towards the null.",
+    "stance": "supports",
+    "text_sha": "bccf17ff3aaea4da"
+  },
+  {
+    "id": "K057",
+    "source_id": "S137",
+    "locator": "¶2 (§Summary)",
+    "quote": "Clear and standardized wording helps to communicate the findings from GRADE Summary of Findings or GRADE Evidence Profiles.",
+    "point": "Standard wording is recommended for communicating certainty findings.",
+    "stance": "supports",
+    "text_sha": "87fc8152d4c1c8e5"
+  },
+  {
+    "id": "K058",
+    "source_id": "S137",
+    "locator": "¶17 (§Table 16. Suggested narrative statements for phrasing conclusions)",
+    "quote": "X probably reduces/increases outcome",
+    "point": "Moderate-certainty evidence is phrased with probably.",
+    "stance": "supports",
+    "text_sha": "87fc8152d4c1c8e5"
+  },
+  {
+    "id": "K059",
+    "source_id": "S137",
+    "locator": "¶33 (§Table 16. Suggested narrative statements for phrasing conclusions)",
+    "quote": "X may result in a reduction/increase in outcome",
+    "point": "Low-certainty evidence is phrased with may.",
+    "stance": "supports",
+    "text_sha": "87fc8152d4c1c8e5"
+  },
+  {
+    "id": "K060",
+    "source_id": "S137",
+    "locator": "¶40 (§Table 16. Suggested narrative statements for phrasing conclusions)",
+    "quote": "The evidence suggests that X results in little to no difference in outcome",
+    "point": "Low-certainty evidence of no difference is phrased as the evidence suggests.",
+    "stance": "supports",
+    "text_sha": "87fc8152d4c1c8e5"
+  },
+  {
+    "id": "K061",
+    "source_id": "S137",
+    "locator": "¶45 (§Table 16. Suggested narrative statements for phrasing conclusions)",
+    "quote": "X may reduce/increase/have little to no effect on outcome, but the evidence is very uncertain",
+    "point": "Very-low-certainty evidence is phrased to say the evidence is very uncertain.",
+    "stance": "supports",
+    "text_sha": "87fc8152d4c1c8e5"
+  },
+  {
+    "id": "K062",
+    "source_id": "S136",
+    "locator": "¶1",
+    "quote": "If the DRG was judged to be credible, then the second step is to apply the DRG domain and consider rating up, but only by one level due to the concern about residual confounding.",
+    "point": "A credible dose-response gradient can justify rating up, but only by one level.",
+    "stance": "supports",
+    "text_sha": "d49a4e1a737a35a7"
+  },
+  {
+    "id": "K063",
+    "source_id": "S136",
+    "locator": "¶1",
+    "quote": "Systematic review authors should only rate up certainty in evidence when a DRG is deemed credible.",
+    "point": "Rating up for a dose-response gradient is allowed only when the gradient is credible.",
+    "stance": "supports",
+    "text_sha": "d49a4e1a737a35a7"
+  },
+  {
+    "id": "K064",
+    "source_id": "S108",
+    "locator": "¶37",
+    "quote": "Cross-sectional studies comparing an index test to a reference standard are the appropriate design.",
+    "point": "Diagnostic-accuracy questions are best answered by cross-sectional studies against a reference standard.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K065",
+    "source_id": "S108",
+    "locator": "¶38",
+    "quote": "Cohort studies that follow patients over time provide the strongest evidence.",
+    "point": "For prognosis questions, cohort studies are the strongest design.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K066",
+    "source_id": "S108",
+    "locator": "¶71",
+    "quote": "The traditional evidence pyramid is designed for intervention questions and actively misleads for diagnostic, prognostic, harm, and prevalence questions",
+    "point": "The standard pyramid suits intervention questions and misleads for other question types.",
+    "stance": "qualifies",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K067",
+    "source_id": "S108",
+    "locator": "¶72",
+    "quote": "The question type must be identified before applying any evidence hierarchy",
+    "point": "Question type must be settled before choosing which hierarchy to apply.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K068",
+    "source_id": "S108",
+    "locator": "¶42",
+    "quote": "A well-conducted lower-level study beats a poorly conducted higher-level study.",
+    "point": "A well-run lower-design study can outweigh a poorly run higher-design study.",
+    "stance": "contradicts",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K069",
+    "source_id": "S108",
+    "locator": "¶43",
+    "quote": "Critical appraisal skills are essential: Understanding the hierarchy is useful, but it cannot replace the ability to critically evaluate individual studies.",
+    "point": "Knowing the hierarchy does not replace appraising each study, so rating by design label alone is a mistake.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K070",
+    "source_id": "S108",
+    "locator": "¶48",
+    "quote": "A hierarchy based on internal validity (bias minimisation) says nothing about external validity (generalizability).",
+    "point": "A design hierarchy ranks internal validity and does not judge whether results generalise.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K071",
+    "source_id": "S108",
+    "locator": "¶30",
+    "quote": "Assess the quality appraisal of the review, whether they critically evaluate the included studies.",
+    "point": "When appraising a review, check whether it critically evaluated its included studies.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K072",
+    "source_id": "S108",
+    "locator": "¶31",
+    "quote": "Systematic reviews are only as good as the studies they include-synthesising poor-quality research doesn't produce high-quality evidence.",
+    "point": "A systematic review is only as strong as its included studies.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K073",
+    "source_id": "S108",
+    "locator": "¶45",
+    "quote": "Industry-funded systematic reviews sometimes reach different conclusions than independent reviews on the same topic.",
+    "point": "Industry-funded reviews can reach different conclusions from independent ones on the same topic.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K074",
+    "source_id": "S108",
+    "locator": "¶28",
+    "quote": "Conflicts of interest and industry influence can sometimes affect recommendations.",
+    "point": "Conflicts of interest can affect guidance and recommendations.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K075",
+    "source_id": "S108",
+    "locator": "¶28",
+    "quote": "The evidence supporting different recommendations varies considerably; not all guidance carries equal weight.",
+    "point": "Guidance rests on evidence of differing strength, so it does not all carry the same weight.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K076",
+    "source_id": "S108",
+    "locator": "¶2",
+    "quote": "One of the most widely used of these frameworks is the evidence pyramid",
+    "point": "The evidence pyramid is one of the most common hierarchy frameworks.",
+    "stance": "supports",
+    "text_sha": "f242e073c8735487"
+  },
+  {
+    "id": "K077",
+    "source_id": "S109",
+    "locator": "¶1 (§Why assess quality?)",
+    "quote": "Not all guidelines are created equal. The end result is only as good as the process that went into creating the guideline.",
+    "point": "A guideline is only as trustworthy as its development process.",
+    "stance": "supports",
+    "text_sha": "c37d330628d28d78"
+  },
+  {
+    "id": "K078",
+    "source_id": "S109",
+    "locator": "¶4 (§AGREE)",
+    "quote": "However, AGREE II does not address the clinical validity of practice guideline recommendations.",
+    "point": "AGREE II judges guideline quality and reporting but not whether the recommendations are clinically valid.",
+    "stance": "qualifies",
+    "text_sha": "c37d330628d28d78"
+  },
+  {
+    "id": "K079",
+    "source_id": "S139",
+    "locator": "¶13",
+    "quote": "The AGREE II also includes 2 final overall assessment items that requires the appraiser to make overall judgements of the practice guideline while considering how they rated the 23 items.",
+    "point": "AGREE II ends with two overall judgements that account for the 23 item ratings.",
+    "stance": "supports",
+    "text_sha": "146d6613bbf6764f"
+  },
+  {
+    "id": "K080",
+    "source_id": "S139",
+    "locator": "¶16",
+    "quote": "It is recommended that at least two, and preferably four, appraisers review each clinical guideline to increase the reliability of the assessment.",
+    "point": "AGREE II recommends two to four appraisers per guideline to improve reliability.",
+    "stance": "supports",
+    "text_sha": "146d6613bbf6764f"
+  },
+  {
+    "id": "K081",
+    "source_id": "S139",
+    "locator": "¶17",
+    "quote": "Before applying the tool, users should read the clinical guideline document in full, as well as any accompanying documents.",
+    "point": "Appraisers should read the full guideline and its documents before applying AGREE II.",
+    "stance": "supports",
+    "text_sha": "146d6613bbf6764f"
+  },
+  {
+    "id": "K082",
+    "source_id": "S140",
+    "locator": "¶2",
+    "quote": "RoB 2 is structured into a fixed set of domains of bias, focussing on different aspects of trial design, conduct, and reporting.",
+    "point": "RoB 2 rates randomised trials across fixed bias domains.",
+    "stance": "supports",
+    "text_sha": "8e2da08b0d0c4660"
+  },
+  {
+    "id": "K083",
+    "source_id": "S140",
+    "locator": "¶2",
+    "quote": "A proposed judgement about the risk of bias arising from each domain is generated by an algorithm, based on answers to the signalling questions.",
+    "point": "RoB 2 derives each domain judgement from the signalling-question answers via an algorithm.",
+    "stance": "supports",
+    "text_sha": "8e2da08b0d0c4660"
+  },
+  {
+    "id": "K084",
+    "source_id": "S118",
+    "locator": "¶7 (§Introduction)",
+    "quote": "The certainty of evidence (also known as the quality of evidence) reflects the confidence that the truth lies on one side of a specified threshold or within a specific range.",
+    "point": "Certainty of evidence is the confidence that the true effect lies on one side of a threshold or within a range.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K085",
+    "source_id": "S118",
+    "locator": "¶14 (§Step 1: Clarify the intent of the research question)",
+    "quote": "Before assessing the certainty of the evidence, reviewers must clarify the intent of their question.",
+    "point": "Step 1 is to state whether the question asks about causation or association before rating.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K086",
+    "source_id": "S118",
+    "locator": "¶14 (§Step 1: Clarify the intent of the research question)",
+    "quote": "Observational studies could also provide some evidence, but the risk of bias due to confounding (or even residual confounding when all known confounders have been accurately measured and used in an adjusted analysis) is high.",
+    "point": "For causation questions, observational studies are at high risk of confounding even after adjustment.",
+    "stance": "qualifies",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K087",
+    "source_id": "S118",
+    "locator": "¶15 (§Step 1: Clarify the intent of the research question)",
+    "quote": "Observational studies can appropriately address these types of questions.",
+    "point": "For association questions, observational studies are an appropriate design.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K088",
+    "source_id": "S118",
+    "locator": "¶16 (§Step 1: Clarify the intent of the research question)",
+    "quote": "However, if the intent was to use a history of nocturia to identify people at risk of death (ie, an association question), the certainty of the evidence was moderate.",
+    "point": "The same body of evidence can warrant different certainty depending on whether the question is causal or associational.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K089",
+    "source_id": "S118",
+    "locator": "¶24 (§Step 3: Consider the design of the studies in the body of evidence)",
+    "quote": "For instance, due to their potential for balancing all known and unknown prognostic factors, randomized trials are less likely to be biased when answering questions about effects of interventions (causation questions) than observational studies.",
+    "point": "Trials are less likely to be biased for intervention questions, which is why they start a body of evidence high.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K090",
+    "source_id": "S118",
+    "locator": "¶24 (§Step 3: Consider the design of the studies in the body of evidence)",
+    "quote": "Otherwise, the assessment of the certainty of evidence starts at \"low.",
+    "point": "If the best design is not what was available, the starting point drops to low.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K091",
+    "source_id": "S118",
+    "locator": "¶26 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "Because the limitations of the body of evidence may vary depending on which specific studies contribute to an estimate, reviewers should make GRADE assessments for each comparison and each outcome.",
+    "point": "Ratings are made per comparison and outcome, since different studies may feed each one.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K092",
+    "source_id": "S118",
+    "locator": "¶27 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "GRADE classifies the potential limitations of the body of evidence into 5 categories: limitations in the study design, inconsistency, imprecision, indirectness, and publication bias.",
+    "point": "GRADE groups certainty limitations into five categories: design, inconsistency, imprecision, indirectness and publication bias.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K093",
+    "source_id": "S118",
+    "locator": "¶28 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "Limitations in study design refer to any aspect of the studies design and conduct that would increase the risk of bias, thus decreasing how certain we are in the pooled estimate.",
+    "point": "The study-design domain covers any feature of design or conduct that raises bias risk.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K094",
+    "source_id": "S118",
+    "locator": "¶29 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "When the studies included in a meta-analysis present similar estimates, we are more certain about the pooled estimate than when the results of the studies vary (and we do not understand why).",
+    "point": "Inconsistency lowers certainty when study results vary without a clear explanation.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K095",
+    "source_id": "S118",
+    "locator": "¶30 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "When the confidence interval crosses the threshold(s) established, leading to the possibility of different conclusions, we are less certain about the association or effect.",
+    "point": "Imprecision lowers certainty when the interval crosses a decision threshold.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K096",
+    "source_id": "S118",
+    "locator": "¶31 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "Indirectness refers to concerns about the applicability of the evidence to answer the question of the systematic review.",
+    "point": "Indirectness concerns whether the evidence applies to the review question.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K097",
+    "source_id": "S118",
+    "locator": "¶32 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "Comprehensive searches in all relevant resources (eg, electronic databases, trials registries, gray literature, etc.) minimize the risk of publication bias.",
+    "point": "Comprehensive searching reduces publication bias; without it, certainty is lower.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K098",
+    "source_id": "S118",
+    "locator": "¶33 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "GRADE proposes 3 reasons that can increase it: a large magnitude of effect, residual confounding expected to act in the opposite direction of what is observed, and a dose response relationship between the exposure or intervention and the outcome.",
+    "point": "Three factors can raise certainty: large effect, opposing residual confounding, and dose-response.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K099",
+    "source_id": "S118",
+    "locator": "¶33 (§Step 4: Evaluate each of the GRADE domains)",
+    "quote": "These domains are usually considered when the body of evidence comes from observational studies.",
+    "point": "Rating-up factors are mainly considered for observational bodies of evidence.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K100",
+    "source_id": "S118",
+    "locator": "¶34 (§Step 5: Establish the final certainty of evidence)",
+    "quote": "Many times, the concerns are not serious enough to rate down the certainty of evidence one full level (eg, from moderate to low), and reviewers can rate down only one level because of concerns in 2 different domains.",
+    "point": "Several small concerns can justify rating down only one level, not one level per concern.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K101",
+    "source_id": "S118",
+    "locator": "¶38 (§How the certainty of evidence is formally incorporated into the results when dra)",
+    "quote": "If the certainty of evidence was moderate, they would have concluded that breakfast cereals probably decrease mortality.",
+    "point": "Moderate certainty maps to the word probably in the conclusion.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K102",
+    "source_id": "S118",
+    "locator": "¶38 (§How the certainty of evidence is formally incorporated into the results when dra)",
+    "quote": "This conclusion would have represented the evidence and its limitations more accurately than the wording that the authors used.",
+    "point": "The paper argues that a very-low-certainty review's wording overstated its findings.",
+    "stance": "supports",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K103",
+    "source_id": "S118",
+    "locator": "¶41 (§Conclusions)",
+    "quote": "GRADE assessments of the certainty of evidence assume that the evidence (ie, studies) is trustworthy",
+    "point": "GRADE certainty assumes the included studies are not fabricated or falsified.",
+    "stance": "qualifies",
+    "text_sha": "378d87cca431c1c4"
+  },
+  {
+    "id": "K104",
+    "source_id": "S117",
+    "locator": "¶6 (§Abstract)",
+    "quote": "Spin was detected in nearly half of 1:1 parallel two-arm RCTs in obstetrics and gynecology, highlighting the need for caution in the interpretation of RCT findings, particularly when the primary outcome is nonsignificant.",
+    "point": "Spin appeared in nearly half of 2019-2020 obstetrics and gynaecology RCTs with nonsignificant primary outcomes.",
+    "stance": "supports",
+    "text_sha": "12be0136be58123d"
+  },
+  {
+    "id": "K105",
+    "source_id": "S117",
+    "locator": "¶27 (§Severity)",
+    "quote": "Moderate spin was defined as a lack of acknowledgment of the nonsignificant primary outcome, with some ambivalence regarding recommendations for future research.",
+    "point": "Moderate spin: the nonsignificant primary outcome is not acknowledged, and future research is only half-heartedly recommended.",
+    "stance": "supports",
+    "text_sha": "12be0136be58123d"
+  },
+  {
+    "id": "K106",
+    "source_id": "S117",
+    "locator": "¶44 (§Discussion)",
+    "quote": "We found that the presence of spin was associated with a risk of bias in study methodology as assessed by RoB2 along the domains of overall risk of bias and bias due to missing data.",
+    "point": "In this study, spin was linked to RoB2 overall risk and missing-data bias, which suggests methodological weakness and overclaiming travel together.",
+    "stance": "supports",
+    "text_sha": "12be0136be58123d"
+  },
+  {
+    "id": "K107",
+    "source_id": "S138",
+    "locator": "¶4 (§Methods and Findings)",
+    "quote": "Findings of RCTs based on press releases were overestimated for 19 (27%) reports.",
+    "point": "In this sample, press releases overstated the benefit of 27% of RCTs compared with the full article.",
+    "stance": "supports",
+    "text_sha": "554c152177994ddd"
+  },
+  {
+    "id": "K108",
+    "source_id": "S138",
+    "locator": "¶15 (§Introduction)",
+    "quote": "Press releases are a major source of information for one-third of medical reports in US newspapers [3].",
+    "point": "Press releases are a major source for about one-third of medical reports in US newspapers.",
+    "stance": "supports",
+    "text_sha": "554c152177994ddd"
+  },
+  {
+    "id": "K109",
+    "source_id": "S138",
+    "locator": "¶23 (§Data Abstraction)",
+    "quote": "The data that involved some subjectivity, such as the type of \"spin\" were abstracted by two independent reviewers, with discrepancies resolved by consensus.",
+    "point": "Subjective spin coding used two independent reviewers with consensus.",
+    "stance": "supports",
+    "text_sha": "554c152177994ddd"
+  },
+  {
+    "id": "K110",
+    "source_id": "S138",
+    "locator": "¶23 (§Data Abstraction)",
+    "quote": "the mean kappa coefficient for \"spin\" was 0.56 (range 0.43-0.69).",
+    "point": "Agreement on spin coding was moderate (mean kappa 0.56, range 0.43 to 0.69).",
+    "stance": "supports",
+    "text_sha": "554c152177994ddd"
+  },
+  {
+    "id": "K111",
+    "source_id": "S138",
+    "locator": "¶299 (§Discussion)",
+    "quote": "Fourthly, the content analysis and the interpretation coding were subjective [27].",
+    "point": "The authors acknowledge that content analysis and interpretation coding are subjective.",
+    "stance": "qualifies",
+    "text_sha": "554c152177994ddd"
+  },
+  {
+    "id": "K112",
+    "source_id": "S138",
+    "locator": "¶299 (§Discussion)",
+    "quote": "Readers often base their initial assessment of a trial on the information reported in an abstract conclusion",
+    "point": "Readers often judge a trial from its abstract conclusion, which is why abstract wording matters.",
+    "stance": "supports",
+    "text_sha": "554c152177994ddd"
+  },
+  {
+    "id": "K113",
+    "source_id": "S085",
+    "locator": "p.1",
+    "quote": "Most retracted articles in anesthesiology literature were retracted because of research misconduct.",
+    "point": "In this anaesthesiology sample, most retractions were for research misconduct.",
+    "stance": "supports",
+    "text_sha": "02d4ee0455eef63c"
+  },
+  {
+    "id": "K114",
+    "source_id": "S085",
+    "locator": "p.1",
+    "quote": "Limited information is available in the retraction notices, unless explicitly stated, so it is challenging to distinguish between an honest error and research misconduct.",
+    "point": "Retraction notices often lack detail, which makes honest error hard to tell apart from misconduct.",
+    "stance": "qualifies",
+    "text_sha": "02d4ee0455eef63c"
+  },
+  {
+    "id": "K115",
+    "source_id": "S085",
+    "locator": "p.4",
+    "quote": "Of the 350 articles, 230 (66%) were cited at least once by other journal articles after having already been retracted.",
+    "point": "66% of the 350 retracted articles were still cited after retraction.",
+    "stance": "supports",
+    "text_sha": "02d4ee0455eef63c"
+  },
+  {
+    "id": "K116",
+    "source_id": "S110",
+    "locator": "¶5",
+    "quote": "Preprints undergo a cursory screening but NOT peer review before posting.",
+    "point": "Preprints get only a cursory screen and no peer review before posting.",
+    "stance": "supports",
+    "text_sha": "d37a12bed4c00856"
+  },
+  {
+    "id": "K117",
+    "source_id": "S110",
+    "locator": "¶6",
+    "quote": "Preprint findings are not facts. They are preliminary findings, which journalists need to convey early in their stories.",
+    "point": "Preprint findings are preliminary and should be framed as such.",
+    "stance": "supports",
+    "text_sha": "d37a12bed4c00856"
+  },
+  {
+    "id": "K118",
+    "source_id": "S110",
+    "locator": "¶8",
+    "quote": "Consult other researchers in the field who were not involved in the paper.",
+    "point": "Check a preprint with outside experts who were not involved in the paper.",
+    "stance": "supports",
+    "text_sha": "d37a12bed4c00856"
+  },
+  {
+    "id": "K119",
+    "source_id": "S110",
+    "locator": "¶9",
+    "quote": "Keep in mind that some preprints are withdrawn by authors from the server.",
+    "point": "Preprints can be withdrawn, so coverage may need updating or removing.",
+    "stance": "supports",
+    "text_sha": "d37a12bed4c00856"
+  },
+  {
+    "id": "K120",
+    "source_id": "S111",
+    "locator": "¶4",
+    "quote": "Any report describing a rigorous empirical evaluation is a candidate primary study.",
+    "point": "In software-engineering reviews, any rigorous empirical report can be a candidate primary study, whatever its source.",
+    "stance": "supports",
+    "text_sha": "7c7f4070b0727743"
+  },
+  {
+    "id": "K121",
+    "source_id": "S111",
+    "locator": "¶4",
+    "quote": "However, the unit of analysis for an SR is the primary study. Thus, it is not the source but the type of information that is important.",
+    "point": "Review eligibility depends on the type of information, not the source type.",
+    "stance": "supports",
+    "text_sha": "7c7f4070b0727743"
+  },
+  {
+    "id": "K122",
+    "source_id": "S111",
+    "locator": "¶4",
+    "quote": "However, any study that cannot be guaranteed to be publicly available in the long term should not be used as a primary study in an SR.",
+    "point": "Material that cannot be kept publicly available long term should not be used as a primary study.",
+    "stance": "supports",
+    "text_sha": "7c7f4070b0727743"
+  },
+  {
+    "id": "K123",
+    "source_id": "S113",
+    "locator": "¶22 (§Conclusions)",
+    "quote": "As researchers with varied levels of training and experience use GRADE, there is risk for variability in interpretation and application.",
+    "point": "Raters with different training may apply GRADE differently, which creates variability.",
+    "stance": "supports",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K124",
+    "source_id": "S113",
+    "locator": "¶21 (§Results)",
+    "quote": "The risk of bias domain created uncertainty, particularly for nonrandomized studies.",
+    "point": "In three reviews the risk-of-bias domain caused the most uncertainty for non-randomised studies.",
+    "stance": "supports",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K125",
+    "source_id": "S113",
+    "locator": "¶38 (§Methods)",
+    "quote": "Agreement was categorized as poor (0.00), slight (0.01-0.20), fair (0.21-0.40), moderate (0.41-0.60), substantial (0.61-0.80), or almost perfect (0.81-1.00)",
+    "point": "Kappa agreement bands used to rate inter-rater reliability in this study.",
+    "stance": "supports",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K126",
+    "source_id": "S113",
+    "locator": "¶44 (§Risk of bias.)",
+    "quote": "One restriction that we noted within the GRADE recommendations is that NRS are considered as a homogeneous body and start at high risk of bias.",
+    "point": "GRADE treats all non-randomised designs as one group starting at high risk, which hides design differences.",
+    "stance": "qualifies",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K127",
+    "source_id": "S113",
+    "locator": "¶49 (§Precision.)",
+    "quote": "This domain consistently had low reliability.",
+    "point": "Precision had the lowest reliability across the reviews.",
+    "stance": "supports",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K128",
+    "source_id": "S113",
+    "locator": "¶52 (§Overall quality of evidence.)",
+    "quote": "We found inconsistencies in our approach to upgrading and downgrading as well as the extent of upgrading and downgrading.",
+    "point": "The raters were inconsistent in how far they up- or downgraded.",
+    "stance": "supports",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K129",
+    "source_id": "S113",
+    "locator": "¶57 (§Discussion)",
+    "quote": "all reviews using tools such as GRADE should have a minimum of two reviewers independently apply the tool, their agreement should be reported, and the basis for their decisions should be transparent.",
+    "point": "The authors recommend at least two independent reviewers, reported agreement and transparent reasons.",
+    "stance": "supports",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K130",
+    "source_id": "S113",
+    "locator": "¶58 (§Strengths and limitations)",
+    "quote": "The reviewers who applied the GRADE tool had not undergone formal training in the use of the tool",
+    "point": "The GRADE raters had no formal training but did have systematic-review experience.",
+    "stance": "qualifies",
+    "text_sha": "53319259a24d9cd1"
+  },
+  {
+    "id": "K131",
+    "source_id": "S114",
+    "locator": "¶1",
+    "quote": "This article introduces a 20-part series providing guidance for the use of GRADE methodology that will appear in the Journal of Clinical Epidemiology.",
+    "point": "The 2011 editorial introduces the JCE series of GRADE guidance articles.",
+    "stance": "supports",
+    "text_sha": "706d7ffba6227dba"
+  },
+  {
+    "id": "K132",
+    "source_id": "S134",
+    "locator": "¶5 (§Key Points:)",
+    "quote": "The GRADE approach specifies four levels of the certainty for a body of evidence for a given outcome: high, moderate, low and very low.",
+    "point": "Cochrane's GRADE approach uses four certainty levels per outcome.",
     "stance": "supports",
     "text_sha": "c33c0023990e4178"
   },
   {
-    "id": "K012",
-    "source_id": "S003",
-    "locator": "¶113 (§8.3 Bias arising from the randomization process)",
-    "quote": "randomization avoids the influence of either known or unknown prognostic factors (factors that predict the outcome, such as severity of illness or presence of comorbidities) on the assignment of individual participants to intervention groups.",
-    "point": "Randomization balances known and unknown prognostic factors",
+    "id": "K133",
+    "source_id": "S134",
+    "locator": "¶6 (§Key Points:)",
+    "quote": "GRADE assessments of certainty are determined through consideration of five domains: risk of bias, inconsistency, indirectness, imprecision and publication bias. For evidence from non-randomized studies and rarely randomized studies, assessments can then be upgraded through consideration of three further domains.",
+    "point": "Cochrane applies five rate-down domains and, for non-randomised evidence, three rate-up domains.",
     "stance": "supports",
-    "text_sha": "a0386ab48c32f0f9"
+    "text_sha": "c33c0023990e4178"
   },
   {
-    "id": "K013",
-    "source_id": "S004",
-    "locator": "¶6",
-    "quote": "all of them focused on showing weaker study designs in the bottom (basic science and case series), followed by case-control and cohort studies in the middle, then randomised controlled trials (RCTs), and at the very top, systematic reviews and meta-analysis.",
-    "point": "Classic pyramid order: case series, cohort/case-control, RCTs, then systematic reviews",
+    "id": "K134",
+    "source_id": "S134",
+    "locator": "¶14 (§14.1.2 Selecting outcomes for ‘Summary of findings’ tables)",
+    "quote": "Non-randomized studies can provide important information not only when randomized trials do not report on an outcome or randomized trials suffer from indirectness, but also when the evidence from randomized trials is rated as very low and non-randomized studies provide evidence of higher certainty.",
+    "point": "Non-randomised studies can supply evidence that is more certain than trial evidence rated very low.",
     "stance": "supports",
-    "text_sha": "21560b7e0f6338f2"
+    "text_sha": "c33c0023990e4178"
   },
   {
-    "id": "K014",
-    "source_id": "S004",
-    "locator": "¶10 (§Rationale for modification 1)",
-    "quote": "Study design alone appears to be insufficient on its own as a surrogate for risk of bias.",
-    "point": "Study design alone is an insufficient surrogate for risk of bias",
+    "id": "K135",
+    "source_id": "S134",
+    "locator": "¶120 (§14.1.3 General template for ‘Summary of findings’ tables)",
+    "quote": "The measurement of oedema was not validated (indirectness of the outcome) or blinded to the intervention (risk of bias).",
+    "point": "A worked example separates an indirectness concern (unvalidated outcome) from a risk-of-bias concern (no blinding).",
     "stance": "supports",
-    "text_sha": "21560b7e0f6338f2"
+    "text_sha": "c33c0023990e4178"
   },
   {
-    "id": "K015",
-    "source_id": "S004",
-    "locator": "¶13 (§Rationale for modification 2)",
-    "quote": "remove systematic reviews from the top of the pyramid and use them as a lens through which other types of studies should be seen (ie, appraised and applied).",
-    "point": "Systematic reviews are a lens for appraising the studies they include",
-    "stance": "supports",
-    "text_sha": "21560b7e0f6338f2"
-  },
-  {
-    "id": "K016",
-    "source_id": "S015",
-    "locator": "¶5",
-    "quote": "The hierarchy basically shows that the best quality evidence we have comes from systematic reviews, followed by trials, then observational studies. Expert opinion is the lowest form of evidence.",
-    "point": "Order: systematic reviews, trials, observational; expert opinion lowest",
-    "stance": "supports",
-    "text_sha": "84fde90cd56580b0"
-  },
-  {
-    "id": "K017",
-    "source_id": "S015",
-    "locator": "¶32 (§Case-series and expert opinion)",
-    "quote": "Whilst they can be very helpful in terms of providing context, they are subjective in nature and so they don't provide a strong form of evidence.",
-    "point": "Expert opinion is subjective and not strong evidence",
-    "stance": "supports",
-    "text_sha": "84fde90cd56580b0"
-  },
-  {
-    "id": "K018",
-    "source_id": "S016",
-    "locator": "¶4 (§Short of time? Read the key takeaways.)",
-    "quote": "Systematic reviews and meta-analyses sit at the top, followed by randomized controlled trials, observational studies, animal studies, mechanistic reasoning, and finally anecdotes, which provide the weakest evidence despite being widely cited.",
-    "point": "Anecdotes are the weakest evidence",
-    "stance": "supports",
-    "text_sha": "b96b4a42155d4031"
-  },
-  {
-    "id": "K019",
-    "source_id": "S016",
-    "locator": "¶5 (§Short of time? Read the key takeaways.)",
-    "quote": "By randomly assigning participants to groups, they ensure that traits (both measured and unmeasured) average out",
-    "point": "Randomization averages out measured and unmeasured traits",
-    "stance": "supports",
-    "text_sha": "b96b4a42155d4031"
-  },
-  {
-    "id": "K020",
-    "source_id": "S016",
-    "locator": "¶6 (§Short of time? Read the key takeaways.)",
-    "quote": "Beta-carotene appeared to prevent lung cancer in observational studies, but later randomized trials showed it actually increased cancer rates",
-    "point": "Confounded observational findings were reversed by trials (beta-carotene)",
-    "stance": "supports",
-    "text_sha": "b96b4a42155d4031"
-  },
-  {
-    "id": "K021",
-    "source_id": "S016",
-    "locator": "¶7 (§Short of time? Read the key takeaways.)",
-    "quote": "Meta-analyses can include low-quality studies, combine incomparable research, or reflect publication bias toward positive results",
-    "point": "Meta-analyses can include low-quality studies or reflect publication bias",
-    "stance": "supports",
-    "text_sha": "b96b4a42155d4031"
-  },
-  {
-    "id": "K022",
-    "source_id": "S019",
-    "locator": "¶2 (§What does it mean?)",
-    "quote": "The hierarchy of evidence is an attempt to rank different types of studies based on the rigour of the research methods used.",
-    "point": "Hierarchy ranks designs by rigour; start with systematic reviews",
-    "stance": "supports",
-    "text_sha": "095959939e7b8cc7"
-  },
-  {
-    "id": "K023",
-    "source_id": "S004",
-    "locator": "¶8",
-    "quote": "heterogeneity (clinical, methodological or statistical) is an inherent limitation of meta-analyses that can be minimised or explained but never eliminated.",
-    "point": "Meta-analyses carry heterogeneity that can never be eliminated",
+    "id": "K136",
+    "source_id": "S134",
+    "locator": "¶121 (§14.1.3 General template for ‘Summary of findings’ tables)",
+    "quote": "If there are very few or no events and the number of participants is large, judgement about the certainty of evidence (particularly judgements about imprecision) may be based on the absolute effect.",
+    "point": "With very few events and many participants, imprecision may be judged on the absolute effect.",
     "stance": "qualifies",
-    "text_sha": "21560b7e0f6338f2"
+    "text_sha": "c33c0023990e4178"
   },
   {
-    "id": "K024",
-    "source_id": "S005",
-    "locator": "¶4 (§Abstract)",
-    "quote": "this model is usually inappropriate for the evaluation of safety outcomes of therapeutic interventions in the postmarketing setting.",
-    "point": "A rigid hierarchy is usually inappropriate for post-marketing safety outcomes",
+    "id": "K137",
+    "source_id": "S098",
+    "locator": "08:38",
+    "quote": "our top class evidence comes from our randomized controlled studies",
+    "point": "Randomised trials are the top tier of evidence in this talk's pain-treatment setting.",
+    "stance": "supports",
+    "text_sha": "2c687df785c52930"
+  },
+  {
+    "id": "K138",
+    "source_id": "S098",
+    "locator": "08:38",
+    "quote": "they all by and large suffer very significant drop out rates",
+    "point": "The trials it reviews have large dropout, which affects how the result should be read (missing-data bias).",
+    "stance": "supports",
+    "text_sha": "2c687df785c52930"
+  },
+  {
+    "id": "K139",
+    "source_id": "S098",
+    "locator": "01:42",
+    "quote": "as Henry mcquay once put the weaker the evidence the stronger the opinion",
+    "point": "The speaker warns that weak evidence tends to attract strong opinion, so judgement should be checked.",
+    "stance": "supports",
+    "text_sha": "2c687df785c52930"
+  },
+  {
+    "id": "K140",
+    "source_id": "S098",
+    "locator": "20:41",
+    "quote": "please remember these are associations and they are not proof of causality",
+    "point": "The speaker says observational associations are not proof of causation.",
+    "stance": "supports",
+    "text_sha": "2c687df785c52930"
+  },
+  {
+    "id": "K141",
+    "source_id": "S094",
+    "locator": "42:44",
+    "quote": "Large effect sizes are almost always due to error and bias nowadays",
+    "point": "The speaker argues large observational effects are usually error or bias, which cuts against rating up on size alone.",
+    "stance": "contradicts",
+    "text_sha": "05caadd61003338c"
+  },
+  {
+    "id": "K142",
+    "source_id": "S094",
+    "locator": "16:25",
+    "quote": "Treatment in the same population or similar population these effects went away [they] either completely disappeared or they became much much smaller",
+    "point": "Large effects in repeat studies shrank or disappeared, which suggests the first large effect was overstated.",
     "stance": "qualifies",
-    "text_sha": "90a1ba3bec7c0d41"
+    "text_sha": "05caadd61003338c"
   },
   {
-    "id": "K025",
-    "source_id": "S019",
-    "locator": "¶11 (§What are the implications for teachers?)",
-    "quote": "The hierarchy is not absolute. A well-conducted observational study may provide more compelling evidence about a teaching strategy than a poorly conducted RCT",
-    "point": "A well-conducted observational study can beat a poor RCT",
+    "id": "K143",
+    "source_id": "S094",
+    "locator": "37:53",
+    "quote": "the typical treatment effect usually is in odds ratio of 1.2 so the noise is Larger than the signal",
+    "point": "Typical treatment effects are small relative to observational noise, so caution is needed before rating up.",
     "stance": "qualifies",
-    "text_sha": "095959939e7b8cc7"
+    "text_sha": "05caadd61003338c"
   },
   {
-    "id": "K026",
-    "source_id": "S020",
-    "locator": "00:01",
-    "quote": "Authors use something called the certainty of evidence to explain how confident they are in the results.",
-    "point": "Certainty of evidence expresses how confident authors are that a result is true",
-    "stance": "supports",
-    "text_sha": "d8204c7daa130bf6"
+    "id": "K144",
+    "source_id": "S094",
+    "locator": "38:24",
+    "quote": "five out of six of the most highly cited observational studies were contradicted by larger and/or better controls like randomized trials that were done subsequently",
+    "point": "Five of six highly cited observational studies were later contradicted by larger or better-controlled trials.",
+    "stance": "qualifies",
+    "text_sha": "05caadd61003338c"
   },
   {
-    "id": "K027",
-    "source_id": "S020",
-    "locator": "00:32",
-    "quote": "Then they look at five different factors that can make them less sure about the truth of the result.",
-    "point": "GRADE starts by assuming the result is true, then checks five factors that lower confidence",
+    "id": "K145",
+    "source_id": "S094",
+    "locator": "42:12",
+    "quote": "ninety-six percent of the Biomedical literature claims significant results",
+    "point": "Nearly all biomedical papers claim significance, so significance alone says little about certainty.",
     "stance": "supports",
-    "text_sha": "d8204c7daa130bf6"
+    "text_sha": "05caadd61003338c"
   },
   {
-    "id": "K028",
-    "source_id": "S022",
-    "locator": "16:47",
-    "quote": "these single studies are not only assessed for how good they are or risk of bias. They are assessed for all of the great domains",
-    "point": "Certainty is judged per study across all GRADE domains, not only risk of bias",
+    "id": "K146",
+    "source_id": "S100",
+    "locator": "06:14",
+    "quote": "these three clinical practice guideline developers looked at exactly the five same randomized control trials",
+    "point": "Three guideline developers reviewed the same five trials and reached different evidence judgements and recommendations.",
     "stance": "supports",
-    "text_sha": "05da8ed1f0b5e4a1"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K029",
-    "source_id": "S022",
-    "locator": "25:12",
-    "quote": "very low certainty evidence is interpreted as that the intervention may reduce or increase depending on the direction of the effect the outcome but this um evidence is very uncertain",
-    "point": "Very low certainty is reported as 'may' with the evidence very uncertain",
+    "id": "K147",
+    "source_id": "S100",
+    "locator": "07:16",
+    "quote": "we simply look at randomized control trials as being the um the least biased um um types of studies",
+    "point": "The hierarchy places randomised trials at the top as least biased.",
     "stance": "supports",
-    "text_sha": "05da8ed1f0b5e4a1"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K030",
-    "source_id": "S024",
-    "locator": "02:10",
-    "quote": "provide uh, some guidance that deals with the across a body of evidence, so the review level, um, indirectness rating.",
-    "point": "Indirectness is rated both for single studies and across the body of evidence",
-    "stance": "supports",
-    "text_sha": "a5a60b9659051804"
+    "id": "K148",
+    "source_id": "S100",
+    "locator": "07:46",
+    "quote": "these evidence hierarchies are way too simplistic",
+    "point": "The speaker says simple evidence hierarchies are too simplistic for rating certainty.",
+    "stance": "qualifies",
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K031",
-    "source_id": "S026",
-    "locator": "01:34",
-    "quote": "Randomize controlled trials, on the other hand, require the most rigorous methodology to eliminate bias",
-    "point": "RCTs need the most rigorous methods to eliminate bias",
+    "id": "K149",
+    "source_id": "S100",
+    "locator": "09:18",
+    "quote": "it's really a result of observations and the large effects that are related to the use of parachutes",
+    "point": "The parachute example shows that large effects from observation can justify confidence without a trial.",
     "stance": "supports",
-    "text_sha": "4b9b1793da354b91"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K032",
-    "source_id": "S026",
-    "locator": "03:12",
-    "quote": "If a review is a systematic review or if it is a meta-analysis it will be clearly marked as one. It will state what it is",
-    "point": "A systematic review must say it is one and list its methods; a literature review is not one",
+    "id": "K150",
+    "source_id": "S100",
+    "locator": "09:49",
+    "quote": "there is a type of evidence that makes us more convinced um or makes us equally convinced than a randomized control trial and that we need expertise",
+    "point": "Some non-trial evidence can be as convincing as a trial and needs expert appraisal.",
     "stance": "supports",
-    "text_sha": "4b9b1793da354b91"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K033",
-    "source_id": "S026",
-    "locator": "02:06",
-    "quote": "The reasons systematic reviews sit at the top of the pyramid is because they follow rigorous methods when analyzing and assessing original research.",
-    "point": "Systematic reviews top the pyramid because of their rigorous methods",
+    "id": "K151",
+    "source_id": "S100",
+    "locator": "14:30",
+    "quote": "systematic reviews in itself obviously don't provide you with um um the confidence that you need in estimates of effect",
+    "point": "A systematic review by itself does not supply the confidence needed in an effect estimate; the included data does.",
     "stance": "supports",
-    "text_sha": "4b9b1793da354b91"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K034",
-    "source_id": "S028",
-    "locator": "01:06",
-    "quote": "So even though this would probably be considered a reliable source, it is the lowest level of the Levels of Evidence pyramid, because we don't actually have any evidence.",
-    "point": "An expert's experience-based opinion is the lowest level because it has no evidence",
+    "id": "K152",
+    "source_id": "S100",
+    "locator": "15:02",
+    "quote": "the quality of evidence reflects the extent of our confidence that the estimates of an effect are Ade adequate to support a particular decision or recommendation",
+    "point": "Quality of evidence is defined as the extent of confidence that effect estimates are adequate for a decision.",
     "stance": "supports",
-    "text_sha": "a53a8ddc752d39a9"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K035",
-    "source_id": "S015",
-    "locator": "¶32 (§Case-series and expert opinion)",
-    "quote": "expert opinion papers often don't include any analysis.",
-    "point": "Case series and expert opinion sit at the bottom",
+    "id": "K153",
+    "source_id": "S100",
+    "locator": "17:37 to 18:08",
+    "quote": "if you randomize and if you do well um if you do randomize control trials well um your confidence increases",
+    "point": "Randomisation done well raises confidence; observational studies stay in the middle.",
     "stance": "supports",
-    "text_sha": "84fde90cd56580b0"
+    "text_sha": "304f08f181674be5"
   },
   {
-    "id": "K036",
-    "source_id": "S001",
-    "locator": "¶35 (§1. Overview of the GRADE Approach)",
-    "quote": "A systematic search is preformed to identify all relevant studies",
-    "point": "A systematic review rests on a systematic search for all relevant studies",
+    "id": "K154",
+    "source_id": "S100",
+    "locator": "18:08",
+    "quote": "there are five factors that can lower our confidence in the estimates of effect",
+    "point": "Five factors can lower confidence in an effect estimate.",
     "stance": "supports",
-    "text_sha": "845181550d1f9cd9"
+    "text_sha": "304f08f181674be5"
+  },
+  {
+    "id": "K155",
+    "source_id": "S100",
+    "locator": "19:10",
+    "quote": "Beyond randomization there are three factors one is a large magnitude of an effect such as in the parachute example",
+    "point": "Three factors can raise confidence beyond randomisation: large effect, residual bias direction and dose-response.",
+    "stance": "supports",
+    "text_sha": "304f08f181674be5"
   }
 ]
