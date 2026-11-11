@@ -95,16 +95,48 @@ steps:
       source-pack.json: steps.apply-vetting.output.pack
       source-texts/: steps.apply-vetting.output.texts
 
+  - id: revise
+    kind: agent
+    agent: skill-smith
+    task: Revise the Skill draft in skill-draft.json to fix what the audit in skill-audit.json found, using only the Knowledge Items in knowledge-items.json.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      knowledge-items.json: steps.verify-quotes.output.items
+      source-pack.json: steps.apply-vetting.output.pack
+      skill-draft.json: steps.draft.output
+      skill-audit.json: steps.audit.output
+    checks: [draftRuleBacking]
+
+  - id: render-revised
+    kind: script
+    script: forgeRenderDraft
+    inputs:
+      work.json: steps.gather.output.work_dir
+      skill-scope.json: steps.approve-scope.output.approved
+      skill-draft.json: steps.revise.output
+
+  - id: re-audit
+    kind: agent
+    agent: skill-auditor
+    task: Audit the revised Skill draft in skill-draft.json against its Knowledge Items and Source texts.
+    inputs:
+      skill-scope.json: steps.approve-scope.output.approved
+      skill-draft.json: steps.revise.output
+      knowledge-items.json: steps.verify-quotes.output.items
+      source-pack.json: steps.apply-vetting.output.pack
+      source-texts/: steps.apply-vetting.output.texts
+
   - id: review-bundle
     kind: script
     script: forgeReviewBundle
     inputs:
-      rendered.json: steps.render.output
-      audit.json: steps.audit.output
+      rendered.json: steps.render-revised.output
+      audit.json: steps.re-audit.output
+      first-audit.json: steps.audit.output
 
   - id: review
     kind: gate
-    prompt: Review the drafted Skill, its sourcing-bar report, and the audit. Approve to publish it to skills/ as generation 1, or reject with what must change.
+    prompt: Review the revised Skill, its sourcing-bar report, and the audit. Approve to publish it to skills/ as generation 1, or reject with what must change. If the auditor still rejects it, publishing needs a note saying why you accept it.
     show: steps.review-bundle.output
 
   - id: publish
@@ -113,3 +145,4 @@ steps:
     inputs:
       work.json: steps.gather.output.work_dir
       review.json: steps.review.output.approved
+      decision.json: steps.review.output

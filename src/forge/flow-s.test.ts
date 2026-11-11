@@ -135,7 +135,9 @@ describe("Flow S", () => {
       unanswered_questions: ["Q4"],
     };
     const audit = { rules: draft.rules.map((r) => ({ rule_id: r.id, verdict: "traced", knowledge_ids: r.evidence, reason: "quotes support it" })), critical_flaws: [], weaknesses: [], verdict: "pass" };
-    script = [ok("knowledge-extractor", extracted), ok("skill-smith", draft), ok("skill-auditor", audit)];
+    const firstAudit = { ...audit, critical_flaws: [{ rule_id: "R1", flaw: "overstated", fix: "say usually" }], verdict: "reject" };
+    const revised = { ...draft, rules: draft.rules.map((r, i) => (i === 0 ? { ...r, text: "Usually do the thing." } : r)) };
+    script = [ok("knowledge-extractor", extracted), ok("skill-smith", draft), ok("skill-auditor", firstAudit), ok("skill-smith", revised), ok("skill-auditor", audit)];
     const state = await resumeRun(runId, d);
     expect(store.run().error ?? state).toBe("waiting_for_gate");
 
@@ -143,9 +145,11 @@ describe("Flow S", () => {
     expect(verified.items).toHaveLength(20);
     expect(verified.items[0]!.locator).toMatch(/^¶/);
     expect(verified.dropped).toEqual([expect.objectContaining({ reason: "quote not found verbatim" })]);
-    const bundle = store.output("review-bundle") as { markdown: string; bar: { problems: string[] } };
+    const bundle = store.output("review-bundle") as { auditor_verdict: string; markdown: string; bar: { problems: string[] } };
     expect(bundle.bar.problems).toEqual([]);
-    expect(bundle.markdown).toContain("### R1. Rule 1\nDo the thing.\nEvidence: K001, K003");
+    expect(bundle.auditor_verdict).toBe("PASS: 0 critical flaws, 0 of 5 rules not fully backed (first draft: reject, 1 critical)");
+    expect(bundle.markdown).toContain("### R1. Rule 1\nUsually do the thing.\nEvidence: K001, K003");
+    expect(readFileSync(join(store.stepDir("revise"), "skill-audit.json"), "utf8")).toContain("say usually");
     expect(existsSync(join(root, "skills", SKILL))).toBe(false);
     expect(calls.find((c) => c.agent.contract.name === "skill-auditor")!.stepDir).toBeTruthy();
     expect(readFileSync(join(store.stepDir("audit"), "source-texts", "S001.md"), "utf8")).toContain("Finding 1A");
@@ -167,6 +171,12 @@ describe("Flow S", () => {
     const publish = deps().registry.scripts.forgePublish!;
     expect(() => publish({ "work.json": work, "review.json": { skill: SKILL, markdown, audit: { verdict: "pass" } } })).toThrow(/sourcing bar fails/);
     expect(existsSync(join(root, "skills", SKILL))).toBe(false);
+  });
+
+  it("refuses to publish a draft the auditor rejected unless the owner's approval carries a note", () => {
+    const publish = deps().registry.scripts.forgePublish!;
+    const review = { skill: SKILL, markdown: "x", audit: { verdict: "reject" } };
+    expect(() => publish({ "work.json": "w", "review.json": review, "decision.json": { approved: review, edited: false, note: null } })).toThrow(/auditor rejected/);
   });
 });
 

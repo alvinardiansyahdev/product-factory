@@ -82,9 +82,10 @@ export function validateFlow(flow: Flow, deps: Pick<RunnerDeps, "root" | "regist
           if (!skill) problems.push(`${s.id}: skill ${sk} missing`);
           else if (skill.front.status === "stub") problems.push(`${s.id}: skill ${sk} is a stub`);
         }
-        const declared = [...c.inputs].sort().join(",");
-        const given = Object.keys(s.inputs).sort().join(",");
-        if (declared !== given) problems.push(`${s.id}: inputs {${given}} do not match ${c.name} contract {${declared}}`);
+        const given = Object.keys(s.inputs);
+        const allowed = new Set([...c.inputs, ...(c.optional_inputs ?? [])]);
+        if (c.inputs.some((i) => !given.includes(i)) || given.some((i) => !allowed.has(i)))
+          problems.push(`${s.id}: inputs {${[...given].sort().join(",")}} do not match ${c.name} contract {${[...c.inputs].sort().join(",")}}${c.optional_inputs?.length ? ` + optional {${c.optional_inputs.join(",")}}` : ""}`);
         for (const ch of s.checks) if (!deps.registry.checks[ch]) problems.push(`${s.id}: unknown check ${ch}`);
       } else if (s.kind === "script") {
         if (!deps.registry.scripts[s.script]) problems.push(`${s.id}: unknown script ${s.script}`);

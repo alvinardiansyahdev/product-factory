@@ -32,6 +32,8 @@ export const AgentContract = z
     web_reason: sentence.optional(),
     skills: z.array(slug).min(1),
     inputs: z.array(z.string().min(1)).min(1),
+    // Inputs a step may add, e.g. the previous draft and its audit when revising.
+    optional_inputs: z.array(z.string().min(1)).optional(),
     output_schema: z.string().regex(/^[A-Z][A-Za-z]+$/, "PascalCase schema name"),
     never: z.array(sentence).min(1),
   })

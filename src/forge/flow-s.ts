@@ -253,13 +253,19 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
     forgeReviewBundle: (inputs) => {
       const rendered = inputs["rendered.json"] as { skill: string; markdown: string; bar: BarReport };
       const audit = SkillAudit.parse(inputs["audit.json"]);
-      return { skill: rendered.skill, markdown: rendered.markdown, bar: rendered.bar, audit };
+      const first = inputs["first-audit.json"] ? SkillAudit.parse(inputs["first-audit.json"]) : undefined;
+      const flaws = audit.critical_flaws.length;
+      const auditor_verdict = `${audit.verdict.toUpperCase()}: ${flaws} critical flaw${flaws === 1 ? "" : "s"}, ${audit.rules.filter((r) => !["traced", "house"].includes(r.verdict)).length} of ${audit.rules.length} rules not fully backed${first ? ` (first draft: ${first.verdict}, ${first.critical_flaws.length} critical)` : ""}`;
+      return { auditor_verdict, skill: rendered.skill, bar: rendered.bar, audit, markdown: rendered.markdown };
     },
 
     // After owner approval: replaces the Skill in skills/<skill>/ and its stored texts.
     forgePublish: (inputs) => {
       const work = String(inputs["work.json"]);
       const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string } };
+      const decision = inputs["decision.json"] as { note?: string | null } | undefined;
+      if (review.audit.verdict === "reject" && !decision?.note?.trim())
+        throw new Error("not published; the auditor rejected this draft. Reject the gate, or approve with a note saying why you accept it");
       const { bar, trace } = barFor(work, review.skill, review.markdown);
       if (bar.problems.length) throw new Error(`not published; the sourcing bar fails:\n- ${bar.problems.join("\n- ")}`);
       const dir = join(env.root, "skills", review.skill);
