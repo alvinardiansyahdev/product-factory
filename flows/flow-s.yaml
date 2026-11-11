@@ -24,6 +24,7 @@ steps:
     kind: script
     script: forgeGather
     inputs:
+      skill-request.json: run.input
       skill-scope.json: steps.approve-scope.output.approved
       source-candidates.json: steps.discover.output
 

@@ -133,6 +133,26 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
           errors.push(`${c.url}: ${err(e)}`);
         }
       }
+      // Owner option: carry the vetted Sources (with their texts) of earlier forge runs of
+      // this Skill, so a redone discovery adds to a pack instead of replacing it.
+      const request = (inputs["skill-request.json"] ?? {}) as { carry_sources_from?: string[] };
+      let carried = 0;
+      for (const name of request.carry_sources_from ?? []) {
+        const dir = join(env.workspace, "forge-runs", scope.skill, name);
+        if (!existsSync(join(dir, "source-pack.json"))) {
+          errors.push(`carry ${name}: no forge run with that name for ${scope.skill}`);
+          continue;
+        }
+        const old = registryAt(dir);
+        for (const s of old.list()) {
+          const t = old.text(s.id);
+          if (s.excluded_reason || !t) continue;
+          const { id: _id, tier: _tier, excluded_reason: _x, found_via, ...rest } = s;
+          const r = reg.add({ ...rest, found_via: `carried from forge run ${name} (${found_via.join("; ")})` });
+          if (!reg.text(r.id)) reg.saveText({ ...t, source_id: r.id });
+          carried++;
+        }
+      }
       reg.save();
       for (const s of reg.list()) {
         if (s.excluded_reason || reg.text(s.id)) continue;
@@ -145,7 +165,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       }
       reg.save();
       writeFileSync(join(work, "gather-errors.json"), `${JSON.stringify(errors, null, 2)}\n`);
-      return { work_dir: work, ...packView(reg), registered: reg.list().length, errors };
+      return { work_dir: work, ...packView(reg), registered: reg.list().length, carried, errors };
     },
 
     // Writes the vetter's tiers and exclusions into the run's registry; summarises coverage
