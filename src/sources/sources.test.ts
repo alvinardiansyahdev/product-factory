@@ -160,6 +160,16 @@ describe("http client", () => {
     expect(cached).not.toContain("SECRET");
   });
 
+  it("does not wait out a Retry-After longer than two minutes", async () => {
+    let n = 0;
+    const fetchImpl = (async () => (n++, new Response("later", { status: 429, headers: { "retry-after": "3600" } }))) as unknown as typeof fetch;
+    const sleeps: number[] = [];
+    const http = createHttp({ userAgent: "t", fetchImpl, sleep: async (ms) => void sleeps.push(ms) });
+    expect((await http.get("https://example.org/x")).status).toBe(429);
+    expect(n).toBe(1);
+    expect(sleeps).toEqual([]);
+  });
+
   it("gives up on a hung server after the timeout instead of waiting forever", async () => {
     let calls = 0;
     const fetchImpl = ((_url: string, init: RequestInit) => {

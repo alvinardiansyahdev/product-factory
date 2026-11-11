@@ -46,6 +46,8 @@ const DEFAULT_INTERVALS: Record<string, number> = {
   "www.ebi.ac.uk": 120,
 };
 
+export const MAX_RETRY_AFTER_S = 120;
+
 export function createHttp(opts: HttpOptions): Http {
   const fetchImpl = opts.fetchImpl ?? fetch;
   const sleep = opts.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)));
@@ -107,8 +109,11 @@ export function createHttp(opts: HttpOptions): Http {
           await sleep(1000 * 2 ** attempt);
           continue;
         }
-        if ((r.status === 429 || r.status >= 500) && attempt < retries) {
-          const after = Number(retryAfter);
+        const after = Number(retryAfter);
+        // A server asking for a long pause (some send hours) would stall a whole flow step:
+        // hand the 429 back so the caller records the failure and moves on.
+        const tooLong = Number.isFinite(after) && after > MAX_RETRY_AFTER_S;
+        if ((r.status === 429 || r.status >= 500) && attempt < retries && !tooLong) {
           await sleep(Number.isFinite(after) && after > 0 ? after * 1000 : 1500 * 2 ** attempt);
           continue;
         }
