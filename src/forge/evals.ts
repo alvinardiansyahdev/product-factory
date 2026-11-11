@@ -5,9 +5,10 @@ import type { EvalCheck, InputResolver } from "../core/eval.ts";
 import { KnowledgeItems, SkillDraft } from "../schemas/forge.ts";
 import { Source, type TextSegment } from "../sources/model.ts";
 import { renderSourceText } from "./flow-s.ts";
-import { findQuote, KnowledgeItem, skillRegistry } from "./skillpack.ts";
+import { evalPack, findQuote, KnowledgeItem } from "./skillpack.ts";
 
-// Eval inputs can point at a gen-0 Skill's files instead of copying them into the case:
+// Eval inputs can point at a Skill's files instead of copying them into the case. They read the
+// generation frozen under evals/fixtures/<skill> when there is one, else the published Skill:
 //   {"$file": "path/in/repo.json"}                       the parsed file
 //   {"$pack": {"skill": "x", "ids": ["S001"]}}           those Sources from skills/x/source-pack.json
 //   {"$texts": {"skill": "x", "ids": ["S001"]}}          their stored texts as source-texts/ files
@@ -29,23 +30,23 @@ export function forgeInputResolver(root: string, workspace: string): InputResolv
     }
     if ("$pack" in v) {
       const p = Pick.parse(v.$pack);
-      const pack = z.array(Source).parse(JSON.parse(readFileSync(join(root, "skills", p.skill, "source-pack.json"), "utf8")));
+      const pack = z.array(Source).parse(JSON.parse(readFileSync(join(evalPack(root, workspace, p.skill).dir, "source-pack.json"), "utf8")));
       return pick(pack, p.ids);
     }
     if ("$knowledge" in v) {
       const p = Pick.parse(v.$knowledge);
-      const items = z.array(KnowledgeItem).parse(JSON.parse(readFileSync(join(root, "skills", p.skill, "knowledge.json"), "utf8")));
+      const items = z.array(KnowledgeItem).parse(JSON.parse(readFileSync(join(evalPack(root, workspace, p.skill).dir, "knowledge.json"), "utf8")));
       return pick(items, p.ids);
     }
     if ("$texts" in v) {
       const p = Pick.parse(v.$texts);
-      const reg = skillRegistry(root, workspace, p.skill);
+      const reg = evalPack(root, workspace, p.skill).registry;
       const ids = p.ids ?? reg.list().filter((s) => !s.excluded_reason).map((s) => s.id);
       return Object.fromEntries(
         ids.map((id) => {
           const s = reg.get(id) ?? missing(id);
           const t = reg.text(id);
-          if (!t) throw new Error(`no stored text for ${p.skill} ${id} under ${join(workspace, "forge", p.skill, "text")}`);
+          if (!t) throw new Error(`no stored text for ${p.skill} ${id} in the text store of ${p.skill}`);
           return [`${id}.md`, renderSourceText(s, t)];
         }),
       );

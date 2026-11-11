@@ -11,6 +11,7 @@ import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import type { Http } from "../sources/http.ts";
 import type { EvalReport } from "../core/eval.ts";
 import { forgeChecks, forgeScripts, type DraftEval } from "./flow-s.ts";
+import { forgeInputResolver } from "./evals.ts";
 import { checkSourcingBar, loadArtifact } from "./lint.ts";
 
 const repo = fileURLToPath(new URL("../..", import.meta.url));
@@ -156,8 +157,20 @@ describe("Flow S", () => {
     expect(calls.find((c) => c.agent.contract.name === "skill-auditor")!.stepDir).toBeTruthy();
     expect(readFileSync(join(store.stepDir("audit"), "source-texts", "S001.md"), "utf8")).toContain("Finding 1A");
 
+    // An earlier generation is already published; eval cases name its Sources by id.
+    const old = JSON.parse(readFileSync(join(repo, "skills", "evidence-tiers", "source-pack.json"), "utf8"))[0] as { id: string; title: string };
+    mkdirSync(join(root, "skills", SKILL));
+    writeFileSync(join(root, "skills", SKILL, "source-pack.json"), JSON.stringify([old]));
+    writeFileSync(join(root, "skills", SKILL, "SKILL.md"), readFileSync(join(repo, "skills", "evidence-tiers", "SKILL.md"), "utf8").replace("name: evidence-tiers", `name: ${SKILL}`));
+    mkdirSync(join(workspace, "forge", SKILL, "text"), { recursive: true });
+    writeFileSync(join(workspace, "forge", SKILL, "text", "old.json"), "{}");
+
     decideGate(d, runId, "review", { approve: true });
     expect(await resumeRun(runId, d)).toBe("done");
+    const fromEvals = forgeInputResolver(root, workspace)({ $pack: { skill: SKILL, ids: [old.id] } }) as { title: string }[];
+    expect(fromEvals[0]!.title).toBe(old.title);
+    expect(JSON.parse(readFileSync(join(root, "skills", SKILL, "source-pack.json"), "utf8"))[0].title).not.toBe(old.title);
+    expect(existsSync(join(workspace, "eval-fixtures", SKILL, "text", "old.json"))).toBe(true);
     const skill = loadSkills(root).get(SKILL)!;
     expect(skill.front).toMatchObject({ status: "draft", generation: 1 });
     expect(checkSourcingBar(loadArtifact(skill)).problems).toEqual([]);

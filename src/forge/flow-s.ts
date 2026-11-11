@@ -13,7 +13,7 @@ import type { Http } from "../sources/http.ts";
 import type { Source, SourceText } from "../sources/model.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { checkSourcingBar, renderTrace, type BarReport } from "./lint.ts";
-import { findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
+import { evalFixtureDir, evalFixtureTextDir, findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
 
 // Flow S scripts. Agents judge and write; these do everything that must be exact: running
 // queries, fetching texts, assigning ids, checking quotes verbatim, rendering, publishing.
@@ -306,12 +306,18 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       const { bar, trace } = barFor(work, review.skill, review.markdown);
       if (bar.problems.length) throw new Error(`not published; the sourcing bar fails:\n- ${bar.problems.join("\n- ")}`);
       const dir = join(env.root, "skills", review.skill);
+      const texts = forgeTextDir(env.workspace, review.skill);
+      const frozen = evalFixtureDir(env.root, review.skill);
+      if (existsSync(join(dir, "source-pack.json")) && !existsSync(frozen)) {
+        mkdirSync(frozen, { recursive: true });
+        for (const f of ["source-pack.json", "knowledge.json"]) if (existsSync(join(dir, f))) cpSync(join(dir, f), join(frozen, f));
+        if (existsSync(texts)) cpSync(texts, evalFixtureTextDir(env.workspace, review.skill), { recursive: true });
+      }
       mkdirSync(dir, { recursive: true });
       writeFileSync(join(dir, "SKILL.md"), review.markdown);
       writeFileSync(join(dir, "trace.md"), trace);
       cpSync(join(work, "knowledge.json"), join(dir, "knowledge.json"));
       cpSync(join(work, "source-pack.json"), join(dir, "source-pack.json"));
-      const texts = forgeTextDir(env.workspace, review.skill);
       if (existsSync(texts)) renameSync(texts, `${texts}.before-${now().toISOString().replace(/[:.]/g, "-")}`);
       mkdirSync(join(texts, ".."), { recursive: true });
       cpSync(join(work, "text"), texts, { recursive: true });
