@@ -34,6 +34,7 @@ export function evalsView(root: string): AgentEvals[] {
         return {
           id: c.id,
           task: c.task,
+          ...(c.brief ? { brief: c.brief } : {}),
           inputs: Object.keys(c.inputs),
           ...(run ? { last_pass: run.pass } : {}),
           expectations: c.expect.map((e, index) => {
@@ -44,6 +45,7 @@ export function evalsView(root: string): AgentEvals[] {
               op: e.op,
               value: e.value,
               why: e.why,
+              ...(e.choices ? { choices: e.choices } : {}),
               ...(e.labelled_by ? { labelled_by: e.labelled_by } : {}),
               ...(run?.observed?.[index] ? { observed: run.observed[index] } : {}),
               ...(run ? { failures: run.failures.filter((f) => f.startsWith(prefix)) } : {}),
@@ -69,6 +71,7 @@ export function setLabel(root: string, l: { agent: string; case_id: string; inde
   const e = c.expect[l.index];
   if (!e) throw new Error(`case ${l.case_id} has no expectation ${l.index}`);
   if (e.op === "check") throw new Error("named checks have no value to label");
+  if (e.choices && !e.choices.some((c) => JSON.stringify(c) === JSON.stringify(l.value))) throw new Error(`${JSON.stringify(l.value)} is not one of the choices`);
   c.expect[l.index] = { ...e, value: l.value, why: l.why.trim() || e.why, labelled_by: "owner" };
   EvalCase.parse(c);
   writeFileSync(`${file}.tmp`, cases.map((x) => JSON.stringify(x)).join("\n") + "\n");

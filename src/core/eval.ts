@@ -20,10 +20,14 @@ export const Expectation = z.strictObject({
   why: z.string().min(1).describe("Where the expected answer comes from (a Source, a label, a seeded flaw)."),
   // Set when the owner confirmed or changed this expectation on the labelling screen.
   labelled_by: z.literal("owner").optional(),
+  // The answers the owner picks from on the labelling screen; the value must be one of them.
+  choices: z.array(z.unknown()).min(2).optional(),
 });
 export const EvalCase = z.strictObject({
   id: z.string().regex(/^[a-z0-9][a-z0-9-]*$/),
   task: z.string().min(1),
+  // What the owner reads before labelling: the input in a sentence or two.
+  brief: z.string().min(1).optional(),
   inputs: z.record(z.string(), z.unknown()),
   expect: z.array(Expectation).min(1),
 });

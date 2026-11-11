@@ -80,7 +80,7 @@ export function App() {
         ) : section === "toolbox" ? (
           <ToolboxPage />
         ) : section === "evals" ? (
-          <EvalsPage />
+          <EvalsPage only={/^\/evals\/([a-z0-9-]+)/.exec(hash)?.[1]} />
         ) : section === "new" ? (
           <StartRun />
         ) : (

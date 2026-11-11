@@ -1443,3 +1443,27 @@ details > summary {
   field-sizing: content;
   min-height: 2.6lh;
 }
+
+.case-brief {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-2);
+  border-radius: 0 8px 8px 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.case-brief p {
+  margin: 0;
+}
+.chip.choice {
+  min-height: 44px;
+  padding: 0.3rem 0.9rem;
+  font: 600 0.9rem var(--sans);
+  cursor: pointer;
+}
+.chip.choice[aria-checked="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+}

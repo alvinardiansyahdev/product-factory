@@ -6,32 +6,90 @@ mandatory_steps: []
 
 # pain-analyst playbook
 
-Status: stub. Produced by the Skill Forge from how human professionals do this job, traced like a Skill.
+Generation 0, written by hand from the pain-framework draft (Flow S run
+20261111T151159-flow-s-c477). Status stays `stub` until pain-framework generation 1 is
+published; then the steps below become mandatory (S1-S8) and the lint checks every `Uses:` line.
 
 ## Purpose and definition of done
 
-_pending_
+Turn signals into Pain Points a later step can score. Done when every distinct problem in the
+signals is one Pain Point with motive, pillar, Pain Level, buying intent, and at least one
+verbatim quote, and every signal that shows no problem has been left out.
 
 ## Input checklist
 
-_pending_
+- `signals.json` (audiences and signals with quotes) and `sources.json`. Missing or empty:
+  return `blocked`.
 
 ## Procedure
 
-_pending_
+### S1. Sort signals into problems
+Read every signal. Keep a signal only if the person describes a problem they have. Leave out
+praise, thanks, advice to others, promotion, and off-topic comments. Group signals that describe
+the same problem; keep different problems apart.
+Uses: pain-framework R1, R8
+Output: one group per problem.
+
+### S2. Pain or pleasure
+Ask: does the person's life really differ without a fix? A struggle they feel now is `pain`. A
+wish, dream, or nice-to-have with nothing hurting is `pleasure`. Both present: `both`.
+Uses: pain-framework R2, R14
+Output: `motive`.
+
+### S3. Pillar
+Pick the pillar the problem mainly hurts: Wealth (income, clients, money, work output), Health
+(body, energy, burnout, sleep), Relationship (loneliness, family, partners, colleagues). No pillar
+fits: `none`.
+Uses: pain-framework R3
+Output: `pillar`.
+
+### S4. Consistent or worsening
+`worsening` only when the quote shows it getting worse over time or with a cost that grows if
+nothing is done (debt piling up, pain spreading, savings running out). Otherwise `consistent`.
+Uses: pain-framework R5, R6
+Output: `pain_level`.
+
+### S5. Buying intent from behaviour
+Judge from what the person already did, never from what they say they would do.
+- `high`: money already spent on the problem, a product bought and returned, or paid time off used.
+- `medium`: time or effort spent, or an active search for a tool, team, or help.
+- `low`: the problem is described, but nothing was tried.
+- `none`: the problem is already solved, or the fix takes minutes.
+Uses: pain-framework R7, R8, R10, R11
+Output: `buying_intent`, `buying_intent_reason`.
+
+### S6. Statement in the buyer's words
+Write one sentence per Pain Point using the buyer's own words where possible.
+Uses: pain-framework R13
+Output: `statement`.
+
+### S7. Evidence
+Copy each supporting quote word for word from the signal, with its `source_id`. Cite only
+Sources in `sources.json`.
+Uses: source-citation R3, R4, R7
+Output: `evidence`.
+
+### S8. Check before delivery
+Every Pain Point has a quote; no two Pain Points state the same problem; no signal with praise
+only became a Pain Point.
+Uses: pain-framework R15
+Output: final list.
 
 ## Decision rules
 
-_pending_
+- No problem in the signals: return an empty `pain_points` list. Never invent one.
+- A compliment or a "would buy" is not demand.
+- One quote can support only the problem it states.
 
 ## Quality self-check
 
-_pending_
+- Would the person who wrote the quote agree with the statement?
+- Is each buying intent backed by something they did?
 
 ## Delivery
 
-_pending_
+Return `PainPointList`. In `playbook_trace`, report S1-S8 with quoted signal ids as evidence.
 
 ## Failure reporting
 
-_pending_
+Return `blocked` for missing inputs.
