@@ -1,6 +1,8 @@
 import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
+import { loadAgents, skillFromMarkdown, type Skill } from "../core/agents.ts";
+import { latestReport, scoreReport, type EvalReport } from "../core/eval.ts";
 import { parseFrontmatter } from "../core/frontmatter.ts";
 import type { CheckFn, ScriptFn } from "../core/registry.ts";
 import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "../schemas/forge.ts";
@@ -24,6 +26,14 @@ export type ForgeEnv = {
   keys?: () => SourceKeys;
   transcript?: (id: string) => Promise<Transcript>;
   now?: () => Date;
+  // Runs an agent's eval cases with the given Skills in place of the published ones.
+  evalAgent?: (agent: string, skills: Record<string, Skill>) => Promise<EvalReport>;
+};
+
+export type DraftEval = {
+  eval_verdict: string;
+  worse: boolean;
+  agents: { agent: string; passed: number; total: number; published: { passed: number; total: number } | null; failures: string[] }[];
 };
 
 const PER_QUERY = { scholarly: 8, youtube: 4 } as const;
@@ -249,6 +259,30 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       return { work_dir: work, skill: scope.skill, markdown, bar };
     },
 
+    // Scores the draft on the eval cases of every agent that uses the Skill, next to the
+    // published Skill's last score. The audit checks tracing; this checks the Skill still works.
+    forgeEvalDraft: async (inputs): Promise<DraftEval> => {
+      const rendered = inputs["rendered.json"] as { work_dir: string; skill: string; markdown: string };
+      const users = loadAgents(env.root).filter((a) => a.contract.skills.includes(rendered.skill) && existsSync(join(env.root, "evals", a.contract.name, "cases.jsonl")));
+      if (!env.evalAgent || !users.length) return { eval_verdict: "NOT RUN: no agent with eval cases uses this Skill", worse: false, agents: [] };
+      const draft = skillFromMarkdown(rendered.markdown, rendered.work_dir);
+      const agents: DraftEval["agents"] = [];
+      for (const a of users) {
+        const name = a.contract.name;
+        const report = await env.evalAgent(name, { [rendered.skill]: draft });
+        const failures = report.runs.flatMap((r) => r.failures.map((f) => `${r.case_id}: ${f}`));
+        const broken = failures.find((f) => f.includes("agent call failed"));
+        if (broken) throw new Error(`eval of ${name} did not finish; ${broken}`);
+        writeFileSync(join(rendered.work_dir, `eval-${name}.json`), `${JSON.stringify(report, null, 2)}\n`);
+        const base = latestReport(env.root, a);
+        agents.push({ agent: name, ...scoreReport(report), published: base ? scoreReport(base) : null, failures: failures.slice(0, 30) });
+      }
+      const rate = (s: { passed: number; total: number }) => (s.total ? s.passed / s.total : 0);
+      const worse = agents.some((a) => a.published && rate(a) < rate(a.published));
+      const line = agents.map((a) => `${a.agent} ${a.passed}/${a.total} (published: ${a.published ? `${a.published.passed}/${a.published.total}` : "no saved eval"})`).join("; ");
+      return { eval_verdict: `${worse ? "WORSE" : agents.every((a) => a.published) ? "NOT WORSE" : "NO BASELINE"}: ${line}`, worse, agents };
+    },
+
     // What the owner sees at the final gate.
     forgeReviewBundle: (inputs) => {
       const rendered = inputs["rendered.json"] as { skill: string; markdown: string; bar: BarReport };
@@ -256,16 +290,19 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       const first = inputs["first-audit.json"] ? SkillAudit.parse(inputs["first-audit.json"]) : undefined;
       const flaws = audit.critical_flaws.length;
       const auditor_verdict = `${audit.verdict.toUpperCase()}: ${flaws} critical flaw${flaws === 1 ? "" : "s"}, ${audit.rules.filter((r) => !["traced", "house"].includes(r.verdict)).length} of ${audit.rules.length} rules not fully backed${first ? ` (first draft: ${first.verdict}, ${first.critical_flaws.length} critical)` : ""}`;
-      return { auditor_verdict, skill: rendered.skill, bar: rendered.bar, audit, markdown: rendered.markdown };
+      const evals = inputs["eval.json"] as DraftEval | undefined;
+      return { auditor_verdict, ...(evals ? { eval_verdict: evals.eval_verdict } : {}), skill: rendered.skill, bar: rendered.bar, audit, ...(evals ? { evals } : {}), markdown: rendered.markdown };
     },
 
     // After owner approval: replaces the Skill in skills/<skill>/ and its stored texts.
     forgePublish: (inputs) => {
       const work = String(inputs["work.json"]);
-      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string } };
+      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string }; evals?: DraftEval };
       const decision = inputs["decision.json"] as { note?: string | null } | undefined;
       if (review.audit.verdict === "reject" && !decision?.note?.trim())
         throw new Error("not published; the auditor rejected this draft. Reject the gate, or approve with a note saying why you accept it");
+      if (review.evals?.worse && !decision?.note?.trim())
+        throw new Error(`not published; the draft scores worse than the published Skill (${review.evals.eval_verdict}). Reject the gate, or approve with a note saying why you accept it`);
       const { bar, trace } = barFor(work, review.skill, review.markdown);
       if (bar.problems.length) throw new Error(`not published; the sourcing bar fails:\n- ${bar.problems.join("\n- ")}`);
       const dir = join(env.root, "skills", review.skill);

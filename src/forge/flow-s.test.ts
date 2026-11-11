@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -9,7 +9,8 @@ import { decideGate, resumeRun, startRun, type RunnerDeps } from "../core/runner
 import { RunStore } from "../core/state.ts";
 import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import type { Http } from "../sources/http.ts";
-import { forgeChecks, forgeScripts } from "./flow-s.ts";
+import type { EvalReport } from "../core/eval.ts";
+import { forgeChecks, forgeScripts, type DraftEval } from "./flow-s.ts";
 import { checkSourcingBar, loadArtifact } from "./lint.ts";
 
 const repo = fileURLToPath(new URL("../..", import.meta.url));
@@ -145,8 +146,9 @@ describe("Flow S", () => {
     expect(verified.items).toHaveLength(20);
     expect(verified.items[0]!.locator).toMatch(/^¶/);
     expect(verified.dropped).toEqual([expect.objectContaining({ reason: "quote not found verbatim" })]);
-    const bundle = store.output("review-bundle") as { auditor_verdict: string; markdown: string; bar: { problems: string[] } };
+    const bundle = store.output("review-bundle") as { auditor_verdict: string; eval_verdict: string; markdown: string; bar: { problems: string[] } };
     expect(bundle.bar.problems).toEqual([]);
+    expect(bundle.eval_verdict).toMatch(/^NOT RUN/);
     expect(bundle.auditor_verdict).toBe("PASS: 0 critical flaws, 0 of 5 rules not fully backed (first draft: reject, 1 critical)");
     expect(bundle.markdown).toContain("### R1. Rule 1\nUsually do the thing.\nEvidence: K001, K003");
     expect(readFileSync(join(store.stepDir("revise"), "skill-audit.json"), "utf8")).toContain("say usually");
@@ -177,6 +179,38 @@ describe("Flow S", () => {
     const publish = deps().registry.scripts.forgePublish!;
     const review = { skill: SKILL, markdown: "x", audit: { verdict: "reject" } };
     expect(() => publish({ "work.json": "w", "review.json": review, "decision.json": { approved: review, edited: false, note: null } })).toThrow(/auditor rejected/);
+  });
+});
+
+describe("forgeEvalDraft", () => {
+  const run = (case_id: string, failures: string[]) => ({ case_id, repeat: 1, pass: !failures.length, failures, steps_done: [], result_keys: [], observed: [[], [], [], []] });
+  const report = (failures: string[]): EvalReport => ({ agent: "source-vetter", model: "m", started_at: "2026-11-10T00:00:00.000Z", hashes: {}, cases: 1, runs: [run("c1", failures)], pass_rate: failures.length ? 0 : 1, stable: {} });
+  const markdown = () => readFileSync(join(root, "skills", "evidence-tiers", "SKILL.md"), "utf8").replace("## ", "A draft-only sentence.\n\n## ");
+  const evalDraft = (evalAgent: (agent: string) => Promise<EvalReport>, seen: string[] = []) =>
+    forgeScripts({ root, workspace, evalAgent: (agent, skills) => (seen.push(skills["evidence-tiers"]!.body), evalAgent(agent)) }).forgeEvalDraft!({ "rendered.json": { work_dir: workspace, skill: "evidence-tiers", markdown: markdown() } }) as Promise<DraftEval>;
+
+  beforeEach(() => {
+    mkdirSync(join(root, "evals", "source-vetter"), { recursive: true });
+    writeFileSync(join(root, "evals", "source-vetter", "cases.jsonl"), "");
+  });
+
+  it("scores the draft Skill on the agents that use it and marks it worse than the published score", async () => {
+    const { contentHashes, saveReport } = await import("../core/eval.ts");
+    saveReport(root, { ...report([]), hashes: contentHashes(root, loadAgent(root, "source-vetter")) });
+    const seen: string[] = [];
+    const out = await evalDraft(async () => report(["tier equals T1: got T3", "tier equals T2: got T3"]), seen);
+    expect(seen[0]).toContain("A draft-only sentence.");
+    expect(out.agents).toEqual([expect.objectContaining({ agent: "source-vetter", passed: 2, total: 4, published: { passed: 4, total: 4 } })]);
+    expect(out).toMatchObject({ worse: true, eval_verdict: "WORSE: source-vetter 2/4 (published: 4/4)" });
+
+    const review = { skill: "evidence-tiers", markdown: "x", audit: { verdict: "pass" }, evals: out };
+    const publish = forgeScripts({ root, workspace }).forgePublish!;
+    expect(() => publish({ "work.json": "w", "review.json": review, "decision.json": { approved: review, edited: false, note: null } })).toThrow(/scores worse than the published Skill/);
+  });
+
+  it("reports no baseline when the published Skill has no saved eval, and fails when an agent call did not finish", async () => {
+    expect(await evalDraft(async () => report([]))).toMatchObject({ worse: false, eval_verdict: "NO BASELINE: source-vetter 4/4 (published: no saved eval)" });
+    await expect(evalDraft(async () => report(["agent call failed: usage limit"]))).rejects.toThrow(/did not finish/);
   });
 });
 

@@ -3,6 +3,9 @@
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Registry } from "./src/core/registry.ts";
+import { claudeInvoker } from "./src/core/agent-call.ts";
+import { runEval } from "./src/core/eval.ts";
+import { forgeEvalChecks, forgeInputResolver } from "./src/forge/evals.ts";
 import { forgeChecks, forgeScripts } from "./src/forge/flow-s.ts";
 import { OUTPUT_SCHEMAS } from "./src/schemas/registry.ts";
 
@@ -11,6 +14,13 @@ const workspace = process.env.PF_WORKSPACE ?? join(root, "workspace");
 
 export const registry: Registry = {
   schemas: OUTPUT_SCHEMAS,
-  scripts: { ...forgeScripts({ root, workspace }) },
+  scripts: {
+    ...forgeScripts({
+      root,
+      workspace,
+      evalAgent: (agent, skills) =>
+        runEval(agent, { root, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(root, workspace), checks: forgeEvalChecks }, { skills }),
+    }),
+  },
   checks: { ...forgeChecks },
 };

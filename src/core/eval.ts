@@ -1,9 +1,9 @@
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 import type { AgentInvoker } from "./agent-call.ts";
-import { loadAgent, loadSkills, MODEL_IDS, type Agent } from "./agents.ts";
+import { loadAgent, loadSkills, MODEL_IDS, type Agent, type Skill } from "./agents.ts";
 import { toClaudeJsonSchema } from "./claude-call.ts";
 import { materializeInputs } from "./runner.ts";
 import { missingMandatorySteps, parseEnvelope, wireEnvelope } from "../schemas/envelope.ts";
@@ -145,7 +145,8 @@ export type EvalDeps = {
   now?: () => Date;
 };
 
-export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?: string; repeat?: number } = {}): Promise<EvalReport> {
+// `skills` replaces published Skills by name for this run, so a draft can be scored before it is published.
+export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?: string; repeat?: number; skills?: Record<string, Skill> } = {}): Promise<EvalReport> {
   const agent = loadAgent(deps.root, agentName);
   const skills = loadSkills(deps.root);
   const schema = deps.schemas[agent.contract.output_schema];
@@ -169,7 +170,7 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
       materializeInputs(dir, inputs);
       const response = await deps.invokeAgent({
         agent,
-        skills: agent.contract.skills.map((s) => skills.get(s)!),
+        skills: agent.contract.skills.map((s) => opts.skills?.[s] ?? skills.get(s)!),
         task: `${c.task}\n\nInput files in your working directory: ${Object.keys(inputs).join(", ")}.`,
         stepDir: dir,
         attempt: 1,
@@ -213,6 +214,25 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
     pass_rate: runs.filter((r) => r.pass).length / runs.length,
     stable,
   };
+}
+
+// Expectations met out of expectations checked, across all runs.
+export function scoreReport(report: Pick<EvalReport, "runs">): { passed: number; total: number } {
+  const total = report.runs.reduce((n, r) => n + r.observed.length, 0);
+  const failed = report.runs.reduce((n, r) => n + Math.min(r.failures.length, r.observed.length), 0);
+  return { passed: total - failed, total };
+}
+
+// The newest saved report made with the agent, Playbook and Skills as they are now.
+export function latestReport(root: string, agent: Agent): EvalReport | undefined {
+  const dir = join(root, "evals", agent.contract.name, "results");
+  if (!existsSync(dir)) return undefined;
+  const now = JSON.stringify(contentHashes(root, agent));
+  for (const f of readdirSync(dir).filter((f) => f.endsWith(".json")).sort().reverse()) {
+    const r = JSON.parse(readFileSync(join(dir, f), "utf8")) as EvalReport;
+    if (JSON.stringify(r.hashes) === now) return r;
+  }
+  return undefined;
 }
 
 export function saveReport(root: string, report: EvalReport): string {

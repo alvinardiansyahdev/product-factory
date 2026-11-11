@@ -126,6 +126,12 @@ steps:
       source-pack.json: steps.apply-vetting.output.pack
       source-texts/: steps.apply-vetting.output.texts
 
+  - id: eval-draft
+    kind: script
+    script: forgeEvalDraft
+    inputs:
+      rendered.json: steps.render-revised.output
+
   - id: review-bundle
     kind: script
     script: forgeReviewBundle
@@ -133,10 +139,11 @@ steps:
       rendered.json: steps.render-revised.output
       audit.json: steps.re-audit.output
       first-audit.json: steps.audit.output
+      eval.json: steps.eval-draft.output
 
   - id: review
     kind: gate
-    prompt: Review the revised Skill, its sourcing-bar report, and the audit. Approve to publish it to skills/ as generation 1, or reject with what must change. If the auditor still rejects it, publishing needs a note saying why you accept it.
+    prompt: Review the revised Skill, its sourcing-bar report, and the audit. Approve to publish it to skills/ as generation 1, or reject with what must change. The eval line compares the draft with the published Skill on the agents that use it. If the auditor still rejects it, or it scores worse, publishing needs a note saying why you accept it.
     show: steps.review-bundle.output
 
   - id: publish

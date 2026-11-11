@@ -110,6 +110,12 @@ export function loadAgents(root: string): Agent[] {
   return subdirs(join(root, "agents")).map((name) => loadAgent(root, name));
 }
 
+// A Skill that is not in skills/ yet, e.g. a forge draft under evaluation.
+export function skillFromMarkdown(markdown: string, dir: string): Skill {
+  const doc = parseFrontmatter(markdown, join(dir, "SKILL.md"));
+  return { front: parseWith(SkillFront, doc.front, join(dir, "SKILL.md")), body: doc.body, dir };
+}
+
 export function loadSkills(root: string): Map<string, Skill> {
   const skills = new Map<string, Skill>();
   for (const name of subdirs(join(root, "skills"))) {
