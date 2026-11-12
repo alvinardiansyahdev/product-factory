@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S093",
+    "locator": "03:04",
+    "quote": "The real problem was that I didn't identify one problem for one person.",
+    "point": "Moran says his first ebook failed because it did not name one problem for one person (his own account, one seller).",
+    "stance": "supports",
+    "text_sha": "6729b4b1c9f6b5e3"
+  },
+  {
+    "id": "K002",
+    "source_id": "S093",
+    "locator": "04:06",
+    "quote": "The next step is you have to write the book for one person. My book was for any baseball player ages, you know, four all the way up to 18.",
+    "point": "Moran lists writing for one person as the step after one problem; his broad book covered ages four to 18 and sold poorly.",
+    "stance": "supports",
+    "text_sha": "6729b4b1c9f6b5e3"
+  },
+  {
+    "id": "K003",
+    "source_id": "S093",
+    "locator": "04:37",
+    "quote": "If you're writing a weight loss book, it can't be for everyone. For stay-at-home moms, dads working full-time, or parents with young kids, or college guys. It can't be all of these markets. You have to pick one market.",
+    "point": "Moran says one book cannot serve several markets at once and one market must be picked; he gives no size threshold.",
+    "stance": "supports",
+    "text_sha": "6729b4b1c9f6b5e3"
+  },
+  {
+    "id": "K004",
+    "source_id": "S093",
+    "locator": "04:37",
+    "quote": "Again, my book should have been called How to Hit a Curveball for 8 to 12year-olds. That immediately would have gotten the attention of the customer, which in this case was either the parent or the coach, and made them believe that this actually could solve their problem because it was written for them.",
+    "point": "Moran's own example: an age band in the title made the parent or coach feel the book was written for them (anecdote from one seller).",
+    "stance": "supports",
+    "text_sha": "6729b4b1c9f6b5e3"
+  },
+  {
+    "id": "K005",
+    "source_id": "S095",
+    "locator": "07:46",
+    "quote": "you have to look through the stats whether you're using e rank which is a tool that I recommend using to analyzing the different supply and demand",
+    "point": "Timothy advises checking supply and demand statistics in a sales-data tool (E-Rank) before building a product; attributed practitioner advice.",
+    "stance": "supports",
+    "text_sha": "60d2245cc4a97be5"
+  },
+  {
+    "id": "K006",
+    "source_id": "S095",
+    "locator": "09:20",
+    "quote": "you want to figure out which area you want to tap into and focus in and see where there's demand and where there's less Supply",
+    "point": "Timothy says to find sub-areas where there is demand but few sellers, and to narrow there.",
+    "stance": "supports",
+    "text_sha": "60d2245cc4a97be5"
+  },
+  {
+    "id": "K007",
+    "source_id": "S095",
+    "locator": "09:51",
+    "quote": "if you're doing the saving challenges planners you can do 5K savings challenge planners 20K savings planners where these are more sub niches",
+    "point": "He gives an example of splitting a broad planner category into named sub-niches by savings target.",
+    "stance": "supports",
+    "text_sha": "60d2245cc4a97be5"
+  },
+  {
+    "id": "K008",
+    "source_id": "S095",
+    "locator": "10:22",
+    "quote": "one of the easiest ways to do that is look through competitor reviews",
+    "point": "Timothy names competitor reviews as a simple way to learn what buyers value.",
+    "stance": "supports",
+    "text_sha": "60d2245cc4a97be5"
+  },
+  {
+    "id": "K009",
+    "source_id": "S095",
+    "locator": "08:18",
+    "quote": "you did not do the proper researching you did not look at your competitors you did not read the reviews",
+    "point": "Timothy lists skipped research (competitors, reviews) as a common cause of failed launches.",
+    "stance": "supports",
+    "text_sha": "60d2245cc4a97be5"
+  },
+  {
+    "id": "K010",
+    "source_id": "S097",
+    "locator": "02:36",
+    "quote": "essentially you do not need to niche down on a specific group of customers because anyone who you know forgets keys at home or you know is looking for their wallet at home or forgets something in a restaurant or like whatever the use case.",
+    "point": "The podcast argues that when everyone with one use case is a customer, narrowing by customer group adds little.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K011",
+    "source_id": "S097",
+    "locator": "10:26",
+    "quote": "Niching down on a specific audience essentially means that you have a specific target group in mind and you're solving certain problems for them much much better u than anyone else on the market.",
+    "point": "The podcast defines audience niching as a named target group plus problems solved better than rivals.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K012",
+    "source_id": "S097",
+    "locator": "13:02",
+    "quote": "Because if you do it too early, you might essentially kill your sales because you might, you know, you don't have the data to make any informed decisions.",
+    "point": "Narrowing before enough customer data exists is said to risk lost sales; the podcast ties timing to having data.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K013",
+    "source_id": "S097",
+    "locator": "15:37",
+    "quote": "generally early stage companies should focus on solving a specific problems problem.",
+    "point": "Early-stage firms are advised to narrow by problem, while larger firms narrow by customer segment.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K014",
+    "source_id": "S097",
+    "locator": "17:41",
+    "quote": "you cannot do that um essentially before let's say 10 million in revenue simply because you're not going to have the money and the manpower to keep all of that alive.",
+    "point": "The podcast says segment-specific products need roughly $10M revenue to sustain; this is a company-size rule, not an audience-size one.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K015",
+    "source_id": "S097",
+    "locator": "18:12",
+    "quote": "If the data shows that you know you have some customer segments who are better than other customer segments, focus on them",
+    "point": "The podcast's stopping rule is to narrow to the segments the data shows perform best.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K016",
+    "source_id": "S097",
+    "locator": "16:38",
+    "quote": "we essentially um kept our brand broad so we could target different segments but then we used actual products to make verticals.",
+    "point": "One B2C case kept the brand broad and built a separate product for each segment, as a later-stage tactic.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K017",
+    "source_id": "S097",
+    "locator": "15:06",
+    "quote": "generalist, because you become a commodity. And once you become a commodity, the only way to compete is on price.",
+    "point": "Staying broad is described as turning a provider into a commodity; attributed view.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K018",
+    "source_id": "S097",
+    "locator": "05:16",
+    "quote": "we didn't know who our customers were but we did know very well what they're trying to do uh with our product because we ran multiple surveys at all times",
+    "point": "A SaaS founder says ongoing surveys about customers' goals were enough to target a use case without knowing demographics.",
+    "stance": "supports",
+    "text_sha": "b26f9d9beeef1c5d"
+  },
+  {
+    "id": "K019",
+    "source_id": "S117",
+    "locator": "00:00",
+    "quote": "those would be things that are growing marketplaces that have lots of space that are low-cost cpms that you can get into early on",
+    "point": "Hormozi prefers a growing, low-cost market over a crowded one even when the business is the same.",
+    "stance": "supports",
+    "text_sha": "b8e0d5b64a4ffa83"
+  },
+  {
+    "id": "K020",
+    "source_id": "S117",
+    "locator": "00:00",
+    "quote": "facebook's an aging platform the cost per impression is going through the roof it's more competitive than ever in terms of the actual ad space",
+    "point": "Hormozi's crowding argument is about the advertising channel, not about the audience.",
+    "stance": "qualifies",
+    "text_sha": "b8e0d5b64a4ffa83"
+  },
+  {
+    "id": "K021",
+    "source_id": "S119",
+    "locator": "01:32",
+    "quote": "Your broad niche is usually what people think of when they hear or teach on this topic.",
+    "point": "Modern Millie defines a broad niche as the category people name first, such as fitness or travel.",
+    "stance": "supports",
+    "text_sha": "2333d3905291a0d9"
+  },
+  {
+    "id": "K022",
+    "source_id": "S119",
+    "locator": "02:05 to 02:35",
+    "quote": "Your fixed niche is something that gets even more specific with your broad niche.",
+    "point": "Millie's second layer, the fixed niche, narrows the broad category; she gives no size or demand test.",
+    "stance": "supports",
+    "text_sha": "2333d3905291a0d9"
+  },
+  {
+    "id": "K023",
+    "source_id": "S119",
+    "locator": "03:05",
+    "quote": "Fitness is too broad. We need to get more specific. Get that fixed niche and say fitness from home for busy moms. It says who it's for.",
+    "point": "Millie offers 'fitness from home for busy moms' as a specific fixed niche, while the owner framework treats 'busy' as too broad.",
+    "stance": "contradicts",
+    "text_sha": "2333d3905291a0d9"
+  },
+  {
+    "id": "K024",
+    "source_id": "S119",
+    "locator": "07:13",
+    "quote": "lifestyle is not niched down enough.",
+    "point": "Millie says 'lifestyle' is too broad to be a niche for a creator starting out.",
+    "stance": "supports",
+    "text_sha": "2333d3905291a0d9"
+  },
+  {
+    "id": "K025",
+    "source_id": "S119",
+    "locator": "07:44",
+    "quote": "I'm sure you've heard the saying when you talk to everyone, you're talking to no one.",
+    "point": "Millie uses a common saying to argue that broad positioning fails for beginners.",
+    "stance": "supports",
+    "text_sha": "2333d3905291a0d9"
+  },
+  {
+    "id": "K026",
+    "source_id": "S119",
+    "locator": "04:07",
+    "quote": "you should be picking a segment of the market that you are particularly passionate about or really care about doing.",
+    "point": "Millie advises choosing a niche the creator is passionate about, a creator-first test rather than a buyer-first one.",
+    "stance": "contradicts",
+    "text_sha": "2333d3905291a0d9"
+  },
+  {
+    "id": "K027",
+    "source_id": "S121",
+    "locator": "00:00",
+    "quote": "what you want to think about there is who I'm going after, what they do in terms of activities, and then what sort of pain they're suffering from that you're going to help them with.",
+    "point": "Hormozi frames a niche as three layers: who, what they do, and the pain they have.",
+    "stance": "supports",
+    "text_sha": "53477344517a5a0b"
+  },
+  {
+    "id": "K028",
+    "source_id": "S122",
+    "locator": "01:03 to 01:33",
+    "quote": "so a niche is a specific category or a segment of a market",
+    "point": "Erin On Demand defines a niche as a category or market segment, distinct from a target audience.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K029",
+    "source_id": "S122",
+    "locator": "01:33 to 02:05",
+    "quote": "a target audience is a group of people who are most likely to engage with your business",
+    "point": "A target audience is defined as the people most likely to engage, who share commonalities.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K030",
+    "source_id": "S122",
+    "locator": "02:38",
+    "quote": "it takes the generalization out of your marketing and it adds a lot more specific and personalization that creates so much power",
+    "point": "A target audience persona is presented as a way to make messages feel personal.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K031",
+    "source_id": "S122",
+    "locator": "08:21",
+    "quote": "this is the most important one the motivators and challenges because that is really what you're going to agitate",
+    "point": "Erin ranks motivators and challenges as the most important persona trait, above demographics.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K032",
+    "source_id": "S122",
+    "locator": "03:39",
+    "quote": "you do want to be careful when it comes to niching because you want to make sure that you have enough room to grow",
+    "point": "Erin warns that an over-narrow niche can leave too little room to keep creating content.",
+    "stance": "qualifies",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K033",
+    "source_id": "S122",
+    "locator": "09:55",
+    "quote": "the goal is not for you to only be working with or attracting this specific type of person",
+    "point": "Persona fit is not a filter that excludes others, Erin says; the goal is similarity, not exclusion.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K034",
+    "source_id": "S122",
+    "locator": "13:34",
+    "quote": "often times we are our own target audience Persona We Are Who we're looking to attract",
+    "point": "Erin argues creators often attract people who resemble themselves, so the creator's own traits shape the audience.",
+    "stance": "contradicts",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K035",
+    "source_id": "S122",
+    "locator": "10:25 to 10:56",
+    "quote": "if you have Instagram start going through your followers clicking on some of their profiles",
+    "point": "Erin suggests reviewing existing followers' profiles to see who the audience actually is.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K036",
+    "source_id": "S122",
+    "locator": "12:00",
+    "quote": "asking very close-ended questions that are easy for people to respond to so you can get an idea of who's in your audience",
+    "point": "Erin suggests simple closed poll questions to learn who already follows you.",
+    "stance": "supports",
+    "text_sha": "3d743b194b82cb34"
+  },
+  {
+    "id": "K037",
+    "source_id": "S123",
+    "locator": "19:12",
+    "quote": "once you see a message repeated enough then we know okay we're on to something",
+    "point": "Diane Wiredu says a message repeated across many reviews or transcripts signals a real pattern.",
+    "stance": "supports",
+    "text_sha": "3df29f4bc9a445c9"
+  },
+  {
+    "id": "K038",
+    "source_id": "S123",
+    "locator": "21:15",
+    "quote": "you need to treat it like a you know like a like a time trial like you set yourself you know a couple of hours or a short period of time",
+    "point": "She suggests a time-boxed research session rather than a fixed count of sources; she gives no stopping number.",
+    "stance": "supports",
+    "text_sha": "3df29f4bc9a445c9"
+  },
+  {
+    "id": "K039",
+    "source_id": "S123",
+    "locator": "25:54",
+    "quote": "then your customers can be reading through and like nodding along and thinking oh my god this sounds exactly like me and it does because they're words",
+    "point": "Wiredu says buyers' own words in copy make readers feel the copy describes them.",
+    "stance": "supports",
+    "text_sha": "3df29f4bc9a445c9"
+  },
+  {
+    "id": "K040",
+    "source_id": "S123",
+    "locator": "22:49",
+    "quote": "is replicate like your ideal customers by speaking the way that they do",
+    "point": "She describes voice-of-customer work as matching the ideal customer's way of speaking.",
+    "stance": "supports",
+    "text_sha": "3df29f4bc9a445c9"
+  },
+  {
+    "id": "K041",
+    "source_id": "S123",
+    "locator": "29:03",
+    "quote": "one thing i've noticed is that all the all the the users are talking about um i set it and forget it",
+    "point": "A phrase repeated across reviews ('set and forget') became copy in her example.",
+    "stance": "supports",
+    "text_sha": "3df29f4bc9a445c9"
+  },
+  {
+    "id": "K042",
+    "source_id": "S124",
+    "locator": "¶7",
+    "quote": "The number 1,000 is not absolute. Its significance is in its rough order of magnitude - three orders less than a million.",
+    "point": "Kelly calls 1,000 an order-of-magnitude figure, to be adjusted per creator.",
+    "stance": "supports",
+    "text_sha": "513ae1c193432ef3"
+  },
+  {
+    "id": "K043",
+    "source_id": "S124",
+    "locator": "¶7",
+    "quote": "If you are able to only earn $50 per year per true fan, then you need 2,000. (Likewise if you can sell $200 per year, you need only 500 true fans.)",
+    "point": "Kelly shows the fan count needed moves inversely with yearly spend per fan.",
+    "stance": "supports",
+    "text_sha": "513ae1c193432ef3"
+  },
+  {
+    "id": "K044",
+    "source_id": "S124",
+    "locator": "¶37",
+    "quote": "Maybe it is 500 True Fans for a painter and 5,000 True Fans for a videomaker.",
+    "point": "Kelly speculates the number varies by medium and says the real number can only be found by trying.",
+    "stance": "qualifies",
+    "text_sha": "513ae1c193432ef3"
+  },
+  {
+    "id": "K045",
+    "source_id": "S124",
+    "locator": "¶2",
+    "quote": "To make a living as a craftsperson, photographer, musician, designer, author, animator, app maker, entrepreneur, or inventor you need only thousands of true fans.",
+    "point": "Kelly's essay gives a rough estimate of fans needed; it is an argument, not a measured threshold.",
+    "stance": "qualifies",
+    "text_sha": "513ae1c193432ef3"
+  },
+  {
+    "id": "K046",
+    "source_id": "S124",
+    "locator": "¶12",
+    "quote": "That means that any 1-in-a-million appeal can find 1,000 true fans.",
+    "point": "Kelly argues a 1-in-a-million appeal can still reach about 1,000 fans worldwide; the owner framework treats 1 in 1,000,000 as too narrow.",
+    "stance": "contradicts",
+    "text_sha": "513ae1c193432ef3"
+  },
+  {
+    "id": "K047",
+    "source_id": "S124",
+    "locator": "¶12",
+    "quote": "The trick is to practically find those fans, or more accurately, to have them find you.",
+    "point": "Kelly says the hard part is finding fans, without naming a method.",
+    "stance": "supports",
+    "text_sha": "513ae1c193432ef3"
+  },
+  {
+    "id": "K048",
+    "source_id": "S125",
+    "locator": "¶2",
+    "quote": "I believe that creators need to amass only 100 True Fans-not 1,000-paying them $1,000 a year, not $100.",
+    "point": "Jin argues a creator can need about 100 fans paying $1,000 a year, which differs from Kelly's 1,000 fans at $100.",
+    "stance": "qualifies",
+    "text_sha": "f2655010dff81641"
+  },
+  {
+    "id": "K049",
+    "source_id": "S125",
+    "locator": "¶5 (§Want more a16z?)",
+    "quote": "creators can segment their audiences and offer tailored products and services at varying price points.",
+    "point": "Jin suggests segmenting fans so that different tiers pay different prices.",
+    "stance": "supports",
+    "text_sha": "f2655010dff81641"
+  },
+  {
+    "id": "K050",
+    "source_id": "S125",
+    "locator": "¶31 (§From 1,000 to 100: Fewer, truer fans)",
+    "quote": "Rather than viewing one's fans as a uniform group, the 100 True Fans model calls on creators to distinguish between various subsegments based on affinity and willingness to pay.",
+    "point": "Jin says fans should be split by affinity and willingness to pay, not treated as one group.",
+    "stance": "supports",
+    "text_sha": "f2655010dff81641"
+  },
+  {
+    "id": "K051",
+    "source_id": "S125",
+    "locator": "¶33 (§From 1,000 to 100: Fewer, truer fans)",
+    "quote": "The 100 True Fans concept isn't for everyone, nor is 1,000 True Fans. Creators that have larger, more diffuse audiences with weaker allegiance or engagement are likely better off monetizing through sponsorships or branded products.",
+    "point": "Jin says broad, weakly engaged audiences may suit sponsorship rather than direct fan payment.",
+    "stance": "qualifies",
+    "text_sha": "f2655010dff81641"
+  },
+  {
+    "id": "K052",
+    "source_id": "S126",
+    "locator": "¶11",
+    "quote": "Specificity is the way. It has nothing to do with absolute scale and everything to do with being really clear about what hook you want to be on",
+    "point": "Godin says specificity matters more than absolute audience size.",
+    "stance": "supports",
+    "text_sha": "7e5257ac86523c8a"
+  },
+  {
+    "id": "K053",
+    "source_id": "S126",
+    "locator": "¶9",
+    "quote": "Instead, you have to choose your customers-who's it for and what's it for.",
+    "point": "Godin says a creator must choose who the work is for rather than wait for random buyers.",
+    "stance": "supports",
+    "text_sha": "7e5257ac86523c8a"
+  },
+  {
+    "id": "K054",
+    "source_id": "S126",
+    "locator": "¶10",
+    "quote": "Not everyone, but someone. And it turns out that 'someone' isn't as easy as it sounds.",
+    "point": "Godin says picking one 'someone' is harder than it sounds.",
+    "stance": "supports",
+    "text_sha": "7e5257ac86523c8a"
+  },
+  {
+    "id": "K055",
+    "source_id": "S126",
+    "locator": "¶4",
+    "quote": "One of the three best restaurants in New York only has 14 seats.",
+    "point": "Godin's example of a very small audience supporting a respected business; no threshold is given.",
+    "stance": "qualifies",
+    "text_sha": "7e5257ac86523c8a"
+  },
+  {
+    "id": "K056",
+    "source_id": "S126",
+    "locator": "¶7",
+    "quote": "A focus on the SVA can also enable a business to scale.",
+    "point": "Godin says a narrow focus can enable scale, citing a firm with a precise, deep focus.",
+    "stance": "supports",
+    "text_sha": "7e5257ac86523c8a"
+  },
+  {
+    "id": "K057",
+    "source_id": "S128",
+    "locator": "¶1",
+    "quote": "Think about it - is it really the case that the people you want to attract share the same age, gender, or location? Or is it that they all share the same niche goal?",
+    "point": "Flynn argues a shared goal, not demographics, defines the audience.",
+    "stance": "supports",
+    "text_sha": "2e78dcf3f366f2d1"
+  },
+  {
+    "id": "K058",
+    "source_id": "S128",
+    "locator": "¶2",
+    "quote": "Having one specific problem to help your followers with is essential for brand recognition and successful business growth online.",
+    "point": "Flynn says one specific problem is essential for recognition and growth; he asserts it without a measure.",
+    "stance": "supports",
+    "text_sha": "2e78dcf3f366f2d1"
+  },
+  {
+    "id": "K059",
+    "source_id": "S128",
+    "locator": "¶4",
+    "quote": "My 700K subscribers are people from all backgrounds, but their goal in this space is the same",
+    "point": "Flynn's own channel: a large, demographically mixed audience sharing one goal (self-reported).",
+    "stance": "supports",
+    "text_sha": "2e78dcf3f366f2d1"
+  },
+  {
+    "id": "K060",
+    "source_id": "S129",
+    "locator": "¶3 (§Confirm demand)",
+    "quote": "Top sellers around BSR 100,000 or better signal real, ongoing demand.",
+    "point": "A KDP vendor blog uses a BSR of about 100,000 as a demand signal; unverified author, illustration only, not a threshold.",
+    "stance": "qualifies",
+    "text_sha": "406238afaaefea49"
+  },
+  {
+    "id": "K061",
+    "source_id": "S129",
+    "locator": "¶5 (§Gauge competition)",
+    "quote": "Thousands of reviews each = saturated. Roughly 50-300 reviews = proven demand with room to enter.",
+    "point": "The vendor reads thousands of reviews as saturation and 50–300 as room to enter (Amazon books); illustration only.",
+    "stance": "supports",
+    "text_sha": "406238afaaefea49"
+  },
+  {
+    "id": "K062",
+    "source_id": "S129",
+    "locator": "¶15 (§Narrow Until You Can Win)",
+    "quote": "If a niche looks too competitive, don't abandon it - stack qualifiers.",
+    "point": "The vendor advises adding qualifiers to a crowded niche instead of abandoning it.",
+    "stance": "supports",
+    "text_sha": "406238afaaefea49"
+  },
+  {
+    "id": "K063",
+    "source_id": "S129",
+    "locator": "¶14 (§Reading the Signals Together)",
+    "quote": "When they conflict - strong demand but thousands of reviews per top seller - narrow the audience further and re-check.",
+    "point": "The vendor says conflicting signals call for narrowing and re-checking.",
+    "stance": "supports",
+    "text_sha": "406238afaaefea49"
+  },
+  {
+    "id": "K064",
+    "source_id": "S130",
+    "locator": "¶15 (§The 5-Signal Validation Framework)",
+    "quote": "The thresholds below are rules of thumb to calibrate for your niche, not measured cutoffs.",
+    "point": "InsightRaider says its numbers are rules of thumb, not measured cutoffs (vendor blog, T5).",
+    "stance": "qualifies",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K065",
+    "source_id": "S130",
+    "locator": "¶19 (§Signal 1: Search Demand Exists)",
+    "quote": "You want at least 1,000-5,000 monthly searches for your primary keyword and a cluster of related long-tail terms.",
+    "point": "InsightRaider gives 1,000–5,000 monthly searches as a keyword bar; a vendor rule of thumb, not evidence.",
+    "stance": "qualifies",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K066",
+    "source_id": "S130",
+    "locator": "¶18 (§Signal 1: Search Demand Exists)",
+    "quote": "Look for stable or rising interest over 12 months. Declining trend? Warning sign.",
+    "point": "Check a 12-month trend; a decline is a warning (vendor rule).",
+    "stance": "supports",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K067",
+    "source_id": "S130",
+    "locator": "¶46 (§Signal 4: The Audience Is Accessible)",
+    "quote": "Find their communities. Active subreddits, Facebook groups, Discord servers, forums? Count the members, check posting frequency.",
+    "point": "Count members and posting frequency in communities as a reachability check.",
+    "stance": "supports",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K068",
+    "source_id": "S130",
+    "locator": "¶49 (§Signal 4: The Audience Is Accessible)",
+    "quote": "2-3 active communities with 10,000+ members.",
+    "point": "Vendor benchmark of 2–3 communities over 10,000 members for reachability; not measured.",
+    "stance": "qualifies",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K069",
+    "source_id": "S130",
+    "locator": "¶50 (§Signal 4: The Audience Is Accessible)",
+    "quote": "Red flag: No obvious gathering places online.",
+    "point": "No obvious gathering places online is a warning sign for reachability.",
+    "stance": "supports",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K070",
+    "source_id": "S130",
+    "locator": "¶23 (§Signal 2: Competition Exists (But Isn't Perfect))",
+    "quote": "Competition is proof people spend money here. No competition usually means no market.",
+    "point": "The vendor reads competition as evidence of paying demand; no competitors is treated as no market.",
+    "stance": "supports",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K071",
+    "source_id": "S130",
+    "locator": "¶43 (§Signal 3: Willingness to Pay Is Real)",
+    "quote": "Red flag: Everything's free or under $15. The market expects free content. Don't fight that battle.",
+    "point": "The vendor calls a market where everything is free or under $15 a red flag; the evidence is its own experience.",
+    "stance": "supports",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K072",
+    "source_id": "S130",
+    "locator": "¶53 (§Signal 5: You Have a Unique Angle)",
+    "quote": "Niche down further. \"Notion templates for freelancers\" is crowded. \"Notion CRM for freelance copywriters managing 10+ clients\" is a unique angle.",
+    "point": "Vendor example: adding a user qualifier and a client count moves a crowded niche to a unique angle.",
+    "stance": "supports",
+    "text_sha": "ea69f10e83aad170"
+  },
+  {
+    "id": "K073",
+    "source_id": "S131",
+    "locator": "¶6 (§How to research and identify a profitable micro niche)",
+    "quote": "A strong micro niche isn't just small. It's specific, active, monetizable, and aligned with products people already buy.",
+    "point": "The Printful blog lists specific, active, monetizable traits for a micro-niche (vendor view, T5).",
+    "stance": "supports",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K074",
+    "source_id": "S131",
+    "locator": "¶30 (§How to spot monetizable niches (POD-specific))",
+    "quote": "Doesn't have to be big - just consistent. Micro-niche sites thrive with even 1,500-5,000 monthly targeted searches.",
+    "point": "Printful gives 1,500–5,000 monthly targeted searches as a site-level benchmark; a vendor claim, unmeasured.",
+    "stance": "qualifies",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K075",
+    "source_id": "S131",
+    "locator": "¶44 (§Keyword tool guidance)",
+    "quote": "Green light: topics with 30-1,000 monthly searches per keyword",
+    "point": "The same vendor gives a per-keyword band of 30–1,000 searches, a lower bar in a different unit from ¶30.",
+    "stance": "qualifies",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K076",
+    "source_id": "S131",
+    "locator": "¶38 (§Keyword tool guidance)",
+    "quote": "See if the topic has stable or rising interest",
+    "point": "Printful advises checking that a topic's interest is stable or rising on Google Trends.",
+    "stance": "supports",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K077",
+    "source_id": "S131",
+    "locator": "¶71 (§Red flags to watch for)",
+    "quote": "Some topics attract readers but not buyers.",
+    "point": "Printful says informational interest may not convert into product buyers.",
+    "stance": "supports",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K078",
+    "source_id": "S131",
+    "locator": "¶23 (§How to spot monetizable niches (POD-specific))",
+    "quote": "One community with shared language, humor, or identity.",
+    "point": "Printful defines a tight audience as one community with shared language, humor or identity.",
+    "stance": "supports",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K079",
+    "source_id": "S131",
+    "locator": "¶32 (§How to spot monetizable niches (POD-specific))",
+    "quote": "Niches tied to identity or hobbies convert well because people like wearing or gifting items that represent them.",
+    "point": "Printful says identity-linked niches sell better, a vendor claim without data.",
+    "stance": "supports",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K080",
+    "source_id": "S131",
+    "locator": "¶242 (§Micro-niche mistakes to avoid)",
+    "quote": "If content ideas run out quickly, the niche is too small.",
+    "point": "Printful says running out of content ideas signals that the niche is too small.",
+    "stance": "supports",
+    "text_sha": "c8afa11b779c58f8"
+  },
+  {
+    "id": "K081",
+    "source_id": "S132",
+    "locator": "¶5",
+    "quote": "I never worry that a niche is too narrow because the advisor can always expand it (i.e., niche up).",
+    "point": "Luke says a niche that is too narrow can be widened later, so she does not treat narrowness as the main risk.",
+    "stance": "contradicts",
+    "text_sha": "65fc5abdb6ad705d"
+  },
+  {
+    "id": "K082",
+    "source_id": "S132",
+    "locator": "¶15",
+    "quote": "Although it's rare, you may find that you have too narrow of a niche and need to expand it. Or, more commonly, you may find that your niche is too broad and you need to niche down.",
+    "point": "Luke reports that too-narrow niches are rare and too-broad ones common in her advisory practice.",
+    "stance": "supports",
+    "text_sha": "65fc5abdb6ad705d"
+  },
+  {
+    "id": "K083",
+    "source_id": "S132",
+    "locator": "¶10",
+    "quote": "This may happen because competition has entered your market and you need to further differentiate.",
+    "point": "Competition at the broad level is named as a reason to niche down further.",
+    "stance": "supports",
+    "text_sha": "65fc5abdb6ad705d"
+  },
+  {
+    "id": "K084",
+    "source_id": "S132",
+    "locator": "¶10",
+    "quote": "Or maybe the niche you chose has too many variations in their needs to service efficiently, and you find a subset within the niche that you serve best.",
+    "point": "Too many need variations within a niche is a reason to find a subset to serve.",
+    "stance": "supports",
+    "text_sha": "65fc5abdb6ad705d"
+  },
+  {
+    "id": "K085",
+    "source_id": "S132",
+    "locator": "¶13",
+    "quote": "You've learned that your favorite clients are the divorcees who were the primary breadwinners in their marriages-usually executives or business owners.",
+    "point": "Luke narrows 'newly single women' to a situation-based subset (primary breadwinners), found from client experience.",
+    "stance": "supports",
+    "text_sha": "65fc5abdb6ad705d"
+  },
+  {
+    "id": "K086",
+    "source_id": "S132",
+    "locator": "¶7",
+    "quote": "While you started a niche at the company level (one specific shoe company), you end up with a niche at the industry level (athletic apparel).",
+    "point": "A niche may widen naturally from one company to its industry as clients move.",
+    "stance": "supports",
+    "text_sha": "65fc5abdb6ad705d"
+  },
+  {
+    "id": "K087",
+    "source_id": "S133",
+    "locator": "¶7 (§II)",
+    "quote": "The problem with niche strategy, in a nutshell, is that it's a reliable destroyer of the human spirit.",
+    "point": "Hardy argues niche strategy can feel confining to the creator (personal essay, one author).",
+    "stance": "qualifies",
+    "text_sha": "8b73a359659592ff"
+  },
+  {
+    "id": "K088",
+    "source_id": "S133",
+    "locator": "¶23 (§IV)",
+    "quote": "Turns out, there's a stark difference between creating true fans around one narrow, rigid aspect of yourself, and creating true fans of a dynamic, evolving human.",
+    "point": "Hardy says fans of a narrow persona differ from fans of the whole person, based on his own business.",
+    "stance": "qualifies",
+    "text_sha": "8b73a359659592ff"
+  },
+  {
+    "id": "K089",
+    "source_id": "S134",
+    "locator": "¶10 (§Apa itu Google Trends?)",
+    "quote": "Google Trends memberi pengguna kemungkinan untuk menganalisis popularitas istilah pencarian dari waktu ke waktu, menjelajahi kata kunci yang serupa, dan membandingkan seberapa populer istilah pencarian di berbagai wilayah di dunia.",
+    "point": "An Indonesian marketing article (unverified author, T5) says Google Trends compares search-term popularity across regions and over time; illustration only.",
+    "stance": "supports",
+    "text_sha": "2b5ce74ceff27818"
+  },
+  {
+    "id": "K090",
+    "source_id": "S134",
+    "locator": "¶22 (§Langkah 1: Masukkan istilah pencarian Anda.)",
+    "quote": "Pastikan Anda tidak memilih topik, karena topik dan istilah penelusuran diukur secara berbeda.",
+    "point": "The same article says to pick search terms rather than topics, because they are measured differently.",
+    "stance": "supports",
+    "text_sha": "2b5ce74ceff27818"
+  },
+  {
+    "id": "K091",
+    "source_id": "S135",
+    "locator": "p.6",
+    "quote": "Our methodology uses a small set of generally available statistics that track how consumers \"vote with their dollars,\" and thus may find application in a variety of product categories.",
+    "point": "The authors estimate online book demand from public sales-rank statistics, which suggests public rank data can size niche demand.",
+    "stance": "supports",
+    "text_sha": "0eadbd9e0bc6ece0"
+  },
+  {
+    "id": "K092",
+    "source_id": "S135",
+    "locator": "p.18",
+    "quote": "rank of 100,000 gets, on average, 1.6 sales per week.",
+    "point": "From a fitted rank-sales curve (summer 2001 Amazon data), a book at rank 100,000 sold about 1.6 copies a week; a demand estimate, not a threshold.",
+    "stance": "supports",
+    "text_sha": "0eadbd9e0bc6ece0"
+  },
+  {
+    "id": "K093",
+    "source_id": "S136",
+    "locator": "¶11",
+    "quote": "In the tyranny of physical space, an audience too thinly spread is the same as no audience at all.",
+    "point": "Anderson argues an audience spread thinly across geography cannot be served by physical shops, though online it can.",
+    "stance": "supports",
+    "text_sha": "0f1a73d29c5e576c"
+  },
+  {
+    "id": "K094",
+    "source_id": "S136",
+    "locator": "¶40",
+    "quote": "What matters is not where customers are, or even how many of them are seeking a particular title, but only that some number of them exist, anywhere.",
+    "point": "Anderson argues online sellers need only some buyers to exist anywhere, so geography matters less.",
+    "stance": "qualifies",
+    "text_sha": "0f1a73d29c5e576c"
+  },
+  {
+    "id": "K095",
+    "source_id": "S136",
+    "locator": "¶33",
+    "quote": "Rhapsody streams more songs each month beyond its top 10,000 than it does its top 10,000.",
+    "point": "Anderson reports that Rhapsody streams more songs beyond its top 10,000 than within it (2004 essay, company data).",
+    "stance": "supports",
+    "text_sha": "0f1a73d29c5e576c"
+  },
+  {
+    "id": "K096",
+    "source_id": "S136",
+    "locator": "¶32",
+    "quote": "The biggest money is in the smallest sales.",
+    "point": "Kevin Laws is quoted as saying the largest total revenue lies in the smallest individual sales; an opinion, not a threshold.",
+    "stance": "qualifies",
+    "text_sha": "0f1a73d29c5e576c"
+  },
+  {
+    "id": "K097",
+    "source_id": "S016",
+    "locator": "p.2",
+    "quote": "Instead, we find consumers' usage of Internet search and discovery tools, such as recommendation engines, are associated with an increase the share of niche products.",
+    "point": "Brynjolfsson et al. associate search and recommendation tool use with a larger niche share in one apparel retailer's data (association only).",
+    "stance": "supports",
+    "text_sha": "e5c9e7684afaac42"
+  },
+  {
+    "id": "K098",
+    "source_id": "S031",
+    "locator": "¶2 (§Abstract)",
+    "quote": "Across four studies (consisting of seven sub-studies; total N = 1788), we show that personalized messages crafted by ChatGPT exhibit significantly more influence than non-personalized messages.",
+    "point": "Matz et al. report that personalized AI messages beat generic ones across four online studies (N=1788); the traits used were psychological profiles, not buyer situations.",
+    "stance": "supports",
+    "text_sha": "96e00c7ae04040b2"
+  },
+  {
+    "id": "K099",
+    "source_id": "S031",
+    "locator": "¶68 (§Results 3c)",
+    "quote": "Although the effects for the WTP measure were directionally consistent, they were not significant",
+    "point": "In the same paper, matching effects on willingness to pay were not significant, so the effect is weaker on behaviour proxies.",
+    "stance": "qualifies",
+    "text_sha": "96e00c7ae04040b2"
+  },
+  {
+    "id": "K100",
+    "source_id": "S048",
+    "locator": "p.1",
+    "quote": "There are lots of bases or variables to segment markets which include consumer markets and industrial markets, such as geographic segmentation, demographic segmentation, psychographic segmentation and behavioral segmentation and so forth.",
+    "point": "Sun lists geographic, demographic, psychographic and behavioural bases, in a textbook-style overview.",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K101",
+    "source_id": "S048",
+    "locator": "p.1",
+    "quote": "Market segmentation is to divide a market into smaller groups of buyers with distinct needs, characteristics, or behaviors who might require separate products or marketing mixes.",
+    "point": "Sun quotes Lamb (2003) defining segmentation as dividing buyers into groups with distinct needs; Lamb is the primary, not retrieved.",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K102",
+    "source_id": "S048",
+    "locator": "p.2",
+    "quote": "a successful segmentation plan must produce market segments which meet the four basic criteria",
+    "point": "Sun cites Lamb and McDaniel's four criteria for a usable segment: substantiality, identifiability, accessibility, responsiveness.",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K103",
+    "source_id": "S048",
+    "locator": "p.2",
+    "quote": "There are no scientific procedures for selecting segmentation variables.",
+    "point": "Sun states that no scientific procedure exists for choosing segmentation variables; choice rests on managerial insight.",
+    "stance": "qualifies",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K104",
+    "source_id": "S048",
+    "locator": "p.2",
+    "quote": "The analysis should include the segment's size, expected growth, purchase frequency, current brand usage, brand loyalty, and long-term sales and profit potential.",
+    "point": "Sun lists the profile data a segment analysis should include, such as size and growth; he gives no minimum size.",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K105",
+    "source_id": "S048",
+    "locator": "p.4",
+    "quote": "Markets can be segmented into groups of \"non-users, ex-users, potential users, first-time users and regular users\" of a product",
+    "point": "Sun, citing Kotler and Armstrong, lists user-status groups as a segmentation basis (a stage-like dimension).",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K106",
+    "source_id": "S048",
+    "locator": "p.4",
+    "quote": "A company also can be concerned about some special events in the life, such as getting married, giving birth to a baby, being ill and being fired, to give these people new needs.",
+    "point": "Sun cites life events as an occasion-based segmentation idea, a situational dimension (quoting Meredith 2002).",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K107",
+    "source_id": "S048",
+    "locator": "p.1",
+    "quote": "Today, companies recognize that they cannot appeal to all buyers in the market or at least not to all buyers in the same way.",
+    "point": "Sun opens by saying firms cannot serve all buyers, so segments are needed.",
+    "stance": "supports",
+    "text_sha": "6ce64be28e88c76e"
+  },
+  {
+    "id": "K108",
+    "source_id": "S054",
+    "locator": "p.4",
+    "quote": "Findings confirm that limiting competition by establishing and maintaining barriers to entry are important for a sustainable niche market.",
+    "point": "In one thesis based on agricultural SME case studies, limiting entry barriers is said to matter for a sustainable niche (very low certainty).",
+    "stance": "supports",
+    "text_sha": "6e9601ddd92e133f"
+  },
+  {
+    "id": "K109",
+    "source_id": "S054",
+    "locator": "p.4",
+    "quote": "Furthermore, the firm did not commit to producing a single niche product but rather a portfolio of products to cover several markets.",
+    "point": "In the same thesis, one firm served several niche markets with a product portfolio rather than one product (single case-study pattern).",
+    "stance": "supports",
+    "text_sha": "6e9601ddd92e133f"
+  },
+  {
+    "id": "K110",
+    "source_id": "S062",
+    "locator": "p.2",
+    "quote": "The results show that the relative frequencies of searches for Smart TV, HD TV, LED TV and 3D TV were very small in comparison to searches for the general term TV.",
+    "point": "In one Google Trends study, narrower TV product terms had far smaller search shares than the broad term 'TV'.",
+    "stance": "supports",
+    "text_sha": "adb55627c246ff33"
+  },
+  {
+    "id": "K111",
+    "source_id": "S062",
+    "locator": "p.3",
+    "quote": "The Google trend result using the keyword 'TV' has a highly positive correlation with the real market share.",
+    "point": "The authors report a positive correlation between a broad TV search term and market share, in a mass consumer category.",
+    "stance": "qualifies",
+    "text_sha": "adb55627c246ff33"
+  },
+  {
+    "id": "K112",
+    "source_id": "S068",
+    "locator": "¶23 (§3.5. Negative Results of GT Use for COVID-19 Prediction and Surveillance)",
+    "quote": "showing that GT data are not a reliable source for COVID-19 prediction and surveillance.",
+    "point": "A review of COVID-19 Google Trends studies reports negative results and high variation in correlations; it concerns disease, not market demand.",
+    "stance": "qualifies",
+    "text_sha": "a4ea6bf513f27a89"
+  },
+  {
+    "id": "K113",
+    "source_id": "S068",
+    "locator": "¶37 (§4.8. Limitations of the Possible Use of GT)",
+    "quote": "the fact that Google might not be the main search engine for different groups of people",
+    "point": "The review warns that Google search data miss groups who use other search engines.",
+    "stance": "qualifies",
+    "text_sha": "a4ea6bf513f27a89"
+  },
+  {
+    "id": "K114",
+    "source_id": "S076",
+    "locator": "p.1",
+    "quote": "Expectedly, the choice of keywords is crucial",
+    "point": "Challet and Bel Hadj Ayed say keyword choice drives results, so search-based sizing depends on the keywords picked.",
+    "stance": "qualifies",
+    "text_sha": "8b109943fe697af3"
+  },
+  {
+    "id": "K115",
+    "source_id": "S076",
+    "locator": "p.2",
+    "quote": "Nowadays, GT returns integer numbers between 0 and 100, 100 being the maximum of the time-series and 0 its minimum; small changes of GT data are therefore hidden by the rounding process",
+    "point": "Google Trends values are relative 0–100 integers, so small differences are hidden, the authors say.",
+    "stance": "qualifies",
+    "text_sha": "8b109943fe697af3"
+  },
+  {
+    "id": "K116",
+    "source_id": "S078",
+    "locator": "p.10",
+    "quote": "Segment audiences into meaningful groups on the basis of their characteristics. When possible, segment on the basis of personal characteristics (for example, values, motivations, beliefs), rather than general characteristics (for example, gender, age).",
+    "point": "A 2026 rapid review of health messaging recommends segmenting by values, motivations or beliefs rather than age or gender; risk of bias was not assessed.",
+    "stance": "supports",
+    "text_sha": "c55468697c087697"
+  },
+  {
+    "id": "K117",
+    "source_id": "S078",
+    "locator": "p.10",
+    "quote": "Test messages with representatives from the target audience and refine according to feedback.",
+    "point": "The review recommends testing messages with the target audience before wide release.",
+    "stance": "supports",
+    "text_sha": "c55468697c087697"
+  },
+  {
+    "id": "K118",
+    "source_id": "S089",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Among participants who submitted the demographics survey (n=38,490), tailoring resources to demographics reduced the odds of disengaging by 10%",
+    "point": "In this trial on a US mental-health website, tailoring to demographics reduced disengagement odds by 10%, which runs against a problem-first premise.",
+    "stance": "contradicts",
+    "text_sha": "99673edaf6bbe58a"
+  },
+  {
+    "id": "K119",
+    "source_id": "S089",
+    "locator": "¶4 (§Abstract)",
+    "quote": "tailoring messages to perceived need (P=.33), tailoring resources to intended next steps (P=.51), and a combination of both (P=.52) did not significantly reduce the odds of disengaging compared with the nontailored condition.",
+    "point": "Tailoring on stated need or next steps did not significantly cut disengagement in this trial, which runs against a problem-first premise.",
+    "stance": "contradicts",
+    "text_sha": "99673edaf6bbe58a"
+  },
+  {
+    "id": "K120",
+    "source_id": "S089",
+    "locator": "¶67 (§Design Implications)",
+    "quote": "researchers must also consider the acceptability of tailoring to demographics without suggesting that those characteristics are causal factors of visitors' mental health problems",
+    "point": "The authors warn that demographic tailoring can imply demographics cause the problem, and ask for care.",
+    "stance": "qualifies",
+    "text_sha": "99673edaf6bbe58a"
+  },
+  {
+    "id": "K121",
+    "source_id": "S137",
+    "locator": "¶16",
+    "quote": "Specificity is super important, you don't need applied a product to a millions persons, just create to very specific niche: Broad: Parents Narrower: Dads Specific: Divorced Dads with Teenage Sons",
+    "point": "Owner framework: specificity is key; the ladder runs Parents, Dads, Divorced Dads with Teenage Sons (owner's rule, not evidence).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K122",
+    "source_id": "S137",
+    "locator": "¶17",
+    "quote": "make it specific but reasonably specific, maybe 1 in 1000 not 1 in 1.000.000 so at least we still had volumes to sell.",
+    "point": "Owner rule of thumb: aim for about 1 in 1,000 rather than 1 in 1,000,000, to keep volume (owner's rule, not evidence).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K123",
+    "source_id": "S137",
+    "locator": "¶18",
+    "quote": "Busy Moms: Not Specific, busy is broad and has many definition",
+    "point": "Owner framework calls 'busy' too broad to define an audience (owner's rule).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K124",
+    "source_id": "S137",
+    "locator": "¶3",
+    "quote": "create a product that has a value that is related to the user NOT TO YOU",
+    "point": "Owner framework: value must relate to the user's problem, not the creator's identity (owner's rule).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K125",
+    "source_id": "S137",
+    "locator": "¶6",
+    "quote": "choose a painful, really painful problem that causes so much pain that they cannot deal with it.",
+    "point": "Owner framework: pick a severe pain; the pain framework is a separate Skill (owner's rule).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K126",
+    "source_id": "S137",
+    "locator": "¶22",
+    "quote": "I help [who], with [a problem that's getting worse], get to [Point B], in [how long].",
+    "point": "Owner's Product Promise template puts the who first, then the problem (owner's template).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K127",
+    "source_id": "S137",
+    "locator": "¶23",
+    "quote": "I help first-time parents of 4 to 6-month-olds, whose nights get harder every week, get their baby sleeping through the night in 7 nights.",
+    "point": "Owner's worked example of a who phrase for a temporary stage (4 to 6-month-olds); it does not address buyers leaving the stage.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  }
+]
