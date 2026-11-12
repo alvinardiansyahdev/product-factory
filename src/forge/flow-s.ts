@@ -74,6 +74,16 @@ export function readOwnerMaterial(root: string, entry: string): { title: string;
   if (!paragraphs.length) throw new Error(`owner material ${entry} is empty`);
   return { title: `Owner framework: ${title}`, file: entry, segments: paragraphs.map((text, i) => ({ locator: `¶${i + 1}`, text })) };
 }
+// Idempotent: the same entry keeps its Source id, and its text is re-read from the repo, so an
+// owner clarification added after gather reaches the next extraction.
+function registerOwnerMaterial(root: string, reg: SourceRegistry, request: unknown) {
+  for (const entry of ownerEntries(request)) {
+    const m = readOwnerMaterial(root, entry);
+    const r = reg.add({ kind: "pdf_upload", title: m.title, ids: { file: m.file }, authors: ["Product Factory owner"], signals: {}, found_via: OWNER_MATERIAL });
+    reg.setTier(r.id, { tier: "T4", reason: "The owner's framework. Backs [USER] rules only.", by: "owner" });
+    reg.saveText({ source_id: r.id, origin: m.file, segments: m.segments });
+  }
+}
 const ownerEntries = (request: unknown) => ((request ?? {}) as { owner_material?: string[] }).owner_material ?? [];
 
 const err = (e: unknown) => (e as Error).message.split("\n")[0]!.slice(0, 200);
@@ -195,12 +205,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
           carried++;
         }
       }
-      for (const entry of ownerEntries(inputs["skill-request.json"])) {
-        const m = readOwnerMaterial(env.root, entry);
-        const r = reg.add({ kind: "pdf_upload", title: m.title, ids: { file: m.file }, authors: ["Product Factory owner"], signals: {}, found_via: OWNER_MATERIAL });
-        reg.setTier(r.id, { tier: "T4", reason: "The owner's framework. Backs [USER] rules only.", by: "owner" });
-        reg.saveText({ source_id: r.id, origin: m.file, segments: m.segments, });
-      }
+      registerOwnerMaterial(env.root, reg, inputs["skill-request.json"]);
       reg.save();
       for (const s of reg.list()) {
         if (s.excluded_reason || reg.text(s.id)) continue;
@@ -228,6 +233,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
         reg.setTier(d.source_id, { tier: d.tier, reason: d.reason, by: "vetter" });
         if (d.decision === "exclude") reg.exclude(d.source_id, d.reason);
       }
+      registerOwnerMaterial(env.root, reg, inputs["skill-request.json"]);
       reg.save();
       const view = packView(reg);
       const counted = view.pack.filter((s) => s.tier.tier !== "T5" && !isOwnerMaterial(s));

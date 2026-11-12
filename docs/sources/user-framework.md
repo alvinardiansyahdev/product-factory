@@ -146,6 +146,12 @@ Do not edit the passages below. Add new material as a new dated section.
 >
 > Synthesize, collect all references that are scattered from the internet, even gathering 100-200 sources; it can be research papers, studies, videos, articles, courses etc and then create simple solutions into PDF.
 
+Clarifications (owner answers, 2026-11-12):
+
+> Worsening means the pain or its cost gets worse if nothing is done: money held up longer, pain spreading, burnout getting deeper. It does not need the buyer to say it hurts more each time.
+
+> A pleasure is dropped at once: the pain analysis records only pains. A wish or dream with nothing hurting is not a Pain Point.
+
 ## U6 — Agent requirements (2026-11-10)
 
 > make sure skills has actually skills with knowledge that human actually use not from your memory but from study, research, pdf, youtube, etc, must craft it properly.

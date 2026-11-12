@@ -31,8 +31,9 @@ Uses: pain-framework R1, R8
 Output: one group per problem.
 
 ### S2. Pain or pleasure
-Ask: does the person's life really differ without a fix? A struggle they feel now is `pain`. A
-wish, dream, or nice-to-have with nothing hurting is `pleasure`. Both present: `both`.
+Ask: does the person's life really differ without a fix? A struggle they feel now is `pain`.
+Pain mixed with a wish is `both`. A wish, dream, or nice-to-have with nothing hurting is a
+pleasure: drop it here, it is not a Pain Point (owner, U5 clarification 2026-11-12).
 Uses: pain-framework R2, R14
 Output: `motive`.
 
@@ -44,8 +45,9 @@ Uses: pain-framework R3
 Output: `pillar`.
 
 ### S4. Consistent or worsening
-`worsening` only when the quote shows it getting worse over time or with a cost that grows if
-nothing is done (debt piling up, pain spreading, savings running out). Otherwise `consistent`.
+`worsening` when the pain or its cost gets worse if nothing is done: money held up longer, pain
+spreading, burnout deepening, savings running out (owner, U5 clarification 2026-11-12). The
+buyer does not have to say it hurts more each time. Otherwise `consistent`.
 Uses: pain-framework R5, R6
 Output: `pain_level`.
 
@@ -78,6 +80,7 @@ Output: final list.
 ## Decision rules
 
 - No problem in the signals: return an empty `pain_points` list. Never invent one.
+- A request for a tool or help is a pain when it names a problem the person has.
 - A compliment or a "would buy" is not demand.
 - One quote can support only the problem it states.
 

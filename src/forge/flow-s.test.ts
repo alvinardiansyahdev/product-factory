@@ -265,3 +265,30 @@ describe("forgeGather carry_sources_from", () => {
     expect(second.errors.join()).toMatch(/carry missing-run: no forge run/);
   });
 });
+
+describe("owner material", () => {
+  it("re-reads the owner's text at apply-vetting, keeping the Source id", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "pf-owner-"));
+    try {
+      mkdirSync(join(dir, "docs"), { recursive: true });
+      const file = join(dir, "docs", "owner.md");
+      writeFileSync(file, "## U5 Terms\n\nOld wording.\n");
+      const work = join(dir, "work");
+      mkdirSync(work);
+      writeFileSync(join(work, "source-pack.json"), "[]\n");
+      const scripts = forgeScripts({ root: dir, workspace: dir });
+      const request = { owner_material: ["docs/owner.md#U5"] };
+      const vetted = { decisions: [], gaps: [] };
+      const first = (await scripts.forgeApplyVetting!({ "skill-request.json": request, "work.json": work, "vetted-source-pack.json": vetted })) as { texts: Record<string, string> };
+      expect(Object.values(first.texts).join()).toContain("Old wording.");
+
+      writeFileSync(file, "## U5 Terms\n\nOld wording.\n\nClarified: worsening means it gets worse if left alone.\n");
+      const second = (await scripts.forgeApplyVetting!({ "skill-request.json": request, "work.json": work, "vetted-source-pack.json": vetted })) as { texts: Record<string, string>; pack: { id: string }[] };
+      expect(Object.keys(second.texts)).toEqual(Object.keys(first.texts));
+      expect(Object.values(second.texts).join()).toContain("gets worse if left alone");
+      expect(second.pack).toHaveLength(1);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+});

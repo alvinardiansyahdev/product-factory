@@ -48,6 +48,7 @@ steps:
     kind: script
     script: forgeApplyVetting
     inputs:
+      skill-request.json: run.input
       work.json: steps.gather.output.work_dir
       vetted-source-pack.json: steps.vet.output
 
