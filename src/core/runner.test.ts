@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { AgentInvoker, AgentRequest, AgentResponse } from "./agent-call.ts";
+import { resolveRef } from "./flow.ts";
 import { decideGate, rerunFrom, resumeRun, startRun, validateFlow, type RunnerDeps } from "./runner.ts";
 import { RunStore } from "./state.ts";
 import { loadFlow } from "./flow.ts";
@@ -60,6 +61,22 @@ describe("runner", () => {
     });
     expect(calls).toHaveLength(1);
     expect(calls[0]?.task).toContain("Input files in your working directory: text.json, stats.json");
+  });
+
+  it("keeps each gate rejection note on the run, across reruns", async () => {
+    script = [{ kind: "ok", output: good }];
+    const runId = startRun(flowPath(), { text: TEXT }, deps());
+    expect(store(runId).run().owner_notes).toEqual([]);
+    await resumeRun(runId, deps());
+    decideGate(deps(), runId, "approve", { approve: false, note: "Points are too vague." });
+    rerunFrom(deps(), runId, "approve");
+    expect(await resumeRun(runId, deps())).toBe("waiting_for_gate");
+    decideGate(deps(), runId, "approve", { approve: false, note: "Still vague." });
+    expect(store(runId).run().owner_notes.map((n) => [n.gate, n.note])).toEqual([
+      ["approve", "Points are too vague."],
+      ["approve", "Still vague."],
+    ]);
+    expect(resolveRef("run.owner_notes", { input: {}, outputs: new Map(), owner_notes: store(runId).run().owner_notes })).toHaveLength(2);
   });
 
   it("uses the edited gate content downstream", async () => {

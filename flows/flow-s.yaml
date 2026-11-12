@@ -82,6 +82,7 @@ steps:
       skill-scope.json: steps.approve-scope.output.approved
       knowledge-items.json: steps.verify-quotes.output.items
       source-pack.json: steps.apply-vetting.output.pack
+      owner-notes.json: run.owner_notes
     checks: [draftRuleBacking]
 
   - id: render
@@ -106,13 +107,14 @@ steps:
   - id: revise
     kind: agent
     agent: skill-smith
-    task: Revise the Skill draft in skill-draft.json to fix what the audit in skill-audit.json found, using only the Knowledge Items in knowledge-items.json.
+    task: Revise the Skill draft in skill-draft.json to fix what the audit in skill-audit.json and the owner's notes in owner-notes.json found, using only the Knowledge Items in knowledge-items.json.
     inputs:
       skill-scope.json: steps.approve-scope.output.approved
       knowledge-items.json: steps.verify-quotes.output.items
       source-pack.json: steps.apply-vetting.output.pack
       skill-draft.json: steps.draft.output
       skill-audit.json: steps.audit.output
+      owner-notes.json: run.owner_notes
     checks: [draftRuleBacking]
 
   - id: render-revised

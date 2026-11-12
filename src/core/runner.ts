@@ -19,7 +19,7 @@ export type RunnerDeps = {
   invokeAgent: AgentInvoker;
 };
 
-type Scope = { input: unknown; outputs: Map<string, unknown>; item?: unknown };
+type Scope = { input: unknown; outputs: Map<string, unknown>; item?: unknown; owner_notes: unknown[] };
 type Outcome = "continue" | "stop";
 
 const sha256 = (path: string) => createHash("sha256").update(readFileSync(path)).digest("hex").slice(0, 16);
@@ -113,7 +113,7 @@ export async function resumeRun(runId: string, deps: RunnerDeps, opts: { allowDr
     // An accepted drift becomes the new pin, so later resumes (e.g. after a gate) need no flag.
     store.updateRun({ state: "running", error: undefined, resume_after: undefined, ...(drift.length ? { pins } : {}) });
     const skills = loadSkills(deps.root);
-    const scope: Scope = { input: run.input, outputs: new Map() };
+    const scope: Scope = { input: run.input, outputs: new Map(), owner_notes: run.owner_notes };
     try {
       const outcome = await execSteps(flow.steps, "", scope, { store, deps, skills });
       if (outcome === "continue") store.updateRun({ state: "done" });
@@ -207,7 +207,7 @@ async function execStep(step: Step, path: string, scope: Scope, ctx: Ctx): Promi
       store.setStatus(path, { state: "running", attempts: 1 });
       const results: Record<string, unknown>[] = [];
       for (const [i, item] of items.entries()) {
-        const child: Scope = { input: scope.input, outputs: new Map(scope.outputs), item };
+        const child: Scope = { input: scope.input, outputs: new Map(scope.outputs), item, owner_notes: scope.owner_notes };
         const outcome = await execSteps(step.steps, `${path}/${i}/`, child, ctx);
         if (outcome === "stop") return "stop";
         results.push(Object.fromEntries(step.steps.map((s) => [s.id, child.outputs.get(s.id)])));
@@ -314,7 +314,8 @@ export function decideGate(
   } else {
     store.setStatus(path, { state: "failed", attempts: 0, error: `rejected: ${decision.note}` });
     store.log(path, { event: "rejected", note: decision.note });
-    store.updateRun({ state: "failed", error: `${path} rejected: ${decision.note}` });
+    const notes = [...store.run().owner_notes, { gate: path, note: decision.note, at: new Date().toISOString() }];
+    store.updateRun({ state: "failed", error: `${path} rejected: ${decision.note}`, owner_notes: notes });
   }
 }
 

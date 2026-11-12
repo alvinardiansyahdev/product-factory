@@ -19,6 +19,7 @@ counter-examples. A script renders SKILL.md and runs `pf forge lint`.
 ## Input checklist
 
 - `skill-scope.json`, `knowledge-items.json`, `source-pack.json`. Missing: return `blocked`.
+- `owner-notes.json`, when given: the owner's notes from rejected gates. Empty means none.
 
 ## Procedure
 

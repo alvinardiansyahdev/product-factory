@@ -27,6 +27,8 @@ export const RunRecord = z.strictObject({
   error: z.string().optional(),
   resume_after: z.string().optional(),
   pins: z.record(z.string(), z.string()),
+  // Every gate rejection, kept across reruns so later steps can act on what the owner said.
+  owner_notes: z.array(z.strictObject({ gate: z.string(), note: z.string(), at: z.string() })).default([]),
   created_at: z.string(),
   updated_at: z.string(),
 });
@@ -61,7 +63,7 @@ export class RunStore {
     this.dir = join(workspace, "runs", runId);
   }
 
-  static create(workspace: string, record: Omit<RunRecord, "created_at" | "updated_at" | "state">): RunStore {
+  static create(workspace: string, record: Omit<RunRecord, "created_at" | "updated_at" | "state" | "owner_notes">): RunStore {
     const store = new RunStore(workspace, record.run_id);
     if (existsSync(store.dir)) throw new Error(`run ${record.run_id} already exists`);
     mkdirSync(join(store.dir, "steps"), { recursive: true });
@@ -102,7 +104,7 @@ export class RunStore {
     return readJson(join(this.dir, "run.json"), RunRecord);
   }
 
-  updateRun(patch: Partial<Pick<RunRecord, "state" | "error" | "resume_after" | "pins">>): void {
+  updateRun(patch: Partial<Pick<RunRecord, "state" | "error" | "resume_after" | "pins" | "owner_notes">>): void {
     const next: Record<string, unknown> = { ...this.run(), ...patch, updated_at: now() };
     for (const key of ["error", "resume_after"] as const) if (patch[key] === undefined && key in patch) delete next[key];
     writeJsonAtomic(join(this.dir, "run.json"), next);
