@@ -28,6 +28,9 @@ export const EvalCase = z.strictObject({
   task: z.string().min(1),
   // What the owner reads before labelling: the input in a sentence or two.
   brief: z.string().min(1).optional(),
+  // For output no expectation can judge (free text): the part of the result the owner compares
+  // blind, draft against published, at the Skill review gate.
+  compare: z.strictObject({ show: z.string().min(1), max: z.number().int().min(1).max(20).default(6) }).optional(),
   inputs: z.record(z.string(), z.unknown()),
   expect: z.array(Expectation).min(1),
 });
@@ -105,7 +108,7 @@ export function checkExpectation(result: unknown, inputs: Record<string, unknown
 
 // --- running ----------------------------------------------------------------------------
 // `observed` holds what each expectation's path selected, so the owner can label from it.
-export type CaseRun = { case_id: string; repeat: number; pass: boolean; failures: string[]; steps_done: string[]; result_keys: string[]; observed: unknown[][] };
+export type CaseRun = { case_id: string; repeat: number; pass: boolean; failures: string[]; steps_done: string[]; result_keys: string[]; observed: unknown[][]; shown?: unknown[] };
 export type EvalReport = {
   agent: string;
   model: string;
@@ -194,6 +197,7 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
           run.failures.push(...missingMandatorySteps(env.playbook_trace, agent.playbook.front.mandatory_steps).map((s) => `mandatory step ${s} not done`));
           for (const e of c.expect) run.failures.push(...checkExpectation(env.result, inputs, e, deps.checks));
           run.observed = c.expect.map((e) => (e.op === "check" ? [] : select(env.result, e.path)));
+          if (c.compare) run.shown = [...new Set(select(env.result, c.compare.show).map((v) => JSON.stringify(v)))].slice(0, c.compare.max).map((v) => JSON.parse(v) as unknown);
         }
       }
       run.pass = run.failures.length === 0;

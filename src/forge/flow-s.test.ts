@@ -11,6 +11,7 @@ import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import type { Http } from "../sources/http.ts";
 import type { EvalReport } from "../core/eval.ts";
 import { SourceRegistry } from "../sources/store.ts";
+import { compareTally } from "./flow-s.ts";
 import { forgeChecks, forgeScripts, type DraftEval } from "./flow-s.ts";
 import { forgeInputResolver } from "./evals.ts";
 import { checkSourcingBar, loadArtifact } from "./lint.ts";
@@ -302,5 +303,20 @@ describe("owner material", () => {
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
+  });
+});
+
+describe("blind comparison", () => {
+  const pairs = [1, 2, 3, 4].map((n) => ({ agent: "g", case_id: `c${n}`, brief: "b", a: [], b: [] }));
+  it("needs a pick for every pair", () => {
+    expect(compareTally("/w", pairs, { "g/c1": "A" }).missing).toEqual(["g/c2", "g/c3", "g/c4"]);
+  });
+  it("counts the draft's wins against the hidden key, whatever side it sat on", () => {
+    const all = (pick: "A" | "B") => Object.fromEntries(pairs.map((p) => [`g/${p.case_id}`, pick]));
+    const a = compareTally("/w", pairs, all("A"));
+    const b = compareTally("/w", pairs, all("B"));
+    expect(a.wins + a.losses).toBe(4);
+    expect(a.wins).toBe(b.losses);
+    expect(compareTally("/w", pairs, Object.fromEntries(pairs.map((p) => [`g/${p.case_id}`, "tie"])))).toMatchObject({ ties: 4, wins: 0, losses: 0 });
   });
 });

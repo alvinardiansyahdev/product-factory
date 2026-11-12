@@ -1,8 +1,9 @@
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
 import { loadAgents, skillFromMarkdown, type Skill } from "../core/agents.ts";
-import { latestReport, scoreReport, type EvalReport } from "../core/eval.ts";
+import { latestReport, loadCases, scoreReport, type EvalReport } from "../core/eval.ts";
 import { parseFrontmatter } from "../core/frontmatter.ts";
 import type { CheckFn, ScriptFn } from "../core/registry.ts";
 import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "../schemas/forge.ts";
@@ -30,11 +31,34 @@ export type ForgeEnv = {
   evalAgent?: (agent: string, skills: Record<string, Skill>) => Promise<EvalReport>;
 };
 
+// One blind pair for the owner: the same case run with the published Skill and with the draft,
+// in an order fixed by a hash of the forge work dir, so the page never reveals it.
+export type ComparePair = { agent: string; case_id: string; brief: string; a: unknown[]; b: unknown[] };
+export type ComparePick = "A" | "B" | "tie";
+
 export type DraftEval = {
   eval_verdict: string;
   worse: boolean;
   agents: { agent: string; passed: number; total: number; published: { passed: number; total: number } | null; failures: string[] }[];
+  compare?: ComparePair[];
 };
+
+// Which side holds the draft: fixed per work dir and case, so a rerun shows the same order.
+const draftSide = (work: string, agent: string, caseId: string): "A" | "B" => (createHash("sha256").update(`${work}|${agent}|${caseId}`).digest()[0]! % 2 ? "A" : "B");
+
+// The owner's picks against the hidden key: how often the draft won, lost, or tied.
+export function compareTally(work: string, pairs: ComparePair[], picks: Record<string, ComparePick | undefined>) {
+  const missing = pairs.filter((p) => !picks[`${p.agent}/${p.case_id}`]).map((p) => `${p.agent}/${p.case_id}`);
+  let wins = 0;
+  let losses = 0;
+  for (const p of pairs) {
+    const pick = picks[`${p.agent}/${p.case_id}`];
+    if (!pick || pick === "tie") continue;
+    if (pick === draftSide(work, p.agent, p.case_id)) wins++;
+    else losses++;
+  }
+  return { missing, wins, losses, ties: pairs.length - missing.length - wins - losses };
+}
 
 const PER_QUERY = { scholarly: 8, youtube: 4 } as const;
 
@@ -313,15 +337,36 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       if (!env.evalAgent || !users.length) return { eval_verdict: "NOT RUN: no agent with eval cases uses this Skill", worse: false, agents: [] };
       const draft = skillFromMarkdown(rendered.markdown, rendered.work_dir);
       const agents: DraftEval["agents"] = [];
-      for (const a of users) {
-        const name = a.contract.name;
-        const report = await env.evalAgent(name, { [rendered.skill]: draft });
+      const compare: ComparePair[] = [];
+      const finished = (name: string, report: EvalReport) => {
         const failures = report.runs.flatMap((r) => r.failures.map((f) => `${r.case_id}: ${f}`));
         const broken = failures.find((f) => f.includes("agent call failed"));
         if (broken) throw new Error(`eval of ${name} did not finish; ${broken}`);
+        return failures;
+      };
+      for (const a of users) {
+        const name = a.contract.name;
+        const report = await env.evalAgent(name, { [rendered.skill]: draft });
+        const failures = finished(name, report);
         writeFileSync(join(rendered.work_dir, `eval-${name}.json`), `${JSON.stringify(report, null, 2)}\n`);
         const base = latestReport(env.root, a);
         agents.push({ agent: name, ...scoreReport(report), published: base ? scoreReport(base) : null, failures: failures.slice(0, 30) });
+        const cases = loadCases(env.root, name).filter((c) => c.compare);
+        if (!cases.length) continue;
+        // Free-text output: the same cases with the published Skill, shown to the owner blind.
+        const published = await env.evalAgent(name, {});
+        finished(name, published);
+        writeFileSync(join(rendered.work_dir, `eval-${name}-published.json`), `${JSON.stringify(published, null, 2)}\n`);
+        for (const c of cases) {
+          const d = report.runs.find((r) => r.case_id === c.id)?.shown ?? [];
+          const p = published.runs.find((r) => r.case_id === c.id)?.shown ?? [];
+          const draftIsA = draftSide(rendered.work_dir, name, c.id) === "A";
+          compare.push({ agent: name, case_id: c.id, brief: c.brief ?? c.task, a: draftIsA ? d : p, b: draftIsA ? p : d });
+        }
+      }
+      if (compare.length) {
+        const line = agents.map((a) => `${a.agent} ${a.passed}/${a.total}`).join("; ");
+        return { eval_verdict: `OWNER COMPARE: pick A, B or tie for ${compare.length} blind pairs (checks: ${line})`, worse: false, agents, compare };
       }
       const rate = (s: { passed: number; total: number }) => (s.total ? s.passed / s.total : 0);
       const worse = agents.some((a) => a.published && rate(a) < rate(a.published));
@@ -343,8 +388,16 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
     // After owner approval: replaces the Skill in skills/<skill>/ and its stored texts.
     forgePublish: (inputs) => {
       const work = String(inputs["work.json"]);
-      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string }; evals?: DraftEval };
+      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string }; evals?: DraftEval; compare_picks?: Record<string, ComparePick> };
       const decision = inputs["decision.json"] as { note?: string | null } | undefined;
+      let compared = "";
+      if (review.evals?.compare?.length) {
+        const t = compareTally(work, review.evals.compare, review.compare_picks ?? {});
+        if (t.missing.length) throw new Error(`not published; pick A, B or tie for every pair first (missing: ${t.missing.join(", ")})`);
+        compared = `draft won ${t.wins}, lost ${t.losses}, tied ${t.ties}`;
+        if (t.losses > t.wins && !decision?.note?.trim())
+          throw new Error(`not published; in your blind comparison the ${compared}. Reject the gate, or approve with a note saying why you accept it`);
+      }
       if (review.audit.verdict === "reject" && !decision?.note?.trim())
         throw new Error("not published; the auditor rejected this draft. Reject the gate, or approve with a note saying why you accept it");
       if (review.evals?.worse && !decision?.note?.trim())
@@ -368,7 +421,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       mkdirSync(join(texts, ".."), { recursive: true });
       cpSync(join(work, "text"), texts, { recursive: true });
       rmSync(join(work, "text"), { recursive: true, force: true });
-      return { published: dir, rules: bar.rules, cited_sources: bar.cited_sources, audit_verdict: review.audit.verdict };
+      return { published: dir, rules: bar.rules, cited_sources: bar.cited_sources, audit_verdict: review.audit.verdict, ...(compared ? { blind_compare: compared } : {}) };
     },
   };
 }
