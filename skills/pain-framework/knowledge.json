@@ -1,0 +1,947 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S095",
+    "locator": "¶5",
+    "quote": "generally there are 2 types of problems: Pleasure, everyone wants nice things, example: PS5, even without that PS5 your life not make a real difference Pain, something that hurts right now, day to day.",
+    "point": "Owner framework splits problems into Pleasure (nice things whose absence makes no real difference) and Pain (hurts now, day to day); owner claim, backs owner rules only.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K002",
+    "source_id": "S095",
+    "locator": "¶30",
+    "quote": "There is no \"both\". A struggle that shows up in the person's day is pain, even without a stated cost and even when it comes with a wish for help.",
+    "point": "Owner rule: no 'both' category; a struggle in the person's day counts as pain even when a wish for help comes with it.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K003",
+    "source_id": "S095",
+    "locator": "¶29",
+    "quote": "A pleasure is dropped at once: the pain analysis records only pains. A wish or dream with nothing hurting is not a Pain Point.",
+    "point": "Owner rule: pleasures are dropped at once; a wish with nothing hurting is not recorded as a Pain Point.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K004",
+    "source_id": "S095",
+    "locator": "¶5",
+    "quote": "Painful problems generally show up in 3 pillars: Wealth, Health, Relationship.",
+    "point": "Owner states painful problems usually fall under three pillars (Wealth, Health, Relationship); no rule given for problems spanning pillars.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K005",
+    "source_id": "S095",
+    "locator": "¶6",
+    "quote": "choose a painful, really painful problem that causes so much pain that they cannot deal with it. The more often a problem reminds someone, the more painful it is.",
+    "point": "Owner: choose problems so painful the buyer cannot deal with them, and treat more frequent reminders as more painful; no numeric threshold given.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K006",
+    "source_id": "S095",
+    "locator": "¶7",
+    "quote": "Consistent Pain, everytime the problem comes it feels the same Worsening Pain, everytime the pain comes it worsening, it become more painful than before and it giving the urge to fix it",
+    "point": "Owner distinguishes Consistent Pain (same each time) from Worsening Pain (more painful each time, creating an urge to fix).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K007",
+    "source_id": "S095",
+    "locator": "¶7",
+    "quote": "the more pain in it the more they willing to pay",
+    "point": "Owner's claim that more pain means buyers will pay more; no outside evidence is cited.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K008",
+    "source_id": "S095",
+    "locator": "¶28",
+    "quote": "Worsening means the pain or its cost gets worse if nothing is done: money held up longer, pain spreading, burnout getting deeper. It does not need the buyer to say it hurts more each time.",
+    "point": "Owner clarification: worsening means the cost of the problem grows if nothing is done, and the buyer need not report it hurting more.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K009",
+    "source_id": "S095",
+    "locator": "¶9",
+    "quote": "map out the pain (point A): How someone feels What they fear What they avoid How they see themself",
+    "point": "Owner's Point A map has four parts: how the person feels, what they fear, what they avoid, and how they see themself.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K010",
+    "source_id": "S095",
+    "locator": "¶13",
+    "quote": "It's not about who we are but how they see themself, their identities, their values about themself.",
+    "point": "Owner: identity in Point A is how the buyer sees themself, not who the creator is.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K011",
+    "source_id": "S095",
+    "locator": "¶11",
+    "quote": "They're starting to think their playing days are over (how they see themself)",
+    "point": "Owner's example of an identity threat: the person starts to think their playing days are over.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K012",
+    "source_id": "S095",
+    "locator": "¶20",
+    "quote": "faster isn't always better if a problem can be solved in 5 minutes people generally won't pay for it",
+    "point": "Owner: a problem that can be solved in about 5 minutes is one people generally won't pay for.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K013",
+    "source_id": "S095",
+    "locator": "¶31",
+    "quote": "Buying intent: an active search for a tool, team, or help is effort already spent, so it is medium, not low.",
+    "point": "Owner rates an active search for a tool, team or help as medium buying intent, because effort is already spent.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K014",
+    "source_id": "S093",
+    "locator": "¶19",
+    "quote": "It was their moment of struggle that became the seed that caused customers to switch to my product or service.",
+    "point": "Moesta says a customer's moment of struggle is what seeds a switch to a new product.",
+    "stance": "supports",
+    "text_sha": "3c86159a1b58002d"
+  },
+  {
+    "id": "K015",
+    "source_id": "S093",
+    "locator": "¶19",
+    "quote": "We are all creatures of habit, and we will keep doing what we have been doing unless we have that struggling moment.",
+    "point": "Moesta says people keep their habits unless they have a struggling moment.",
+    "stance": "supports",
+    "text_sha": "3c86159a1b58002d"
+  },
+  {
+    "id": "K016",
+    "source_id": "S093",
+    "locator": "¶14",
+    "quote": "Sitting in the back of the vast Home Depot weekend after weekend, I suddenly realized it wasn't about my product at all-it was about the customer.",
+    "point": "Moesta's account: after working in stores, the sale was about the customer, not the product.",
+    "stance": "supports",
+    "text_sha": "3c86159a1b58002d"
+  },
+  {
+    "id": "K017",
+    "source_id": "S093",
+    "locator": "¶18",
+    "quote": "They were all about building a persona of an ideal, imagined customer. And, in my experience, the imagined customer had little in common with reality.",
+    "point": "Moesta says sales books built imagined personas that had little in common with real buyers.",
+    "stance": "supports",
+    "text_sha": "3c86159a1b58002d"
+  },
+  {
+    "id": "K018",
+    "source_id": "S067",
+    "locator": "10:46",
+    "quote": "if people aren't struggling they're not actually looking for anything new we are creatures of habit and we'd rather do the same thing over and over again then try something",
+    "point": "Moesta says people without a struggling moment are not looking for anything new and keep their habits.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K019",
+    "source_id": "S067",
+    "locator": "03:02",
+    "quote": "what are the struggling moments they have what are the outcomes that they're seeking what are the anxieties that they have what are the habits they have to give up",
+    "point": "Moesta's interviews aim to learn the struggling moments, desired outcomes, anxieties and habits a buyer must give up.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K020",
+    "source_id": "S067",
+    "locator": "17:32",
+    "quote": "when I'm losing sales when uh when the system keeps going down on a regular basis when my team is confused",
+    "point": "Moesta gives examples of push statements buyers use: losing sales, the system going down regularly, and a confused team.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K021",
+    "source_id": "S067",
+    "locator": "22:44",
+    "quote": "what's the contract look like with the other vendor what are we going to do with this data it has nothing to do with you has everything to do with them",
+    "point": "Moesta says a question can raise a buyer's worry about the contract or their data, and then the buyer goes quiet.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K022",
+    "source_id": "S067",
+    "locator": "10:16",
+    "quote": "customers really don't know what they want but they know the outcomes they want",
+    "point": "Moesta: buyers often cannot say what they want, but can name the outcomes they want.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K023",
+    "source_id": "S067",
+    "locator": "05:07",
+    "quote": "most marketing and sales people speak in features they associate the feature with the outcome",
+    "point": "Moesta says marketing and sales people speak in features and link each feature to an outcome.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K024",
+    "source_id": "S067",
+    "locator": "12:19",
+    "quote": "that helps me then decide the value proposition of what's possible for them and what I should go build",
+    "point": "Moesta says the analysis of struggling moments and forces decides the value proposition and what to build.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K025",
+    "source_id": "S067",
+    "locator": "04:06",
+    "quote": "I go talk to P 10 people who bought your product",
+    "point": "Moesta's method: interview about 10 people who bought the product, then deduce their struggling moments and outcomes.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K026",
+    "source_id": "S067",
+    "locator": "04:06",
+    "quote": "usually there's three to five answers of why they buy your product",
+    "point": "Moesta reports that interviews usually yield three to five distinct reasons people buy.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K027",
+    "source_id": "S067",
+    "locator": "25:50 to 26:21",
+    "quote": "they start repeating after about six or seven by the time you get to 10 like there's not anything new if you go to 12 you've literally heard it all",
+    "point": "Moesta reports interview stories start repeating by about six or seven and little new appears by 12; a practitioner report, not a test.",
+    "stance": "supports",
+    "text_sha": "2fd780d8c027d107"
+  },
+  {
+    "id": "K028",
+    "source_id": "S068",
+    "locator": "01:06 to 01:38",
+    "quote": "there's a job out there somewhere that arises in people's life on occasion, that causes them to need to buy a milkshake",
+    "point": "Christensen describes a job that arises in people's lives from time to time and causes them to buy a milkshake.",
+    "stance": "supports",
+    "text_sha": "65709bb219c6a03f"
+  },
+  {
+    "id": "K029",
+    "source_id": "S068",
+    "locator": "01:06",
+    "quote": "They would then improve the milkshake on those dimensions of performance, and it had no impact on sales or profits whatsoever.",
+    "point": "Christensen describes a milkshake improved on customer-stated dimensions that had no effect on sales; same anecdote as S069 and S070, not independent.",
+    "stance": "supports",
+    "text_sha": "65709bb219c6a03f"
+  },
+  {
+    "id": "K030",
+    "source_id": "S068",
+    "locator": "06:53",
+    "quote": "only if you understand the job to be done.",
+    "point": "Christensen says improving a product depends on understanding the job it is hired for.",
+    "stance": "supports",
+    "text_sha": "65709bb219c6a03f"
+  },
+  {
+    "id": "K031",
+    "source_id": "S069",
+    "locator": "00:43",
+    "quote": "understanding what job we have to do in our lives for which we would hire a product is really the key to cracking this problem of motivating customers to buy what we're offering",
+    "point": "Christensen says understanding the job a product is hired for is the key to motivating purchase; same talk as S068, not independent.",
+    "stance": "supports",
+    "text_sha": "6c9aa6a7e14f91bc"
+  },
+  {
+    "id": "K032",
+    "source_id": "S069",
+    "locator": "01:13",
+    "quote": "They get very clear feedback. They would then improve the milkshake on those dimensions and it had no impact on sales or profits whatsoever.",
+    "point": "Same milkshake anecdote as S068: customer-feedback improvements had no impact on sales; not independent.",
+    "stance": "supports",
+    "text_sha": "6c9aa6a7e14f91bc"
+  },
+  {
+    "id": "K033",
+    "source_id": "S070",
+    "locator": "01:05",
+    "quote": "And that is don't understand the customer. Understand the job.",
+    "point": "Christensen frames the lesson as understanding the job rather than the customer; same anecdote as S068, not independent.",
+    "stance": "supports",
+    "text_sha": "aa76fe7d39c7593d"
+  },
+  {
+    "id": "K034",
+    "source_id": "S072",
+    "locator": "01:35",
+    "quote": "when you actually go and talk to the users it's just not something that they really care about",
+    "point": "YC partner: a common mistake is building something users do not really care about.",
+    "stance": "supports",
+    "text_sha": "d6b6a3f6f7fbbaf0"
+  },
+  {
+    "id": "K035",
+    "source_id": "S072",
+    "locator": "02:06",
+    "quote": "That's a solution in search of a problem",
+    "point": "YC calls an idea that starts from a technology and then looks for a problem a 'solution in search of a problem'.",
+    "stance": "supports",
+    "text_sha": "d6b6a3f6f7fbbaf0"
+  },
+  {
+    "id": "K036",
+    "source_id": "S072",
+    "locator": "08:50",
+    "quote": "if the alternative to your solution is literally nothing that's what a good problem looks like",
+    "point": "YC partner's test of a good problem: the alternative for buyers is literally nothing.",
+    "stance": "supports",
+    "text_sha": "d6b6a3f6f7fbbaf0"
+  },
+  {
+    "id": "K037",
+    "source_id": "S073",
+    "locator": "00:32",
+    "quote": "my first advice is to start with a problem",
+    "point": "Seibel's first step is to start from a problem, not from an idea.",
+    "stance": "supports",
+    "text_sha": "eaf8dbcb13034fe3"
+  },
+  {
+    "id": "K038",
+    "source_id": "S073",
+    "locator": "01:04",
+    "quote": "do I have any relationship with this problem personally is this a problem that I have is a problem that my friends have",
+    "point": "Seibel asks whether the founder or their friends have the problem personally before grading it.",
+    "stance": "supports",
+    "text_sha": "eaf8dbcb13034fe3"
+  },
+  {
+    "id": "K039",
+    "source_id": "S073",
+    "locator": "05:12",
+    "quote": "the problem you're trying to solve is not a really important problem in their life",
+    "point": "Seibel says early customers should not be people for whom the problem is not really important in their life.",
+    "stance": "supports",
+    "text_sha": "eaf8dbcb13034fe3"
+  },
+  {
+    "id": "K040",
+    "source_id": "S076",
+    "locator": "00:33",
+    "quote": "having five or ten good deep conversations is amazing you know you don't need hundreds or thousands of these things you don't need statistical significance",
+    "point": "Fitzpatrick advises five or ten deep conversations and says statistical significance is not needed.",
+    "stance": "supports",
+    "text_sha": "961b20c4a5de11db"
+  },
+  {
+    "id": "K041",
+    "source_id": "S076",
+    "locator": "02:06",
+    "quote": "if they say yes you can take that as a bit of a commitment that's a time commitment they're willing to schedule this next call",
+    "point": "Fitzpatrick: a yes to scheduling a follow-up call counts as a time commitment and an extra signal.",
+    "stance": "supports",
+    "text_sha": "961b20c4a5de11db"
+  },
+  {
+    "id": "K042",
+    "source_id": "S076",
+    "locator": "01:04",
+    "quote": "notes are great because you can capture the few key words plus an emotion",
+    "point": "Fitzpatrick recommends notes of key words and an emotion, shared with the team, rather than unedited recordings.",
+    "stance": "supports",
+    "text_sha": "961b20c4a5de11db"
+  },
+  {
+    "id": "K043",
+    "source_id": "S078",
+    "locator": "03:04",
+    "quote": "I'm looking for like I'm looking for signs of passion and excitement like and ideally, the earliest customers in my experience tend to be the ones who are like already putting serious effort into solving this problem.",
+    "point": "Fitzpatrick looks for signs of passion and existing effort; early customers tend to be people already working on the problem.",
+    "stance": "supports",
+    "text_sha": "7299efe33656ed38"
+  },
+  {
+    "id": "K044",
+    "source_id": "S078",
+    "locator": "03:04",
+    "quote": "If you have to educate people about why it matters, then they're a very difficult first customer segment",
+    "point": "Fitzpatrick: a segment that must be educated about why the problem matters is a slow first segment.",
+    "stance": "supports",
+    "text_sha": "7299efe33656ed38"
+  },
+  {
+    "id": "K045",
+    "source_id": "S080",
+    "locator": "00:00",
+    "quote": "So, it's really, really great data, validated data.",
+    "point": "Presenter calls Reddit complaints found by an AI search 'validated data'; an unverified T5 claim, shown only as an example of the novice pattern.",
+    "stance": "qualifies",
+    "text_sha": "f7eb572fc70d06ff"
+  },
+  {
+    "id": "K046",
+    "source_id": "S088",
+    "locator": "¶2",
+    "quote": "Once you've heard someone's story, you map it onto four forces and the decision suddenly makes sense.",
+    "point": "The site's method: after hearing a buyer's story, map it onto four forces (T5 anonymous page; not the sole support).",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K047",
+    "source_id": "S088",
+    "locator": "¶3 (§The equation of switching)",
+    "quote": "A customer switches only when the forces pushing them forward outweigh the forces holding them back:",
+    "point": "Per the site, a switch happens only when push and pull outweigh anxiety and habit.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K048",
+    "source_id": "S088",
+    "locator": "¶5 (§The equation of switching)",
+    "quote": "Flip that inequality and the customer stays put, no matter how good your product is.",
+    "point": "Per the site, when anxiety and habit outweigh push and pull, the customer stays however good the product is.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K049",
+    "source_id": "S088",
+    "locator": "¶6 (§1. Push of the situation)",
+    "quote": "People don't change when things are merely okay; they change when the status quo becomes unacceptable.",
+    "point": "The site says buyers change when the status quo is unacceptable, not when it is merely okay.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K050",
+    "source_id": "S088",
+    "locator": "¶8 (§3. Anxiety of the new solution)",
+    "quote": "Anxiety is the fear of the unknown: \"What if it doesn't work? What if I look foolish? What about my data?",
+    "point": "The site describes anxiety about a new solution as fear of the unknown: failure, looking foolish, and data concerns.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K051",
+    "source_id": "S089",
+    "locator": "¶5",
+    "quote": "And yet by far the most common mistake startups make is to solve problems no one has.",
+    "point": "Graham: the most common startup mistake is solving problems no one has.",
+    "stance": "supports",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K052",
+    "source_id": "S089",
+    "locator": "¶11",
+    "quote": "when you run it by your friends with pets, they don't say \"I would never use this.\" They say \"Yeah, maybe I could see using something like that.",
+    "point": "Graham: friends' polite 'maybe I could see using something like that' replies can make a weak idea sound plausible.",
+    "stance": "supports",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K053",
+    "source_id": "S089",
+    "locator": "¶14",
+    "quote": "When a startup launches, there have to be at least some users who really need what they're making - not just people who could see themselves using it one day, but who want it urgently.",
+    "point": "Graham: a launch needs some users who want the product urgently, not people who could see themselves using it one day.",
+    "stance": "supports",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K054",
+    "source_id": "S089",
+    "locator": "¶18",
+    "quote": "who wants this right now? Who wants this so much that they'll use it even when it's a crappy version one made by a two-person startup they've never heard of?",
+    "point": "Graham's test: name who wants this so much they'd use a crude version; if you cannot, the idea is probably bad.",
+    "stance": "supports",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K055",
+    "source_id": "S089",
+    "locator": "¶6",
+    "quote": "I didn't notice my model was wrong until I tried to convince users to pay for what we'd built.",
+    "point": "Graham's own model was wrong and surfaced only when users were asked to pay.",
+    "stance": "supports",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K056",
+    "source_id": "S089",
+    "locator": "¶117",
+    "quote": "The best technique I've found for dealing with YC companies that have bad ideas is to tell them to go sell the product ASAP (before wasting time building it).",
+    "point": "The essay's quoted advice: sell a product before building it, to learn whether anyone wants it.",
+    "stance": "supports",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K057",
+    "source_id": "S089",
+    "locator": "¶119",
+    "quote": "I have no idea whether this would work.",
+    "point": "Graham adds that he does not know whether the pre-selling advice works.",
+    "stance": "qualifies",
+    "text_sha": "771764482b016646"
+  },
+  {
+    "id": "K058",
+    "source_id": "S090",
+    "locator": "¶7",
+    "quote": "we should instead start by deeply understanding whether the potential customer even has the problem we are solving for",
+    "point": "Rekhi's summary of the Mom Test: check whether the customer has the problem before pitching the product.",
+    "stance": "supports",
+    "text_sha": "0d52d66f2186fee0"
+  },
+  {
+    "id": "K059",
+    "source_id": "S090",
+    "locator": "¶16",
+    "quote": "Instead we should get very specific about their past behavior, which they certainly won't lie about.",
+    "point": "Rekhi's summary: ask about past behaviour, not hypothetical future use.",
+    "stance": "supports",
+    "text_sha": "0d52d66f2186fee0"
+  },
+  {
+    "id": "K060",
+    "source_id": "S090",
+    "locator": "¶21",
+    "quote": "The reality is none of these statements can be trusted as actual validation because they are cheap for a potential customer to say to simply make us happy.",
+    "point": "Rekhi: compliments like 'I would definitely buy that' are cheap to say and are not validation.",
+    "stance": "supports",
+    "text_sha": "0d52d66f2186fee0"
+  },
+  {
+    "id": "K061",
+    "source_id": "S090",
+    "locator": "¶22",
+    "quote": "A commitment shows that they're serious by giving up something they value, such a time, reputation, or money.",
+    "point": "Rekhi's summary: a commitment shows seriousness because it costs the buyer time, reputation or money.",
+    "stance": "supports",
+    "text_sha": "0d52d66f2186fee0"
+  },
+  {
+    "id": "K062",
+    "source_id": "S091",
+    "locator": "¶4",
+    "quote": "Look for what people are already frustrated enough about to have spent money trying to fix.",
+    "point": "Essay (T5, unattributed restatement): look for problems people have already paid to fix; pointer only.",
+    "stance": "supports",
+    "text_sha": "e7dd101c78a53f86"
+  },
+  {
+    "id": "K063",
+    "source_id": "S091",
+    "locator": "¶5",
+    "quote": "Research an audience's own words in public forums before you ever pitch them anything.",
+    "point": "Essay: mine the audience's own words in public forums before pitching (T5, pointer only).",
+    "stance": "supports",
+    "text_sha": "e7dd101c78a53f86"
+  },
+  {
+    "id": "K064",
+    "source_id": "S091",
+    "locator": "¶9 (§It answers 3 questions)",
+    "quote": "How do I tell the difference between a nice-to-have problem and one people will actually change their behavior to fix?",
+    "point": "The essay frames telling nice-to-have problems from behaviour-changing ones as a question its method should answer.",
+    "stance": "supports",
+    "text_sha": "e7dd101c78a53f86"
+  },
+  {
+    "id": "K065",
+    "source_id": "S092",
+    "locator": "¶43 (§3. Review mining)",
+    "quote": "You can mine the reviews on places like Amazon, Reddit, TripAdvisor, Yelp, and other marketplaces.",
+    "point": "Copyhackers lists review sites, including Reddit, as places to mine what buyers say.",
+    "stance": "supports",
+    "text_sha": "e0fcca7023bf95d8"
+  },
+  {
+    "id": "K066",
+    "source_id": "S092",
+    "locator": "¶2 (§Takeaways:)",
+    "quote": "You can't rely on 1 copywriting research technique. Compelling copy comes from multiple data points",
+    "point": "Copyhackers: rely on several research sources rather than one.",
+    "stance": "supports",
+    "text_sha": "e0fcca7023bf95d8"
+  },
+  {
+    "id": "K067",
+    "source_id": "S092",
+    "locator": "¶33 (§2. Surveys)",
+    "quote": "Anxieties that nearly kept them from choosing you",
+    "point": "Copyhackers lists anxieties that nearly stopped buyers choosing as something surveys can reveal.",
+    "stance": "supports",
+    "text_sha": "e0fcca7023bf95d8"
+  },
+  {
+    "id": "K068",
+    "source_id": "S058",
+    "locator": "¶8 (§Introduction)",
+    "quote": "Stigma toward mental illness, or the process by which people with mental illness experience implicit or explicit social rejection, is one barrier that contributes to reduced help-seeking",
+    "point": "Authors describe stigma as one barrier that reduces help-seeking (cross-sectional survey, Hungary).",
+    "stance": "supports",
+    "text_sha": "650c0e1221ec63db"
+  },
+  {
+    "id": "K069",
+    "source_id": "S058",
+    "locator": "¶13 (§Introduction)",
+    "quote": "experiential avoidance (EA), or attempts to avoid experiencing unpleasant emotions, thoughts, or feelings, has been examined as a contributor to stigma and reduced help-seeking behavior.",
+    "point": "Authors define experiential avoidance as attempts to avoid unpleasant feelings and link it to stigma and less help-seeking.",
+    "stance": "supports",
+    "text_sha": "650c0e1221ec63db"
+  },
+  {
+    "id": "K070",
+    "source_id": "S058",
+    "locator": "¶42 (§Discussion)",
+    "quote": "First, as a cross-sectional study, we cannot make causal inferences.",
+    "point": "Authors say the cross-sectional design rules out causal claims about stigma and help-seeking.",
+    "stance": "qualifies",
+    "text_sha": "650c0e1221ec63db"
+  },
+  {
+    "id": "K071",
+    "source_id": "S060",
+    "locator": "p.4",
+    "quote": "public stigma associated with seeking help can be internalized as self-stigma, resulting in a negative attitude toward seeking help",
+    "point": "Internalized stigma model: public stigma can be internalised as self-stigma and a negative attitude to seeking help.",
+    "stance": "supports",
+    "text_sha": "82752c958c66a291"
+  },
+  {
+    "id": "K072",
+    "source_id": "S060",
+    "locator": "p.6",
+    "quote": "We restricted the current study sample to the 350 adults 65 years of age and older who provided valid data and met the cut score for at least moderate distress",
+    "point": "Sample: 350 online adults aged 65 and over with at least moderate distress (Canada); findings apply to that group.",
+    "stance": "qualifies",
+    "text_sha": "82752c958c66a291"
+  },
+  {
+    "id": "K073",
+    "source_id": "S064",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Psychological predictors such as elevated anxiety scores (aOR = 1.06), perceived shame (aOR = 1.47), and social avoidance behavior (aOR = 1.66) were significantly associated with delay",
+    "point": "In a retrospective cohort of 1,400 women with SUI, shame and social avoidance were associated with delayed care after adjustment.",
+    "stance": "supports",
+    "text_sha": "2246b77096ca2979"
+  },
+  {
+    "id": "K074",
+    "source_id": "S064",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Delayed help-seeking occurred in 58.0% of patients.",
+    "point": "In this single-centre cohort, 58.0% of women delayed care by more than six months.",
+    "stance": "supports",
+    "text_sha": "2246b77096ca2979"
+  },
+  {
+    "id": "K075",
+    "source_id": "S064",
+    "locator": "¶36 (§Discussion)",
+    "quote": "perceived shame may directly suppress disclosure or delay acknowledgment of symptoms, while social withdrawal may reduce interpersonal channels through which women receive support or encouragement to seek care.",
+    "point": "Authors suggest shame and withdrawal may delay care; this mechanism was not tested.",
+    "stance": "qualifies",
+    "text_sha": "2246b77096ca2979"
+  },
+  {
+    "id": "K076",
+    "source_id": "S052",
+    "locator": "¶8 (§Abstract)",
+    "quote": "Participants recorded an average of 8.4 episodes (standard deviation = 5.8) across 14 days.",
+    "point": "Over 14 days a clinical sample (cocaine use disorder) logged a mean of 8.4 intrusion episodes; not a buyer population.",
+    "stance": "supports",
+    "text_sha": "260bb6ac2f7f343c"
+  },
+  {
+    "id": "K077",
+    "source_id": "S052",
+    "locator": "¶23 (§EMA)",
+    "quote": "The design was event-based, with participants instructed to initiate an entry whenever an intrusion or craving occurred or as soon as possible thereafter.",
+    "point": "Frequency was counted from entries participants made each time an episode occurred, prompted twice daily.",
+    "stance": "supports",
+    "text_sha": "260bb6ac2f7f343c"
+  },
+  {
+    "id": "K078",
+    "source_id": "S052",
+    "locator": "¶8 (§Abstract)",
+    "quote": "Higher CUS predicted more frequent intrusion episodes (unstandardized regression coefficient β = 0.52, P < 0.001)",
+    "point": "Higher cocaine use severity was associated with more logged episodes in this clinical sample.",
+    "stance": "supports",
+    "text_sha": "260bb6ac2f7f343c"
+  },
+  {
+    "id": "K079",
+    "source_id": "S052",
+    "locator": "¶56 (§Compliance)",
+    "quote": "On average, participants overestimated the frequency of such episodes at baseline compared to what was recorded via EMA, with a mean discrepancy of 18.53 entries",
+    "point": "Baseline estimates of episode frequency were higher than the logged counts (mean gap 18.53 entries).",
+    "stance": "qualifies",
+    "text_sha": "260bb6ac2f7f343c"
+  },
+  {
+    "id": "K080",
+    "source_id": "S052",
+    "locator": "¶66 (§DISCUSSION)",
+    "quote": "discrepancies between baseline estimates and EMA-reported episodes suggest potential under-reporting",
+    "point": "The authors read the same gap as possible under-reporting of missed episodes, which points the other way.",
+    "stance": "qualifies",
+    "text_sha": "260bb6ac2f7f343c"
+  },
+  {
+    "id": "K081",
+    "source_id": "S052",
+    "locator": "¶8 (§Abstract)",
+    "quote": "Intrusions frequently occurred independently of craving (42.4%) but were statistically significantly associated with greater craving intensity when more vivid",
+    "point": "Craving intensity was linked to how vivid episodes were; the study reports this per episode, not for how often episodes occur.",
+    "stance": "qualifies",
+    "text_sha": "260bb6ac2f7f343c"
+  },
+  {
+    "id": "K082",
+    "source_id": "S053",
+    "locator": "¶37 (§Sample and EMA adherence)",
+    "quote": "Participants reported in vivo alcohol exposure at 15.4% of moments, being around people with whom they usually drink at 15.4%, and being in places where they usually consume alcohol at 41.0%.",
+    "point": "Over 28 days of prompts, cue exposures were logged at 15.4%, 15.4% and 41.0% of moments respectively.",
+    "stance": "supports",
+    "text_sha": "fecccf35ef9ea731"
+  },
+  {
+    "id": "K083",
+    "source_id": "S053",
+    "locator": "¶50 (§Real-world alcohol cues and momentary craving)",
+    "quote": "The place cue had the highest occurrence, with participants reporting being in a usual drinking place at 41% of moments, suggesting that it may have captured a common exposure rather than an acute craving-relevant event.",
+    "point": "Authors suggest the most frequent cue (drinking places, 41%) may be a common exposure rather than an acute craving trigger.",
+    "stance": "supports",
+    "text_sha": "fecccf35ef9ea731"
+  },
+  {
+    "id": "K084",
+    "source_id": "S053",
+    "locator": "¶51 (§PA moderates in vivo cue reactivity)",
+    "quote": "pleasant, activated states are not necessarily protective against craving but may instead heighten reactivity to in vivo cues among adults with AUD",
+    "point": "High-arousal positive affect strengthened the link between seeing alcohol and craving, so a pleasant state can also drive a want.",
+    "stance": "supports",
+    "text_sha": "fecccf35ef9ea731"
+  },
+  {
+    "id": "K085",
+    "source_id": "S046",
+    "locator": "p.3",
+    "quote": "that customers have particular needs they wish to satisfy and thus look to \"hire\" products and services to help them address those jobs",
+    "point": "Lewis, Hermida and Lorenzo describe JTBD as customers hiring products to address their jobs (conceptual, T4).",
+    "stance": "supports",
+    "text_sha": "3ddb91f8c20ba708"
+  },
+  {
+    "id": "K086",
+    "source_id": "S046",
+    "locator": "p.4",
+    "quote": "when people find themselves needing to get a job done, they essentially hire products to do that job for them.",
+    "point": "Lewis et al. quote Christensen et al. (2005): people hire products to get a job done.",
+    "stance": "supports",
+    "text_sha": "3ddb91f8c20ba708"
+  },
+  {
+    "id": "K087",
+    "source_id": "S046",
+    "locator": "p.3",
+    "quote": "identifying jobs that are poorly performed in customers' lives and then designing products, experiences, and processes around those jobs",
+    "point": "Lewis et al. quote Christensen et al. (2016): successful innovation means designing around poorly performed jobs.",
+    "stance": "supports",
+    "text_sha": "3ddb91f8c20ba708"
+  },
+  {
+    "id": "K088",
+    "source_id": "S034",
+    "locator": "¶1 (§Abstract)",
+    "quote": "Conversely, switching costs and habit (mooring factors) negatively impact the switching intention.",
+    "point": "In a cross-sectional survey in Shanxi, switching costs and habit reduced switching intention.",
+    "stance": "supports",
+    "text_sha": "1c08adaa7664371c"
+  },
+  {
+    "id": "K089",
+    "source_id": "S034",
+    "locator": "¶85 (§Hypothesis testing using PLS-SEM)",
+    "quote": "Specifically, environmental concern (β = 0.208, p < 0.001), dissatisfaction (β = 0.096, p < 0.005), alternative attractiveness (β = 0.098, p < 0.001), perceived convenience (β = 0.135, p < 0.001), and subjective norm (β = 0.149, p < 0.001) were found to have significant positive effects on switching intention.",
+    "point": "Push and pull factors had significant positive path coefficients on switching intention (dissatisfaction β = 0.096); this is intention, not purchase.",
+    "stance": "supports",
+    "text_sha": "1c08adaa7664371c"
+  },
+  {
+    "id": "K090",
+    "source_id": "S034",
+    "locator": "¶86 (§Hypothesis testing using PLS-SEM)",
+    "quote": "Regarding the moderating role of inertia, no significant interaction effects were found between inertia and the push or pull factors, namely environmental concern (H8), alternative attractiveness (H10), and perceived convenience (H11).",
+    "point": "The abstract says inertia negatively moderates environmental concern and switching; the results find no moderation for environmental concern (H8).",
+    "stance": "contradicts",
+    "text_sha": "1c08adaa7664371c"
+  },
+  {
+    "id": "K091",
+    "source_id": "S034",
+    "locator": "¶57 (§Method)",
+    "quote": "A cross-sectional questionnaire survey was conducted from February to May 2025 using Questionnaire Star in Shanxi.",
+    "point": "Design: a cross-sectional survey of intentions in Shanxi, not a study of actual purchases.",
+    "stance": "qualifies",
+    "text_sha": "1c08adaa7664371c"
+  },
+  {
+    "id": "K092",
+    "source_id": "S034",
+    "locator": "¶38 (§Habit and switching intention)",
+    "quote": "Habit, defined as automated and repetitive behavioral patterns, is one of the key barriers in the process of behavioral change",
+    "point": "The authors call habit a key barrier to behaviour change, citing prior literature.",
+    "stance": "supports",
+    "text_sha": "1c08adaa7664371c"
+  },
+  {
+    "id": "K093",
+    "source_id": "S005",
+    "locator": "p.1",
+    "quote": "the obtained loss-aversion coefficient of 1.6 is moderate but in agreement with contemporary evidence.",
+    "point": "In a representative Dutch panel (N = 1,935), the loss-aversion coefficient for money gambles was about 1.6.",
+    "stance": "supports",
+    "text_sha": "e020a0d6b9699aff"
+  },
+  {
+    "id": "K094",
+    "source_id": "S005",
+    "locator": "p.9",
+    "quote": "The coefficients of loss aversion reported in Table 1 range from 1.07 to 3.2. Hence, all the studies find evidence of loss aversion, albeit to varying degrees.",
+    "point": "Booij et al.'s review of prior parametric estimates gives coefficients from 1.07 to 3.2, all showing loss aversion.",
+    "stance": "supports",
+    "text_sha": "e020a0d6b9699aff"
+  },
+  {
+    "id": "K095",
+    "source_id": "S005",
+    "locator": "p.6",
+    "quote": "Unfortunately, a commonly accepted definition of loss aversion does not exist in the literature",
+    "point": "Booij et al. note no commonly accepted definition of loss aversion exists, so estimates are hard to compare.",
+    "stance": "qualifies",
+    "text_sha": "e020a0d6b9699aff"
+  },
+  {
+    "id": "K096",
+    "source_id": "S004",
+    "locator": "p.1",
+    "quote": "we find no loss aversion for small amounts, with loss aversion surfacing very weakly only for average losses of $40 (mean λ = 1.16)",
+    "point": "In five online studies with symmetric items, loss aversion was absent for small amounts and weak at $40.",
+    "stance": "supports",
+    "text_sha": "ede3551e87af1127"
+  },
+  {
+    "id": "K097",
+    "source_id": "S004",
+    "locator": "p.23",
+    "quote": "To sum, when using non-symmetric items we do replicate Mrkva et al.'s (2020) results of \"loss aversion\" even for small amounts and in an online sample, but using balanced symmetric gains and losses and random items this is not replicated.",
+    "point": "Apparent loss aversion for small amounts appeared with asymmetric, ordered items and did not appear with symmetric random items.",
+    "stance": "supports",
+    "text_sha": "ede3551e87af1127"
+  },
+  {
+    "id": "K098",
+    "source_id": "S004",
+    "locator": "p.23",
+    "quote": "Limitations of our study include the reliance on online participants from Prolific Academic, namely individuals who have experience in engaging in behavioral experiments.",
+    "point": "Authors note the sample was online participants experienced with behavioural experiments, which limits how far results carry.",
+    "stance": "qualifies",
+    "text_sha": "ede3551e87af1127"
+  },
+  {
+    "id": "K099",
+    "source_id": "S015",
+    "locator": "p.2",
+    "quote": "Psychologists have discovered a fundamental principle of human cognition, in which negative factors have a greater impact than positive factors across a wide range of psychological phenomena, including motivation, emotion, information processing, decisionmaking, learning, and memory.",
+    "point": "Johnson and Tierney summarise psychology: negative factors have greater impact across many phenomena (negativity bias); an opinion review on international politics, so indirect for purchases.",
+    "stance": "supports",
+    "text_sha": "45cfb6ccbc5a7786"
+  },
+  {
+    "id": "K100",
+    "source_id": "S015",
+    "locator": "p.3",
+    "quote": "Scholars have long studied the impact of loss aversion, but this is just one example of a much broader phenomenon where negative factors dominate.",
+    "point": "Authors place loss aversion as one example of a broader negativity bias.",
+    "stance": "supports",
+    "text_sha": "45cfb6ccbc5a7786"
+  },
+  {
+    "id": "K101",
+    "source_id": "S015",
+    "locator": "p.14",
+    "quote": "subjects choosing between negative options (a \"domain of losses\") tend to be risk acceptant and willing to gamble rather than consent to even a small loss.",
+    "point": "Johnson and Tierney summarise Kahneman and Tversky: people facing losses tend to take risks.",
+    "stance": "supports",
+    "text_sha": "45cfb6ccbc5a7786"
+  },
+  {
+    "id": "K102",
+    "source_id": "S026",
+    "locator": "¶6",
+    "quote": "At the same time, other authors have debated the generalizability of these findings and, to some extent, even the existence of a general tendency of loss aversion in humans",
+    "point": "Authors note that some researchers question whether a general loss-aversion tendency exists in humans.",
+    "stance": "qualifies",
+    "text_sha": "856630665e56eb74"
+  },
+  {
+    "id": "K103",
+    "source_id": "S026",
+    "locator": "¶2 (§Abstract)",
+    "quote": "Despite these efforts, we still did not replicate Vieider's findings, with a Bayesian test providing substantial evidence in favor of the null hypothesis of no difference between experimental conditions.",
+    "point": "A three-experiment replication found no accountability effect on loss aversion (Bayesian evidence for the null).",
+    "stance": "qualifies",
+    "text_sha": "856630665e56eb74"
+  },
+  {
+    "id": "K104",
+    "source_id": "S029",
+    "locator": "¶2 (§Abstract)",
+    "quote": "We find that transitions into suicidal ideation are significantly associated with entry into the loss domain relative to one's own prior well-being, rather than with absolute income or health alone.",
+    "point": "In a Korean household panel (observational), ideation was linked to falling below one's own prior well-being more than to absolute income or health; this is not buyer pain.",
+    "stance": "supports",
+    "text_sha": "1c42ab4f9b23d125"
+  },
+  {
+    "id": "K105",
+    "source_id": "S029",
+    "locator": "¶50 (§Variables)",
+    "quote": "The mean outcome among SI =1 observations is -0.716, compared with +0.038 among the rest =0 observations",
+    "point": "Mean annual change in the Cantril ladder was −0.716 for those with suicidal ideation and +0.038 for others.",
+    "stance": "supports",
+    "text_sha": "1c42ab4f9b23d125"
+  }
+]

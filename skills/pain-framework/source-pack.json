@@ -1,1 +1,3010 @@
-[]
+[
+  {
+    "kind": "paper",
+    "title": "A tractable method to measure utility and loss aversion under prospect theory",
+    "ids": {
+      "doi": "10.1007/s11166-008-9039-8",
+      "openalex": "W2163782744"
+    },
+    "authors": [
+      "Mohammed Abdellaoui",
+      "Han Bleichrodt",
+      "Olivier L’Haridon"
+    ],
+    "year": 2008,
+    "venue": "Journal of Risk and Uncertainty",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "http://hdl.handle.net/1765/11075",
+    "metrics": {
+      "citations": 347
+    },
+    "id": "S001",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Replicating patterns of prospect theory for decision under risk",
+    "ids": {
+      "doi": "10.1038/s41562-020-0886-x",
+      "pmid": "32424259",
+      "openalex": "W3024532045"
+    },
+    "authors": [
+      "Kai Ruggeri",
+      "Sonia Alì",
+      "Mari Louise Berge",
+      "Giulia Bertoldo",
+      "Ludvig Daae Bjørndal",
+      "Anna Cortijos‐Bernabeu",
+      "Clair Davison",
+      "Emir Demić",
+      "Celia Esteban Serna",
+      "Maja Friedemann",
+      "Shannon P. Gibson",
+      "Hannes Jarke",
+      "Ralitsa Karakasheva",
+      "Peggah R. Khorrami",
+      "Jakob Kveder",
+      "Thomas Lind Andersen",
+      "Ingvild Sandø Lofthus",
+      "Lucy McGill",
+      "Ana Elsa Nieto",
+      "Jacobo Pérez",
+      "Sahana K. Quail",
+      "Charlotte Rutherford",
+      "Felice L. Tavera",
+      "Nastja Tomat",
+      "Chiara Van Reyn",
+      "Bojana Većkalov",
+      "Keying Wang",
+      "Aleksandra Yosifova",
+      "Francesca Papa",
+      "Enrico Rubaltelli",
+      "Sander van der Linden",
+      "Tomas Folke"
+    ],
+    "year": 2020,
+    "venue": "Nature Human Behaviour",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ],
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.nature.com/articles/s41562-020-0886-x.pdf",
+    "metrics": {
+      "citations": 364
+    },
+    "id": "S002",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Meta-analysis of Empirical Estimates of Loss Aversion",
+    "ids": {
+      "doi": "10.1257/jel.20221698",
+      "openalex": "W3183109742",
+      "url": "https://www.aeaweb.org/doi/10.1257/jel.20221698"
+    },
+    "authors": [
+      "Alexander L. Brown",
+      "Taisuke Imai",
+      "Ferdinand M. Vieider",
+      "Colin F. Camerer"
+    ],
+    "year": 2024,
+    "venue": "Journal of Economic Literature",
+    "abstract": "Loss aversion is one of the most widely used concepts in behavioral economics. We conduct a large-scale, interdisciplinary meta-analysis to systematically accumulate knowledge from numerous empirical estimates of the loss aversion coefficient reported from 1992 to 2017. We examine 607 empirical estimates of loss aversion from 150 articles in economics, psychology, neuroscience, and several other disciplines. Our analysis indicates that the mean loss aversion coefficient is 1.955 with a 95 percent probability that the true value falls in the interval [1.820, 2.102]. We record several observable characteristics of the study designs. Few characteristics are substantially correlated with differences in the mean estimates. (JEL D81, D91)",
+    "signals": {
+      "openalex_type": "review"
+    },
+    "open_access_url": "https://osf.io/hnefr/download",
+    "metrics": {
+      "citations": 180
+    },
+    "id": "S003",
+    "tier": {
+      "tier": "T1",
+      "reason": "Design: meta-analysis ('607 empirical estimates of loss aversion from 150 articles', abstract in registry). The stored text holds only the AEA landing-page metadata, so the methods cannot be quoted. Fetch the open-access full text (osf.io/hnefr) before this backs a rule. Certainty note (descriptive/association claim 'losses weigh about twice equal gains'): the included studies are mostly experimental elicitations, which suit this measurement claim, so it does not start low. Inconsistency cannot be assessed from the abstract. Indirectness is serious for digital-product purchases (money lotteries and choice tasks). Wording: 'In experimental choices, losses probably weigh roughly twice as much as equal gains; whether this carries over to buying a fix for a problem is uncertain.' Credible: peer-reviewed meta-analysis in a top economics review journal by established authors.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")",
+      "scout: Citation chase from the Gal & Rucker loss-aversion debate; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Loss aversion (simply) does not materialize for smaller losses",
+    "ids": {
+      "doi": "10.1017/s193029750000930x",
+      "openalex": "W4313423813"
+    },
+    "authors": [
+      "Dana Zeif",
+      "Eldad Yechiam"
+    ],
+    "year": 2022,
+    "venue": "Judgment and Decision Making",
+    "abstract": "Abstract Loss aversion, the argument that losses are given more weight than gains, has been recently shown to be absent in small losses. However, a series of studies by Mrkva et al. (2020) appear to demonstrate the existence of loss aversion even for smaller losses. We re-ran Mrkva et al.’s decision tasks after removing features of the task that differentiated losses from the gains, particularly asymmetries in sizes of gains and losses, an increasing order of losses, and status quo effects. The results show that we replicate Mrkva et al.’s (2020) findings in their original paradigm with online participants, yet in five studies where gains and losses were symmetrically presented in random order (n = 2,001), we find no loss aversion for small amounts, with loss aversion surfacing very weakly only for average losses of $40 (mean λ = 1.16). We do find loss aversion for higher amounts such as $100 (mean λ = 1.54) though it is not as extreme as previously reported. Furthermore, we find weak correlation between the endowment effect and loss aversion, with the former effect existing simultaneously with no loss aversion. Thus, when items are presented symmetrically, significant loss aversion emerges only for large losses, suggesting that it cannot be argued that (all) “losses loom larger than gains.”",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5B1998E9F1E47F3006235CC57AB51AB7/S193029750000930Xa.pdf/div-class-title-loss-aversion-simply-does-not-materialize-for-smaller-losses-div.pdf",
+    "metrics": {
+      "citations": 32
+    },
+    "id": "S004",
+    "tier": {
+      "tier": "T2",
+      "reason": "Design: a series of randomised online experiments. Methods: '201 participants were randomly allocated to the increasing-loss condition and 199 participants were allocated to the random-loss condition' (Study 1, n≈400 per study). T2 by design; the script's T3 is corrected. Certainty note (descriptive claim 'loss aversion is absent for small symmetric stakes and moderate, λ≈1.54, at $100'): risk of bias not serious (randomised, preregistration not stated). Indirectness serious: hypothetical lotteries, not purchases. Imprecision not serious. One research group, so inconsistency cannot be assessed beyond its own studies. Final: low to moderate. Wording: 'Loss aversion may not appear for small stakes and may appear only for larger losses.' This is the key boundary Source for Q21. Credible: peer-reviewed, transparent methods, replicates the original before testing.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A parametric analysis of prospect theory’s functionals for the general population",
+    "ids": {
+      "doi": "10.1007/s11238-009-9144-4",
+      "openalex": "W2104955010"
+    },
+    "authors": [
+      "Adam S. Booij",
+      "Bernard M. S. van Praag",
+      "Gijs van de Kuilen"
+    ],
+    "year": 2009,
+    "venue": "Theory and Decision",
+    "abstract": "This article presents the results of an experiment that completely measures the utility function and probability weighting function for different positive and negative monetary outcomes, using a representative sample of N = 1,935 from the general public. The results confirm earlier findings in the lab, suggesting that utility is less pronounced than what is found in classical measurements where expected utility is assumed. Utility for losses is found to be convex, consistent with diminishing sensitivity, and the obtained loss-aversion coefficient of 1.6 is moderate but in agreement with contemporary evidence. The estimated probability weighting functions have an inverse-S shape and they imply pessimism in both domains. These results show that probability weighting is also an important phenomenon in the general population. Women and lower educated individuals are found to be more risk averse, in agreement with common findings. In contrast to previous studies that ascribed gender differences in risk attitudes solely to differences in the degree utility curvature, however, our results show that this finding is primarily driven by loss aversion and, for women, also by a more pessimistic psychological response toward the probability of obtaining the best possible outcome.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.1007/s11238-009-9144-4",
+    "metrics": {
+      "citations": 256
+    },
+    "id": "S005",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: an incentive-free preference-elicitation survey of a representative sample (N=1,935). The methods say 'respondents were randomly assigned to two different treatments' only for stake scaling (×10). The loss-aversion estimate itself is a cross-sectional measurement, not a randomised comparison. I was unsure between T2 and T3 and chose the lower; owner may confirm. Certainty note (descriptive claim 'λ≈1.6 in the general population'): many dominance violations and non-response, so risk of bias serious. Indirectness serious (monetary gambles). Final: low. Wording: 'In the general population, losses may weigh about 1.6 times equal gains in money gambles.' Credible: peer-reviewed, representative sample, transparent econometrics.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Prospect Theory Replication v2 (Public)",
+    "ids": {
+      "doi": "10.17605/osf.io/wd4k5",
+      "openalex": "W2977419229"
+    },
+    "authors": [
+      "Kai Ruggeri",
+      "Tomas Folke"
+    ],
+    "year": 2020,
+    "venue": "OSF Preprints (OSF Preprints)",
+    "abstract": "A multinational replication of the research design reported in Kahneman and Tversky's 1979 Econometrica paper \"Prospect Theory: An Analysis of Decision under Risk\".",
+    "signals": {
+      "openalex_type": "preprint"
+    },
+    "open_access_url": "https://doi.org/10.17605/osf.io/wd4k5",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S006",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: preprint)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Meta-Analysis of Empirical Estimates of Loss-Aversion",
+    "ids": {
+      "doi": "10.2139/ssrn.3772089",
+      "openalex": "W4205875543"
+    },
+    "authors": [
+      "Alexander L. Brown",
+      "Taisuke Imai",
+      "Ferdinand M. Vieider",
+      "Colin F. Camerer"
+    ],
+    "year": 2021,
+    "venue": "SSRN Electronic Journal",
+    "signals": {
+      "openalex_type": "preprint"
+    },
+    "open_access_url": "https://doi.org/10.2139/ssrn.3772089",
+    "metrics": {
+      "citations": 45
+    },
+    "id": "S007",
+    "tier": {
+      "tier": "T1",
+      "reason": "title names a systematic review, meta-analysis, or consensus statement",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Replication of Mukherjee, Sahay, Pammi & Srinivasan (2017, JDM, Study 2)",
+    "ids": {
+      "openalex": "W2779292526"
+    },
+    "authors": [
+      "Ingo Birkenfeld",
+      "Sebastian Hahn",
+      "Ramona Allstadt Torras"
+    ],
+    "year": 2017,
+    "venue": "OSF Preprints (OSF Preprints)",
+    "abstract": "The original study shows that loss-aversion is magnitude dependent. At low magnitudes losses never loomed larger than gains. At high magnitudes loss aversion was observable as the prospect theory predicts.",
+    "signals": {
+      "openalex_type": "preprint"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S008",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: preprint)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\" OR \"prospect theory\") AND (meta-analysis OR replication OR \"systematic review\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Moderating Loss Aversion: Loss Aversion Has Moderators, But Reports of its Death are Greatly Exaggerated",
+    "ids": {
+      "doi": "10.1002/jcpy.1156",
+      "openalex": "W2996480632"
+    },
+    "authors": [
+      "Kellen Mrkva",
+      "Eric J. Johnson",
+      "Simon Gächter",
+      "Andreas Peter Herrmann"
+    ],
+    "year": 2019,
+    "venue": "Journal of Consumer Psychology",
+    "abstract": "Loss aversion, the principle that losses impact decision making more than equivalent gains, is a fundamental idea in consumer behavior and decision making, though its existence has recently been called into question. Across five unique samples (N total = 17,720), we tested several moderators of loss aversion, which supported a preference construction account. Across studies, more domain knowledge and experience were associated with lower loss aversion, though people of all knowledge and experience levels were loss averse. Among car buyers, those who knew more about a particular car attribute (e.g., fuel economy) were less loss averse for that attribute but not other attributes (e.g., comfort), consistent with the idea that people with less attribute knowledge are more likely to construct preferences, thereby increasing loss aversion. Additionally, older consumers were more loss averse across different loss aversion measures and studies. We discuss implications for several accounts of loss aversion, including accounts rooted in status quo bias, emotion, or ownership. In addition to discovering loss aversion moderators, we cast doubt on recent claims that loss aversion is a fallacy or is fully explained by status quo bias, risk aversion, or the educated laboratory samples often used to study loss aversion.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://nottingham-repository.worktribe.com/file/3681587/1/Mrkva-Johnson-Gaechter-Herrmann_2019-11-20",
+    "metrics": {
+      "citations": 134
+    },
+    "id": "S009",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The Impact of Consumer Loss Aversion on Pricing",
+    "ids": {
+      "doi": "10.2139/ssrn.658002",
+      "openalex": "W2153490651"
+    },
+    "authors": [
+      "Paul Heidhues",
+      "Botond Kőszegi"
+    ],
+    "year": 2005,
+    "venue": "SSRN Electronic Journal",
+    "signals": {
+      "openalex_type": "preprint"
+    },
+    "open_access_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=658002",
+    "metrics": {
+      "citations": 85
+    },
+    "id": "S010",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: preprint)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The Moderating Effect of Relationship Norm Salience on Consumers' Loss Aversion: Figure 1",
+    "ids": {
+      "doi": "10.1086/508524",
+      "openalex": "W1978738802"
+    },
+    "authors": [
+      "Pankaj Aggarwal",
+      "Meng Zhang"
+    ],
+    "year": 2006,
+    "venue": "Journal of Consumer Research",
+    "abstract": "People are said to be loss averse when their pain of losing something exceeds their joy of gaining it. This research proposes and tests a new moderator of loss aversion: the type of relationship norms salient at the time the loss or the gain is experienced. We suggest that mere salience of the norms of a communal relationship (based on concern for the partner) relative to those of an exchange relationship (based on quid pro quo) leads to a greater degree of loss aversion. A typical endowment effect study supports our overall thesis and shows that differences across relationship norms are stronger in selling prices (willingness to accept) than in buying prices (willingness to pay).",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 102
+    },
+    "id": "S011",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The Boundaries of Loss Aversion",
+    "ids": {
+      "doi": "10.1509/jmkr.42.2.119.62292",
+      "openalex": "W2181127198"
+    },
+    "authors": [
+      "Nathan Novemsky",
+      "Daniel J. Kahneman"
+    ],
+    "year": 2005,
+    "venue": "Journal of Marketing Research",
+    "abstract": "In this article, the authors propose some psychological principles to describe the boundaries of loss aversion. A key idea is that exchange goods that are given up “as intended” do not exhibit loss aversion. For example, the authors propose that money given up in purchases is not generally subject to loss aversion. The results of several experiments provide preliminary support for the hypotheses. The authors find that, consistent with prospect theory, loss aversion provides a complete account of risk aversion for risks with equal probability to win or lose. The authors propose boundaries for this result and suggest further tests of the model.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 736
+    },
+    "id": "S012",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A Model of Reference-Dependent Preferences",
+    "ids": {
+      "doi": "10.1093/qje/121.4.1133",
+      "openalex": "W1501279792"
+    },
+    "authors": [
+      "Botond Kőszegi",
+      "Matthew Rabin"
+    ],
+    "year": 2006,
+    "venue": "The Quarterly Journal of Economics",
+    "abstract": "We develop a model of reference-dependent preferences and loss aversion where “gain-loss utility” is derived from standard “consumption utility” and the reference point is determined endogenously by the economic environment. We assume that a person's reference point is her rational expectations held in the recent past about outcomes, which are determined in a personal equilibrium by the requirement that they must be consistent with optimal behavior given expectations. In deterministic environments, choices maximize consumption utility, but gain-loss utility influences behavior when there is uncertainty. Applying the model to consumer behavior, we show that willingness to pay for a good is increasing in the expected probability of purchase and in the expected prices conditional on purchase. In within-day labor-supply decisions, a worker is less likely to continue work if income earned thus far is unexpectedly high, but more likely to show up as well as continue work if expected income is high.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://escholarship.org/content/qt0w82b6nm/qt0w82b6nm.pdf?t=lnrads",
+    "metrics": {
+      "citations": 2713
+    },
+    "id": "S013",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Willingness to Accept, Willingness to Pay, and Loss Aversion",
+    "ids": {
+      "doi": "10.3386/w30836",
+      "openalex": "W4313892488"
+    },
+    "authors": [
+      "Jonathan Chapman",
+      "Mark Dean",
+      "Pietro Ortoleva",
+      "Erik Snowberg",
+      "Colin F. Camerer"
+    ],
+    "year": 2023,
+    "venue": "National Bureau of Economic Research",
+    "abstract": "We use four incentivized representative surveys to study the endowment effect for lotteries in 4,000 U.S. adults.We replicate the standard finding of an endowment effect-the divergence between Willingness to Accept (WTA) and Willingness to Pay (WTP), but document three new findings.First, we find little evidence that the endowment effect is related to loss aversion for risky prospects, counter to predictions of popular theories in economics.Second, WTA and WTP not only diverge, but are, at best, weakly correlated.Third, WTA and WTP strongly relate to other aspects of risk preferences.The structure of these behaviors points to different theories of the endowment effect.",
+    "signals": {
+      "openalex_type": "report"
+    },
+    "open_access_url": "https://doi.org/10.3386/w30836",
+    "metrics": {
+      "citations": 13
+    },
+    "id": "S014",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: report)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Bad World: The Negativity Bias in International Politics",
+    "ids": {
+      "doi": "10.1162/isec_a_00336",
+      "openalex": "W2914694336"
+    },
+    "authors": [
+      "DOMINIC D. P. JOHNSON",
+      "Dominic Tierney"
+    ],
+    "year": 2019,
+    "venue": "International Security",
+    "abstract": "A major puzzle in international relations is why states privilege negative over positive information. States tend to inflate threats, exhibit loss aversion, and learn more from failures than from successes. Rationalist accounts fail to explain this phenomenon, because systematically overweighting bad over good may in fact undermine state interests. New research in psychology, however, offers an explanation. The “negativity bias” has emerged as a fundamental principle of the human mind, in which people's response to positive and negative information is asymmetric. Negative factors have greater effects than positive factors across a wide range of psychological phenomena, including cognition, motivation, emotion, information processing, decision-making, learning, and memory. Put simply, bad is stronger than good. Scholars have long pointed to the role of positive biases, such as overconfidence, in causing war, but negative biases are actually more pervasive and may represent a core explanation for patterns of conflict. Positive and negative dispositions apply in different contexts. People privilege negative information about the external environment and other actors, but positive information about themselves. The coexistence of biases can increase the potential for conflict. Decisionmakers simultaneously exaggerate the severity of threats and exhibit overconfidence about their capacity to deal with them. Overall, the negativity bias is a potent force in human judgment and decisionmaking, with important implications for international relations theory and practice.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://ora.ox.ac.uk/objects/uuid:98fe3608-d622-446b-b2c0-56116b159155/files/m5f57168692f18359d62eeb2d526dd6d9",
+    "metrics": {
+      "citations": 84
+    },
+    "id": "S015",
+    "tier": {
+      "tier": "T4",
+      "reason": "Design: a narrative/argumentative review with no stated search or inclusion criteria, so T4 (narrative review). The script's T3 is corrected. Certainty note: opinion Source, so claims are attributed. Indirectness very serious for purchases (states in international politics). The negativity-bias claim should be traced to the psychology originals and cited from them (R6). Wording: 'Johnson and Tierney argue that negative information has greater effects than positive across cognition, motivation and decision-making.' Include only as a concept pointer for Q21 until the originals are added.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The Willingness to Pay–Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations",
+    "ids": {
+      "doi": "10.1257/0002828054201387",
+      "openalex": "W4255816109"
+    },
+    "authors": [
+      "Charles R. Plott",
+      "Kathryn Zeiler"
+    ],
+    "year": 2005,
+    "venue": "American Economic Review",
+    "abstract": "We conduct experiments to explore the possibility that subject misconceptions, as opposed to a particular theory of preferences referred to as the “endowment effect,” account for reported gaps between willingness to pay (“WTP”) and willingness to accept (“WTA”). The literature reveals two important facts. First, there is no consensus regarding the nature or robustness of WTP-WTA gaps. Second, while experimenters are careful to control for subject misconceptions, there is no consensus about the fundamental properties of misconceptions or how to avoid them. Instead, by implementing different types of experimental controls, experimenters have revealed notions of how misconceptions arise. Experimenters have applied these controls separately or in different combinations. Such controls include ensuring subject anonymity, using incentive-compatible elicitation mechanisms, and providing subjects with practice and training on the elicitation mechanism before employing it to measure valuations. The pattern of results reported in the literature suggests that the widely differing reports of WTP-WTA gaps could be due to an incomplete science regarding subject misconceptions. We implement a “revealed theory” methodology to compensate for the lack of a theory of misconceptions. Theories implicit in experimental procedures found in the literature are at the heart of our experimental design. Thus, our approach to addressing subject misconceptions reflects an attempt to control simultaneously for all dimensions of concern over possible subject misconceptions found in the literature. To this end, our procedures modify the Becker-DeGroot-Marschak mechanism used in previous studies to elicit values. In addition, our procedures supplement commonly used procedures by providing extensive training on the elicitation mechanism before subjects provide WTP and WTA responses. Experiments were conducted using both lotteries and mugs, goods frequently used in endowment effect experiments. Using the modified procedures, we observe no gap between WTA and WTP. Therefore, our results call into question the interpretation of observed gaps as evidence of loss aversion or prospect theory. Further evidence is required before convincing interpretations of observed gaps can be advanced.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://scholarship.law.bu.edu/cgi/viewcontent.cgi?article=1775&context=faculty_scholarship",
+    "metrics": {
+      "citations": 663
+    },
+    "id": "S016",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR \"does not\" OR \"failure to replicate\" OR critique OR boundary OR moderators) AND (consumer OR purchase OR \"willingness to pay\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The negativity bias, revisited: Evidence from neuroscience measures and an individual differences approach",
+    "ids": {
+      "doi": "10.1080/17470919.2019.1696225",
+      "pmid": "31750790"
+    },
+    "authors": [
+      "Norris CJ"
+    ],
+    "year": 2021,
+    "venue": "Social neuroscience",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    "id": "S017",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A meta-analysis of heart rate variability and neuroimaging studies: implications for heart rate variability as a marker of stress and health",
+    "ids": {
+      "doi": "10.1016/j.neubiorev.2011.11.009",
+      "pmid": "22178086"
+    },
+    "authors": [
+      "Thayer JF",
+      "Ahs F",
+      "Fredrikson M",
+      "Sollers JJ 3rd",
+      "Wager TD"
+    ],
+    "year": 2012,
+    "venue": "Neuroscience and biobehavioral reviews",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ]
+    },
+    "id": "S018",
+    "tier": {
+      "tier": "T1",
+      "reason": "PubMed publication type: Meta-Analysis",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Beyond the serotonin deficit hypothesis: communicating a neuroplasticity framework of major depressive disorder",
+    "ids": {
+      "doi": "10.1038/s41380-024-02625-2",
+      "pmid": "38816586",
+      "pmcid": "PMC11692567"
+    },
+    "authors": [
+      "Page CE",
+      "Epperson CN",
+      "Novick AM",
+      "Duffy KA",
+      "Thompson SM"
+    ],
+    "year": 2024,
+    "venue": "Molecular psychiatry",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    "id": "S019",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "What are aesthetic emotions?",
+    "ids": {
+      "doi": "10.1037/rev0000135",
+      "pmid": "30802122"
+    },
+    "authors": [
+      "Menninghaus W",
+      "Wagner V",
+      "Wassiliwizky E",
+      "Schindler I",
+      "Hanich J",
+      "Jacobsen T",
+      "Koelsch S"
+    ],
+    "year": 2019,
+    "venue": "Psychological review",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    "id": "S020",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Consensus Paper: Cerebellum and Reward",
+    "ids": {
+      "doi": "10.1007/s12311-024-01702-0",
+      "pmid": "38769243"
+    },
+    "authors": [
+      "Manto M",
+      "Adamaszek M",
+      "Apps R",
+      "Carlson E",
+      "Guarque-Chabrera J",
+      "Heleven E",
+      "Kakei S",
+      "Khodakhah K",
+      "Kuo SH",
+      "Lin CR",
+      "Joshua M",
+      "Miquel M",
+      "Mitoma H",
+      "Larry N",
+      "Péron JA",
+      "Pickford J",
+      "Schutter DJLG",
+      "Singh MK",
+      "Tan T",
+      "Tanaka H",
+      "Tsai P",
+      "Van Overwalle F",
+      "Yamashiro K"
+    ],
+    "year": 2024,
+    "venue": "Cerebellum (London, England)",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review",
+        "Consensus Statement"
+      ]
+    },
+    "id": "S021",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Claude Bernard and the heart-brain connection: further elaboration of a model of neurovisceral integration",
+    "ids": {
+      "doi": "10.1016/j.neubiorev.2008.08.004",
+      "pmid": "18771686"
+    },
+    "authors": [
+      "Thayer JF",
+      "Lane RD"
+    ],
+    "year": 2009,
+    "venue": "Neuroscience and biobehavioral reviews",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review"
+      ]
+    },
+    "id": "S022",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Neuroeconomics of suicide",
+    "ids": {
+      "pmid": "21876494"
+    },
+    "authors": [
+      "Takahashi T"
+    ],
+    "year": 2011,
+    "venue": "Neuro endocrinology letters",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
+      ]
+    },
+    "id": "S023",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Adult age differences in value-based decision making",
+    "ids": {
+      "doi": "10.1016/j.copsyc.2023.101765",
+      "pmid": "38103277"
+    },
+    "authors": [
+      "Horn S"
+    ],
+    "year": 2024,
+    "venue": "Current opinion in psychology",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article",
+        "Review",
+        "Research Support, Non-U.S. Gov't"
+      ]
+    },
+    "id": "S024",
+    "tier": {
+      "tier": "T4",
+      "reason": "PubMed publication type: Review",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"loss aversion\"[tiab] OR \"negativity bias\"[tiab] OR \"Loss Aversion\"[Title]) AND (meta-analys*[tiab] OR replicat*[tiab] OR review[pt])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Negative emotions concentrate while positive emotions diffuse in football fan rivalries",
+    "ids": {
+      "doi": "10.1371/journal.pone.0356757",
+      "pmid": "42784649",
+      "pmcid": "PMC13606999"
+    },
+    "authors": [
+      "Grund TU"
+    ],
+    "year": 2026,
+    "venue": "PloS one",
+    "abstract": "Background Research on negativity bias demonstrates that negative information receives disproportionate cognitive attention at the individual level, but how this psychological mechanism shapes collective emotional patterns remains unclear. We investigate whether communities systematically concentrate negative emotions on fewer targets while distributing positive emotions more broadly. Methods We analyze 36,223 German football fans' reports of loved and hated clubs, measuring attention concentration using the Herfindahl-Hirschman Index (HHI). We distinguish between outgoing concentration (how communities allocate their own attention) and incoming concentration (how attention from others focuses on particular targets), testing whether concentration differs between positive and negative affect. Results Negative attention was significantly more concentrated than positive attention for both outgoing (M = 0.36 vs M = 0.23, p Conclusions Communities face cognitive constraints that produce systematic asymmetries in how they distribute emotional attention. These findings highlight how cognitive constraints shape collective emotional structures, with implications for political polarization, consumer behavior, and conflict dynamics.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13606999?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S025",
+    "tier": {
+      "tier": "T3",
+      "reason": "Off scope: it measures how fans concentrate love and hate across clubs, not how strongly people avoid pain versus seek gain or buy. Answers no scope question (S1).",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: it measures how fans concentrate love and hate across clubs, not how strongly people avoid pain versus seek gain or buy. Answers no scope question (S1).",
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Does holding decision-makers accountable make them less loss averse? A three-study replication attempt",
+    "ids": {
+      "doi": "10.1177/17470218251369493",
+      "pmid": "40782051",
+      "pmcid": "PMC12982577"
+    },
+    "authors": [
+      "Rollwage J",
+      "Häusser JA",
+      "Schulz-Hardt S"
+    ],
+    "year": 2026,
+    "venue": "Quarterly journal of experimental psychology (2006)",
+    "abstract": "Holding people accountable has been heralded as a valuable measure for debiasing judgments and decisions. Vieider reported that holding people accountable for their decisions reduces loss aversion , the irrational tendency to overemphasize losses relative to gains. The present research initially aimed to clarify whether the reduced loss aversion under accountability reported by Vieider is driven by either process or outcome accountability. However, as we did not find any effects of either process or outcome accountability on loss aversion in two experiments, our focus shifted toward a direct replication attempt. Our third experiment used materials, procedures, and manipulations that closely matched those of the original study, and almost doubled its sample size. Despite these efforts, we still did not replicate Vieider's findings, with a Bayesian test providing substantial evidence in favor of the null hypothesis of no difference between experimental conditions. We discuss two potential reasons for this replication failure, namely the possible unsuitability of the loss aversion measure in the original study and our replication experiments, and the possibility of a missing link between accountability and loss aversion.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC12982577?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S026",
+    "tier": {
+      "tier": "T2",
+      "reason": "Design: three randomised between-subject experiments. Methods: 'Participants were randomly assigned to one of three experimental conditions in a one-factorial between-subject design'. Experiment 2 had a power analysis (n=200). T2; the script's T3 is corrected. Certainty note (claim 'loss-aversion estimates depend on the measure; accountability does not reduce them'): risk of bias not serious. Indirectness very serious for Q21's purchase question (student samples, lottery choices). Final: low for the transfer to purchases. Wording: 'Holding people accountable may not change loss aversion, and how loss aversion is measured may affect the result.' Relevance is narrow: boundary and measurement caveat for Q21.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A prospect-theoretic evolutionary game approach for disinformation governance in social-media ecosystems",
+    "ids": {
+      "doi": "10.1038/s41598-026-53697-9",
+      "pmid": "42236809",
+      "pmcid": "PMC13473594"
+    },
+    "authors": [
+      "Xiaoyu S"
+    ],
+    "year": 2026,
+    "venue": "Scientific reports",
+    "abstract": "The viral spread of disinformation on participatory media platforms threatens public opinion integrity and social stability. To support effective governance decision-making, we propose a prospect-theoretic evolutionary game model involving three bounded-rational actors: regulators, social media platforms, and self-media operators. By incorporating a prospect-theoretic value function to capture loss aversion and diminishing sensitivity ignored by traditional utility models, we derive the stability conditions for the system's ideal cooperative equilibrium where regulators disclose information truthfully, platforms moderate proactively, and self-media operators verify content. Numerical simulations show that initial cooperation propensity, reward-penalty intensity, and loss aversion significantly influence system convergence. The findings provide actionable and incentive-compatible policy guidelines for curbing online disinformation.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13473594?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S027",
+    "tier": {
+      "tier": "T4",
+      "reason": "Off scope: a simulation of disinformation-governance policy with no empirical data on loss aversion or purchases. Excluded at S1.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: a simulation of disinformation-governance policy with no empirical data on loss aversion or purchases. Excluded at S1.",
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Emotional and Decisional Profiles in Individuals With Gambling Disorder: Associations With Emotional Dysregulation, Alexithymia, and Suicidal Ideation",
+    "ids": {
+      "doi": "10.62641/aep.2380",
+      "pmid": "42928671",
+      "pmcid": "PMC13714483"
+    },
+    "authors": [
+      "Meca S",
+      "Puigcerver M",
+      "SanMiguel N",
+      "Serrano MA"
+    ],
+    "year": 2026,
+    "venue": "Actas espanolas de psiquiatria",
+    "abstract": "Background Gambling Disorder (GD) is associated with elevated emotional dysregulation, maladaptive decision-making, and heightened suicide risk, yet the relationships among these domains remain insufficiently integrated within a single clinical framework. Methods Forty-four treatment-seeking adults with a Diagnostic and Statistical Manual of Mental Disorders (5th edn, DSM-5) diagnosis of GD completed measures of gambling severity (National Opinion Research Center DSM-IV Screen for Gambling Problems (NODS)), emotional dysregulation (Difficulties in Emotion Regulation Scale (DERS)), alexithymia (20-item Toronto Alexithymia Scale (TAS-20)), hot decision-making (Iowa Gambling Task (IGT), Mixed Gamble Task (MGT)), cold decision-making and decisional style (Lottery Choice Task (LCT), General Decision-Making Style questionnaire (GDMS)), suicidal ideation (Columbia-Suicide Severity Rating Scale (C-SSRS)), and psychological functioning (Symptom Checklist-90-Revised (SCL-90-R), Satisfaction With Life Scale (SWLS)). Exploratory correlational analyses and k-means clustering, confirmed with hierarchical clustering, were conducted. Results Higher emotional dysregulation was associated with lower loss aversion in hot decision-making and with more avoidant and spontaneous decision-making styles; recent gambling severity was also associated with lower loss aversion as well. Higher alexithymia was associated with reduced gain and loss sensitivity in cold decision-making. Cluster analysis identified a higher-risk profile characterized by greater emotional dysregulation, higher recent gambling severity, greater suicidal ideation, higher alexithymia, and a more spontaneous decisional style. Conclusions Although exploratory, these findings support a multidimensional risk framework in which emotional vulnerability and decisional tendencies jointly characterize clinically relevant heterogeneity in GD. The results underscore the importance of incorporating emotion-focused and suicide-risk assessment strategies into the clinical evaluation of individuals with GD.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13714483?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S028",
+    "tier": {
+      "tier": "T3",
+      "reason": "Off scope: an exploratory clinical study of 44 people with gambling disorder (loss aversion as a clinical correlate). Excluded at S1.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: an exploratory clinical study of 44 people with gambling disorder (loss aversion as a clinical correlate). Excluded at S1.",
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "When Losses Matter More: A Dynamic Reference-Dependent Evaluation of Suicide Risk",
+    "ids": {
+      "doi": "10.1111/risa.70334",
+      "pmid": "42808738",
+      "pmcid": "PMC13621925"
+    },
+    "authors": [
+      "Parhi M",
+      "Dey J",
+      "Benkraiem R",
+      "Jayasekera R",
+      "Mishra T"
+    ],
+    "year": 2026,
+    "venue": "Risk analysis : an official publication of the Society for Risk Analysis",
+    "abstract": "How do individuals transition from distress to suicidal ideation? Existing economic and epidemiological approaches typically model suicide risk as a function of expected outcomes or accumulated stressors, but they offer limited insight into how individuals evaluate worsening life circumstances under uncertainty. In this paper, we develop a dynamic, reference-dependent model of suicidal ideation grounded in cumulative prospect theory. The model captures two behavioral mechanisms: (i) outcomes are evaluated relative to a shifting personal reference point, and (ii) perceived probabilities are transformed into nonlinear decision weights when individuals evaluate uncertain future states. Using longitudinal household-level data from South Korea and a hierarchical Bayesian estimation strategy, we estimate individual-level parameters governing loss aversion, probability weighting, and reference-point adaptation. We find that transitions into suicidal ideation are significantly associated with entry into the loss domain relative to one's own prior well-being, rather than with absolute income or health alone. Loss-side sensitivity, rather than gain-side valuation, shows the strongest association with ideation, especially following recent negative well-being changes. These findings suggest that suicidal ideation is closely linked to how individuals perceive and process deteriorating conditions, rather than to those conditions alone. By integrating behavioral decision theory with longitudinal data, this study provides evidence consistent with a reference-dependent loss-processing pathway under uncertainty and helps explain vulnerability to extreme psychological outcomes.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13621925?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S029",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: hierarchical Bayesian modelling of longitudinal South Korean household panel data, so observational. T3, but it is a modelling study, so the tier needs owner confirmation (evidence-tiers R3). Certainty note (association claim 'transitions into distress are associated with falling below one's own prior reference point rather than with absolute level'): association claim, so the observational start is appropriate. Risk of bias serious (model-dependent, self-report). Indirectness very serious: suicidal ideation is not buyer pain. Final: very low for any transfer. Wording: 'Deterioration relative to one's own past may be associated with distress more than absolute level, but the evidence is very uncertain.' Background only for Q7/Q8 (worsening). It must not be used for clinical claims or as copy.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Self-construal priming promotes prosocial risky behavior via reputation concern: A cognitive revaluation of decision weights and ERP correlates",
+    "ids": {
+      "doi": "10.1016/j.biopsycho.2026.109350",
+      "pmid": "42486430"
+    },
+    "authors": [
+      "Liu C",
+      "Chen J",
+      "Zhao B",
+      "Hu P"
+    ],
+    "year": 2026,
+    "venue": "Biological psychology",
+    "abstract": "How does temporarily activating an interdependent (vs. independent) self-construal shape costly decisions to benefit others? Using a within-culture, between-participants priming experiment, cognitive computational modeling, and event-related potentials (ERP), we examined the pathway from situationally activated self-construal to prosocial risky behavior (PRB). Interdependent (vs. independent) priming promoted PRB through heightened internalized reputation concern. Computationally, this was accompanied by lower sensitivity to self-gain and higher sensitivity to joint-gain, patterns consistent with reduced loss aversion and heightened guilt aversion, respectively. Neurally, interdependent priming was associated with a distinct ERP profile: smaller N1, larger N2, and smaller P3, compatible with attenuated early attentional capture, heightened conflict during value revaluation, and diminished cognitive effort during choice execution. These findings suggest that situationally activated self-construal can temporarily recalibrate decision weights and their neural correlates, offering one plausible pathway through which the self-concept shapes altruistic risk-taking. Because the design held a broader cultural context constant, the results isolate the effect of the primed self-schema and await cross-cultural replication.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S030",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Goals remap values and not choices",
+    "ids": {
+      "doi": "10.31234/osf.io/74mcw_v1"
+    },
+    "authors": [
+      "Shi K",
+      "Heffner J",
+      "Rutledge R"
+    ],
+    "year": 2026,
+    "abstract": "The ability to pursue different goals is fundamental to adaptive decision-making, yet the mechanisms driving this capacity remain unclear. Decision-making is often thought of as having distinct valuation and choice stages. Goals could potentially act at either stage by remapping values or by remapping choices. To distinguish between these possibilities, participants completed an economic decision-making task choosing between a risky and a safe option under opposing goals to maximize or minimize points. If goals remap choices, people will simply switch to the opposite option under opposing goals. If goals remap values, people will treat losses like gains under opposing goals, leading to only sometimes switching to the opposite option. Across four studies (N=1096) and a preregistered replication (N=500), participant choices were best explained by goals remapping values. Computational modeling based on prospect theory confirmed two counterintuitive predictions of goals remapping value: first, that loss aversion acts on gains under the minimize goal, and second, that individuals systematically make identical choices despite opposing goals due to how they value options. We also found reduced overall outcome sensitivity under the novel minimize goal as measured both by choices and by happiness ratings collected periodically throughout the task. When goal changes were frequent, reduced affective outcome sensitivity predicted reduced choice outcome sensitivity, suggesting that emotional alignment across goals supports rational choice. Together, these findings reveal how goals change values, capturing the behavioral and emotional signatures of goal-directed decision-making.",
+    "signals": {},
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S031",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Eleven-Month-Old Infants Preferentially Look at Helpers But Do Not Reliably Evaluate Inconsistent Actors",
+    "ids": {
+      "doi": "10.1162/opmi.a.370",
+      "pmid": "42657403",
+      "pmcid": "PMC13518076"
+    },
+    "authors": [
+      "Woo BM",
+      "Tsang A",
+      "Hamlin JK"
+    ],
+    "year": 2026,
+    "venue": "Open mind : discoveries in cognitive science",
+    "abstract": "Developmental psychology has provided some evidence that infants evaluate agents who engage in prosocial and antisocial acts: Infants selectively reach for and look at those who have treated third parties prosocially versus antisocially. This previous work has tended to present infants with actors whose behaviors are entirely prosocial or entirely antisocial. Studies introducing even minor variation into an actor's behaviors have yielded null results with infants in the first year of life, suggesting that infants find it difficult to evaluate others who behave even mildly inconsistently. That said, it may be that past studies were poorly designed to test infants' evaluations of inconsistent actors. The present, preregistered experiments further explored 11-month-old infants' ( N = 141) ability to evaluate inconsistent actors, using an online testing format and pre-recorded puppet shows depicting helping and hindering interactions. In Experiment 1, infants selectively looked to consistent helpers over consistent hinderers, conceptually replicating past findings via an online preferential looking procedure. We then adapted the same methods to examine infants' evaluations of actors who behave mildly inconsistently. In Experiment 2, infants showed mixed evidence of evaluating inconsistent actors who performed a single inconsistent act after 4 consistent ones, preferring to look at more versus less prosocial actors in one preregistered analysis, but not in other analyses. Furthermore, infants did not find the inconsistency unexpected, suggesting successful evaluation may have stemmed from failing to notice the inconsistency and evaluating the inconsistent actor based on its earlier behavior. In Experiment 3, we put the single inconsistent action first, before the 4 consistent ones, to further test whether infants can evaluate inconsistent actors. Here, infants showed no evidence of successfully evaluating inconsistent actors. These findings suggest that while infants prefer agents whose actions are consistently prosocial versus antisocial, they struggle to evaluate those whose actions are even mildly inconsistent.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13518076?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S032",
+    "tier": {
+      "tier": "T2",
+      "reason": "Off scope: infant evaluation of prosocial actors; unrelated to pain judgement or purchase. Excluded at S1.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: infant evaluation of prosocial actors; unrelated to pain judgement or purchase. Excluded at S1.",
+    "found_via": [
+      "europepmc:(\"loss aversion\" OR \"negativity bias\") AND (\"small losses\" OR replication OR \"failed to replicate\" OR \"does not generalize\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Push-Pull-Mooring Theory and The Moderating Effect of Inertia on Switching Intention to Mobile Learning",
+    "ids": {
+      "doi": "10.62527/joiv.9.5.2867",
+      "openalex": "W4415455078"
+    },
+    "authors": [
+      "Henki Bayu Seta",
+      "Theresiawati Theresiawati",
+      "Zatin Niqotaini",
+      "Juwita Istiqomah Trahira",
+      "Najwaa Nahda Assegaf"
+    ],
+    "year": 2025,
+    "venue": "JOIV International Journal on Informatics Visualization",
+    "abstract": "Inertia is a hindering factor in transition, which is essential to investigate as a push-pull-mooring factor influencing the switching intention to use mobile learning. Mobile learning research in Indonesia is still new, and only a few studies analyze the moderating effect of inertia on switching intention to mobile learning. The research aims to examine students' intentions to adjust to mobile learning at universities in Indonesia and analyze the moderating effect of inertia in weakening the correlation between pull and push factors and shifting intention. This study employed a quantitative method involving a sample of 163 students. To explain inertia, this study adopted habits, switching costs, student innovation, network externalities, and technological self-efficacy as independent variables leading to inertia. This research reveals that inertia moderates learning convenience, learning autonomy, and task technology fit. Meanwhile, inertia is influenced by habit, switching costs, student innovativeness, and technological self-efficacy. This research also confirms that service quality, perceived enjoyment, and task technology fit significantly impact switching intention to employ the use of mobile learning. This research reveals that inertia moderates learning convenience, learning autonomy, and task technology fit. Meanwhile, inertia is influenced by habit, switching costs, student innovativeness, and technological self-efficacy. This research also confirms that service quality, perceived enjoyment, and task technology fit have a significant effect on switching intention to use mobile learning. University management and practitioners must increase students’ awareness of the benefits of mobile learning in higher education institutions. Further research should test additional variables such as gender and student satisfaction with mobile learning.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "http://joiv.org/index.php/joiv/article/download/2867/1437",
+    "metrics": {
+      "citations": 6
+    },
+    "id": "S033",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Factors influencing customers’ switching intentions to new energy vehicles based on the push-pull mooring model using SEM-ANN approach in Shanxi, China",
+    "ids": {
+      "doi": "10.1038/s41598-025-12945-0",
+      "pmid": "40715591",
+      "pmcid": "PMC12297582",
+      "openalex": "W4412708078"
+    },
+    "authors": [
+      "Zhang Juanjuan",
+      "Ratneswary Rasiah"
+    ],
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "abstract": "This study applied the Push-Pull Mooring (PPM) theoretical framework to investigate how push, pull, and mooring factors influence sustainable transportation choices. The main objective is to explore which push, pull, and mooring factors significantly influence the intention to switch from conventional vehicles to NEVs. The study utilized the SEM-ANN approach based on a dataset of 822 participants collected in Shanxi, China. Results show that environmental concern and dissatisfaction with traditional vehicles (push factors), along with perceived convenience, subjective norms, and alternative attractiveness of NEVs (pull factors), positively influence switching intentions. Conversely, switching costs and habit (mooring factors) negatively impact the switching intention. Inertia was found to negatively moderate the relationship between environmental concern, subjective norms, and switching intention. Thus, these findings provide valuable insights for Shanxi's transition to low-carbon transportation.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ],
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.1038/s41598-025-12945-0",
+    "metrics": {
+      "citations": 9
+    },
+    "id": "S034",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: cross-sectional survey (n=822) analysed with SEM-ANN, observational. T3. Certainty note (association claim 'dissatisfaction and pull factors are associated with higher switching intention; habit and switching costs with lower'): the observational start suits an association claim. Risk of bias serious (self-reported intention, common-method bias). Indirectness serious (car purchase in one Chinese province; intention, not behaviour). Final: low. Wording: 'Dissatisfaction with the current option and attraction to the alternative may go with higher switching intention, while habit and switching costs may hold people back.' Supports Q22 as the only empirical switching study in the pack.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Understanding the Determinants of Consumers' Switching Intentions in a Standards War",
+    "ids": {
+      "doi": "10.2753/jec1086-4415190105",
+      "openalex": "W2047925987"
+    },
+    "authors": [
+      "Tung‐Ching Lin",
+      "Shiu‐Li Huang"
+    ],
+    "year": 2014,
+    "venue": "International Journal of Electronic Commerce",
+    "abstract": "Battles for market dominance are intense in the information technology industry. The outcome of a standards war determines which technology will win and which will lose. This study proposes a conceptual model to explain the factors driving consumers to switch from one technology product to another based on the standards. This model was developed around three types of effects: pushing, pulling, and mooring. Smartphones, the most popular devices for m-commerce, were chosen as the study context. A survey study was conducted to examine the proposed model and hypotheses. Our findings show that the pull factor of relative advantage and the push factors of low satisfaction and disconfirmation positively influence a consumer's intention to switch technology products. Moreover, the mooring factors of inertia, switching cost, and network effect negatively influence switching intentions. Inertia and the network effect have effects on the push and pull factors. This model helps firms devise proper strategies to maintain their existing customer base and incite users of alternative standards to switch.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 101
+    },
+    "id": "S035",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Factors Influencing Switching Intention and Customer Retention of Over-the-Top (OTT) Viewing Behavior in Taiwan: The Push–Pull–Mooring Model",
+    "ids": {
+      "doi": "10.1177/27523543231210140",
+      "openalex": "W4388112345"
+    },
+    "authors": [
+      "Po-Chien Chang",
+      "Yu‐Ping Chiu"
+    ],
+    "year": 2023,
+    "venue": "Emerging Media",
+    "abstract": "The proliferation of over-the-top (OTT) platforms, offering a wide array of on-demand content accessible through the Internet, has reshaped the media landscape and transformed viewing habits. This has led to a decline in traditional cable TV subscriptions and reduced revenue for telecom operators who often bundle TV services with their broadband offerings. The acquisition of customers and retention of existing ones are critical objectives of OTT service providers in Taiwan, and understanding consumer switching behavior can assist them in maintaining their competitiveness. Therefore, the current study applied the push–pull–mooring model to delineate the determinants of users’ switching and retention intention on OTT services. An online survey of 500 individuals was conducted to collect data for this research. This study investigates the factors that affect users who switch or stay in OTT services to gain a specific understanding of how push (service value and customer satisfaction), pull (attractiveness of alternatives and social influence), and mooring (switching costs and habit) effects shape their behavior. Our empirical model provides compelling rationales for understanding the principal antecedents of switching and retention intentions. In addition to push and pull effects, this study also highlights the importance of examining the moderating effects of OTT switching behaviors, such as switching costs and habit experience. Moreover, this study empirically and theoretically extends the understanding of push, pull, and mooring effects on OTT service-switching decisions.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.1177/27523543231210140",
+    "metrics": {
+      "citations": 26
+    },
+    "id": "S036",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Inhibitors of e-Government adoption: Determinants of habit and adoption intentions",
+    "ids": {
+      "doi": "10.1016/j.jik.2017.01.001",
+      "openalex": "W2593217471"
+    },
+    "authors": [
+      "Manuel Rey‐Moreno",
+      "Cayetano Medina Molina"
+    ],
+    "year": 2017,
+    "venue": "Journal of Innovation & Knowledge",
+    "abstract": "Explanatory models of e-Government adoption are based on the premise that user behavior results from users’ intentions, which derive from users’ beliefs and attitudes. According to such models, citizens’ high intentions to use e-Government tools should have led to the widespread adoption of these tools. Yet this has not occurred. Therefore, existing models fail to explain the adoption of e-Government. These models must be complemented to explain the cause of citizens’ failure to adopt e-Government. Attempts to build a satisfactory model include the design of dual models (jointly analyzing facilitators and inhibitors) and integrating models (jointly analyzing the interaction between intention and habit in prompting behavior). This study identified several inhibitors of e-Government adoption. Organizational support, self-efficacy, benefits, loss aversion, regret aversion, control, transition costs, sunk costs/switching costs, uncertainty, habit, resistance, and inertia were found to inhibit citizens’ adoption of e-Government. Los modelos explicativos de la adopción del e-Gobierno se sustentan en que el comportamiento del usuario es fruto de las intenciones generadas por sus creencias y actitudes. De acuerdo con dicho modelo, la elevada intención de uso que muestran los ciudadanos debería haber provocado una adopción masiva del mismo, que lo consagrase como el canal más empleado para acceder a los servicios públicos. Sin embargo, dicha situación no se produce. Ya que tales modelos no consiguen explicar de forma completa la adopción de los servicios digitales en general y del e-Gobierno en particular, en los últimos años se reclama la necesidad de complementarlos para explicar la causa de la no adopción del e-Gobierno por la ciudadanía. Entre los intentos realizados para completar esta explicación se establecen tanto el desarrollo de modelos duales (analizan conjuntamente los favorecedores e inhibidores), como el de modelos integradores que analizan de forma conjunta la interacción entre intención y hábito en la generación de comportamiento. Es por lo expuesto que el presente trabajo se dirige a delimitar los inhibidores que frenan el proceso de adopción del e-Gobierno. De entre ellos existe una batería (apoyo organizacional, autoeficacia, beneficios, aversión a la pérdida, aversión al lamento, control, costes de transición, costes hundidos/costes cambio, incertidumbre, hábito, resistencia e inercia.), que se encuentran presentes en el proceso de adopción del e-Gobierno como frenos del mismo por parte de los ciudadanos.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.sciencedirect.com/science/article/pii/S2444569X17300045/pdf",
+    "metrics": {
+      "citations": 29
+    },
+    "id": "S037",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Effect and Mechanisms of Inertia on Consumers’ Livestreaming Addictive Behavior",
+    "ids": {
+      "doi": "10.1007/978-3-032-30826-9_36",
+      "openalex": "W7167671787"
+    },
+    "authors": [
+      "Lili Liu",
+      "Lijieke Xu",
+      "Zhiyu Zhang",
+      "Xinyu Li",
+      "Huiting Duan",
+      "Zixuan Liu",
+      "Yuanna Tian"
+    ],
+    "year": 2026,
+    "venue": "Communications in computer and information science",
+    "signals": {
+      "openalex_type": "conference-paper"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S038",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: conference-paper)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Why customers stay: reasons and consequences of inertia in financial services",
+    "ids": {
+      "doi": "10.1108/09604520410528608",
+      "openalex": "W2132351803"
+    },
+    "authors": [
+      "Lesley White",
+      "Venkata K. Yanamandram"
+    ],
+    "year": 2004,
+    "venue": "Managing Service Quality",
+    "abstract": "This research investigated inertia in a financial‐services context, with particular focus on the reasons for consumers’ dissatisfaction and inert behaviour, and studied customers’ complaining behaviours and past and future inertia. The study utilised a two‐part methodology, including both qualitative and quantitative research. A total of 20 in‐depth interviews provided the preliminary data required for developing a questionnaire that was subsequently completed by 410 respondents. Determinants of dissatisfaction included the number and size of account fees, whilst determinants of inertia were the perception of similarity between financial institutions and the complexity, costs and time inherent in switching. Factors differentiating future inertia and future active customers included the type of account, length of time the account had been held, membership of a number of financial institutions, income and level of consideration given to changing financial institution.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 128
+    },
+    "id": "S039",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Why do satisfied customers defect? A closer look at the simultaneous effects of switching barriers and inducements on customer loyalty",
+    "ids": {
+      "doi": "10.1108/jstp-05-2016-0107",
+      "openalex": "W2598724835"
+    },
+    "authors": [
+      "Stephanie Hui‐Wen Chuah",
+      "Philipp A. Rauschnabel",
+      "Malliga Marimuthu",
+      "Thurasamy Ramayah",
+      "Bang Nguyen"
+    ],
+    "year": 2017,
+    "venue": "Journal of Service Theory and Practice",
+    "abstract": "Purpose The purpose of this paper is to go beyond satisfaction as an indicator of customer loyalty and propose a holistic model of service switching in a mobile internet setting. The model, which reflects both barriers and inducements of switching, is developed based on the “mooring” and “pull” concepts in the migration literature. Design/methodology/approach Focusing on Generation Y mobile internet subscribers, the study analyzed a total of 417 usable questionnaire responses. Partial least squares structural equation modeling was used to test the research model. Findings The results show that first, satisfaction and switching barriers (i.e. a focal firm’s marketing innovation initiatives, switching costs, inertia, and local network effects) are positively related to customer loyalty; second, switching barriers have a stronger influence on customer loyalty compared with satisfaction; third, switching inducements (i.e. competitors’ marketing innovation initiatives, alternative attractiveness, variety-seeking tendencies, and consumers’ susceptibility to social reference group influence) is negatively related to customer loyalty and the relationship is weaker when perceived switching barriers are high. Originality/value This study empirically validates multidimensional scales of switching barriers and inducements from a more nuanced perspective, and specifies them as reflective-formative type II models. This study is among the first to use opposing dimensions to measure switching barriers and its counterpart. Hence, it illustrates how the two contrasting mechanisms can coexist in the minds of mobile internet subscribers.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "metrics": {
+      "citations": 111
+    },
+    "id": "S040",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\" OR \"forces of progress\" OR \"switching costs\") AND (push OR pull OR anxiety OR habit OR inertia) AND (consumer OR customer)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The-Job-to-be-Done",
+    "ids": {
+      "doi": "10.1007/978-3-032-13338-0_16",
+      "openalex": "W7117964875"
+    },
+    "authors": [
+      "Bas Kodden"
+    ],
+    "year": 2026,
+    "venue": "Business guides on the go",
+    "signals": {
+      "openalex_type": "book-chapter"
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S041",
+    "tier": {
+      "tier": "T4",
+      "reason": "book or chapter: expert opinion",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Jobs-to-be-Done Oriented Requirements Engineering: A Method for Defining Job Stories",
+    "ids": {
+      "doi": "10.1007/978-3-319-77243-1_14",
+      "openalex": "W2793799376"
+    },
+    "authors": [
+      "Garm Lucassen",
+      "Maxim van de Keuken",
+      "Fabiano Dalpiaz",
+      "Sjaak Brinkkemper",
+      "Gijs Willem Sloof",
+      "Johan Schlingmann"
+    ],
+    "year": 2018,
+    "venue": "Lecture notes in computer science",
+    "signals": {
+      "openalex_type": "conference-paper"
+    },
+    "open_access_url": "https://dspace.library.uu.nl/handle/1874/368999",
+    "metrics": {
+      "citations": 23
+    },
+    "id": "S042",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: conference-paper)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Using Job Stories and Jobs-to-be-Done in software requirements engineering",
+    "ids": {
+      "openalex": "W2781867081"
+    },
+    "authors": [
+      "Maxim van de Keuken"
+    ],
+    "year": 2017,
+    "venue": "Utrecht University Repository (Utrecht University)",
+    "abstract": "In the field of requirements engineering (RE) for software products, lightweight approaches such as User Stories have gained substantial adoption. While critics highlight the limitations of User Stories, Job Stories are emerging as an alternative that emphasizes situations, motivations and expected outcomes. Building on the broader theory of Jobs-to-be-Done, this new approach has not been studied in research yet. Scientific foundations are lacking for the Job Story artifact and there are no actionable methods for effectively applying Job Stories. Thus, practitioners end up creating their own variant of Job Stories that fail to deliver the promised value of the Jobs-to-be-Done theory. We integrate theories from multiple Job Story authors to create a conceptual model of Job Stories and to construct a generic method for Jobs-to-be-Done Oriented RE. Applying our Job Story Method to an industry case study, we highlight benefits and limitations. Our method aims to bring Job Stories from craft to discipline, and provide systematic means for applying Jobs-to-be-Done Oriented RE in practice and for assessing its effectiveness.",
+    "signals": {
+      "openalex_type": "dissertation"
+    },
+    "open_access_url": "http://dspace.library.uu.nl:8080/handle/1874/357903",
+    "metrics": {
+      "citations": 1
+    },
+    "id": "S043",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: dissertation)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Job-to-Be-Done technique application for the extended analysis of consumer behavior",
+    "ids": {
+      "doi": "10.52957/2221-3260-2026-4-160-173",
+      "openalex": "W7167439120"
+    },
+    "authors": [
+      "Yuliya Zuenkova",
+      "Ekaterina Shabanova"
+    ],
+    "year": 2026,
+    "venue": "Theoretical economics",
+    "abstract": "The paper is devoted to expanding the Jobs-to-be-Done (JTBD) methodology beyond the traditional functional approach, including emotional and social aspects of consumer behavior analysis. The relevance of the expanded JTBD is related to the changing communication environment. The article provides a detailed analysis of the evolution of the concept, describes its limitations, and argues for the need for a more comprehensive analysis of consumer behavior based on the JTBD concept. The article highlights the role of advertising campaigns as a source of empirical data. Based on the cases of advertising campaigns of well-known brands (Snickers, Dove, Apple, Nike), a methodological algorithm is proposed that allows to identify emotional and social “works” performed by products and brands. The work demonstrated that advertising campaigns represent valuable empirical data for identifying hidden needs of customers, as they broadcast significant cultural codes and symbols. The scientific novelty of the work lies in the development and application of the emotional and social JTBD matrix as a practical tool for data systematization. The proposed tool allows for the analysis and operationalization of emotional and social motivations conveyed in advertising messages. The practical significance of the study is that the proposed approach can be used in the strategic planning of advertising campaigns, the development of creative concepts, the management of customer relationships, and the testing of new communication solutions. Its application potential is not only in the B2C, but also in the B2B segment, where emotional and social factors also have a significant impact on decision-making. This opens up new opportunities for marketing and sales, where the focus shifts from product characteristics to creating values that resonate with consumers’ deep-seated needs and identities.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.52957/2221-3260-2026-4-160-173",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S044",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "From automata to algorithms: A jobs-to-be-done approach to AI in journalism",
+    "ids": {
+      "doi": "10.5209/emp.97746",
+      "openalex": "W4402856813"
+    },
+    "authors": [
+      "Alfred Hermida"
+    ],
+    "year": 2024,
+    "venue": "Estudios sobre el Mensaje Periodístico",
+    "abstract": "Esta exploración del impacto de la inteligencia artificial (IA) en el periodismo establece paralelismos con los autómatas del siglo XVIII, rastreando una fascinación histórica por la vida artificial hasta las tecnologías de IA generativa actuales. Se discute cómo la IA está transformando las prácticas periodísticas, desafiando las nociones tradicionales de la profesión. En lugar de adoptar una posición binaria que enfrenta a humanos contra máquinas, se propone un marco de «tareas pendientes» para entender el papel de la IA en el periodismo. Este enfoque destaca cómo la IA puede servir mejor a las necesidades de las comunidades y las organizaciones mediáticas, alejándose de un enfoque centrado en qué tareas periodísticas pueden o no ser reemplazadas por la IA. Se sugiere un futuro híbrido en el que humanos e IA colaboren en el periodismo, con roles y responsabilidades que evolucionan según el trabajo a realizar para la industria, la profesión y el público",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://revistas.ucm.es/index.php/ESMP/article/download/97746/4564456570496",
+    "metrics": {
+      "citations": 10
+    },
+    "id": "S045",
+    "tier": {
+      "tier": "T4",
+      "reason": "An essay on AI in journalism that uses JTBD as a lens (abstract: 'Se discute cómo la IA está transformando las prácticas periodísticas'), with no forces content. Off scope for Q22; S046 is kept instead.",
+      "by": "vetter"
+    },
+    "excluded_reason": "An essay on AI in journalism that uses JTBD as a lens (abstract: 'Se discute cómo la IA está transformando las prácticas periodísticas'), with no forces content. Off scope for Q22; S046 is kept instead.",
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Jobs-to-Be-Done and Journalism Innovation: Making News More Responsive to Community Needs",
+    "ids": {
+      "doi": "10.17645/mac.7578",
+      "openalex": "W4392293675"
+    },
+    "authors": [
+      "Seth C. Lewis",
+      "Alfred Hermida",
+      "Samantha B. Lorenzo"
+    ],
+    "year": 2024,
+    "venue": "Media and Communication",
+    "abstract": "Developing successful innovations in journalism, whether to improve the quality and reach of news or to strengthen business models, remains an elusive problem. The challenge is an existential concern for many news enterprises, particularly for smaller news outlets with limited resources. By and large, media innovation has been driven by never-ending pivots in the search for a killer solution, rather than by long-term strategic thinking. This article argues for a fresh approach to innovation built around the “jobs to be done” (JTBD) hypothesis developed by the late Clayton Christensen and typically used in business studies of innovation. However, attempts to bring the JTBD framework into the news industry have never taken hold, while scholars, too, have largely overlooked the framework in their study of journalism innovation. We argue that the JTBD approach can foster local journalism that is more responsive and relevant to the needs of local communities. It reorients journalism by focusing on identifying and addressing the underserved needs of communities, as understood by the communities themselves. It suggests that a bottom-up approach to appreciating the “jobs” that community members want done offers a model that supports both the editorial and business imperatives of local news organizations.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://doi.org/10.17645/mac.7578",
+    "metrics": {
+      "citations": 20
+    },
+    "id": "S046",
+    "tier": {
+      "tier": "T4",
+      "reason": "Design: conceptual/normative article ('This article argues for a fresh approach'; 'developing a normative conceptualization'), with no data or systematic search. T4; the script's T3 is corrected. Certainty note: opinion, worded as attributed views. Wording: 'Lewis, Hermida and Lorenzo describe JTBD as customers hiring products for jobs and firing those that fail.' Use only as a secondary definition for Q22; the HBR origin should be added and preferred.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A Jobs-to-Be-Done Framework for Mapping Digital Innovation Opportunities in Climate-Smart Agrifood Systems",
+    "ids": {
+      "doi": "10.3390/su18094487",
+      "openalex": "W7160048004"
+    },
+    "authors": [
+      "Lourival Carmo Mônaco Neto",
+      "Allan Wayne Gray"
+    ],
+    "year": 2026,
+    "venue": "Sustainability",
+    "abstract": "The agrifood sector faces well-documented barriers to climate-smart agriculture (CSA) adoption, reflecting systematic difficulty identifying where digital tools address specific stakeholder needs rather than a technology shortage. This paper presents a prescriptive framework for mapping digital innovation opportunities in complex, multi-stakeholder agrifood systems. Grounded in Jobs-to-be-Done (JTBD) theory and structured as a two-dimensional matrix of meta-jobs and value chain segments, the framework was developed through a design science research (DSR) paradigm evaluated on utility, coherence, and actionability. Construction involved a purposive synthesis of three literature streams and iterative refinement through 136 stakeholder engagements within a six-month university-affiliated startup studio cycle. Applied to climate-smart agriculture, the framework produces 54 strategic opportunity areas across nine meta-jobs and six value chain segments. A cross-cutting pattern analysis identifies three structural constraints: agricultural data fragmentation and absence of interoperability standards; inadequate measurement, reporting, and verification infrastructure; and misalignment between financing mechanisms and climate-smart time horizons. The framework equips entrepreneurs and investors with a segment-differentiated opportunity map, supports agribusiness portfolio analysis, and directs policymakers toward three priority areas where coordinated systemic action generates value across the opportunity landscape.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://www.mdpi.com/2071-1050/18/9/4487/pdf?version=1777715034",
+    "metrics": {
+      "citations": 3
+    },
+    "id": "S047",
+    "tier": {
+      "tier": "T3",
+      "reason": "primary research article (OpenAlex type: article)",
+      "by": "heuristic"
+    },
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "BYD DENZA D9 Consumer Analysis Using Jobs To Be Done Method In Jabodetabek",
+    "ids": {
+      "openalex": "W7220052869"
+    },
+    "authors": [
+      "Muhammad Rahman Manaf"
+    ],
+    "year": 2025,
+    "venue": "Proceeding of International Conference on Economics, Technology, Management, Accounting, Education, and Social Science (ICETEA)",
+    "abstract": "Study This intended For know description profile the consumer decides buy and use car electricity with brand BYD Denza D9 in Jabodetabek. Various the benefits offered car electricity compared to manual car indeed show sale car electricity brand This increase compared to with car conventional ber dimensions similar. Behavior purchase until use car electricity in the segment selected consumers use Empathy Map Method through interview For get information through perspective consumer said. Analysis descriptive used through indicators in Empathy Map Method explain that segment This is those who are active, agile and smart in plan cost operational journey with vehicle personal they, time travel, and convenience during usage. Scientific articles This expected can become input For action next for the owners brand vehicle electricity and the government that wants push more Lots use car friendly electricity environment.",
+    "signals": {
+      "openalex_type": "article"
+    },
+    "open_access_url": "https://conference.unita.ac.id/index.php/icetea/article/download/381/266",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S048",
+    "tier": {
+      "tier": "T4",
+      "reason": "Design: qualitative semi-structured interviews with two purposively sampled owners, analysed with an empathy map. This is closest to a case series (T4), and qualitative design needs owner confirmation. Excluded: two informants, garbled abstract, and a weak venue. It adds nothing on Point A mapping beyond describing the empathy-map method, which should come from its origin. Recorded as a gap for Q10.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Design: qualitative semi-structured interviews with two purposively sampled owners, analysed with an empathy map. This is closest to a case series (T4), and qualitative design needs owner confirmation. Excluded: two informants, garbled abstract, and a weak venue. It adds nothing on Point A mapping beyond describing the empathy-map method, which should come from its origin. Recorded as a gap for Q10.",
+    "found_via": [
+      "openalex:(\"jobs to be done\" OR \"jobs-to-be-done\") AND (critique OR criticism OR limitations OR \"theoretical foundations\" OR ambiguity OR \"empirical evidence\")"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Emotional Eating Beyond Obesity: A Transdiagnostic Conceptual Analysis of Phenotyping, Measurement, and Priorities for Clinical Validation",
+    "ids": {
+      "doi": "10.3390/nu18203399",
+      "pmid": "42942970",
+      "pmcid": "PMC13708137"
+    },
+    "authors": [
+      "Vasiliu O",
+      "Mangalagiu AG",
+      "Vasiliu DG",
+      "Petrescu BM"
+    ],
+    "year": 2026,
+    "venue": "Nutrients",
+    "abstract": "Background : The concept of emotional eating (EE) originates in the early psychosomatic accounts of overeating, but its nosological status remains contested more than four decades after it was first scientifically explored. Although neither the DSM-5-TR nor the ICD-11 recognizes EE as a discrete entity, clinically significant presentations of EE are described in the literature and can currently be captured under residual diagnostic categories in the absence of specific criteria. Objective : To examine whether EE is best conceptualized as an independent disorder or a dimensional, transdiagnostic, nutritional-behavioral phenotype, and to identify requirements for its clinical validation. Methods : A conceptual analysis supported by a critical synthesis of the literature focused on phenotypic heterogeneity, nutritional correlates, measurement approaches, diagnostic boundaries, and clinical implications of EE. Results : Negative-affect EE (N-EE) has been linked to changes in food choice, diet quality, processing degree, eating patterns, and potential abdominal adiposity, but these associations do not resolve the contentious question of whether EE is a distinct clinical entity. Eating in response to emotional states has also been linked to depression, emotion dysregulation, dietary restraint, binge eating, body-image concerns, sleep disturbance, and obesity-related outcomes. However, these associations are heterogeneous and do not define a unique disorder. One important asymmetry further complicates classification: N-EE is more consistently associated with psychopathology, while positive EE (P-EE) often occurs in normative social contexts. The proposed framework positions EE as a dimensional, transdiagnostic phenotype and identifies convergent multimethod validity, clinically meaningful thresholds, and discriminant, longitudinal, nutritional, prognostic, and treatment validity beyond established eating and mood disorders as requirements for potential categorical recognition. Conclusions : The literature considered suggests that EE may be usefully approached as a dimensional, transdiagnostic nutritional-behavioral phenotype. This remains a provisional conceptual position rather than an empirically validated classification. Further multimethod and longitudinal research is needed to clarify clinical significance, diagnostic boundaries, and utility before considering independent diagnostic recognition.",
+    "signals": {
+      "pubmed_types": [
+        "other",
+        "Review",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13708137?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S049",
+    "tier": {
+      "tier": "T4",
+      "reason": "A narrative conceptual analysis of emotional-eating nosology (T4). Off scope for pain judgement. Excluded at S1.",
+      "by": "vetter"
+    },
+    "excluded_reason": "A narrative conceptual analysis of emotional-eating nosology (T4). Off scope for pain judgement. Excluded at S1.",
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "A randomised feasibility trial of VR-enhanced cue exposure therapy versus neutral VR exposure for cocaine use disorder, with wearable monitoring and JITA-EMA: Feasibility randomised controlled trial protocol",
+    "ids": {
+      "doi": "10.1371/journal.pone.0358193",
+      "pmid": "42962044",
+      "pmcid": "PMC13722318"
+    },
+    "authors": [
+      "Brobbin E",
+      "Cella M",
+      "Copello A",
+      "Coulton S",
+      "Darvell H",
+      "Di Pietro J",
+      "Drummond C",
+      "Duffy J",
+      "Folarin A",
+      "Glautier S",
+      "Holborn T",
+      "Kiyak C",
+      "Molai J",
+      "Phillips T",
+      "Sankesara H",
+      "Stahl D",
+      "Stewart C",
+      "Valmaggia L",
+      "Williams C",
+      "Deluca P"
+    ],
+    "year": 2026,
+    "venue": "PloS one",
+    "abstract": "Background Cocaine use disorder (CUD) is associated with high rates of relapse, with craving and cue reactivity playing important roles in ongoing use. Cue Exposure Therapy (CET) aims to reduce conditioned responses to drug-related cues through extinction learning, but traditional approaches may be limited by poor ecological validity. Virtual reality-enhanced Cue Exposure Therapy (VR-CET) offers a potentially more immersive and realistic method of delivering cue exposure. Concurrently, advances in wearable physiological monitoring and just-in-time adaptive ecological momentary assessment (JITA-EMA) enable the real-time assessment of craving in everyday life. Objective To assess the feasibility of recruitment, consent, randomisation, blinding, intervention delivery and retention over 8 weeks post-randomisation. Method This is a two-arm, parallel-group, randomised feasibility trial conducted in UK community drug treatment services. Sixty adults receiving treatment will be randomised (1:1) to either VR-CET or an active VR-Relaxation control condition. Both arms will receive six VR sessions over four weeks, alongside continuous physiological monitoring using a wearable device and smartphone-based JITA-EMA for eight weeks. Feasibility outcomes will include recruitment, retention, intervention adherence, wearable wear time, EMA completion, acceptability, and safety. Clinical outcomes will include cocaine use measured by Timeline Follow-Back, cue reactivity assessed through subjective and physiological measures, and participant-confirmed craving episodes captured via wearable-triggered JITA-EMA. Qualitative interviews with participants and service providers will explore intervention acceptability and implementation facilitators, barriers and suggestions. Results Planned start date is July 2026, and enrolment is due to end in April 2027. Data analysis is estimated to be completed by the end of spring 2027. Conclusions To our knowledge, this is the first feasibility RCT of VR-CET for CUD within UK drug treatment services. Results from this trial will help assess the feasibility of integrating VR-CET, continuous physiological monitoring, and real-time craving JITA within CUD treatment. This can be used to inform the design of a future definitive trial and contribute to the development of personalised, technology-enabled approaches to relapse prevention and substance treatment. Trial registration: ISRCTN21409750, https://www.isrctn.com/ISRCTN21409750.",
+    "signals": {
+      "pubmed_types": [
+        "Clinical Trial Protocol",
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13722318?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S050",
+    "tier": {
+      "tier": "T4",
+      "reason": "A trial protocol with no results (registry T4 by script). The underlying design is a planned feasibility RCT, but no findings exist. Off scope (cocaine VR therapy). Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "A trial protocol with no results (registry T4 by script). The underlying design is a planned feasibility RCT, but no findings exist. Off scope (cocaine VR therapy). Excluded.",
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The strategic distraction motive: addiction as attentional regulation under perceived insolubility",
+    "ids": {
+      "doi": "10.3389/fpsyg.2026.1829035",
+      "pmid": "42293943",
+      "pmcid": "PMC13260714"
+    },
+    "authors": [
+      "Alaye FA",
+      "Gelo O",
+      "Unterrainer HF"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in psychology",
+    "abstract": "Contemporary models of addiction provide powerful accounts of reinforcement learning, cue-reactivity, affect regulation, and defensive processes. Yet they remain comparatively underspecified regarding a recurrent clinical phenomenon: the micro-temporal conditions under which attention reorganizes from engagement with activated experience to structured reorganization into addiction-related behavior or discourse, particularly during moments of relational proximity, identity threat, or symbolic strain not reducible to distress magnitude or cue exposure alone. This article proposes the Strategic Distraction Motive (SDM) as a process-level mechanism specifying a within-person transition condition for such shifts. SDM posits that when activated experience is appraised as insoluble, that is, not effectively engageable, articulable, or resolvable within current symbolic, regulatory, or relational capacities, attentional organization reallocates toward a bounded and socially legible addiction-related domain. This reallocation preserves short-term experiential coherence and interpersonal organization while deferring engagement with the precipitating threat. The model advances three discriminant predictions: (1) within individuals, momentary increases in perceived insolubility will prospectively predict addiction-focused attentional pivots above and beyond craving intensity, negative affect, cue exposure, and experiential avoidance; (2) such pivots will exhibit content specificity relative to generic distraction; and (3) addiction-framed pivots will systematically reorganize interpersonal responding. SDM formalizes a temporally ordered sequence linking appraisal, attentional substitution, and relapse clustering, thereby reframing addiction not solely as dysregulation or compulsion, but as context-sensitive attentional governance under constraint. By specifying timing, mechanism, and discriminant tests, SDM aims to increase theoretical precision while remaining empirically tractable and scope-bounded.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13260714?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S051",
+    "tier": {
+      "tier": "T4",
+      "reason": "A theoretical model of addiction with no data, so T4 (the script's T3 is corrected). Off scope. Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "A theoretical model of addiction with no data, so T4 (the script's T3 is corrected). Off scope. Excluded.",
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Substance-related intrusive memories in cocaine use disorder are different from but associated with craving",
+    "ids": {
+      "doi": "10.1111/add.70449",
+      "pmid": "42044882",
+      "pmcid": "PMC13486936"
+    },
+    "authors": [
+      "Zacher A",
+      "Dietiker L",
+      "Häffner V",
+      "Bavato F",
+      "Kleim B",
+      "Quednow BB"
+    ],
+    "year": 2026,
+    "venue": "Addiction (Abingdon, England)",
+    "abstract": "Background and aims Cocaine use disorder (CUD) is a significant global health concern, characterized by persistent craving despite severe consequences. Recent theories highlight maladaptive memory processes - such as intrusive, vivid recollections of past substance use that arise spontaneously in daily life - as key contributors to craving and relapse; however, empirical studies examining such substance-related intrusions in naturalistic contexts remain scarce. This study therefore used ecological momentary assessment (EMA) to investigate the frequency, phenomenology and emotional and behavioural correlates of substance-related memory intrusions in individuals with CUD, and how these relate to craving, cocaine use severity (CUS) and psychotherapy experience. Design A 14-day EMA study captured event-based reports of intrusions, craving and related experiences in participants diagnosed with CUD. Setting The study was conducted in Switzerland in a naturalistic setting, with data collected via individuals' smartphones. Participants N = 43 participants (recruited in Switzerland, 16% female; 18-59 years old, median compliance rate 82.8%) with a current DSM-5 diagnosis of CUD made a total of n = 360 event-based reports that were analysed. Measurements EMA reports included intrusion episode types (pure intrusions, intrusions with subsequent or simultaneous craving or pure craving), intrusion characteristics (vividness, intrusiveness, modalities), craving intensity, episode triggers and cognitive-behavioural, emotional and physiological responses. CUS was assessed based on use quantity, duration and obsessive-compulsive use symptoms. Findings Participants recorded an average of 8.4 episodes (standard deviation = 5.8) across 14 days. Intrusions frequently occurred independently of craving (42.4%) but were statistically significantly associated with greater craving intensity when more vivid (unstandardized regression coefficient b = 0.53, P = 0.002) and intrusive (b = 0.48, P Conclusions Substance-related memory intrusions in people with cocaine use disorder are distinct cognitive-affective events that often occur independently of craving but are closely linked to its intensity, particularly when experienced as vivid and emotionally charged. Targeting these features through behavioural or pharmacological interventions may help mitigate craving-driven distress and impulsive use-related behaviour.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13486936?pdf=render",
+    "metrics": {
+      "citations": 3
+    },
+    "id": "S052",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: a 14-day event-based ecological momentary assessment study (N=43, 360 reports), observational. T3. Certainty note (association claim 'more vivid, intrusive reminders are associated with more intense craving'): risk of bias serious (small sample, self-report). Indirectness very serious: cocaine use disorder is not buyer pain. Final: very low for transfer. Wording: 'More vivid and intrusive reminders may go with stronger urges, but the evidence for everyday problems is very uncertain.' Background only for Q6, as the scope's health-psychology direction requests. It must not back a rule alone.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Joint effects of real-world cue exposure and affective states on momentary alcohol craving in adults with alcohol use disorder",
+    "ids": {
+      "doi": "10.1016/j.dadr.2026.100475",
+      "pmid": "42765107",
+      "pmcid": "PMC13590071"
+    },
+    "authors": [
+      "Aggarwal A",
+      "Monti PM",
+      "Promrat K",
+      "Magill M",
+      "Mellinger JL",
+      "Padovano HT"
+    ],
+    "year": 2026,
+    "venue": "Drug and alcohol dependence reports",
+    "abstract": "Background Alcohol use disorder (AUD) is characterized by high return to drinking rates, often driven by craving. However, little is known about whether momentary mood (or affect) influences alcohol cue-elicited craving in real-world settings. This study examined whether positive and negative affect moderated associations between alcohol-related cues and momentary craving among adults with AUD participating in an alcohol intervention study. Methods Thirty-three adults with AUD completed ecological momentary assessments (EMAs) up to four times daily for 28 days. Assessments measured craving, direct ( in vivo ) exposure to alcohol, being around usual drinking partners, being in usual drinking places, and high-arousal positive affect (PA) and negative affect (NA). Multilevel mixed-effects models adjusted for demographics, intervention phase (1 = post, 0 = pre), AUD severity, and temporal and contextual covariates. Results EMA adherence was high ( Median per-participant = 86.6%). Within-person elevations in in vivo alcohol exposure and being around usual drinking partners were independently associated with greater momentary craving, whereas being in usual drinking places was not. In vivo alcohol exposure was more strongly associated with craving during higher-than-usual PA ( β = 0.08, p = .032), whereas being in usual drinking places was more strongly associated with craving during higher-than-usual NA ( β = 0.06, p = .036 ), adjusting for intervention phase (which was associated with lower craving). Conclusions Findings indicate the potential of personalized just-in-time adaptive interventions tailored to high-risk, momentary cue-affect contexts in AUD, beyond low-frequency clinician-delivered feedback that may reduce average craving but not fully address real-time risk.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13590071?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S053",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: EMA up to four times daily for 28 days (n=33) inside an intervention study, analysed observationally with multilevel models. T3. Certainty note (association claim 'exposure to cues is associated with higher momentary urge, moderated by affect'): risk of bias serious (n=33, intervention context). Indirectness very serious (alcohol use disorder). Final: very low for transfer. Wording: 'Everyday exposure to reminders may raise momentary urges, but the evidence for buyer problems is very uncertain.' Background only for Q6.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Ketamine, an interoceptive associative agent? Evidence from ketamine-assisted Mindfulness-Oriented Recovery Enhancement for opioid use disorder",
+    "ids": {
+      "doi": "10.1177/02698811261495546",
+      "pmid": "42989695"
+    },
+    "authors": [
+      "Lewis BR",
+      "Garland EL"
+    ],
+    "year": 2026,
+    "venue": "Journal of psychopharmacology (Oxford, England)",
+    "abstract": "Background Relapse in opioid use disorder (OUD) remains common despite pharmacotherapy. Altered interoceptive processing may contribute to addiction, and ketamine-induced changes in salience and insula-related networks may facilitate mindfulness-based interoceptive learning. Aims This secondary analysis examined whether ketamine-assisted psychotherapy (KAP) added to Mindfulness-Oriented Recovery Enhancement (MORE) improved interoceptive awareness and whether these changes mediated reductions in opioid craving. Methods Sixty-eight adults with OUD receiving buprenorphine were randomized to 8 weeks of MORE with or without KAP. Assignment was unblinded, and outcomes were self-reported. Interoception was assessed using ecological momentary assessment (EMA) of body awareness and Multidimensional Assessment of Interoceptive Awareness (MAIA) subscales. Posttreatment EMA data were available for 18 MORE + KAP and 15 MORE participants. Mixed-effects models and path analysis were conducted. Results Piecewise modeling showed a greater increase in EMA-assessed body awareness salience in MORE + KAP during days 1-35, spanning the pre-dosing and first-ketamine-dose period ( B = 0.039, standard error (SE) = 0.005, p B = -0.035, SE = 0.008, p B = -11.27, 95% bootstrap confidence interval (CI) [-25.50, -0.25], p = 0.044; κ 2 = 0.378). Conclusions Adjunctive ketamine was associated with rapid, sustained increases in body awareness salience. Improvements in interoceptive regulatory capacity mediated reduced opioid craving, supporting interoception as a potential mechanism and treatment target in ketamine-augmented mindfulness interventions for OUD. Clinicaltrials gov:NCT04892251.",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S054",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Repeated prefrontal transcranial direct current stimulation improves behavioral regulation and modulates resting-state EEG microstate dynamics in young adults with problematic smartphone use: a randomized sham-controlled longitudinal study",
+    "ids": {
+      "doi": "10.3389/fpsyt.2026.1928163",
+      "pmid": "42973820",
+      "pmcid": "PMC13725176"
+    },
+    "authors": [
+      "Chen J",
+      "Cheng J",
+      "Teng J",
+      "Liu H",
+      "Yang B",
+      "Zhu Y",
+      "Zhang E",
+      "Cheng F",
+      "Zeng Y"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in psychiatry",
+    "abstract": "Background Problematic smartphone use (PSU) has emerged as an increasingly prevalent digital behavioral addiction among young adults and is associated with impaired executive control, excessive craving, and altered large-scale brain network organization. Although transcranial direct current stimulation (tDCS) has demonstrated therapeutic potential for addictive disorders, its neurophysiological mechanisms in PSU remain insufficiently understood. This study investigated whether repeated prefrontal tDCS improves behavioral outcomes and reorganizes resting-state electroencephalographic (EEG) microstate dynamics in young adults with PSU. Methods Eighty participants meeting validated criteria for PSU were randomly assigned to receive active (n = 40) or sham (n = 40) tDCS. Active stimulation (2.0 mA, 20 min/session, three sessions/week for 12 weeks) targeted the left dorsolateral prefrontal cortex. Behavioral outcomes included objectively recorded smartphone use, Smartphone Addiction Scale-Short Version scores, ecological momentary assessment craving, and work and social functioning. Resting-state EEG was recorded under eyes-closed and eyes-open conditions before and after intervention. Canonical EEG microstate temporal characteristics were analyzed using mixed repeated-measures analysis with false discovery rate correction. Results Compared with sham stimulation, active tDCS significantly reduced objectively measured smartphone use, craving intensity, and functional impairment while improving behavioral regulation. Neurophysiologically, active stimulation selectively reorganized resting-state brain dynamics. During eyes-closed recording, microstate C occurrence decreased whereas microstate D occurrence increased significantly. During eyes-open recording, both the occurrence and coverage of microstate B increased following active stimulation. No significant changes were observed in global explained variance, suggesting that repeated tDCS primarily modified the temporal organization rather than the spatial configuration of resting-state brain activity. Conclusions Repeated prefrontal tDCS produced concurrent behavioral improvement and selective reorganization of resting-state EEG microstate dynamics in young adults with PSU. These findings provide preliminary evidence that repeated prefrontal tDCS is associated with concurrent behavioral changes and alterations in resting-state EEG microstate dynamics in young adults with PSU. Further confirmatory studies are needed to determine the clinical and mechanistic significance of these neurophysiological changes.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13725176?pdf=render",
+    "metrics": {
+      "citations": 0
+    },
+    "id": "S055",
+    "tier": {
+      "tier": "T2",
+      "reason": "A randomised sham-controlled tDCS trial ('randomly assigned in a 1:1 ratio'), so T2 by design. Off scope (brain stimulation for smartphone overuse). Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "A randomised sham-controlled tDCS trial ('randomly assigned in a 1:1 ratio'), so T2 by design. Off scope (brain stimulation for smartphone overuse). Excluded.",
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Proximal Effects of a Transdiagnostic, Ecological Momentary Intervention for Enhancing Resilience in Help-Seeking Young People (EMIcompass): Findings From a Secondary Analysis of an Exploratory Randomized Controlled Trial",
+    "ids": {
+      "doi": "10.2196/77150",
+      "pmid": "42691341",
+      "pmcid": "PMC13543658"
+    },
+    "authors": [
+      "Gugel J",
+      "Rauschenberg C",
+      "Paetzold Jaehme I",
+      "Schick A",
+      "Wierzba E",
+      "Hirjak D",
+      "Boehnke JR",
+      "Boecking B",
+      "Reininghaus U"
+    ],
+    "year": 2026,
+    "venue": "Journal of medical Internet research",
+    "abstract": "Background Ecological momentary interventions (EMIs) offer a promising strategy for targeting putative mechanisms of mental health problems by delivering real-time, tailored intervention components that adapt to person, moment, and context based on data collected using ecological momentary assessment (EMA). However, most research to date focuses on effects on distal outcomes, at the person level, whereas exploration of processes at the microlevel, that is, proximal effects of EMI components on putative momentary mechanisms and outcomes, remains very limited. Objective This study aimed to explore the proximal effects of completing EMI components on momentary mental health mechanisms and outcomes (ie, negative affect, stress, and stress reactivity) at the subsequent EMA among youths with early mental health problems. Methods EMIcompass is a novel, transdiagnostic, hybrid, compassion-focused EMI for prevention and early intervention of severe mental health conditions in help-seeking youths. Data for our secondary analysis were derived from the experimental condition of the EMIcompass exploratory randomized controlled trial, in which youths aged 14-25 years with early mental health problems were randomly allocated to the EMIcompass intervention+treatment as usual (experimental condition) or treatment as usual only (control condition). We used self-reported within-subject EMA data collected as part of the EMIcompass intervention in the experimental condition, in which participants were offered EMI tasks and voluntarily decided whether or not to complete them. Results Data on proximal effects of EMI interactive task completion on negative affect, stress, and stress reactivity at the subsequent EMA were available in a small subsample of 37 participants. The effect sizes of within-subject proximal effects on momentary negative affect (β=-0.07, 95% CI -0.18 to 0.04; t 472.52 =-1.21; d -type=-0.12), stress (β=-0.12, 95% CI -0.31 to 0.06; t 467.81 =-1.31; d -type=-0.14), and stress reactivity (β=-0.04, 95% CI -0.15 to 0.06; t 464.70 =-0.78; d -type=-0.05) were small to moderate and, at the within-subject level, clinically meaningful, but 95% CIs included 0; hence, these effects were not statistically distinguishable from 0 in this small subsample. Moreover, effect sizes of cumulative training frequency on momentary negative affect, stress, and stress reactivity were very small, and 95% CIs included 0 in the small subsample of 37. Effect sizes for proximal effects for individual task types were small ( d -type=-0.12 to 0.16), but 95% CIs included, again, 0 in an even smaller subsample of 27 participants. Conclusions This secondary analysis implemented a novel approach to advancing our understanding of proximal effects within an EMI framework. While our findings illustrate the feasibility of investigating microlevel processes within an EMI framework, they remain equivocal with regard to proximal effects, due to limited power in this small sample. Further research with larger samples and appropriate study designs, such as microrandomized or N-of-1 designs, is needed to clarify how EMI components impact momentary mental health mechanisms and outcomes.",
+    "signals": {
+      "pubmed_types": [
+        "research-article",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    },
+    "open_access_url": "https://europepmc.org/articles/PMC13543658?pdf=render",
+    "metrics": {
+      "citations": 2
+    },
+    "id": "S056",
+    "tier": {
+      "tier": "T3",
+      "reason": "A secondary within-person analysis inside one RCT arm. The methods state that task completion 'was not randomized', so the claims are observational (T3, not the script's T2). Off scope. Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "A secondary within-person analysis inside one RCT arm. The methods state that task completion 'was not randomized', so the claims are observational (T3, not the script's T2). Off scope. Excluded.",
+    "found_via": [
+      "europepmc:(\"experience sampling\" OR \"ecological momentary assessment\") AND (distress OR craving OR \"negative affect\") AND (frequency OR salience OR escalation)"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "The influence of psychosocial factors in veteran adjustment to civilian life",
+    "ids": {
+      "doi": "10.1002/cpp.2182",
+      "pmid": "29575290"
+    },
+    "authors": [
+      "Bowes MA",
+      "Ferreira N",
+      "Henderson M"
+    ],
+    "year": 2018,
+    "venue": "Clinical psychology & psychotherapy",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S057",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Understanding mental health help-seeking and stigma among Hungarian adults: A network perspective",
+    "ids": {
+      "doi": "10.1192/j.eurpsy.2024.1772",
+      "pmid": "39297225",
+      "pmcid": "PMC11457119"
+    },
+    "authors": [
+      "Swisher VS",
+      "Őri D",
+      "Rihmer Z",
+      "Wernigg R"
+    ],
+    "year": 2024,
+    "venue": "European psychiatry : the journal of the Association of European Psychiatrists",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S058",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: cross-sectional survey of 345 primary-care patients ('recruited from nine primary care offices', self-report measures) with network analysis. T3. Certainty note (association claim 'experiential avoidance and public stigma are associated, and stigma is associated with less positive attitudes to seeking help'): the observational start suits an association claim. Risk of bias serious (convenience sample, self-report). Indirectness serious (mental-health help, not product purchase). Final: low. Wording: 'Stigma may go with less willingness to seek help.' Supports Q13 (hidden or shamed pain).",
+      "by": "vetter"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Seeking help despite the stigma: Experiential avoidance as a moderated mediator",
+    "ids": {
+      "doi": "10.1037/cou0000365",
+      "pmid": "31343214"
+    },
+    "authors": [
+      "Brenner RE",
+      "Cornish MA",
+      "Heath PJ",
+      "Lannin DG",
+      "Losby MM"
+    ],
+    "year": 2020,
+    "venue": "Journal of counseling psychology",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S059",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Mental Health Literacy Reduces the Impact of Internalized Stigma on Older Adults' Attitudes and Intentions to Seek Mental Health Services",
+    "ids": {
+      "doi": "10.1080/07317115.2024.2408762",
+      "pmid": "39344037"
+    },
+    "authors": [
+      "Mackenzie CS",
+      "Krook MA",
+      "Murphy DJ",
+      "Rapaport LE"
+    ],
+    "year": 2024,
+    "venue": "Clinical gerontologist",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S060",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: cross-sectional secondary analysis of an online national survey ('conditional-process analysis of cross-sectional, secondary data from 350 distressed OA'). T3. Certainty note (association claim 'internalised stigma is associated with lower willingness to seek help, more so with low mental-health literacy'): risk of bias serious (online panel, quality exclusions). Indirectness serious (older adults, mental-health services). Final: low. Wording: 'Self-stigma may reduce willingness to seek help.' Q13 background. Word as preliminary until checked against the published version.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Motivators for help-seeking among people with opioid use disorder: An interpretative phenomenological analysis",
+    "ids": {
+      "doi": "10.1016/j.josat.2026.210050",
+      "pmid": "42276322"
+    },
+    "authors": [
+      "Jones M",
+      "Guirguis A"
+    ],
+    "year": 2026,
+    "venue": "Journal of substance use and addiction treatment",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S061",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Men's Intentions to Recommend Professional Help-Seeking to Their Partners in the Postpartum Period: the Direct and Indirect Effects of Gender-Role Conflict",
+    "ids": {
+      "doi": "10.3390/ijerph16204002",
+      "pmid": "31635045",
+      "pmcid": "PMC6843949"
+    },
+    "authors": [
+      "Luís C",
+      "Canavarro MC",
+      "Fonseca A"
+    ],
+    "year": 2019,
+    "venue": "International journal of environmental research and public health",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S062",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: cross-sectional survey of 214 men ('A cross-sectional study included 214 adult men'). T3. Excluded: its question is men's intention to recommend help to a postpartum partner, two steps removed from Q13. It adds nothing beyond S058, S060 and S064.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Design: cross-sectional survey of 214 men ('A cross-sectional study included 214 adult men'). T3. Excluded: its question is men's intention to recommend help to a postpartum partner, two steps removed from Q13. It adds nothing beyond S058, S060 and S064.",
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "From shielded stress to shared support: A sequential, mixed-methods study on informal help-seeking behavior in health professions education",
+    "ids": {
+      "doi": "10.1080/0142159x.2026.2663870",
+      "pmid": "42153275"
+    },
+    "authors": [
+      "Smeets AGJM",
+      "van Ede AE",
+      "van Gurp PJ"
+    ],
+    "year": 2026,
+    "venue": "Medical teacher",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S063",
+    "tier": {
+      "tier": "T3",
+      "reason": "PubMed publication type: Journal Article (no design type)",
+      "by": "pubmed"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Development of a psychosocial-clinical nomogram to predict delayed medical help-seeking in women with stress urinary incontinence: a retrospective cohort study",
+    "ids": {
+      "doi": "10.3389/fmed.2025.1691244",
+      "pmid": "41312471",
+      "pmcid": "PMC12647021"
+    },
+    "authors": [
+      "Luo X",
+      "Zhong Y",
+      "Ai D",
+      "Yin G",
+      "Mo L"
+    ],
+    "year": 2025,
+    "venue": "Frontiers in medicine",
+    "signals": {
+      "pubmed_types": [
+        "Journal Article"
+      ]
+    },
+    "id": "S064",
+    "tier": {
+      "tier": "T3",
+      "reason": "Design: retrospective cohort from electronic health records ('In this retrospective cohort study, we analyzed electronic health records of 1,400 adult women'). T3. Certainty note (association claim 'perceived shame, aOR 1.47, and social avoidance, aOR 1.66, are associated with delaying care >6 months; 58% delayed'): risk of bias serious (single centre, stepwise selection, internal validation only). Indirectness serious (a health condition, not product buying). Final: low. Wording: 'Shame and social avoidance may go with people delaying help for a health problem, even as symptoms persist.' Supports Q13 and gives background for Q8/Q11 (avoidance).",
+      "by": "vetter"
+    },
+    "found_via": [
+      "pubmed:(\"experiential avoidance\"[tiab] OR \"avoidance behavior\"[tiab] OR \"Avoidance Learning\"[MeSH]) AND (shame[tiab] OR stigma[tiab] OR \"self-concept\"[tiab] OR \"identity threat\"[tiab]) AND (\"help-seeking\"[tiab] OR \"help seeking behavior\"[MeSH])"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)",
+    "ids": {
+      "youtube": "xQV7HVyAJjc",
+      "url": "https://www.youtube.com/watch?v=xQV7HVyAJjc"
+    },
+    "authors": [
+      "Lenny's Podcast"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "abstract": "Bob Moesta is the co-creator of the Jobs To Be Done (JTBD) framework, a close collaborator of Clay Christensen, and CEO and founder of The Re-Wired Group. He has helped launch more than 3,500 new products, services, and businesses and built and sold several startups himself. He is also a fellow at the Clayton Christensen Institute and a guest lecturer at the Harvard Business School, MIT Sloan School of Entrepreneurship, and Northwestern University’s Kellogg School of Management. In this episode, we discuss:\n• What Snickers and Milky Way can teach us about JTBD\n• The various flavors of the JTBD framework\n• Best practices for implementing the framework\n• Advice on conducting interviews for B2B vs. B2C customers\n• Common mistakes people make when implementing JTBD\n• When not to use it\n\n—\n\nBrought to you by Sidebar—Catalyze your career with a Personal Board of Directors: https://www.sidebar.com/?utm_source=lennys&utm_medium=newsletter&utm_campaign=waitlist_launch | Merge—A single API to add hundreds of integrations into your app: https://merge.dev/sponsorships/lennys-podcast?utm_campaign=Lennys_Podcast | Eppo—Run reliable, impactful experiments: https://www.geteppo.com/\n\nFind the transcript at: https://www.lennysnewsletter.com/p/the-ultimate-guide-to-jtbd-bob-moesta\n\nWhere to find Bob Moesta:\n• Twitter/X: https://twitter.com/bmoesta\n• LinkedIn: https://www.linkedin.com/in/bobmoesta/\n• Website: http://www.therewiredgroup.com/\n• Podcast: https://pca.st/gg6goo1n\n\nWhere to find Lenny:\n• Newsletter: https://www.lennysnewsletter.com\n• Twitter/X: https://twitter.com/lennysan\n• LinkedIn: https://www.linkedin.com/in/lennyrachitsky/\n\nIn this episode, we cover:\n(00:00) Bob’s background\n(04:04) What is the Jobs To Be Done framework\n(07:29) Struggling moments and demand\n(11:14) Reducing friction in the sales process\n(14:46) How Autobooks improved their buying process and 4x’ed conversion\n(16:52) The six phases of the buying process\n(18:30) The JTBD interview process\n(21:55) How Bob’s TBI affected his reading/writing \n(22:02) Why people switch companies \n(27:18) JTBD interviewing\n(30:07) Discussion guides\n(32:48) The danger of looking at the customer through the product\n(33:53) First steps in applying the JTBD framework\n(36:25) Signs people are ready for a change\n(37:43) Bob’s “layers of language”\n(40:15) Examples of companies with broad adoption of JTBD\n(43:59) The different flavors of JTBD\n(48:19) Bob’s work with Clay Christensen on JTBD theory\n(51:05) When not to use JTBD\n(53:40) Common misconceptions about the framework\n(55:55) What compelled Bob to spend so much of his life on JTBD\n(58:07) Takeaways\n(59:07) Lightning round\n\nReferenced:\n• Jason Fried on LinkedIn: https://www.linkedin.com/in/jason-fried/\n• Des Traynor on LinkedIn: https://www.linkedin.com/in/destraynor\n• Southern New Hampshire University: https://degrees.snhu.edu/\n• Paul LeBlanc on LinkedIn: https://www.linkedin.com/in/paul-j-leblanc-6a17749/\n• Demand-Side Sales 101: Stop Selling and Help Your Customers Make Progress: https://www.amazon.com/Demand-Side-Sales-101-Customers-Progress/dp/1544509987\n• Autobooks: https://www.autobooks.co/\n• Intercom: https://www.intercom.com/\n• Zendesk: https://www.zendesk.com/\n• HubSpot: https://www.hubspot.com/\n• The Kellogg School of Management at Northwestern University: https://www.kellogg.northwestern.edu/\n• Y Combinator: https://www.ycombinator.com/\n• Michael Horn on LinkedIn: https://www.linkedin.com/in/michaelbhorn/\n• Ethan Bernstein on LinkedIn: https://www.linkedin.com/in/ethanbernstein/\n• Never Split the Difference: Negotiating as If Your Life Depended on It: https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/0062407805\n• William Edwards Deming on Wikipedia: https://en.wikipedia.org/wiki/W._Edwards_Deming\n• Basecamp: https://basecamp.com/\n• Sriram and Aarthi on Lenny’s Podcast: https://www.lennyspodcast.com/hot-takes-and-techno-optimism-from-techs-top-power-couple-sriram-and-aarthi/\n• Genichi Taguchi: https://www.qualitygurus.com/genichi-taguchi/\n• Tony Ulwick on LinkedIn: https://www.linkedin.com/in/tonyulwick/\n• The Clayton Christensen Institute on LinkedIn: https://www.linkedin.com/company/clayton-christensen-institute/\n• Shape Up: https://basecamp.com/shapeup\n• The End of Average: Unlocking Our Potential by Embracing What Makes Us Different: https://www.amazon.com/End-Average-Unlocking-Potential-Embracing/dp/0062358375\n• The Big Bang Theory on TBS: https://www.tbs.com/shows/the-big-bang-theory/watch-now\n• Oppenheimer: https://www.oppenheimermovie.com/\n• Kyota massage chairs at Costco: https://www.costco.com/massage-chairs-cushions.html?brand=Kyota&refine=%7C%7CBrand_attr-Kyota\n• Paul Adams on LinkedIn: https://www.linkedin.com/in/pauladams/\n• Matt Hodges on LinkedIn: https://www.linkedin.com/in/mattnhodges/\n\nProduction and marketing by https://penname.co/. For inquiries about sponsoring the podcast, email podcast@lennyrachitsky.com.",
+    "signals": {},
+    "metrics": {
+      "views": 85748,
+      "likes": 1768,
+      "comments": 78
+    },
+    "id": "S065",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:Bob Moesta Jobs to be Done switch interview demonstration struggling moment"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Uncovering Jobs to Be Done",
+    "ids": {
+      "youtube": "lBboGeGw1jo",
+      "url": "https://www.youtube.com/watch?v=lBboGeGw1jo"
+    },
+    "authors": [
+      "The Time Of Our Lives"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "**Uncovering the Jobs to Be Done | Bob Moesta & Chris Spiek**\n\n**\"Customers lie. Sad but true.\"** Most customers don’t actually know—or won’t admit—what they truly want from a product. In this practical and actionable session from the **Business of Software Conference**, innovation experts **Bob Moesta** (co-founder of the ReWired Group) and **Chris Spiek** demonstrate how to look past what customers say and unearth deep insights into their real motivations using the **Jobs to Be Done (JTBD) framework**.\n\nAs Bob Moesta explains, **\"the struggling moment is the seed of innovation.\"** When you understand the specific progress a customer is trying to make, you can stop focusing on mere features and start designing for the **outcome** they desire. As the famous adage goes: **\"People don’t want to buy the drill... they want the hole.\"**\n\n**In this video, you will learn:**\n*   **The Forces Diagram:** Understand the four forces acting on a customer when they switch products: the **Push** of the current situation, the **Pull** of a new solution, the **Anxiety** of the unknown, and the **Habit** of the present.\n*   **The JTBD Timeline:** Follow the customer journey from the \"First Thought\" through \"Passive Looking\" and \"Active Investing\" to the final \"Deciding\" and \"Consuming\" phases.\n*   **The Kano Model of Quality:** Learn the difference between **expected quality** (the basics), **performance**, and **excitement attributes** that truly delight customers.\n*   **Context vs. Content:** Why the situation a customer is in often provides more value and meaning than the product itself.\n\nThe session includes a **live \"Jobs to Be Done\" interview**, where Bob and Chris deconstruct a real-life car purchase to reveal the hidden \"causality\" and decision-making patterns that drive consumer behavior.\n\n**About the Speakers:**\n**Bob Moesta** is a principal architect of the JTBD theory and has helped launch over 3,500 products. He is a guest lecturer at Harvard Business School and MIT. **Chris Spiek** is a veteran of the software development space and co-founder of The ReWired Group, dedicated to understanding how and why people buy.\n\n#JobsToBeDone #JTBD #ProductInnovation #CustomerInsights #MarketingStrategy #BusinessOfSoftware #BobMoesta #ChrisSpiek #SaaS #ProductDevelopment #CustomerMotivation #InnovationFramework\n\n***\n\n**Analogy for Understanding JTBD:**\nThink of your product not as a physical object, but as a **job candidate**. Customers aren't just \"buying\" your software; they are **\"hiring\"** it to do a specific job in their lives to help them make progress. If the product doesn't perform the job well, or if a better candidate (competitor) comes along that reduces their anxiety, they will **\"fire\"** your product and hire something else.",
+    "signals": {},
+    "metrics": {
+      "views": 59,
+      "likes": 1,
+      "comments": 0
+    },
+    "id": "S066",
+    "tier": {
+      "tier": "T5",
+      "reason": "Second-hand re-telling by an anonymous channel. The expert origin voice is in the pack (S067), as is S093's book excerpt. Two pages repeating one origin are one voice (R6). Excluded in favour of the origin.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Second-hand re-telling by an anonymous channel. The expert origin voice is in the pack (S067), as is S093's book excerpt. Two pages repeating one origin are one voice (R6). Excluded in favour of the origin.",
+    "found_via": [
+      "youtube:Bob Moesta Jobs to be Done switch interview demonstration struggling moment",
+      "yt-dlp:lBboGeGw1jo"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Customer interviews: Casper's real competitor was a sleep pill. Sales jumped 37%.",
+    "ids": {
+      "youtube": "FFGelEQ8PQw",
+      "url": "https://www.youtube.com/watch?v=FFGelEQ8PQw"
+    },
+    "authors": [
+      "SaaS Club"
+    ],
+    "year": 2024,
+    "venue": "YouTube",
+    "abstract": "Casper thought they were competing against other mattress brands. They were wrong. Their real competitor was Zquil.\n\nBob Moesta is the co-creator of the Jobs to be Done framework with Clayton Christensen. In 40 years, he's helped 3,500+ companies bring products to market. He studied intelligence interrogation techniques because customers kept lying to themselves about why they bought things.\n\nIn this episode, Bob breaks down exactly how to run Jobs to be Done interviews - and why just 10 conversations reveal more about your market than surveying hundreds. You'll hear how Basecamp avoided a 9-month calendar build with a 6-week fix, how InVideo abandoned the wrong customer segment and hit $25M in six months, and how Bob sold 22% more condos by including free moving services instead of improving the condos themselves.\n\nStay for 42:15 where Bob reveals how one ad targeting the right \"struggling moment\" boosted Casper's sales 37%.\n\n:key: KEY LESSONS\n:dart: Just 10 deep customer interviews reveal 3-5 buying patterns that cover 90% of your market - broad surveys of hundreds stay at the surface where answers like \"make it easy\" have zero actionable meaning (33 words)\n:hammer_and_wrench: Dig past feature requests to find the real job - Basecamp customers demanded a calendar but only needed to see available time slots, turning a 9-month build into a 6-week fix (31 words)\n:chart_with_downwards_trend: Your real competitor is rarely who you think - Casper's Jobs to be Done research revealed Zquil was the biggest threat, not other mattress companies, and one repositioned ad boosted sales 37% (32 words)\n:closed_lock_with_key: Reduce anxiety to unlock stalled deals - Bob Moesta increased condo sales 22% by offering free moving services and storage, not by improving the condos themselves (27 words)\n:rocket: Focus on one job to accelerate growth - InVideo spent 3 years stuck serving beginners and experts, abandoned experts, simplified for beginners, and hit $25M in six months (29 words)\n\n:stopwatch: TIMESTAMPS\n00:00 Introduction\n02:03 What The Re-Wired Group does\n02:59 Understanding Jobs to be Done for SaaS founders\n03:55 Why customers lie about buying decisions\n06:43 The \"build it and they will come\" lie\n09:21 How Basecamp avoided building a full calendar\n12:50 The elements of a Job to be Done\n16:10 What triggers customers to finally switch\n17:27 How to structure a JTBD customer interview\n21:13 The four forces of progress\n25:51 Why 10 interviews beat surveying hundreds\n28:58 Three layers of customer language\n31:23 Applying JTBD without customers - Facebook Marketplace\n35:40 How customers eliminate rather than choose\n40:07 How JTBD insights transform marketing and sales\n42:15 The buying timeline and why demos fail\n44:47 Aligning marketing, sales, and customer success\n47:17 One actionable step founders can take today\n48:40 Bob Moesta's new book Job Moves\n51:05 Wrap up and where to find Bob\n\n:headphones: Full Show Notes: https://saasclub.io/423\n:love_letter: Get weekly 5-minute SaaS insights: https://saasclub.io/email\n\n#SaaS #JobsToBeDone #CustomerResearch #ProductMarketFit #SaaSGrowth",
+    "signals": {},
+    "metrics": {
+      "views": 3011,
+      "likes": 82,
+      "comments": 3
+    },
+    "id": "S067",
+    "tier": {
+      "tier": "T4",
+      "reason": "Design: practitioner interview, T4. Certainty note: opinion, so attributed views. Wording: 'Moesta recommends locating the struggling moment and the four forces through interviews about past purchases.' The numeric case outcomes are illustration only. Credible as the originator of the method under discussion (Q1, Q9, Q19, Q22).",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Bob Moesta Jobs to be Done switch interview demonstration struggling moment",
+      "yt-dlp:FFGelEQ8PQw"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Clay Christensen: The Jobs to be Done Theory",
+    "ids": {
+      "youtube": "Stc0beAxavY",
+      "url": "https://www.youtube.com/watch?v=Stc0beAxavY"
+    },
+    "authors": [
+      "HubSpot Marketing"
+    ],
+    "year": 2019,
+    "venue": "YouTube",
+    "abstract": "Ready to maximize your presence in the market by understanding your prospects' Jobs To Be Done? Watch the full lesson: https://clickhubspot.com/rpy\n\nWhat is the \"Job\" of a McDonald's milkshake? That's what Harvard Business School professor and disruptive innovation expert Clayton Christensen asked when McDonald's approached him looking to innovate on their milkshake product line. By uncovering the Jobs to be done by a McDonald's milkshake, they realized that the market for milkshakes was actually seven times larger than they had thought.\n\n📔 Grow Your Career and Business with HubSpot Academy: https://clickhubspot.com/Popular-Courses\n\n📔 Favorite Free Certification Courses:\n\n• Social Media Marketing Course: \nhttps://clickhubspot.com/Social-Media-Certification\n• SEO Training Course: \nhttps://clickhubspot.com/SEO-Training-Course\n• Inbound Course:\nhttps://clickhubspot.com/Inbound-Certification\n• Inbound Marketing Course: \nhttps://clickhubspot.com/Inbound-Marketing-Certification\n• Email Marketing Course: \nhttps://clickhubspot.com/Email-Marketing-Certification\n• Inbound Sales Course: \nhttps://clickhubspot.com/Inbound-Sales-Certification\n• Taking your Business Online Course: \nhttps://clickhubspot.com/Business-Online\n\n\nAbout HubSpot: \nHubSpot is a leading growth platform with thousands of customers around the world. Comprised of a Marketing Hub, Sales Hub, Service Hub, and a powerful free CRM, HubSpot gives companies the tools they need to grow better.\n\nHubSpot Academy is a worldwide leader in free online training for inbound marketing, sales, and customer service professionals. We specialize in comprehensive certifications, singular topic courses, and bite-sized lessons for professionals looking to grow their career and business.\n\n#hubspot #ClayChristensen #jobstobedone",
+    "signals": {},
+    "metrics": {
+      "views": 434213,
+      "likes": 5543,
+      "comments": 108
+    },
+    "id": "S068",
+    "tier": {
+      "tier": "T4",
+      "reason": "Design: expert lecture, T4. Opinion and anecdote (the McDonald's milkshake case, no data shown). Wording: 'Christensen argues that customers hire products to get a job done.' Include for Q22. Counts as one voice with S069/S070.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Clayton Christensen milkshake jobs to be done lecture",
+      "yt-dlp:Stc0beAxavY"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Understanding the Job",
+    "ids": {
+      "youtube": "sfGtw2C95Ms",
+      "url": "https://www.youtube.com/watch?v=sfGtw2C95Ms"
+    },
+    "authors": [
+      "Edward Capaldi"
+    ],
+    "year": 2016,
+    "venue": "YouTube",
+    "abstract": "From the master himself and you can see this in its full glory and many more of the series at http://phoenix.edu/lectures \n\nUnderstanding a product¹s actual job makes improving the product easier. Clayton Christensen, professor at Harvard Business School talks about the job to be done.",
+    "signals": {},
+    "metrics": {
+      "views": 508691,
+      "likes": 3794,
+      "comments": 90
+    },
+    "id": "S069",
+    "tier": {
+      "tier": "T4",
+      "reason": "Expert lecture, T4. Kept as the English copy of the Phoenix lecture; S071 is excluded as a duplicate. Wording: attributed to Christensen. One voice with S068/S070 for Q22.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Clayton Christensen milkshake jobs to be done lecture",
+      "yt-dlp:sfGtw2C95Ms"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "9 - Clayton Christensen Polytechnique 24 Juin 2013 - increasing sales of milkshakes",
+    "ids": {
+      "youtube": "flKcN2x50rw",
+      "url": "https://www.youtube.com/watch?v=flKcN2x50rw"
+    },
+    "authors": [
+      "Polytechnique - Cycle Innovation et Société"
+    ],
+    "year": 2013,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 63126,
+      "likes": 535,
+      "comments": 9
+    },
+    "id": "S070",
+    "tier": {
+      "tier": "T4",
+      "reason": "Expert lecture, T4, institutional upload. Opinion and anecdote; word claims as Christensen's view. Q22. Counts as one voice with S068/S069.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Clayton Christensen milkshake jobs to be done lecture",
+      "yt-dlp:flKcN2x50rw"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Clayton Christensen on job to be done",
+    "ids": {
+      "youtube": "kGuSM3yUxik",
+      "url": "https://www.youtube.com/watch?v=kGuSM3yUxik"
+    },
+    "authors": [
+      "Renato Nobre"
+    ],
+    "year": 2012,
+    "venue": "YouTube",
+    "abstract": "Tradução por http://bmgenbrasil.com\nVídeo original: https://www.phoenix.edu/lectures/clayton-christensen/milkshakes-understanding-the-job.html",
+    "signals": {},
+    "metrics": {
+      "views": 106983,
+      "likes": 1686,
+      "comments": 0
+    },
+    "id": "S071",
+    "tier": {
+      "tier": "T4",
+      "reason": "Duplicate of S069 (the same lecture). Two copies of one origin are one voice (R6). Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Duplicate of S069 (the same lecture). Two copies of one origin are one voice (R6). Excluded.",
+    "found_via": [
+      "youtube:Clayton Christensen milkshake jobs to be done lecture",
+      "yt-dlp:kGuSM3yUxik"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Get and Evaluate Startup Ideas | Startup School",
+    "ids": {
+      "youtube": "Th8JoIan4dg",
+      "url": "https://www.youtube.com/watch?v=Th8JoIan4dg"
+    },
+    "authors": [
+      "Y Combinator"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "YC Group Partner Jared Friedman shares a framework for how to get and evaluate startup ideas. He shares many examples of YC companies and the inside stories of how they came up with the ideas that turned into billion dollar companies. Even if you have an existing idea, this talk helps founders confirm that their idea is good and/or provide framework for a future pivot.\n\nApply to Y Combinator: https://yc.link/SUS-apply\nWork at a startup: https://yc.link/SUS-jobs\n\nChapters (Powered by https://bit.ly/chapterme-yc) - \n00:00 - Finding a promising idea\n00:51 - Where does this advice come from?\n01:44 - 4 most common mistakes\n06:29 - 10 key questions to ask about any startup idea\n14:40 - 3 things that make your startup idea good\n19:42 - How to come up with startup ideas\n21:25 - 7 recipes for generating startups ideas\n\n#startup #tech #entrepreneur",
+    "signals": {},
+    "metrics": {
+      "views": 1692942,
+      "likes": 35286,
+      "comments": 546
+    },
+    "id": "S072",
+    "tier": {
+      "tier": "T4",
+      "reason": "Design: practitioner talk, T4. Covers common beginner mistakes and questions to judge an idea (problem acuteness, existing alternatives), relevant to Q5, Q9 and Q17. Opinion, so word as 'YC partners advise…'. Startup context, not solo digital products, so indirectness is noted.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Y Combinator Startup School how to get startup ideas painful problem",
+      "yt-dlp:Th8JoIan4dg"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How to Get and Test Startup Ideas - Michael Seibel",
+    "ids": {
+      "youtube": "vDXkpJw16os",
+      "url": "https://www.youtube.com/watch?v=vDXkpJw16os"
+    },
+    "authors": [
+      "Y Combinator"
+    ],
+    "year": 2019,
+    "venue": "YouTube",
+    "abstract": "Michael Seibel on getting and testing startup ideas.\n\nMichael is CEO and a Partner at YC. He was the co-founder and CEO of Justin.tv and Socialcam. \n\nhttps://twitter.com/mwseibel\n\nLearn more about YC and apply for funding here: https://www.ycombinator.com/apply/\n\nChapters (Powered by https://bit.ly/chapterme-yc)\n00:00:52 Start with a Problem\n00:01:26 Personal connection is helpful\n00:02:07 Brainstorm with Friends\n00:02:38 Once You've Found an Interesting Problem\n00:02:45 Why Are You Uniquely Qualified to Work on This Problem?\n00:03:43 Your MVP\n00:04:55 Your Initial Users\n00:05:49 In Conclusion\n00:06:00 Outro",
+    "signals": {},
+    "metrics": {
+      "views": 369415,
+      "likes": 11993,
+      "comments": 180
+    },
+    "id": "S073",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practitioner talk, T4. Short; relevant to Q1 (start from a problem) and Q17. Attributed wording only; low weight.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Y Combinator Startup School how to get startup ideas painful problem",
+      "yt-dlp:vDXkpJw16os"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Pick One Idea and Go Deep",
+    "ids": {
+      "youtube": "R56RJFZBasQ",
+      "url": "https://www.youtube.com/watch?v=R56RJFZBasQ"
+    },
+    "authors": [
+      "Y Combinator"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Many founders get stuck trying to find the perfect startup idea before they commit. But the perfect idea doesn't exist in the abstract. The only way to find what works is to pick one, go deep, and get feedback from real customers.\n\nIn this episode of Startup School, YC General Partner Jon Xu breaks down how to choose what to build, \"burn the other boats,\" and go deep enough to practically run your customer's business— and why that depth is what surfaces the better idea underneath.\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs\n\nChapters:\n00:00 — Intro\n00:59 — The \"Perfect Idea\" trap\n02:42 — Why working on multiple ideas fails\n03:21 — How to actually go deep\n04:51 — Could you run your customer's business?\n06:18 — Build at the edge of what AI can do\n08:37 — Aim at the most ambitious version\n09:33 — What happens when the idea fails\n10:27 — Walk fast in one direction",
+    "signals": {},
+    "metrics": {
+      "views": 209059,
+      "likes": 6938,
+      "comments": 126
+    },
+    "id": "S074",
+    "tier": {
+      "tier": "T4",
+      "reason": "Off scope: about committing to one idea and going deep, not about judging whether a problem is a pain. Answers no scope question directly (S1).",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: about committing to one idea and going deep, not about judging whether a problem is a pain. Answers no scope question directly (S1).",
+    "found_via": [
+      "youtube:Y Combinator Startup School how to get startup ideas painful problem",
+      "yt-dlp:R56RJFZBasQ"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How To Get AI Startup Ideas",
+    "ids": {
+      "youtube": "TANaRNMbYgk",
+      "url": "https://www.youtube.com/watch?v=TANaRNMbYgk"
+    },
+    "authors": [
+      "Y Combinator"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Apply to AI Startup School in SF: https://events.ycombinator.com/ai-sus \n\nThere’s never been a better time to launch an AI startup, but many prospective founders find themselves stuck when it comes to thinking of a good idea. In this episode, the Lightcone hosts look at different ways breakthroughs can be discovered. \n\nApply to Y Combinator, applications for X25 are due Feb 11: https://ycombinator.com/apply\n\nLearn more about the startups mentioned in this episode:\n\nSalient: https://www.trysalient.com\nDiode: https://diode.computer\nSpur: https://www.spurtest.com\nDatacurve: https://datacurve.ai\nDavid AI: https://www.withdavid.ai\nCan of Soup: https://canofsoup.com\nHappenstance: https://happenstance.ai\nEzdubs: https://www.ezdubs.ai\nEgress Health: https://tryegress.com\nHappyRobot: https://happyrobot.ai\nAbel Police: https://abelpolice.com\nSweetspot: https://www.sweetspot.so\nLilac Labs: https://www.drive-thru.ai\nAutomat: https://www.runautomat.com\nParadeDB: https://paradedb.com\nReducto: https://reducto.ai\nJuicebox: https://juicebox.ai\nGiga ML: https://gigaml.com\nZepto: https://www.zeptonow.com\n\nChapters (Powered by https://bit.ly/chapterme-yc) - \n00:00 - Intro\n03:20 - First version\n04:38 - Examples\n10:55 - Pivoting\n12:35 - Internships\n22:20 - Going undercover\n37:35 - Fundraising\n41:45 - Product Market Fit",
+    "signals": {},
+    "metrics": {
+      "views": 295234,
+      "likes": 5869,
+      "comments": 199
+    },
+    "id": "S075",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:Y Combinator Startup School how to get startup ideas painful problem"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "[Remote Mom Test 5] Challenges, mistakes, taking notes, getting commitments, and more",
+    "ids": {
+      "youtube": "5yIU-xmWrv8",
+      "url": "https://www.youtube.com/watch?v=5yIU-xmWrv8"
+    },
+    "authors": [
+      "Rob Fitzpatrick"
+    ],
+    "year": 2020,
+    "venue": "YouTube",
+    "abstract": "How does customer development (using The Mom Test approach) change when you're forced to do remote interviews? A playlist of quick videos exploring the difference.\n\r\nHave a question? Send it to rob@robfitz.com\r\n\r\nLearn it all at http://momtestbook.com",
+    "signals": {},
+    "metrics": {
+      "views": 2429,
+      "likes": 88,
+      "comments": 16
+    },
+    "id": "S076",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practitioner, T4, the origin author. Covers mistakes, note-taking and commitments as evidence of real interest, relevant to Q9, Q12 and Q17. Attributed wording: 'Fitzpatrick advises asking for commitments of time, reputation or money.'",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Rob Fitzpatrick Mom Test talk customer conversations commitment",
+      "yt-dlp:5yIU-xmWrv8"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "The Mom Test in 5 Minutes | Rob Fitzpatrick’s Guide to Customer Conversations (Book Summary)",
+    "ids": {
+      "youtube": "ftHnwNC0WrY",
+      "url": "https://www.youtube.com/watch?v=ftHnwNC0WrY"
+    },
+    "authors": [
+      "codimate"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "A summary of The Mom Test by Rob Fitzpatrick: how to talk to customers and learn whether your business idea solves a real problem. Why compliments can mislead, how to ask about past behavior, what people already do to solve their problems, and why a concrete next step matters more than “I’d buy that.”\n\nChapters\n0:00 The Mom Test\n0:10 Why kindness can mislead\n0:29 Praise versus behavior\n0:48 Three rules for better conversations\n1:08 Ask about the past\n1:29 Spot misleading answers\n2:04 Find a specific event\n2:18 Understand the current workaround\n2:34 Ask for a concrete next step\n2:46 Commitment: time, reputation, and money\n3:06 Give people room to say no\n3:20 Before, during, and after\n3:32 Three big questions: a worked example\n3:56 Listen, take notes, and review\n4:08 Look for recurring patterns\n4:22 Takeaways  \n\nThe customer quotes and order-tracking scenario are illustrative examples, not findings from actual customer research. The three example questions demonstrate how to investigate uncertainties; choose your own questions for each conversation.\n\nBook: The Mom Test by Rob Fitzpatrick.\nThis is an independent summary for education, not affiliated with or endorsed by the author or publisher. Read the book for the full picture.\n\nNarration is synthetic (Kokoro text-to-speech).\nAnimated with Codimate, a Python animation engine: https://darhnoel.github.io/codimate/\n\n#TheMomTest #RobFitzpatrick #CustomerDiscovery #StartupAdvice #Entrepreneurship #BookSummary",
+    "signals": {},
+    "metrics": {
+      "views": 47,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S077",
+    "tier": {
+      "tier": "T5",
+      "reason": "Second-hand synthetic summary of a book whose author is in the pack. It is one voice with the origin and adds nothing (R6). Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Second-hand synthetic summary of a book whose author is in the pack. It is one voice with the origin and adds nothing (R6). Excluded.",
+    "found_via": [
+      "youtube:Rob Fitzpatrick Mom Test talk customer conversations commitment",
+      "yt-dlp:ftHnwNC0WrY"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "[The Mom Test] Finding Customers With Problems Worth Solving?",
+    "ids": {
+      "youtube": "2IKTpN7oFco",
+      "url": "https://www.youtube.com/watch?v=2IKTpN7oFco"
+    },
+    "authors": [
+      "Rob Fitzpatrick"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Beta read the latest 2nd edition manuscript at: https://helpthisbook.com/robfitz/momtest\n\nQuestion from Kotaiba: When you don't have a startup idea yet and just want to pick one customer segment to start interviewing, how do you choose it?\n\nThe short version: don't try to pick from a completely blank slate. Start with customers you actually enjoy and relate to — so much of running a business is hanging out with these people, so pick ones you'd want as friends. Overlay that with market size and willingness to pay as a sanity check, plus whether you can realistically reach them. Then narrow to a \"who-where pair\" (who they are + where you find them) and look for early evangelists already trying to solve the problem, not mainstream adopters you'd have to educate.\n\nHave other questions? Ask me in a comment and I'll try to answer with a video.\n\n0:00 Kotaiba's question: picking a segment without an idea\n0:17 Why you need to actually enjoy your customers\n1:22 Market size as an overlay constraint\n1:38 Ease of access and other practical considerations\n2:24 Picking customers you'd want as friends\n2:45 The Who-Where Pair\n3:15 Spotting early evangelists over mainstream adopters\n3:44 My personal checklist",
+    "signals": {},
+    "metrics": {
+      "views": 607,
+      "likes": 26,
+      "comments": 2
+    },
+    "id": "S078",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practitioner, T4. Relevant to Q9 (people already trying to solve it; willingness to pay as an overlay) and Q19. Attributed wording only.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Rob Fitzpatrick Mom Test talk customer conversations commitment",
+      "yt-dlp:2IKTpN7oFco"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "The Mom Test by Rob Fitzpatrick: 6 Ideas for Customer Conversations That Tell the Truth (Visual Summ",
+    "ids": {
+      "youtube": "0jGAPy0LjJU",
+      "url": "https://www.youtube.com/watch?v=0jGAPy0LjJU"
+    },
+    "authors": [
+      "Knol"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Your mom loved your idea. So did everyone else. Then nobody bought it. Rob Fitzpatrick's The Mom Test explains why asking people if your business is a good idea produces lies, compliments, and false confidence, and what to ask instead: talk about their life, ask about specifics in the past, and push for commitment. This KNOL visual explanation covers the three Mom Test rules, the three kinds of bad data, past specifics, commitment currency, keeping conversations casual, and narrowing to a segment, plus an honest look at where the book reaches its limits.\n\nCHAPTERS\n00:00 She loved the idea: the cookbook trap\n01:14 Idea 1: The three Mom Test rules\n02:19 Idea 2: Bad data: compliments, fluff, and feature ideas\n03:21 Idea 3: Ask about the past, not the future\n04:18 Idea 4: Commitment currency: time, reputation, money\n05:21 Idea 5: Keep it casual\n06:15 Idea 6: Segments and the questions that scare you\n07:08 Where the book has limits: an honest critique\n08:11 Final takeaway and three actions to use today\n\nABOUT THE BOOK\nThe Mom Test: How to talk to customers and learn if your business is a good idea when everyone is lying to you, by Rob Fitzpatrick, first published September 10, 2013 (CreateSpace Independent Publishing Platform, later Robfitz Ltd), 138 pages, ISBN 9781492180746. The cookbook story in this video is the book's illustrative telling, presented as the author's account. The three rules and commitment framework are practitioner rules of thumb from startup practice, not controlled research findings.\n\nABOUT KNOL\nKNOL is the world's most useful visual library of important nonfiction books. Learn something. Do something.",
+    "signals": {},
+    "metrics": {
+      "views": 9,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S079",
+    "tier": {
+      "tier": "T5",
+      "reason": "Second-hand summary by an anonymous channel. The origin author is in the pack (S076/S078). Excluded as one voice.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Second-hand summary by an anonymous channel. The origin author is in the pack (S076/S078). Excluded as one voice.",
+    "found_via": [
+      "youtube:Rob Fitzpatrick Mom Test talk customer conversations commitment",
+      "yt-dlp:0jGAPy0LjJU"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "How I Use ChatGPT for Market Research (Uncover Insights From Reddit in 2 Minutes)",
+    "ids": {
+      "youtube": "y2mf2XlugQw",
+      "url": "https://www.youtube.com/watch?v=y2mf2XlugQw"
+    },
+    "authors": [
+      "Kilian Ekamp"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Learn how to turn ChatGPT into your personal market research assistant. No surveys, no guesswork. In this video, you'll see how to:\n\n• Find real customer pain points using Reddit\n• Identify high-potential market segments in minutes\n• Use AI to shape product, content, and brand strategy\n\nPerfect for marketers, founders, and anyone launching something new.\n\nPrompt: \"You are a strategic marketing consultant specializing in [industry]. Identify and describe the most promising customer segments based on [criteria, e.g. revenue potential, pain points, and ease of reach]. Focus on searching Reddit for posts that have a minimum upvote of 50. Recommend which segment we should target first and explain your reasoning in bullet points.\"",
+    "signals": {},
+    "metrics": {
+      "views": 3610,
+      "likes": 109,
+      "comments": 3
+    },
+    "id": "S080",
+    "tier": {
+      "tier": "T5",
+      "reason": "Unverifiable practitioner/community material, T5. Include for illustration only: it shows the novice pattern Q17/Q19 ask about (treating upvoted complaints found by an AI search as validated demand). It must never be the only support and cannot back an effect claim.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "youtube:Reddit mining customer research voice of customer pain points walkthrough copywriter",
+      "yt-dlp:y2mf2XlugQw"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Customer & Market Research in Copywriting | Topic #38 Creative Writing  - Skills Cone",
+    "ids": {
+      "youtube": "VEHOflE1YNQ",
+      "url": "https://www.youtube.com/watch?v=VEHOflE1YNQ"
+    },
+    "authors": [
+      "Skillscone"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Without deep research, copywriting is just expensive guesswork. In Topic #38 of the DigiSkills Creative Writing course, Shehzad Khan reveals why 50% of the copywriting process is research, demonstrating how to conduct high-converting customer surveys, mine Amazon and Reddit reviews, and build pain-point hierarchies that command sales.\n\nCore Concepts Covered:\n• The 50% rule: Why deep research dictates the success of every marketing campaign\n• Creating a 13-question customer survey framework to extract raw voice-of-customer data\n• How to incentivize surveys using gift cards and exclusive training bonuses\n• Conducting 1-on-1 customer interviews to uncover deep emotional transformations\n• Mining customer reviews on Amazon, Reddit, Quora, and industry-specific forums\n• The 6 foundational research questions to build an accurate customer avatar\n• Live teardown of 6,000+ Amazon reviews: Building a pain-point hierarchy\n• The security camera revelation: Why 75% of buyers purchase for unexpected reasons\n\nVideo Chapters:\n0:00 - Introduction & The 50% Rule of Copywriting Research\n1:04 - Designing High-Impact Customer Surveys\n3:39 - How to Incentivize Survey Completions (Gift Cards & Value)\n4:46 - Conducting 1-on-1 Customer Interviews\n5:20 - Mining Voice-of-Customer Data from Online Reviews\n6:27 - Research Goldmines: Amazon, Reddit, Quora & Niche Forums\n7:37 - The 6 Core Research Questions to Organize Data\n11:52 - Building a Pain Point Hierarchy (DJI Mic Amazon Teardown)\n14:27 - The Security Camera Case Study: Finding Real Buying Motives\n\n🔔 Subscribe to Skills Cone for complete, step-by-step digital skills tutorials and master high-income freelance services today.\n\n▶️ Watch the Full Playlist: https://www.youtube.com/playlist?list=PLGg4YmzzWBBA\n\n#CreativeWriting #DigiSkills #ShehzadKhan #SkillsCone #CopywritingResearch #VoiceOfCustomer #MarketResearch #AmazonReviewMining #CustomerAvatar #CopywritingPsychology #DirectResponseCopywriting #DigitalMarketing #FreelanceCopywriter Courtesy: Digiskills.pk  This channel is only for educational purposes.",
+    "signals": {},
+    "metrics": {
+      "views": 4,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S081",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:Reddit mining customer research voice of customer pain points walkthrough copywriter"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Market Research for Copywriting: The Step Most Writers Skip (Emails That Sell)",
+    "ids": {
+      "youtube": "r5xvz65qVbw",
+      "url": "https://www.youtube.com/watch?v=r5xvz65qVbw"
+    },
+    "authors": [
+      "Kav Legacy"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "Market research is the single most important — and most skipped — step in copywriting. You can master every persuasion technique, subject line trick and emotional trigger in the world, but if you don't know exactly who you're writing to and the words they use, your emails will never sell. In this lesson of the FREE Email Marketing Course, you'll learn how to research your audience like a professional copywriter: where to find real \"voice of customer\" language, how to mine reviews, Reddit, Facebook groups and YouTube comments for objections and desires, and how to turn all of it into copy that converts. You'll also see how to use AI for research the RIGHT way — and the critical mistake that makes most people's AI research useless. By the end you'll have a repeatable system (and a research document template) you can attach to every email you ever write.\n\nIn this lesson you'll learn:\n✅ Why market research — not clever wording — is what actually makes email copy sell\n✅ How to nail your audience's demographics AND psychographics so every email speaks to one person\n✅ Where to find real \"voice of customer\" language: reviews, testimonials, Reddit, Facebook groups & YouTube comments\n✅ How to spot the repeated phrases, objections and pain points your customers use — and write them back word-for-word\n✅ How to use ChatGPT for market research the right way (and why you should never take its answers at face value)\n✅ How to build a Voice of Customer doc, a Pain & Desire Matrix and an email hook swipe file\n✅ How to turn your research into a real direct-response sales email (full worked example)\n\n━━━━━━━━━━━━━━━━━━\n🚀 Join the free community (Discord): https://discord.gg/NuuvqJ4Vzq\n📅 Book a free mentorship call: https://calendly.com/hello-thelegacyroom/legacy-mentorship\n📸 Instagram: https://www.instagram.com/kavlegacy/\n🌐 Website: https://thelegacyroom.co.uk/\n📬 Newsletter: coming soon\n━━━━━━━━━━━━━━━━━━\n\n⏱️ TIMESTAMPS\n0:00 Why Market Research Is the #1 Copywriting Skill\n1:58 Know Exactly Who You're Writing To (Demographics & Psychographics)\n3:50 Awareness Levels: How Close They Are to Buying\n6:40 Pain Points, Desires & Segmenting Your Audience\n8:40 Mining Customer Reviews for Voice-of-Customer Language\n11:10 Why Words Sell Harder Than Design in Email\n13:51 Facebook Groups, Reddit & Real Customer Objections\n17:11 Surveys, Testimonials & Researching with ChatGPT\n19:21 Turning Research Into Copy with AI Prompts (PAS)\n22:45 Why You Can't Take AI Research at Face Value\n30:31 Building Your Market Research Documents\n35:11 The Voice of Customer Document\n37:10 The Pain & Desire Matrix + Hook Swipe File\n39:11 Full Example: Writing a Direct-Response Sales Email\n43:51 Key Takeaways & Your Task\n\nWho this is for: anyone learning email marketing, copywriting or content writing who wants to write emails, sales pages and ads that actually convert — whether you're writing for your own business, for clients, or building a freelance copywriting skillset. Skip the guesswork: do your market research first and every email you write gets easier, sharper and more profitable.\n\nMarket research is the foundation of every high-converting email marketing campaign, yet it's the step most beginners (and plenty of experienced copywriters) rush or skip entirely. In this free email marketing course we break down exactly how professional copywriters research a market — building a voice-of-customer document from real reviews, forum posts and testimonials, mapping pain points to desires, and using AI tools like ChatGPT to speed up research without letting it write generic, soulless copy. Whether your goal is making money online, landing copywriting clients, growing an email list or writing direct-response emails that sell, learning to research your audience is the highest-leverage skill in digital marketing. Master it and frameworks like IPS and NESB suddenly work far harder — because you're finally writing to the right person, about the right problem, in the exact words they use.\n\n▶ Full course playlist: https://www.youtube.com/playlist?list=PL62jQCDnTxu0AbOapFyUdvLT4L_UuVUvs\n◀ Previous lesson (NESB — The 4 Emotions That Make People Buy): https://youtu.be/RY7anzPXZVI\n▶ Next lesson → How to Write Emails That Make People Buy: https://youtu.be/YBlnX6KaWK8\n\n#emailmarketing #copywriting #marketresearch #emailcopywriting #makemoneyonline #digitalmarketing #copywritingtips #voiceofcustomer #directresponse #emailmarketingforbeginners #emaillistbuilding #salescopy #contentwriting #freelancecopywriting #emailmarketingtips",
+    "signals": {},
+    "metrics": {
+      "views": 111,
+      "likes": 4,
+      "comments": 1
+    },
+    "id": "S082",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:Reddit mining customer research voice of customer pain points walkthrough copywriter"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "Part 7 - Research And Collecting Data - Cold Email Copywriting Masterclass",
+    "ids": {
+      "youtube": "EngCm7vBCuo",
+      "url": "https://www.youtube.com/watch?v=EngCm7vBCuo"
+    },
+    "authors": [
+      "Instantly"
+    ],
+    "year": 2022,
+    "venue": "YouTube",
+    "abstract": "50-page doc on the cold email copywriting framework we use to get 400+ replies monthly →\n\n- 50+ strategies\n- step-by-step guide\n- 600+ templates\n\nhttps://docs.google.com/document/d/1ahEsbZgIa99mFhoJX14P-t4BxyvTe8S7eioLyNRK3JM/edit?usp=sharing\n\nInstantly helps you scale your outreach campaigns through unlimited email sending accounts, unlimited warmup, and smart AI.\n\nGet a free trial account here: \nhttps://app.instantly.ai/auth/signup\n\nUnlimited Email Accounts\nUnlimited Email Warmup\nAdvanced Warmup Settings\nAdvanced Sequences\nAdvanced Scheduling\nEmail & Account Analytics\nCentralized Master Inbox/Unibox\nGlobal block list\nWebhooks & Integrations\nEmail Deliverability Scoring\n\nCome send with us and join the fastest-growing cold outreach community: \nhttps://www.facebook.com/groups/coldemailmasterclass/\n\n#coldemail",
+    "signals": {},
+    "metrics": {
+      "views": 3694,
+      "likes": 49,
+      "comments": 1
+    },
+    "id": "S083",
+    "tier": {
+      "tier": "T5",
+      "reason": "Off scope (cold-email personalisation and copy variables; buyer-language capture is out of scope). A vendor page about its own product. Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope (cold-email personalisation and copy variables; buyer-language capture is out of scope). A vendor page about its own product. Excluded.",
+    "found_via": [
+      "youtube:Reddit mining customer research voice of customer pain points walkthrough copywriter",
+      "yt-dlp:EngCm7vBCuo"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "The Easiest Way To Overcome Objections",
+    "ids": {
+      "youtube": "TtBmvFin4mc",
+      "url": "https://www.youtube.com/watch?v=TtBmvFin4mc"
+    },
+    "authors": [
+      "Dan Martell"
+    ],
+    "year": 2023,
+    "venue": "YouTube",
+    "signals": {},
+    "metrics": {
+      "views": 195150,
+      "likes": 7683,
+      "comments": 59
+    },
+    "id": "S084",
+    "tier": {
+      "tier": "T4",
+      "reason": "Off scope: handling sales objections, not judging pain. Excluded at S1.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: handling sales objections, not judging pain. Excluded at S1.",
+    "found_via": [
+      "youtube:why customer research is wrong OR misleading beginners validate idea mistakes loud complainers",
+      "yt-dlp:TtBmvFin4mc"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "I Made Movie & Cartoon Voices for FREE… 😳",
+    "ids": {
+      "youtube": "IWdDNI8jzxE",
+      "url": "https://www.youtube.com/watch?v=IWdDNI8jzxE"
+    },
+    "authors": [
+      "Muzario"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "🔥 Get the full AI music & voice toolkit → https://www.muzario.com/gumroad/cash.html\n\n🎙️ Try the Cartoon & Movie Character voice generator free → https://www.muzario.com/explore.php\n\nIn this tutorial you'll learn how to create a Cartoon & Movie Character AI voice for free with text to speech — step by step: pick a voice, type your script, adjust delivery and export audio for fun, parody or content creation.\n\nWhat you'll learn:\n• How to find a Cartoon & Movie Character voice\n• How to use text to speech (TTS) to generate the voice\n• Tips for clearer, more natural lines\n• How to export and use the audio in your videos\n\nCHAPTERS\n00:00 Intro\n(timestamps TBD)\n\nFAQ\nQ: Is the Cartoon & Movie Character AI voice generator free?\nA: Muzario explore offers free access with limits; check the current free tier.\nQ: Can I use it commercially?\nA: Check the platform terms and respect likeness/parody rules — don't impersonate or mislead.\nQ: Does it work on mobile?\nA: Yes, it runs in the browser.\n\n🔎 Related searches\n- cartoon ai voice generator free\n- movie character voice generator free\n- anime character ai voice free\n- cartoon text to speech free\n- how to make cartoon voices with ai\n- celebrity cartoon anime voice generator\n- free character voice generator online\n- best free cartoon voice ai\n- movie cartoon anime tts tutorial\n- ai cartoon voice for content\n\n⚠️ Parody / educational use only. Not affiliated with the real person or rights holders. Follow platform terms and local laws.\n\n#cartoonaivoice #texttospeech #aivoice #voicegenerator #muzario #tts",
+    "signals": {},
+    "metrics": {
+      "views": 1153,
+      "likes": 0,
+      "comments": 0
+    },
+    "id": "S085",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:why customer research is wrong OR misleading beginners validate idea mistakes loud complainers"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "I Made Cartoon & Family Guy Voices for FREE… 😳",
+    "ids": {
+      "youtube": "5mKyzRMVsTQ",
+      "url": "https://www.youtube.com/watch?v=5mKyzRMVsTQ"
+    },
+    "authors": [
+      "Muzario"
+    ],
+    "year": 2026,
+    "venue": "YouTube",
+    "abstract": "🔥 Get the full AI music & voice toolkit → https://www.muzario.com/gumroad/cash.html\n\n🎙️ Try the Cartoon / Family Guy voice generator free → https://www.muzario.com/explore.php\n\nIn this tutorial you'll learn how to create a cartoon and Family Guy style AI voice for free with text to speech — step by step: pick a voice, type your script, adjust delivery and export audio for fun, parody or content creation.\n\nWhat you'll learn:\n• How to find a cartoon / Family Guy voice\n• How to use text to speech (TTS) to generate the voice\n• Tips for clearer, more natural lines\n• How to export and use the audio in your videos\n\nFAQ\nQ: Is the cartoon / Family Guy AI voice generator free?\nA: Muzario explore offers free access with limits; check the current free tier.\nQ: Can I use it commercially?\nA: Check the platform terms and respect likeness/parody rules — don't impersonate or mislead.\nQ: Does it work on mobile?\nA: Yes, it runs in the browser.\n\n🔎 Related searches\n- cartoon ai voice generator free\n- cartoon voice generator text to speech\n- cartoon ai voice free online\n- how to make cartoon voice with ai\n- cartoon text to speech free\n- free cartoon voice generator online\n- cartoon tts generator free\n- best free cartoon voice ai\n- cartoon voice tutorial free\n- ai cartoon voice for content\n\n⚠️ Parody / educational use only. Not affiliated with the real person or rights holders. Follow platform terms and local laws.\n\n#cartoonvoice #familyguyvoice #texttospeech #aivoice #voicegenerator #muzario #tts",
+    "signals": {},
+    "metrics": {
+      "views": 5000,
+      "likes": 8,
+      "comments": 0
+    },
+    "id": "S086",
+    "tier": {
+      "tier": "T5",
+      "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+      "by": "rule"
+    },
+    "found_via": [
+      "youtube:why customer research is wrong OR misleading beginners validate idea mistakes loud complainers"
+    ]
+  },
+  {
+    "kind": "video",
+    "title": "CDMP Certified Data Management Professional | DAMA DMBOK Part 2 | Learn on the go",
+    "ids": {
+      "youtube": "ik3RIVDW2UI",
+      "url": "https://www.youtube.com/watch?v=ik3RIVDW2UI"
+    },
+    "authors": [
+      "Durga Analytics"
+    ],
+    "year": 2025,
+    "venue": "YouTube",
+    "abstract": "Master Data Management in just 20 hours! This full course is your comprehensive guide based on the DAMA DMBoK 2.0 framework. Whether you're a beginner or a data professional preparing for the CDMP exam, this course covers everything from data governance, architecture, quality, metadata, MDM, and more — all with real-world examples and practical insights.\n\nPart 2 Chapters\n00:00 - 09. Document and Content Management  \n01:34:53 - 10. Reference and Master Data  \n02:36:06 - 11. Data Warehousing and Business Intelligence  \n03:59:03 - 12. Metadata Management  \n05:31:06 - 13. Data Quality  \n06:58:38 - 14. Big Data and Data Science  \n07:35:43 - 15. Data Management Maturity Assessment  \n08:39:35 - 16. Data Management Organization and Role  \n09:35:23 - 17. Organizational Change Management  \n\nClick here for Part 1\nhttps://youtu.be/fpvFnjZwaT4\n\nPart 1 Chapters\n01. Introduction to Data Management  \n02. Data Handling Ethics  \n03. Data Governance  \n04. Data Architecture  \n05. Data Modeling and Design  \n06. Data Storage and Operations  \n07. Data Security  \n08. Data Integration and Interoperability  \n\n🎯 Perfect for data analysts, engineers, architects, and business leaders looking to strengthen their data foundation.\n\n👉 Start your data mastery journey today!\n\n#DataManagement #DMBoK #CDMP #DataGovernance #MDM #Metadata #DataQuality #DataArchitecture #FullCourse #DataAnalytics",
+    "signals": {},
+    "metrics": {
+      "views": 1093,
+      "likes": 10
+    },
+    "id": "S087",
+    "tier": {
+      "tier": "T5",
+      "reason": "Off scope: data-management certification content. Excluded at S1.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Off scope: data-management certification content. Excluded at S1.",
+    "found_via": [
+      "youtube:why customer research is wrong OR misleading beginners validate idea mistakes loud complainers",
+      "yt-dlp:ik3RIVDW2UI"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "The Four Forces of Progress: Push, Pull, Anxiety & Habit | JTBD",
+    "ids": {
+      "url": "https://jobstobedone.org/the-four-forces/"
+    },
+    "authors": [],
+    "year": 2026,
+    "venue": "Jobs to be Done",
+    "signals": {},
+    "id": "S088",
+    "tier": {
+      "tier": "T5",
+      "reason": "Anonymous web page, T5 (no identified author or institution). Include only as a concise statement of the forces definition for Q22, alongside S067 (T4, the originator), which is the citable support. It is not the only support.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "scout: WebSearch: Jobs to be Done forces of progress push pull anxiety habit Moesta; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "How to Get Startup Ideas",
+    "ids": {
+      "url": "https://paulgraham.com/startupideas.html"
+    },
+    "authors": [],
+    "venue": "paulgraham.com",
+    "signals": {},
+    "id": "S089",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practitioner essay, T4. Relevant to Q2, Q5, Q9 and Q17 (look for problems the founder has, that many want urgently; avoid 'made-up' or sitcom ideas). Attributed wording: 'Graham argues…'. Startup and software context, so indirectness for solo digital products is noted.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "scout: WebSearch: Paul Graham painkiller / hair on fire; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "A Primer on Talking to Customers From Rob Fitzpatrick's The Mom Test",
+    "ids": {
+      "url": "https://sachinrekhi.com/the-mom-test-rob-fitzpatrick"
+    },
+    "authors": [
+      "Sachin Rekhi"
+    ],
+    "year": 2023,
+    "venue": "Sachin Rekhi",
+    "signals": {},
+    "id": "S090",
+    "tier": {
+      "tier": "T4",
+      "reason": "A named practitioner's secondary summary, T4. Kept because it states in writing the Mom Test checks most relevant to Q9/Q13 (current spending, commitment versus compliments). The origin is the book; prefer it when it is added, and cite Fitzpatrick (S076) where possible. Attributed wording only.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "scout: WebSearch: Mom Test commitment advancement signals; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Updating the Sales Safari System for 2023 by Alex Hillman · Starting Up · eChai",
+    "ids": {
+      "url": "https://echai.ventures/startingup/r/updating-the-sales-safari-system-for-2023--r-updating-the-sales-safari-system-for-202"
+    },
+    "authors": [],
+    "venue": "eChai Ventures",
+    "signals": {},
+    "id": "S091",
+    "tier": {
+      "tier": "T5",
+      "reason": "Unattributed third-party restatement, T5. Include only as a pointer and illustration for Q9/Q19. It cannot back a rule until Hillman's essay or Hoy's Sales Safari text is fetched (R6). Not the only support for any question.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "scout: WebSearch: Amy Hoy sales safari; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "7 copywriting research techniques conversion copywriters love",
+    "ids": {
+      "url": "https://copyhackers.com/2022/06/copywriting-research/amp"
+    },
+    "authors": [
+      "Jessica Noel"
+    ],
+    "year": 2022,
+    "venue": "Write like a human | Convert like a badass",
+    "signals": {},
+    "id": "S092",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practitioner material, T4. Relevant to Q19 (which sources practitioners mine: interviews, surveys, reviews, competitor audits; triangulate several). Copy wording is out of scope. Attributed wording only.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "scout: WebSearch: Copyhackers Joanna Wiebe voice of customer mining; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "web_page",
+    "title": "Bob Moesta’s First Experience with Sales",
+    "ids": {
+      "url": "https://commoncog.com/c/cases/moesta-first-sales/"
+    },
+    "authors": [],
+    "venue": "commoncog.com",
+    "signals": {},
+    "id": "S093",
+    "tier": {
+      "tier": "T4",
+      "reason": "Practitioner, T4: the substance is Moesta's own words quoted from his book. The citable claims are Moesta's, attributed to the book. Relevant to Q22 and Q1 (struggling moment and habit). Anecdote, not data.",
+      "by": "vetter"
+    },
+    "found_via": [
+      "scout: WebSearch: Bob Moesta Demand-Side Sales 101; opened with WebFetch"
+    ]
+  },
+  {
+    "kind": "paper",
+    "title": "Loss aversion (simply) does not materialize for smaller losses | Judgment and Decision Making | Cambridge Core",
+    "ids": {
+      "url": "https://www.cambridge.org/core/product/5B1998E9F1E47F3006235CC57AB51AB7/core-reader"
+    },
+    "authors": [
+      "Dana Zeif (a1) and Eldad Yechiam (a2)"
+    ],
+    "year": 2022,
+    "venue": "Cambridge Core",
+    "signals": {},
+    "id": "S094",
+    "tier": {
+      "tier": "T2",
+      "reason": "Duplicate registration of S004. One origin is one voice; S004 is kept as the canonical record with DOI. Excluded.",
+      "by": "vetter"
+    },
+    "excluded_reason": "Duplicate registration of S004. One origin is one voice; S004 is kept as the canonical record with DOI. Excluded.",
+    "found_via": [
+      "scout: Citation chase: follow-up testing Mrkva et al. (2020), which replied to Gal & Rucker (2018)"
+    ]
+  },
+  {
+    "kind": "pdf_upload",
+    "title": "Owner framework: U5 — Product framework (2026-11-10)",
+    "ids": {
+      "file": "docs/sources/user-framework.md#U5"
+    },
+    "authors": [
+      "Product Factory owner"
+    ],
+    "signals": {},
+    "id": "S095",
+    "tier": {
+      "tier": "T4",
+      "reason": "The owner's framework. Backs [USER] rules only.",
+      "by": "owner"
+    },
+    "found_via": [
+      "owner material"
+    ]
+  }
+]

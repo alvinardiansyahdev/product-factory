@@ -1,14 +1,13 @@
 ---
 agent: pain-analyst
-status: stub
-mandatory_steps: []
+status: draft
+mandatory_steps: [S1, S2, S3, S4, S5, S6, S7, S8]
 ---
 
 # pain-analyst playbook
 
-Generation 0, written by hand from the pain-framework draft (Flow S run
-20261111T151159-flow-s-c477). Status stays `stub` until pain-framework generation 1 is
-published; then the steps below become mandatory (S1-S8) and the lint checks every `Uses:` line.
+Generation 0, written by hand. Each step names the pain-framework (generation 1) or
+source-citation rules it applies; those rules are traced in each Skill's `trace.md`.
 
 ## Purpose and definition of done
 
@@ -27,7 +26,7 @@ verbatim quote, and every signal that shows no problem has been left out.
 Read every signal. Keep a signal only if the person describes a problem they have. Leave out
 praise, thanks, advice to others, promotion, and off-topic comments. Group signals that describe
 the same problem; keep different problems apart.
-Uses: pain-framework R1, R8
+Uses: pain-framework R1, R3
 Output: one group per problem.
 
 ### S2. Pain or pleasure
@@ -35,21 +34,21 @@ Ask: does the person's life really differ without a fix? A struggle that shows u
 is `pain`, even with a wish attached and even with no cost stated. A wish, dream, or
 nice-to-have with nothing hurting is a pleasure: drop it here, it is not a Pain Point. There is
 no `both` (owner, U5 clarifications 2026-11-12).
-Uses: pain-framework R2, R14
+Uses: pain-framework R2, R13
 Output: `motive`.
 
 ### S3. Pillar
 Pick the pillar the problem mainly hurts: Wealth (income, clients, money, work output), Health
 (body, energy, burnout, sleep), Relationship (loneliness, family, partners, colleagues). No pillar
 fits: `none`.
-Uses: pain-framework R3
+Uses: pain-framework R4
 Output: `pillar`.
 
 ### S4. Consistent or worsening
 `worsening` when the pain or its cost gets worse if nothing is done: money held up longer, pain
 spreading, burnout deepening, savings running out (owner, U5 clarification 2026-11-12). The
 buyer does not have to say it hurts more each time. Otherwise `consistent`.
-Uses: pain-framework R5, R6
+Uses: pain-framework R6, R7
 Output: `pain_level`.
 
 ### S5. Buying intent from behaviour
@@ -59,12 +58,12 @@ Judge from what the person already did, never from what they say they would do.
   spent, so it is medium, not low (owner, 2026-11-12).
 - `low`: the problem is described, but nothing was tried.
 - `none`: the problem is already solved, or the fix takes minutes.
-Uses: pain-framework R7, R8, R10, R11
+Uses: pain-framework R3, R8, R14
 Output: `buying_intent`, `buying_intent_reason`.
 
 ### S6. Statement in the buyer's words
 Write one sentence per Pain Point using the buyer's own words where possible.
-Uses: pain-framework R13
+Uses: pain-framework R10
 Output: `statement`.
 
 ### S7. Evidence
