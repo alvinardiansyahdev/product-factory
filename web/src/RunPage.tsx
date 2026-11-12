@@ -120,7 +120,7 @@ function StepPanel({ runId, node, driven }: { runId: string; node: StepNode; dri
   const took = node.started_at && node.updated_at && node.state === "done" ? duration(Date.parse(node.updated_at) - Date.parse(node.started_at)) : undefined;
 
   return (
-    <section className="panel" aria-label={`Step ${node.path}`}>
+    <section className="panel step-panel" aria-label={`Step ${node.path}`}>
       <header className="panel-head">
         <div>
           <h2>{node.path.replaceAll("/", " › ")}</h2>

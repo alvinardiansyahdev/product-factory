@@ -1522,3 +1522,17 @@ details > summary {
     grid-template-columns: 1fr;
   }
 }
+
+/* A long step output scrolls inside its panel, so the page keeps its height. */
+.step-panel .tab-body {
+  max-height: calc(100vh - 17rem);
+  min-height: 12rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.25rem;
+}
+@media (max-width: 1100px) {
+  .step-panel .tab-body {
+    max-height: 70vh;
+  }
+}
