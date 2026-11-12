@@ -47,7 +47,9 @@ const invoke: AgentInvoker = async (req) => {
   if (!next) throw new Error(`no scripted response for ${req.agent.contract.name}`);
   return next;
 };
-const ok = (result: unknown): AgentResponse => ({ kind: "ok", output: { status: "ok", playbook_trace: [{ step: "S1", status: "done", evidence_ids: [] }], result } });
+// Reports S1-S12 done, so any agent's mandatory steps are covered.
+const trace = Array.from({ length: 12 }, (_, i) => ({ step: `S${i + 1}`, status: "done", evidence_ids: [] }));
+const ok = (result: unknown): AgentResponse => ({ kind: "ok", output: { status: "ok", playbook_trace: trace, result } });
 
 function deps(): RunnerDeps {
   const scripts = { ...researchScripts({ workspace, http: () => http, keys: () => ({ contactEmail: "test@example.org" }), now: () => new Date("2026-11-10T00:00:00Z") }), ...scoringScripts };
@@ -94,7 +96,7 @@ const dims = (score: number, ids: string[]) =>
 
 describe("Flow A", () => {
   it("is not runnable while its agents' playbooks and skills are stubs", () => {
-    expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).toThrow(/market-scout playbook is a stub[\s\S]*skill pain-framework is a stub/);
+    expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).toThrow(/market-scout playbook is a stub[\s\S]*skill specificity is a stub/);
   });
 
   it("keeps only verbatim evidence, builds 30+ Candidate Topics, probes research, and reaches the Topic gate", async () => {
