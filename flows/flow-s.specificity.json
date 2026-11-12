@@ -9,5 +9,8 @@
   "existing_material": [],
   "owner_material": [
     "docs/sources/user-framework.md#U5"
+  ],
+  "carry_sources_from": [
+    "owner-additions"
   ]
 }

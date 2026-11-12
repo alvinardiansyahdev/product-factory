@@ -317,6 +317,12 @@ describe("full text", () => {
     expect((await addPdfUpload(reg, join(FIX, "two-pages.pdf"), {})).id).toBe("S001");
   });
 
+  it("an uploaded research paper keeps its kind and DOI", async () => {
+    const reg = new SourceRegistry(dir);
+    await addPdfUpload(reg, join(FIX, "two-pages.pdf"), { kind: "paper", title: "Long tail", doi: "10.1287/mnsc.1110.1371", year: 2011, authors: ["Brynjolfsson"] });
+    expect(reg.get("S001")).toMatchObject({ kind: "paper", year: 2011, authors: ["Brynjolfsson"], ids: { doi: "10.1287/mnsc.1110.1371" } });
+  });
+
   it("automatic captions: rolling repeats removed, timestamps kept", () => {
     const segs = parseVtt(fixture("auto-captions.vtt"));
     expect(segs[0]!.locator).toBe("00:12");
