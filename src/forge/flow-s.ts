@@ -86,7 +86,7 @@ function registerOwnerMaterial(root: string, reg: SourceRegistry, request: unkno
 }
 const ownerEntries = (request: unknown) => ((request ?? {}) as { owner_material?: string[] }).owner_material ?? [];
 
-const err = (e: unknown) => (e as Error).message.split("\n")[0]!.slice(0, 200);
+const err = (e: unknown) => (e instanceof Error ? e.message : String(e)).split("\n")[0]!.slice(0, 200);
 
 export function renderSkillMarkdown(skill: string, draft: SkillDraft, sourceDirections: string): string {
   const rules = draft.rules.flatMap((r) => [`### ${r.id}. ${r.title}`, r.text.trim(), `Evidence: ${[...r.evidence, ...r.tags.map((t) => `[${t}]`)].join(", ")}`, ""]);

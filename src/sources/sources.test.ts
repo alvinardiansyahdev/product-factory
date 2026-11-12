@@ -6,7 +6,7 @@ import { pdfToSegments, parseVtt, youtubeId } from "./fulltext.ts";
 import { addPdfUpload, addTranscript, addTrendsCsv, enrichPubmedTypes, gatherYoutube, searchScholarly } from "./gather.ts";
 import { createHttp, redact, type Http } from "./http.ts";
 import type { SourceCandidate } from "./model.ts";
-import { fromCrossref, fromEuropePmc, fromOpenAlex, fromPubmed, fromS2, unpaywall } from "./scholarly.ts";
+import { fromCrossref, fromEuropePmc, fromOpenAlex, fromPubmed, fromS2, openAlexQuery, unpaywall } from "./scholarly.ts";
 import { SourceRegistry } from "./store.ts";
 import { classifyTier, tierFromPubmedTypes } from "./tiering.ts";
 import { parseTrendsCsv, summarizeTimeline } from "./trends.ts";
@@ -46,6 +46,12 @@ beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), "pf-sources-"));
 });
 afterEach(() => rmSync(dir, { recursive: true, force: true }));
+
+describe("OpenAlex queries", () => {
+  it("drops wildcards, which OpenAlex's stemmed search refuses", () => {
+    expect(openAlexQuery('("niche demand" OR "e-book*") AND tailor*')).toBe('("niche demand" OR "e-book") AND tailor');
+  });
+});
 
 describe("adapters parse the real responses", () => {
   it("OpenAlex", () => {
