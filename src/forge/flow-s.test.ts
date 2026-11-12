@@ -10,6 +10,7 @@ import { RunStore } from "../core/state.ts";
 import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import type { Http } from "../sources/http.ts";
 import type { EvalReport } from "../core/eval.ts";
+import { SourceRegistry } from "../sources/store.ts";
 import { forgeChecks, forgeScripts, type DraftEval } from "./flow-s.ts";
 import { forgeInputResolver } from "./evals.ts";
 import { checkSourcingBar, loadArtifact } from "./lint.ts";
@@ -263,6 +264,17 @@ describe("forgeGather carry_sources_from", () => {
     expect(second.pack.find((s) => s.title.includes("Source 1"))!.found_via.join()).toMatch(/carried from forge run/);
     expect(Object.keys(second.texts)).toHaveLength(2);
     expect(second.errors.join()).toMatch(/carry missing-run: no forge run/);
+  });
+
+  it("carries a pack the owner built with pf sources --into, adding its text to the matching Source", async () => {
+    const env = { root, workspace, http: () => http, keys: () => ({ contactEmail: "test@example.org" }), transcript, now: () => new Date(Date.UTC(2026, 10, 10)) };
+    const staged = new SourceRegistry(join(workspace, "forge-runs", scope.skill, "owner-additions"));
+    const { id } = staged.add({ kind: "paper", title: "Long tail paper", ids: { doi: "10.1/lt" }, authors: [], signals: {}, found_via: "upload:lt.pdf" });
+    staged.saveText({ source_id: id, origin: "uploaded file lt.pdf", segments: [{ locator: "p.1", text: "Niche products gain share as search costs fall." }] });
+    staged.save();
+    const out = (await forgeScripts(env).forgeGather!({ "skill-request.json": { carry_sources_from: ["owner-additions"] }, "skill-scope.json": scope, "source-candidates.json": { queries: [], candidates: [], owner_requests: [], gaps: [] } })) as { carried: number; texts: Record<string, string>; errors: string[] };
+    expect(out.carried).toBe(1);
+    expect(Object.values(out.texts).join()).toContain("search costs fall");
   });
 });
 

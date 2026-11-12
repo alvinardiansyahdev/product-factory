@@ -191,11 +191,12 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       let carried = 0;
       for (const name of request.carry_sources_from ?? []) {
         const dir = join(env.workspace, "forge-runs", scope.skill, name);
-        if (!existsSync(join(dir, "source-pack.json"))) {
-          errors.push(`carry ${name}: no forge run with that name for ${scope.skill}`);
+        // A forge run keeps source-pack.json; a pack built with `pf sources --into` keeps sources.json.
+        const old = existsSync(join(dir, "source-pack.json")) ? registryAt(dir) : existsSync(join(dir, "sources.json")) ? new SourceRegistry(dir) : undefined;
+        if (!old) {
+          errors.push(`carry ${name}: no forge run or Source pack with that name for ${scope.skill}`);
           continue;
         }
-        const old = registryAt(dir);
         for (const s of old.list()) {
           const t = old.text(s.id);
           if (s.excluded_reason || !t) continue;
