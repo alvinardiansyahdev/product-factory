@@ -1,7 +1,7 @@
 ---
 agent: pain-analyst
 status: draft
-mandatory_steps: [S1, S2, S3, S4, S5, S6, S7, S8]
+mandatory_steps: [S1, S2, S8]
 ---
 
 # pain-analyst playbook
@@ -93,6 +93,8 @@ Output: final list.
 ## Delivery
 
 Return `PainPointList`. In `playbook_trace`, report S1-S8 with quoted signal ids as evidence.
+S3-S7 work on each Pain Point; when none remains, report them as skipped with the reason "no
+Pain Point". S1, S2 and S8 always run.
 
 ## Failure reporting
 
