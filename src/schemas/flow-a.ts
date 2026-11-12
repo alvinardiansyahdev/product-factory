@@ -71,7 +71,7 @@ export const PainPointList = z.strictObject({
       audience_id: AudienceId,
       statement: text.describe("One problem, in the words buyers use."),
       pillar: z.enum(["Wealth", "Health", "Relationship", "none"]),
-      motive: z.enum(["pain", "pleasure", "both"]),
+      motive: z.enum(["pain", "pleasure"]).describe("Owner decision 2026-11-12: there is no 'both'; a struggle that shows up in the day is pain."),
       pain_level: z.enum(["consistent", "worsening"]).describe("worsening: it gets worse if nothing is done."),
       buying_intent: z.enum(["none", "low", "medium", "high"]),
       buying_intent_reason: text,

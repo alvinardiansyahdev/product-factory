@@ -33,7 +33,7 @@ const SOURCES = [src(1, "T1"), src(2, "T2", "guideline"), src(3, "T3"), src(4, "
 describe("hard filter", () => {
   it("skips YMYL, out-of-pillar and pleasure-only Topics before scoring, without needing their scores", () => {
     const r = scoreTopics({
-      candidates: { topics: [topic("CT01", { ymyl: "tax" }), topic("CT02", { pillar: "none" }), topic("CT03", { motive: "pleasure" }), topic("CT04", { motive: "both" })] },
+      candidates: { topics: [topic("CT01", { ymyl: "tax" }), topic("CT02", { pillar: "none" }), topic("CT03", { motive: "pleasure" }), topic("CT04", { motive: "pain" })] },
       scores: { scores: [{ topic_id: "CT04", research_source_ids: [], dimensions: dims(4) }] },
       sources: SOURCES,
     });

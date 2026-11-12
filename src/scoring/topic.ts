@@ -28,7 +28,7 @@ export const CandidateTopic = z.strictObject({
   title: z.string().min(1),
   audience: z.string().min(1),
   pillar: z.enum([...PILLARS, "none"]),
-  motive: z.enum(["pain", "pleasure", "both"]).describe("pleasure: people want it but nothing hurts without it."),
+  motive: z.enum(["pain", "pleasure"]).describe("pleasure: people want it but nothing hurts without it."),
   ymyl: z.enum(YMYL_CATEGORIES).nullable().describe("The banned area this Topic falls in, or null."),
   pain_point_ids: z.array(z.string()),
   source_ids: z.array(SourceId).describe("Sources behind the Topic's Pain Points and content."),

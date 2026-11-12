@@ -152,6 +152,10 @@ Clarifications (owner answers, 2026-11-12):
 
 > A pleasure is dropped at once: the pain analysis records only pains. A wish or dream with nothing hurting is not a Pain Point.
 
+> There is no "both". A struggle that shows up in the person's day is pain, even without a stated cost and even when it comes with a wish for help.
+
+> Buying intent: an active search for a tool, team, or help is effort already spent, so it is medium, not low.
+
 ## U6 — Agent requirements (2026-11-10)
 
 > make sure skills has actually skills with knowledge that human actually use not from your memory but from study, research, pdf, youtube, etc, must craft it properly.

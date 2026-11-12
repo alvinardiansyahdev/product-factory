@@ -31,9 +31,10 @@ Uses: pain-framework R1, R8
 Output: one group per problem.
 
 ### S2. Pain or pleasure
-Ask: does the person's life really differ without a fix? A struggle they feel now is `pain`.
-Pain mixed with a wish is `both`. A wish, dream, or nice-to-have with nothing hurting is a
-pleasure: drop it here, it is not a Pain Point (owner, U5 clarification 2026-11-12).
+Ask: does the person's life really differ without a fix? A struggle that shows up in their day
+is `pain`, even with a wish attached and even with no cost stated. A wish, dream, or
+nice-to-have with nothing hurting is a pleasure: drop it here, it is not a Pain Point. There is
+no `both` (owner, U5 clarifications 2026-11-12).
 Uses: pain-framework R2, R14
 Output: `motive`.
 
@@ -54,7 +55,8 @@ Output: `pain_level`.
 ### S5. Buying intent from behaviour
 Judge from what the person already did, never from what they say they would do.
 - `high`: money already spent on the problem, a product bought and returned, or paid time off used.
-- `medium`: time or effort spent, or an active search for a tool, team, or help.
+- `medium`: time or effort spent. An active search for a tool, team, or help is effort already
+  spent, so it is medium, not low (owner, 2026-11-12).
 - `low`: the problem is described, but nothing was tried.
 - `none`: the problem is already solved, or the fix takes minutes.
 Uses: pain-framework R7, R8, R10, R11

@@ -1,0 +1,372 @@
+{
+  "agent": "pain-analyst",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-12T00:33:51.213Z",
+  "hashes": {
+    "agents/pain-analyst/agent.md": "d1d47c691038",
+    "agents/pain-analyst/playbook.md": "df2c771d386e",
+    "skills/pain-framework/SKILL.md": "b4e0f232f29f",
+    "skills/buyer-language/SKILL.md": "bcce7f0740fd",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 12,
+  "runs": [
+    {
+      "case_id": "unpaid-client-gaslights",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Wealth"
+        ],
+        [
+          "worsening"
+        ],
+        [
+          "low"
+        ]
+      ]
+    },
+    {
+      "case_id": "chasing-payments-awkward",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Wealth"
+        ],
+        [
+          "consistent"
+        ],
+        [
+          "low"
+        ]
+      ]
+    },
+    {
+      "case_id": "wants-invoice-tools",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Wealth"
+        ],
+        [
+          "consistent"
+        ],
+        [
+          "medium"
+        ]
+      ]
+    },
+    {
+      "case_id": "dream-200-a-day",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "case_id": "burnout-scared-broke",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain",
+          "pain"
+        ],
+        [
+          "Health",
+          "Wealth"
+        ],
+        [
+          "worsening",
+          "worsening"
+        ],
+        [
+          "low",
+          "low"
+        ]
+      ]
+    },
+    {
+      "case_id": "lonely-searched-team",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Relationship"
+        ],
+        [
+          "consistent"
+        ],
+        [
+          "medium"
+        ]
+      ]
+    },
+    {
+      "case_id": "days-without-going-outside",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Health"
+        ],
+        [
+          "consistent"
+        ],
+        [
+          "low"
+        ]
+      ]
+    },
+    {
+      "case_id": "neck-pain-used-pto",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Health"
+        ],
+        [
+          "worsening"
+        ],
+        [
+          "high"
+        ]
+      ]
+    },
+    {
+      "case_id": "returned-bad-chair",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          "pain"
+        ],
+        [
+          "Health"
+        ],
+        [
+          "consistent"
+        ],
+        [
+          "high"
+        ]
+      ]
+    },
+    {
+      "case_id": "praise-only",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "case_id": "role-model-praise",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          []
+        ]
+      ]
+    },
+    {
+      "case_id": "wfh-improved-family",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S8"
+      ],
+      "result_keys": [
+        "pain_points"
+      ],
+      "observed": [
+        [
+          []
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "unpaid-client-gaslights": true,
+    "chasing-payments-awkward": true,
+    "wants-invoice-tools": true,
+    "dream-200-a-day": true,
+    "burnout-scared-broke": true,
+    "lonely-searched-team": true,
+    "days-without-going-outside": true,
+    "neck-pain-used-pto": true,
+    "returned-bad-chair": true,
+    "praise-only": true,
+    "role-model-praise": true,
+    "wfh-improved-family": true
+  }
+}
