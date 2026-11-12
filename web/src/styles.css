@@ -807,6 +807,10 @@ input[type="checkbox"] {
   top: 4.5rem;
   display: grid;
   gap: 1rem;
+  /* A tall gate scrolls inside the aside, so Approve stays reachable beside a long step panel. */
+  max-height: calc(100vh - 5.5rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .panel {
@@ -1086,6 +1090,13 @@ pre.code {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+  position: sticky;
+  bottom: -1.2rem;
+  padding: 0.75rem 0 1.2rem;
+  margin-bottom: -1.2rem;
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+  z-index: 1;
 }
 .gate-actions button.danger-text {
   margin-left: auto;
@@ -1361,6 +1372,8 @@ details > summary {
   }
   .run-aside {
     position: static;
+    max-height: none;
+    overflow: visible;
   }
 }
 @media (max-width: 760px) {
