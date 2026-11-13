@@ -1,12 +1,108 @@
 ---
 name: buyer-language
-status: stub
-summary: Capturing the buyer's own words and real commitment signals
+status: draft
+generation: 1
+summary: Capture buyers' problems verbatim from public posts and reviews, and label each clause as commitment (money, time or switching already spent on the problem) or non-commitment (compliment, hypothetical, future promise, wish, generic opinion). Do not count enthusiasm, upvotes or echoes as demand.
 source_directions: The Mom Test; JTBD switch interviews; voice-of-customer practice
 ---
 
 # buyer-language
 
-Status: stub. No rules yet. Content is built by the Skill Forge from traced Sources, never from model memory.
+This Skill is for marketplace-analyst, community-analyst and pain-analyst reading public text they cannot follow up on. Its commitment vocabulary comes from The Mom Test (S183), which the owner added to this run, so rules resting on it carry [USER]. That book was written for live interviews about the founder's idea. Here its questions are used as reading filters on posts, which is an indirect use, and the adaptations are tagged [HOUSE]. The YC talk S166 repeats the same framework, so it is never counted as an independent second voice.
 
-Source directions are leads for the Forge to verify, not content.
+## Rules
+
+### R1. Keep two outputs apart: buyer language and commitment evidence
+Reading posts and reviews does two separate jobs. (a) Capture every problem statement in the buyer's own words for reuse, whatever its label. The Copyhackers speaker presents review mining as a 'strangely reliable' way to find the messages customers use (K062; a T4 practitioner view). One comparison found that online community data gives clear, rich need statements (K063). (b) Separately, judge commitment using R3: does the post report something the writer already spent on the problem? A compliment or wish can be excellent language and still carry no evidence of demand: in Fitzpatrick's words, 'a compliment costs them nothing' (K025). Fitzpatrick defines commitment as giving up something valued (K021). Applying that to past spend on the problem is our adaptation (R3). A quote's quality as copy must never raise its commitment label.
+Evidence: K062, K063, K021, K025, [USER]
+
+### R2. Quote verbatim, with a link back to the post
+Copy the buyer's exact words, including spelling, slang and profanity. Never paraphrase or tidy a quote. Keep the URL, platform and date with every quote, plus enough of the parent post or thread title to show what the writer was answering. Verbatim wording stays traceable. In one test of 22 Reddit research reports, the sources of all 3 verbatim reports could be found by search, against 11 of 19 reworded ones (K050, K049; very low certainty). The same author's point is that this traceability can expose users, and that disguise protects them only when it is done and tested rigorously (K051). [HOUSE]: our records are internal and feed pain scoring and positioning, which must check the exact phrasing, so we choose traceability. To limit exposure, author_key is used only for independence counts and is never shown downstream, and no usernames or handles go into copy or Products. Keep more detail than seems necessary: the YC speaker says you cannot tell in advance which fact will matter (K033). The sources do not say how short a quote can be before it loses its meaning (Q2).
+Evidence: K050, K049, K051, K033, [HOUSE]
+
+### R3. Label commitment by what the writer already spent on the problem
+Fitzpatrick defines commitment as giving up something valued (time, reputation or money). His 'currencies' are what a person gives up for the founder, such as a pre-order, deposit, intro or trial: 'what are they giving up for you?' (K021, K024, K025). Public posts almost never show that. [HOUSE] adaptation: we label as commitment what the writer reports already spending on the problem itself. This rests on Fitzpatrick's own seriousness questions: what they currently pay to solve it, how much time it takes, and whether they are spending money or looking for solutions (K007, K006, K015). Labels: commitment:money, commitment:time, commitment:switching. Non-commitment labels: compliment, hypothetical, future_promise, wish, generic_opinion. Record only spend the post reports; do not infer payment. Weigh by size, following Fitzpatrick's rule of thumb 'the more they're giving up, the more seriously you can take their kind words' (K027). Record the currency and any amount. The sources give no fixed ranking across currencies, so do not invent one (Q9). Reported actual purchases beat stated intent (K067). When a label is uncertain, choose non-commitment: Fitzpatrick calls false positives more dangerous than false negatives (K020).
+Evidence: K021, K024, K025, K007, K006, K015, K027, K067, K020, [USER], [HOUSE]
+
+### R4. Hypotheticals and future promises are not commitment
+Label 'I would buy/pay/use', 'I'd totally get this' and 'I will switch when…' as hypothetical or future_promise. Label 'I always/usually/never…' as generic_opinion (K001). Fitzpatrick calls 'I would definitely buy that' the deadliest fluff because it sounds concrete. He says people are 'wildly optimistic' about what they will do, and that the answer to 'would you buy' is almost always yes (K003, K004, K005). Research agrees on the direction. A consumer-goods meta-analysis finds hypothetical willingness to pay overstates real willingness to pay by 21% on average (K040; moderate certainty). An older meta-analysis, mostly of non-consumer goods, finds a median ratio of 1.35 with heavy skew (K037). Treat 'I'd pay $X' as language, not a price signal. How large the gap is remains contested (see Disagreements).
+Evidence: K001, K003, K004, K005, K040, K037, [USER]
+
+### R5. Do not count enthusiasm, +1s or upvotes as demand
+Label praise, 'love this', 'shut up and take my money', '+1', 'same' and upvote counts as compliment or non-commitment, however many there are. Fitzpatrick says compliments are worthless as data even when sincere (K008). The YC speaker calls them some of the worst bad data (K034). Fitzpatrick adds that if you cannot name the specifics behind a positive reaction, you have a compliment, not data (K010), and that 'there's more reliable information in a "meh" than a "Wow!"' (K011). Popularity works as a social-proof cue: consumers judge quality by it, and herd effects were associated with purchase intention, impulse buying, brand engagement and continued usage (K044, K045; very low certainty). Sorting by votes can create a 'winner circle' bias (K059). An enthusiastic thread with no reported spend is weak evidence. Upgrade your judgement only when replies report money, time or switching (R6-R8).
+Evidence: K008, K034, K010, K011, K044, K045, K059, [USER]
+
+### R6. Read for specifics that already happened, or happen now
+Look for the content Fitzpatrick says to steer people towards: when it last happened, how they handled it, what else they tried, and what it cost in money and time (K002, K006). The YC talk, which credits him, asks for 'the last time that you encountered this problem' (K028). Generic 'always/usually' and future 'would' are fluff (K001). Online community data captures more statements about current use than about past use (K065). So a specific description of what the writer does now ('every Friday I export the CSV and fix the dates by hand') counts as behaviour, matching Fitzpatrick's 'how they currently solve X' (K006). Strong wording can collapse on contact. In Fitzpatrick's story, once the questions got specific, the man 'didn't even care enough to search for a solution' (K018). The sources name the content to look for but give no tested list of grammatical cues. Past tense tied to an occasion, a named tool and a count or amount are working cues only (Q4).
+Evidence: K002, K006, K001, K018, K028, K065, [USER]
+
+### R7. Record money and time already spent, with the amount
+Label commitment:money for reported prices paid, subscriptions, hires or agencies. Label commitment:time for hours lost or workarounds built (spreadsheets, scripts, manual routines). A workaround is how the writer 'solved it' (K002), and Fitzpatrick asks how much time that takes (K006). His three money checks are what the problem costs them, what they currently pay to solve it, and what budget they have set aside (K007). Spending money is one of his tests of whether a problem is serious (K015). Record any stated amount. The YC speaker asks for 'a hard number' on what the problem costs today (K031). Following that view, record '$40 a month' or '3 hours every week' with its amount and keep vague effort ('takes forever') unquantified. No independent Source tests whether a hard number is stronger evidence.
+Evidence: K007, K006, K015, K002, K031, [USER]
+
+### R8. Treat switching and paid-but-unhappy buyers as commitment
+Label commitment:switching when the writer cancelled, moved from one tool to another, tried and dropped alternatives, or says they are still searching. Capture what they use now, what it costs, and what they love and hate about it (K017). The YC talk asks what they don't love about solutions already tried (K029). A one-star review that reports paying for a competitor shows money spent on the problem. Read the complaint as the gap the paid solution left, not as a dead end. Why switching counts: Fitzpatrick lists 'actively looking for solutions' as a sign a problem is serious (K015), and the YC speaker says that if nobody is looking, the problem may not be burning enough (K030). These are attributed practitioner views from one origin. Where the post states them, record the forces that switching research uses: push (dissatisfaction), pull (an attractive alternative) and mooring (switching cost) (K046, K047, K016). Those studies measure switching intention, not observed switching, so use them to name the forces, not as proof of strength (Q6).
+Evidence: K017, K029, K015, K030, K016, K046, K047, [USER]
+
+### R9. Separate acute problems from annoyances people only vent about
+Naming a problem, even 'my biggest problem', is not proof the writer will act on it (K014). Fitzpatrick separates 'I-will-pay-to-solve-that' problems from 'kind-of-annoying-but-I-can-deal-with-it' ones (K013). His signs of a serious problem are money spent or earned on it, the writer putting it in their top three, and the writer actively looking for solutions (K015). The YC speaker adds that frequently encountered problems are better targets (K032), so record frequency when the post states it. Mark venting with no spend, no search and no workaround as an annoyance, however angry the wording (K018, K030).
+Evidence: K013, K014, K015, K018, K030, K032, [USER]
+
+### R10. Split mixed posts into clauses and label each one
+When one post mixes facts with praise or wishes, record each clause separately with its own label. Fitzpatrick keeps the useful facts in a reply and sets aside the 'sneaky compliment' (K012). A sincere compliment is still not data (K008). The commitment clause keeps its weight, and the compliment or wish clause adds none. [HOUSE]: one record per clause, sharing the post's URL and a post id.
+Evidence: K012, K008, [USER], [HOUSE]
+
+### R11. Record who is speaking; proxies show the problem, not the budget
+Tag each quote's speaker_role as buyer, user, or proxy (a manager for a team, a parent for a child, a consultant for clients). Fitzpatrick notes that the person speaking is often not the budget owner (K019). So a proxy's words are evidence of the problem and weak evidence of who will pay. [HOUSE] convention: label what a proxy reports about others (the team's lost hours, the client's spend) as a proxy-reported problem statement, not commitment. Label commitment only for what the proxy says they spent themselves. The Mom Test's reputation currency (an intro to a decision maker) is something given to the founder and does not occur in public posts, so it is not used here. The vetter mapped S030 (psychological distance from the decision) to this question, but it has no Knowledge Items yet (Q20).
+Evidence: K019, [USER], [HOUSE]
+
+### R12. Flag possible sarcasm before labelling commitment
+[HOUSE] convention, because the cues rest on one T3 study (S079, very low certainty) and are not a detector. Social media writers often say the opposite of what they mean (K052). Before labelling a clause as commitment or pain, look for irony markers (K053). On Reddit, S079 found interjections and tag questions most discriminative, and authors often add an explicit '/s' (K054, K055). On Twitter, it found emoticons and emoji most discriminative (K054). Ironic capitalisation is a listed typographic marker, not tied to one platform (K056). If any marker is present, add the flag possible_irony, keep the quote, and leave it out of commitment counts. Other vetted sarcasm Sources (S075, S077) are not extracted yet. The sources say nothing about community in-jokes or exaggeration (Q12).
+Evidence: K052, K053, K054, K055, K056, [HOUSE]
+
+### R13. Assume some reviews are not organic; keep suspects out of the counts
+Fake reviews from parties with a vested interest are described as a severe problem (K073). Undisclosed incentivised reviews 'falsely appear to be organic' (K070), so reading alone cannot reliably catch them. The evidence comes from products known to be manipulated (K071). Incentivised reviews are problematic when the incentive is undisclosed or depends on a positive rating (K069). Label a review that discloses 'received free for an honest review' as incentivised: the writer paid nothing, so it carries no money commitment. One detection method flags reviewers whose ratings repeatedly deviate from the majority (K074). It needs rating history, not one review, so do not apply it to a single low rating (see Disagreements). [HOUSE]: put suspected fake or astroturfed items on an excluded list with the reason, rather than deleting them.
+Evidence: K073, K070, K069, K071, K074, [HOUSE]
+
+### R14. Count independent authors, not replies, and sample past the default sort
+Online community data shows groupthink, where people favour consensus, more than focus groups do (K064). [HOUSE]: count distinct authors. Agreement replies ('same', 'this', '+1') join the parent as one cluster unless they add their own specifics. Platforms sort by helpfulness or likes by default (K058), and sorting by votes can create a winner-circle bias (K059). So also read the newest and lowest-rated items, and record the search terms and sort order used. No source gives the number of independent buyers that makes a pattern (Q10). Report the counts and let pain scoring decide. Recency bias is not covered (Q18).
+Evidence: K064, K058, K059, [HOUSE]
+
+### R15. Read each post against its platform's norms
+Platform context and design may shape how people write and engage; the evidence is book reviews on Amazon and Goodreads (K057; low certainty). One practitioner says closed groups produce longer, franker posts and that Twitter's length limit shortens them (K060, K061; a single opinion). Irony markers also differ by platform (K054). So compare commitment labels across platforms, not how intense the wording is. The authors of the Amazon incentivised-review study say much of what they found also exists on Walmart, Target and Wayfair (K072), so apply R13's caution on other marketplaces too.
+Evidence: K057, K060, K061, K054, K072
+
+### R16. Hand off one record per clause in the house format
+[HOUSE] Product Factory convention. Each record has: quote (verbatim, R2), url, platform, date, thread_context, post_id, author_key (for independence counts only, never shown downstream, R2), speaker_role (R11), label (R3), currency and amount (R3, R7), switch_forces (R8), flags (possible_irony, incentivised, suspected_fake, proxy_reported), cluster_id (R14), and search_terms and sort_order (R14). Excluded items go in a separate list with the reason. Detailed, verbatim records keep the buyer's words reusable and traceable (K050, K033).
+Evidence: K050, K033, [HOUSE]
+
+## Worked examples
+
+- community-analyst, Reddit thread about freelancer invoicing. 'I pay $29/mo for an invoicing app and still rebuild every invoice in Sheets because it can't do partial payments' gives two records: commitment:money (amount $29/mo) and commitment:time (workaround: Sheets). 'Honestly would pay double for one that did' is a hypothetical. All three quotes are kept verbatim for language (R1, R2, R3, R4, R7, R10).
+- marketplace-analyst, one-star review of a competitor: 'Cancelled after 3 months, moved to Y, still have to fix exports by hand.' Labels: commitment:switching (cancelled, moved to Y) and commitment:time (manual export fixes). No money label: the post does not say the 3 months were paid, so record money only if the review states a payment. Push = dissatisfaction with exports, pull = Y. The gap: exports (R3, R6, R8).
+- community-analyst, launch thread with 140 upvotes and 30 replies of 'I'd totally buy this!' and '+1', and one reply: 'We tried two tools last year and dropped both.' Outcome: 1 independent commitment author (switching) and 1 cluster of non-commitment echoes. Demand reported as weak (R5, R8, R14).
+- pain-analyst, merging records: 'Oh GREAT, another $50 tool that'll totally fix everything /s' is flagged possible_irony and left out of the money count. 'My manager asked me to find something because the team loses Fridays to this' is recorded as speaker_role: proxy, label: problem statement, flag proxy_reported. It gets no commitment label, because the writer reports no spend of their own, and the budget owner is unknown (R11, R12, R16).
+
+## Counter-examples
+
+- Counting 300 upvotes on a feature-request post as 300 buyers. Votes are a social-proof cue, and the replies are one echo cluster (R5, R14).
+- Recording 'Users want an easier way to reconcile invoices' as the quote. It is a paraphrase: it loses the buyer's words and cannot be traced back to the post (R2).
+- Treating 'I'd pay $100 for this in a heartbeat' as a price point for pain scoring. It is a hypothetical, and hypothetical willingness to pay overstates real willingness to pay (R4).
+- Labelling the whole review 'Love the design, wish it synced, switched from Z last week' as a compliment because it opens with praise. Split it: compliment / wish / commitment:switching (R10).
+- Labelling a consultant's 'my clients waste hours on this every week' as commitment:time. The clients' time was not given up by the speaker. It is a proxy-reported problem statement (R11).
+
+## Disagreements
+
+**Do stated purchase intentions carry any information?** (K003, K005, K008, K040, K066): Fitzpatrick treats 'I would buy' as worthless (K003, K005, K008), and a T1 meta-analysis finds hypothetical willingness to pay overstates real willingness to pay (K040). One T3 longitudinal survey of soccer fans found stated intention predicted actual purchases (K066; very low certainty, sport sponsorship). We follow Fitzpatrick and S006: a hypothetical is never labelled commitment (R4). We do not claim intentions predict nothing. They are kept as language and labelled non-commitment.
+
+**How large is hypothetical bias?** (K036, K037, K038, K039, K040): The 'two or three times' figure is framed as a belief the paper tests (K036). The same meta-analysis finds a median ratio of 1.35 with severe skew, results that are sensitive to model choice, and a bias that may be smaller than often thought (K037, K038, K039). A consumer-goods meta-analysis reports 21% on average (K040). We rely only on the direction (stated probably exceeds real) and apply no correction factor. Willingness-to-pay modelling is out of scope.
+
+**Which ways of asking people overstate willingness to pay more?** (K041, K040): S006 finds indirect methods overstate real willingness to pay more than direct ones, against conventional wisdom (K041, K040). This is about survey design, which is out of scope for reading public text. We note it and do not treat any stated price wording as more reliable than another (R4).
+
+**Is past behaviour available in public posts?** (K002, K028, K065, K006): Fitzpatrick and the YC talk steer towards specifics in the past (K002, K028). A comparison study finds online community data holds more statements about current use than about past use (K065). We count specific current practice as behaviour, consistent with Fitzpatrick's 'how they currently solve X' (K006), and keep generic 'always/usually' as fluff (R6).
+
+**Is past spend on the problem 'commitment' in Fitzpatrick's sense?** (K021, K024, K007, K015): Fitzpatrick's commitment is something given up for the founder: 'what are they giving up for you?' (K021, K024). His questions on current spend and active search are seriousness signals about the problem (K007, K015). Public posts cannot show commitment to us, so we label past spend on the problem as commitment. This is a [HOUSE] adaptation, not his definition (R3), and the label means 'serious about the problem', not 'committed to our solution'.
+
+**Is a dissenting one-star review commitment or spam?** (K017, K029, K074): Fitzpatrick and the YC talk treat what users dislike about solutions they paid for or tried as evidence (K017, K029). One detection method flags reviewers whose ratings deviate from the majority (K074; T3, very low certainty, needs rating history). We read a single low rating with specifics as commitment (R8). The deviation signal is used only with a reviewer's history, never on one review (R13).
+
+**Are incentivised reviews always to be discarded?** (K069, K070, K073): S043 says incentivised reviews are problematic only when the incentive is undisclosed or depends on a positive rating (K069), but undisclosed ones look organic (K070). S039 calls fake reviews a severe problem (K073). We label disclosed incentivised reviews and keep them for language with no money commitment. Suspected undisclosed or astroturfed items go on the excluded list (R13).
