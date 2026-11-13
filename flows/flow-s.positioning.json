@@ -5,5 +5,8 @@
     "competitor-analyst"
   ],
   "request": "How to find the gap a new digital product can own against existing alternatives: list the alternatives a buyer actually uses (including doing nothing), what each leaves unsolved, which unique attributes matter to which buyers, and how to tell a real gap from a market nobody wants.",
-  "existing_material": []
+  "existing_material": [],
+  "carry_sources_from": [
+    "owner-additions"
+  ]
 }
