@@ -60,7 +60,7 @@ steps:
   - id: extract
     kind: agent
     agent: knowledge-extractor
-    task: Extract Knowledge Items for the Skill Scope from the Sources in source-pack.json. Texts are in source-texts/.
+    task: Extract Knowledge Items for the Skill Scope from the Sources in source-pack.json. Texts are in source-texts/. Read the owner's material (found_via "owner material") first, and extract every owner rule the scope needs from it; [USER] rules can cite only those items.
     inputs:
       skill-scope.json: steps.approve-scope.output.approved
       source-pack.json: steps.apply-vetting.output.pack

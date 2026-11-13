@@ -304,6 +304,25 @@ describe("owner material", () => {
       rmSync(dir, { recursive: true, force: true });
     }
   });
+
+  it("stops at verify-quotes when no item came from the owner's material", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "pf-owner-"));
+    try {
+      mkdirSync(join(dir, "docs"), { recursive: true });
+      writeFileSync(join(dir, "docs", "owner.md"), "## U5 Terms\n\nA struggle in the person's day is pain.\n");
+      const work = join(dir, "work");
+      mkdirSync(work);
+      writeFileSync(join(work, "source-pack.json"), "[]\n");
+      const scripts = forgeScripts({ root: dir, workspace: dir });
+      await scripts.forgeApplyVetting!({ "skill-request.json": { owner_material: ["docs/owner.md#U5"] }, "work.json": work, "vetted-source-pack.json": { decisions: [], gaps: [] } });
+      const verify = (items: unknown[]) => scripts.forgeVerifyKnowledge!({ "work.json": work, "knowledge-items.json": { items, unanswered_questions: [] } });
+      expect(() => verify([])).toThrow(/owner's material \(S001\)/);
+      const owner = { source_id: "S001", locator: "?", quote: "A struggle in the person's day is pain.", point: "p", stance: "supports", question_ids: ["Q1"] };
+      expect(verify([owner])).toMatchObject({ items: [{ id: "K001", source_id: "S001" }] });
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
 });
 
 describe("blind comparison", () => {

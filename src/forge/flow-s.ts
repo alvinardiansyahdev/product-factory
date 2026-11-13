@@ -309,6 +309,11 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
         const item = KnowledgeItem.parse({ id: `K${String(items.length + 1).padStart(3, "0")}`, source_id: k.source_id, locator: hit.locator, quote: hit.quote, point: k.point, stance: k.stance, text_sha: textSha(t.segments) });
         items.push({ ...item, question_ids: k.question_ids });
       }
+      // [USER] rules must cite the owner's own words, so a pass that skipped the owner's material
+      // cannot produce a publishable Skill. Stop here instead of after drafting and auditing.
+      const unread = reg.list().filter((s) => isOwnerMaterial(s) && !s.excluded_reason && !items.some((k) => k.source_id === s.id));
+      if (unread.length)
+        throw new Error(`no Knowledge Item survived from the owner's material (${unread.map((s) => s.id).join(", ")}); rerun extract`);
       writeFileSync(join(work, "knowledge.json"), `${JSON.stringify(items.map(({ question_ids: _q, ...k }) => k), null, 2)}\n`);
       return { work_dir: work, items, dropped, unanswered_questions: out.unanswered_questions };
     },
