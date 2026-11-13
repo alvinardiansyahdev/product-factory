@@ -9,6 +9,7 @@ import type { SourceCandidate } from "./model.ts";
 import { fromCrossref, fromEuropePmc, fromOpenAlex, fromPubmed, fromS2, openAlexQuery, unpaywall } from "./scholarly.ts";
 import { SourceRegistry } from "./store.ts";
 import { classifyTier, tierFromPubmedTypes } from "./tiering.ts";
+import { htmlToPage } from "./web.ts";
 import { parseTrendsCsv, summarizeTimeline } from "./trends.ts";
 
 const FIX = new URL("./fixtures/", import.meta.url).pathname;
@@ -390,5 +391,15 @@ describe("Google Trends CSV", () => {
     expect(reg.get(r.id)!.kind).toBe("dataset");
     expect(reg.text(r.id)!.segments.find((s) => s.locator === "2021-12-05")!.text).toBe("freelance=100, upwork=40");
     expect(() => parseTrendsCsv("a,b\n1,2\n")).toThrow(/not a Google Trends export/);
+  });
+});
+
+describe("web pages", () => {
+  it("reads an article that a script-rendered page keeps only inside <noscript>", () => {
+    const para = "Discover recommends your products to prospective customers beyond your existing audience. ".repeat(4);
+    const html = `<html><head><title>Help</title></head><body><noscript><article><h1>Discover</h1><h3>Eligibility</h3><p>${para}</p><p>${para}</p></article></noscript><div id="app"></div></body></html>`;
+    const page = htmlToPage(html, "https://example.com/help");
+    expect(page.segments.length).toBeGreaterThanOrEqual(2);
+    expect(page.segments[0].text).toContain("prospective customers");
   });
 });

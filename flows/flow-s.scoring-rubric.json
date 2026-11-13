@@ -9,5 +9,8 @@
   "owner_material": [
     "docs/adr/0003-hybrid-topic-scoring.md",
     "docs/sources/user-framework.md#U5"
+  ],
+  "carry_sources_from": [
+    "owner-additions"
   ]
 }

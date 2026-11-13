@@ -13,7 +13,10 @@ const clean = (s: string) => s.replace(/\s+/g, " ").trim();
 export function htmlToPage(html: string, url: string): Omit<WebPage, "url"> {
   const { document } = parseHTML(html);
   const meta = (sel: string) => document.querySelector(sel)?.getAttribute("content") ?? undefined;
-  const article = new Readability(document as unknown as Document, { charThreshold: 200 }).parse();
+  const readable = (doc: unknown) => new Readability(doc as Document, { charThreshold: 200 }).parse();
+  // Script-rendered pages (e.g. Gumroad's help centre) keep the article only inside <noscript>,
+  // which the parser reads as raw text. Retry with that wrapper removed.
+  const article = readable(document) ?? readable(parseHTML(html.replace(/<\/?noscript[^>]*>/gi, "")).document);
   if (!article?.content) throw new Error(`no readable article text at ${redact(url)}`);
   const { document: body } = parseHTML(`<html><body>${article.content}</body></html>`);
   const segments: TextSegment[] = [];
