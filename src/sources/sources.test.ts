@@ -400,6 +400,6 @@ describe("web pages", () => {
     const html = `<html><head><title>Help</title></head><body><noscript><article><h1>Discover</h1><h3>Eligibility</h3><p>${para}</p><p>${para}</p></article></noscript><div id="app"></div></body></html>`;
     const page = htmlToPage(html, "https://example.com/help");
     expect(page.segments.length).toBeGreaterThanOrEqual(2);
-    expect(page.segments[0].text).toContain("prospective customers");
+    expect(page.segments[0]?.text).toContain("prospective customers");
   });
 });
