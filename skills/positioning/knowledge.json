@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S182",
+    "locator": "¶2",
+    "quote": "To win business, the first competitive alternative we need to beat is the status quo.",
+    "point": "Dunford's essay names the status quo as the first competitive alternative to beat.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K002",
+    "source_id": "S182",
+    "locator": "¶2",
+    "quote": "Customers had the problem your product was designed to solve before you showed up - how were they solving it?",
+    "point": "Dunford says the customer already has the problem and is already solving it somehow; the question is how.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K003",
+    "source_id": "S182",
+    "locator": "¶3",
+    "quote": "A better way to think about competitive alternatives is to ask yourself, \"What would a customer do if your offering didn't exist?",
+    "point": "Dunford suggests asking what the customer would do without the product to find alternatives.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K004",
+    "source_id": "S182",
+    "locator": "¶2",
+    "quote": "These status quo solutions are chosen because they are easy to get started with, cheap or free, and frequently do the job good enough in a pinch.",
+    "point": "Dunford says status quo options such as spreadsheets persist because they are easy, cheap or free, and good enough.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K005",
+    "source_id": "S182",
+    "locator": "¶3",
+    "quote": "In enterprise software, we typically lose between 20% and 30% of deals to \"no decision.",
+    "point": "Dunford reports losing 20% to 30% of enterprise software deals to no decision; this is an enterprise figure, not a solo-creator one.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K006",
+    "source_id": "S182",
+    "locator": "¶4",
+    "quote": "Whatever the reason, these \"phantom competitors\" should not be considered when working on your positioning.",
+    "point": "Dunford advises leaving out competitors that customers never consider, which she calls phantom competitors.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K007",
+    "source_id": "S182",
+    "locator": "¶1",
+    "quote": "The most common positioning mistake I see startups make is how they define \"competition\" or who they are positioning against.",
+    "point": "Dunford names defining competition wrongly as the most common startup positioning mistake.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K008",
+    "source_id": "S182",
+    "locator": "¶2",
+    "quote": "When working on positioning, I think it's helpful to think about \"Competitive Alternatives\" rather than \"competitors.",
+    "point": "Dunford recommends thinking in terms of competitive alternatives rather than competitors.",
+    "stance": "supports",
+    "text_sha": "7681d473d564f03a"
+  },
+  {
+    "id": "K009",
+    "source_id": "S144",
+    "locator": "07:17",
+    "quote": "we don't compete with companies we compete with approaches to the job that the customer is trying to do",
+    "point": "Dunford frames competition as approaches to the customer's job rather than companies.",
+    "stance": "supports",
+    "text_sha": "c62df061296c0db6"
+  },
+  {
+    "id": "K010",
+    "source_id": "S144",
+    "locator": "09:23",
+    "quote": "the super easy answer this question is you walk over the sales and you ask them because they know",
+    "point": "Dunford says to ask the sales team, who know the status quo and the short list, to find real competitors.",
+    "stance": "supports",
+    "text_sha": "c62df061296c0db6"
+  },
+  {
+    "id": "K011",
+    "source_id": "S144",
+    "locator": "10:24",
+    "quote": "I only have to compete against the things that my customers consider competitive right now in the market I'm in right now",
+    "point": "Dunford says to position only against the competitors customers consider today.",
+    "stance": "supports",
+    "text_sha": "c62df061296c0db6"
+  },
+  {
+    "id": "K012",
+    "source_id": "S144",
+    "locator": "20:48 to 21:19",
+    "quote": "what some companies will try to do is they'll try to avoid putting themselves in a bucket at all and I think that is a massive mistake",
+    "point": "Dunford argues against avoiding a market category, calling it a massive mistake.",
+    "stance": "supports",
+    "text_sha": "c62df061296c0db6"
+  },
+  {
+    "id": "K013",
+    "source_id": "S144",
+    "locator": "20:48",
+    "quote": "the best way to do that is to run right at it and say look we're This Not That",
+    "point": "Dunford recommends stating what the product is not to set a category frame.",
+    "stance": "supports",
+    "text_sha": "c62df061296c0db6"
+  },
+  {
+    "id": "K014",
+    "source_id": "S144",
+    "locator": "25:01 to 25:31",
+    "quote": "the lesson here is that if we don't deliberately position our products in a market category then the customers are going to have to figure it out themselves",
+    "point": "Dunford argues an undefined category leaves customers to set the frame, which may not suit the product (Segway example).",
+    "stance": "supports",
+    "text_sha": "c62df061296c0db6"
+  },
+  {
+    "id": "K015",
+    "source_id": "S145",
+    "locator": "22:51 to 23:24",
+    "quote": "So, your real competition is the intern.",
+    "point": "Dunford's 2026 talk says that when the status quo is a spreadsheet or intern, the real competitor is the intern.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K016",
+    "source_id": "S145",
+    "locator": "22:51",
+    "quote": "We just lose to no decision.",
+    "point": "Dunford's 2026 talk reports that the firm mostly loses to no decision rather than to named rivals.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K017",
+    "source_id": "S145",
+    "locator": "24:56",
+    "quote": "You got to beat the status quo. You got to say, why is this worth the effort to actually change and do something different?",
+    "point": "Dunford says the status quo must be beaten, and the switch must be worth its effort.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K018",
+    "source_id": "S145",
+    "locator": "24:25",
+    "quote": "They're just solving it with with, you know, band-aids and binder twine.",
+    "point": "Dunford describes customers' status quo as workarounds (band-aids, spreadsheets, custom code) that work well enough.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K019",
+    "source_id": "S145",
+    "locator": "23:55",
+    "quote": "step number one is recognizing that you compete with the intern",
+    "point": "Dunford says the first step is recognising the intern as the competitor, not a list of small software vendors.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K020",
+    "source_id": "S145",
+    "locator": "22:20",
+    "quote": "Takes 19 clicks to do a thing, but if you use ours, it only takes two clicks.",
+    "point": "Dunford's example of a firm that positioned around ease of use against small rivals, which is a feature-level differentiator.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K021",
+    "source_id": "S145",
+    "locator": "25:26 to 25:56",
+    "quote": "You don't have to compete against a ghost.",
+    "point": "Dunford says a rival that never appears in deals is not a competitor to position against.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K022",
+    "source_id": "S145",
+    "locator": "25:56 to 26:27",
+    "quote": "do we really understand who lands on a short list and a typical customer against us",
+    "point": "Dunford says to understand who lands on the short list and who a typical customer compares against.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K023",
+    "source_id": "S145",
+    "locator": "42:43",
+    "quote": "They know what status quo is that they're coming off. They know how they made the short list, why they made the short list.",
+    "point": "Dunford says the sales team knows the status quo and how deals reach the short list.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K024",
+    "source_id": "S145",
+    "locator": "41:07",
+    "quote": "who do you compete with how do you you know what do you got that's different what is your differentiated value who's the the buyer the champion in a deal",
+    "point": "Dunford lists the inputs needed to judge positioning: competitors, differentiated value, and the buyer or champion.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K025",
+    "source_id": "S145",
+    "locator": "19:45 to 20:16",
+    "quote": "The customers are experts in pain. They're experts in their own situation. They are not experts in solutions.",
+    "point": "Dunford says customers know their pain but not the market categories, so they cannot name the new category.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K026",
+    "source_id": "S145",
+    "locator": "20:46",
+    "quote": "This idea that we're going to get lucky and the customer is going to come tell us what the best market category is.",
+    "point": "Dunford says the vendor cannot rely on customers to name the best market category.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K027",
+    "source_id": "S145",
+    "locator": "44:46",
+    "quote": "The first wave of customers in a B2B tech product is really all about validating your thesis.",
+    "point": "Dunford says early customers test the positioning thesis, for B2B tech products.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K028",
+    "source_id": "S145",
+    "locator": "45:48",
+    "quote": "I generally disqualify little guys now.",
+    "point": "Dunford says she turns away very early companies without enough traction, in her B2B enterprise practice.",
+    "stance": "qualifies",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K029",
+    "source_id": "S145",
+    "locator": "45:48",
+    "quote": "I think it's too early to bring in a consultant and pay money to try to tighten up a thing that is probably going to change in two weeks",
+    "point": "Dunford says very early products should first close more deals rather than pay to fix positioning, which is a B2B-enterprise view.",
+    "stance": "qualifies",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K030",
+    "source_id": "S145",
+    "locator": "50:31 to 51:01",
+    "quote": "I think we're really looking for what we call win analysis as opposed to loss analysis",
+    "point": "Dunford says early product work should study wins rather than losses, which informs choosing a focus.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K031",
+    "source_id": "S145",
+    "locator": "48:56",
+    "quote": "then you get out there and you find like they're actually hard to close.",
+    "point": "Dunford describes a thesis failing when the target customers prove hard to close, meaning the value is not as valuable as thought.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K032",
+    "source_id": "S145",
+    "locator": "49:28",
+    "quote": "I think it's a mistake to take the nose too the feedback you get on the nose too seriously",
+    "point": "Dunford advises not over-weighting early 'no' answers because prospects may give reasons that are not true.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K033",
+    "source_id": "S145",
+    "locator": "49:59",
+    "quote": "if you're looking at the yeses like if we have a brand new product in a brand new market yes is like a miracle",
+    "point": "Dunford says early 'yes' answers are worth studying closely, in a brand-new market.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K034",
+    "source_id": "S145",
+    "locator": "59:54",
+    "quote": "is there a segment of this market that goes, whoa, that that's awesome. And can we peel them off and just focus on them?",
+    "point": "Dunford advises finding a segment that values the product most and focusing on it first.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K035",
+    "source_id": "S145",
+    "locator": "59:21",
+    "quote": "those folks that was a hair on fire problem and it was really easy to sell to them",
+    "point": "Dunford's example: the segment with an urgent problem was easiest to sell to, so the team focused there.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K036",
+    "source_id": "S145",
+    "locator": "1:00:26",
+    "quote": "They close really fast. They renew. They tell their friends about us.",
+    "point": "Dunford says the beachhead segment closes fast and renews, a sign of fit for the segment.",
+    "stance": "supports",
+    "text_sha": "7ddb7332499efef7"
+  },
+  {
+    "id": "K037",
+    "source_id": "S191",
+    "locator": "02:36",
+    "quote": "positioning defines how our offering is the best in the world at providing some value that a well-decided a well-defined set of customers cares a lot about",
+    "point": "Dunford defines positioning as how the offering is best at providing value that a well-defined customer set cares about.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K038",
+    "source_id": "S191",
+    "locator": "02:36",
+    "quote": "if everything we do in marketing and sales is the house positioning is the foundation upon which the house is built",
+    "point": "Dunford says positioning is the base that marketing and sales are built on, so it must come first.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K039",
+    "source_id": "S191",
+    "locator": "03:07 to 03:38",
+    "quote": "it defines what customers are we talking about here so exactly who are those target customers and then lastly it defines the market category or what is the market that you intend to win",
+    "point": "Dunford lists the parts of positioning: competitive alternatives, unique capabilities, target customers and market category.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K040",
+    "source_id": "S191",
+    "locator": "24:49",
+    "quote": "first i gotta look at who do i actually compete with once i understand that then i can say all right here's my competition",
+    "point": "Dunford's sequence starts with competitive alternatives before capabilities, value, target customers and category.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K041",
+    "source_id": "S191",
+    "locator": "24:18",
+    "quote": "you actually have to start with competitive alternatives if you do not start there then what you will get is positioning that sounds good",
+    "point": "Dunford argues positioning must start from competitive alternatives or it will not win in market.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K042",
+    "source_id": "S191",
+    "locator": "25:19",
+    "quote": "often people think competitive alternatives are just competitors and they're not",
+    "point": "Dunford's most common mistake: treating competitive alternatives as only competitors.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K043",
+    "source_id": "S191",
+    "locator": "26:20",
+    "quote": "you just positioned all around ease of use as your differentiating thing",
+    "point": "Dunford's example: a firm positioned on ease of use but its real competitor was a spreadsheet or intern.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K044",
+    "source_id": "S191",
+    "locator": "28:55",
+    "quote": "we knew that was unique features oh we knew what that was but we had no clue how to do that translation between unique attributes and value",
+    "point": "Dunford's Siebel example: the firm knew its unique feature but not how it translated into customer value.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K045",
+    "source_id": "S191",
+    "locator": "03:07",
+    "quote": "what are the unique capabilities and how do those capabilities translate into value for your customers",
+    "point": "Dunford says unique capabilities must be translated into customer value.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K046",
+    "source_id": "S191",
+    "locator": "05:39",
+    "quote": "the markets that we operate in are intensely crowded",
+    "point": "Dunford notes the markets are crowded, so buyers have many options to sort through.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K047",
+    "source_id": "S191",
+    "locator": "35:09",
+    "quote": "customers are terrible at this like terrible and they will often what they'll do is they'll search for clues",
+    "point": "Dunford says customers make assumptions from clues when they lack the positioning, so the vendor must set the frame.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K048",
+    "source_id": "S191",
+    "locator": "40:52",
+    "quote": "in that case you're a small company like you're less than what less than 5 million revenue nobody knows you just forget about the old stuff cut loose go to the new stuff no one cares",
+    "point": "Dunford says a very small company can reposition with little cost to existing perceptions, because few people know it.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K049",
+    "source_id": "S191",
+    "locator": "41:54",
+    "quote": "if you're little like less than 10 million revenue oh you pick that stuff up put it anywhere you want and it's it's easy",
+    "point": "Dunford says a small company has freedom to reposition, while an established firm must work with existing perceptions.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K050",
+    "source_id": "S191",
+    "locator": "42:58",
+    "quote": "a lot of times that's great positioning when you're trying to establish initial beachhead market of folks",
+    "point": "Dunford says a narrow, specific positioning can work as an initial beachhead market.",
+    "stance": "supports",
+    "text_sha": "55398c04a1276a4b"
+  },
+  {
+    "id": "K051",
+    "source_id": "S179",
+    "locator": "02:07",
+    "quote": "you can't really do customer validation without the product because people don't understand their future needs when it's a totally new category",
+    "point": "Fitzpatrick says in a totally new category, validation needs a product because buyers cannot state future needs.",
+    "stance": "supports",
+    "text_sha": "f43592c6bb9de27e"
+  },
+  {
+    "id": "K052",
+    "source_id": "S179",
+    "locator": "01:37",
+    "quote": "they need to hold and use the product they need to stand on a segway and roll around to realize they feel a bit silly on it",
+    "point": "Fitzpatrick says some products can only be judged by holding and using them, so talk alone does not give a clear signal.",
+    "stance": "supports",
+    "text_sha": "f43592c6bb9de27e"
+  },
+  {
+    "id": "K053",
+    "source_id": "S179",
+    "locator": "02:37",
+    "quote": "you accept that you're not really going to be able to do customer validation until you've built a prototype",
+    "point": "Fitzpatrick says for new categories the team should accept it cannot validate by conversation alone until a prototype exists.",
+    "stance": "supports",
+    "text_sha": "f43592c6bb9de27e"
+  },
+  {
+    "id": "K054",
+    "source_id": "S179",
+    "locator": "00:32",
+    "quote": "business software is usually in this category they know exactly what they need",
+    "point": "Fitzpatrick says well-defined business problems give a clearer validation signal from conversations.",
+    "stance": "supports",
+    "text_sha": "f43592c6bb9de27e"
+  },
+  {
+    "id": "K055",
+    "source_id": "S179",
+    "locator": "03:08",
+    "quote": "it's really hard to get people to agree to a conversation about non-consumption because kind of by definition they don't care enough about your product to use it",
+    "point": "Fitzpatrick says non-consumers are hard to get to talk, because they do not care enough about the product.",
+    "stance": "supports",
+    "text_sha": "f43592c6bb9de27e"
+  },
+  {
+    "id": "K056",
+    "source_id": "S179",
+    "locator": "03:08",
+    "quote": "usually you can find a the friendliest subset of the people who aren't using it",
+    "point": "Fitzpatrick suggests talking to the most approachable non-users, such as one's own connections, as a proxy.",
+    "stance": "qualifies",
+    "text_sha": "f43592c6bb9de27e"
+  },
+  {
+    "id": "K057",
+    "source_id": "S185",
+    "locator": "¶12",
+    "quote": "That untapped demand is what we call nonconsumption-when people are unable or unwilling to purchase and/or use a product or service, and literally can't consume it.",
+    "point": "Ojomo defines nonconsumption as untapped demand where people cannot or will not use a product.",
+    "stance": "supports",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K058",
+    "source_id": "S185",
+    "locator": "¶12",
+    "quote": "Spotting nonconsumption alerts you to jobs that aren't being fulfilled, making for fertile opportunities.",
+    "point": "Ojomo says spotting nonconsumption points to unfulfilled jobs that may be opportunities.",
+    "stance": "supports",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K059",
+    "source_id": "S185",
+    "locator": "¶12",
+    "quote": "While we don't know for sure why they would have forgone booking a hotel in Airbnb's absence, we can assume cost would have played a role",
+    "point": "Ojomo's Airbnb example: the 40% figure is second-hand and the reason is assumed, not known.",
+    "stance": "qualifies",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K060",
+    "source_id": "S185",
+    "locator": "¶14",
+    "quote": "Customers who are so unhappy with available solutions that they go to great lengths to create their own are a goldmine to innovators.",
+    "point": "Ojomo says customers who build workarounds signal a gap worth studying.",
+    "stance": "supports",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K061",
+    "source_id": "S185",
+    "locator": "¶14",
+    "quote": "Their compensating behavior represents a failure of existing solutions to solve their Job to Be Done.",
+    "point": "Ojomo says a workaround shows existing solutions fail the job.",
+    "stance": "supports",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K062",
+    "source_id": "S185",
+    "locator": "¶4",
+    "quote": "It asserts that people don't buy products or services; they \"hire\" them to make progress in specific circumstances (their \"Job to Be Done\").",
+    "point": "Ojomo's summary of jobs theory: people hire products to make progress in specific circumstances.",
+    "stance": "supports",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K063",
+    "source_id": "S185",
+    "locator": "¶3",
+    "quote": "This happens because 1) there is no such thing as an average customer, and 2) a customer's needs are unique to a specific set of circumstances.",
+    "point": "Ojomo says averages hide that needs depend on circumstances, so demographic averages mislead.",
+    "stance": "supports",
+    "text_sha": "9b891f7505c150e3"
+  },
+  {
+    "id": "K064",
+    "source_id": "S184",
+    "locator": "¶1",
+    "quote": "Jobs to Be Done (JTBD) is a lens that reveals the circumstances-or forces-that drive people and organizations toward and away from decisions.",
+    "point": "The Christensen Institute defines JTBD as a lens on the circumstances and forces behind decisions.",
+    "stance": "supports",
+    "text_sha": "18fbfd479ad05dce"
+  },
+  {
+    "id": "K065",
+    "source_id": "S184",
+    "locator": "¶3",
+    "quote": "All Jobs incorporate functional, social, and emotional forces at play in decision-making.",
+    "point": "The Christensen Institute says every job has functional, social and emotional forces.",
+    "stance": "supports",
+    "text_sha": "18fbfd479ad05dce"
+  },
+  {
+    "id": "K066",
+    "source_id": "S184",
+    "locator": "¶9",
+    "quote": "JTBD methodology is about uncovering a story and discovering underlying circumstances common across specific groups of individuals.",
+    "point": "The Christensen Institute says JTBD looks for circumstances common to groups, not just demographics.",
+    "stance": "supports",
+    "text_sha": "18fbfd479ad05dce"
+  },
+  {
+    "id": "K067",
+    "source_id": "S192",
+    "locator": "¶6",
+    "quote": "People don't simply buy products or services; they pull them into their lives to make progress.",
+    "point": "The Christensen Institute says people pull products into their lives to make progress, rather than buying them outright.",
+    "stance": "supports",
+    "text_sha": "f8bea7dfa9e510d5"
+  },
+  {
+    "id": "K068",
+    "source_id": "S192",
+    "locator": "¶3",
+    "quote": "Everyone has Jobs to Be Done in their lives-the progress they're trying to make as they strive toward a goal or aspiration within particular circumstances.",
+    "point": "The Christensen Institute defines a job as progress sought within circumstances.",
+    "stance": "supports",
+    "text_sha": "f8bea7dfa9e510d5"
+  },
+  {
+    "id": "K069",
+    "source_id": "S192",
+    "locator": "¶7",
+    "quote": "Opposing change are our daily habits, as well as anxieties about the unknown.",
+    "point": "The Christensen Institute says habits and anxieties resist switching to a new behaviour.",
+    "stance": "supports",
+    "text_sha": "f8bea7dfa9e510d5"
+  },
+  {
+    "id": "K070",
+    "source_id": "S192",
+    "locator": "¶7",
+    "quote": "Conversely, if our habits and anxieties outweigh reasons to change, we will continue as we are.",
+    "point": "The Christensen Institute says if habits and anxieties outweigh the reasons to change, people keep the status quo.",
+    "stance": "supports",
+    "text_sha": "f8bea7dfa9e510d5"
+  },
+  {
+    "id": "K071",
+    "source_id": "S192",
+    "locator": "¶9",
+    "quote": "Demographic data is often an ineffective predictor of the choices we make.",
+    "point": "The Christensen Institute says demographic data often predicts choices poorly.",
+    "stance": "supports",
+    "text_sha": "f8bea7dfa9e510d5"
+  },
+  {
+    "id": "K072",
+    "source_id": "S192",
+    "locator": "¶11",
+    "quote": "There is a lot of competition for eyes, ears, and wallets. But competition is more than just alternative versions of the same solution.",
+    "point": "The Christensen Institute says competition includes alternatives beyond the same kind of solution.",
+    "stance": "supports",
+    "text_sha": "f8bea7dfa9e510d5"
+  },
+  {
+    "id": "K073",
+    "source_id": "S190",
+    "locator": "¶15 (§Understanding market demand and product development)",
+    "quote": "most people will say doing nothing is still a competitor to doing something",
+    "point": "Moesta says doing nothing is a competitor to doing something.",
+    "stance": "supports",
+    "text_sha": "6c564b72ec1ec85c"
+  },
+  {
+    "id": "K074",
+    "source_id": "S190",
+    "locator": "¶11 (§Understanding customer struggles to build better products)",
+    "quote": "the struggling moment is the seed for your customer to say today's the day I have to do something different.",
+    "point": "Moesta says the struggling moment is what makes a customer change.",
+    "stance": "supports",
+    "text_sha": "6c564b72ec1ec85c"
+  },
+  {
+    "id": "K075",
+    "source_id": "S190",
+    "locator": "¶6 (§Understanding customer struggles to build better products)",
+    "quote": "It's not random. It's caused.",
+    "point": "Moesta says switching is caused by circumstances rather than random.",
+    "stance": "supports",
+    "text_sha": "6c564b72ec1ec85c"
+  },
+  {
+    "id": "K076",
+    "source_id": "S190",
+    "locator": "¶11 (§Understanding customer struggles to build better products)",
+    "quote": "every time I go to talk to a customer, they lie to me",
+    "point": "Moesta says customer interviews give unreliable accounts.",
+    "stance": "qualifies",
+    "text_sha": "6c564b72ec1ec85c"
+  },
+  {
+    "id": "K077",
+    "source_id": "S190",
+    "locator": "¶12 (§Understanding market demand and product development)",
+    "quote": "They don't lie with malice, though. They just forget part of the story.",
+    "point": "Moesta says customers misremember rather than mislead on purpose, so interview accounts need checking.",
+    "stance": "qualifies",
+    "text_sha": "6c564b72ec1ec85c"
+  },
+  {
+    "id": "K078",
+    "source_id": "S152",
+    "locator": "04:11",
+    "quote": "the greatest competitor to a new mattress is a bottle of zzquil not Serta Simmons Casper or Helix because they're not even there yet",
+    "point": "Moesta says a sleep aid, not a rival mattress brand, is the real competitor to a new mattress.",
+    "stance": "supports",
+    "text_sha": "6b2fd8c55abb26e1"
+  },
+  {
+    "id": "K079",
+    "source_id": "S152",
+    "locator": "09:21",
+    "quote": "the Netflix show competes against like going out for dinner with a friend or going out for drinks or playing a video game or reading a book",
+    "point": "Moesta says a Netflix show competes with other evening activities, a non-obvious alternative.",
+    "stance": "supports",
+    "text_sha": "6b2fd8c55abb26e1"
+  },
+  {
+    "id": "K080",
+    "source_id": "S152",
+    "locator": "51:47 to 52:19",
+    "quote": "most reviews are actually for for a mistake in the ordering process somewhere or them buying it for a wrong situation",
+    "point": "Moesta says many negative reviews concern ordering errors or wrong use, so context must be checked before reading them as product flaws.",
+    "stance": "supports",
+    "text_sha": "6b2fd8c55abb26e1"
+  },
+  {
+    "id": "K081",
+    "source_id": "S152",
+    "locator": "52:19",
+    "quote": "I leverage customer reviews as advice of the customer every day to understand more about customers",
+    "point": "Moesta uses reviews as a customer research tool for motivations and anxieties.",
+    "stance": "supports",
+    "text_sha": "6b2fd8c55abb26e1"
+  },
+  {
+    "id": "K082",
+    "source_id": "S152",
+    "locator": "07:17",
+    "quote": "what causes people to to switch usually is more about their context than who they are",
+    "point": "Moesta says switching is driven more by context than by demographic segments.",
+    "stance": "supports",
+    "text_sha": "6b2fd8c55abb26e1"
+  },
+  {
+    "id": "K083",
+    "source_id": "S187",
+    "locator": "¶18 (§Key types of differentiation)",
+    "quote": "These types of differentiators are fantastic if you've got them, but they're often short-lived.",
+    "point": "Emmett says unique differentiators are valuable but often short-lived.",
+    "stance": "supports",
+    "text_sha": "28092fbe605859fa"
+  },
+  {
+    "id": "K084",
+    "source_id": "S187",
+    "locator": "¶19 (§Key types of differentiation)",
+    "quote": "These are features of your product or service that are better or somehow different from your competition.",
+    "point": "Emmett ranks comparative differentiators as the most important type, above unique ones, which conflicts with treating a unique attribute as the core of positioning.",
+    "stance": "contradicts",
+    "text_sha": "28092fbe605859fa"
+  },
+  {
+    "id": "K085",
+    "source_id": "S187",
+    "locator": "¶21 (§Key types of differentiation)",
+    "quote": "The aim is to build a range of differentiators so you can rotate or use them in combination, depending on the delivery and form factor of your message.",
+    "point": "Emmett says to build a range of differentiators rather than rely on one.",
+    "stance": "supports",
+    "text_sha": "28092fbe605859fa"
+  },
+  {
+    "id": "K086",
+    "source_id": "S187",
+    "locator": "¶33 (§Step one: Build base-level situational awareness)",
+    "quote": "we believe that we're competing against one specific vendor over 60% of the time. However, when we examine our Salesforce data, less than 10% of these deals have a named competitor.",
+    "point": "Emmett reports that self-reported competitor beliefs do not match CRM records (60% vs under 10% named), a firm's own data.",
+    "stance": "supports",
+    "text_sha": "28092fbe605859fa"
+  },
+  {
+    "id": "K087",
+    "source_id": "S187",
+    "locator": "¶29 (§Step one: Build base-level situational awareness)",
+    "quote": "If you were to create pie charts of their answers, they'd all be drastically different.",
+    "point": "Emmett says teams give different answers about who the main competitor is, so one data source is not enough.",
+    "stance": "supports",
+    "text_sha": "28092fbe605859fa"
+  },
+  {
+    "id": "K088",
+    "source_id": "S187",
+    "locator": "¶51 (§Key takeaways)",
+    "quote": "If you don't know your competition, you don't know your differentiation.",
+    "point": "Emmett's key takeaway: competition knowledge comes before differentiation.",
+    "stance": "supports",
+    "text_sha": "28092fbe605859fa"
+  },
+  {
+    "id": "K089",
+    "source_id": "S188",
+    "locator": "¶80 (§6. Choose the Right Way to Test Your Product)",
+    "quote": "A presale puts the price in front of them and tests buying intent directly.",
+    "point": "Fourthwall's vendor guide says a presale tests buying intent more directly than a waitlist (vendor interest noted).",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K090",
+    "source_id": "S188",
+    "locator": "¶107 (§7. Put the Offer in Front of the Right People)",
+    "quote": "Paying for it gives you much stronger evidence of buying intent.",
+    "point": "Fourthwall's vendor guide ranks paying above signing up as evidence of buying intent (vendor interest noted).",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K091",
+    "source_id": "S188",
+    "locator": "¶116 (§8. Use the Results to Decide What to Do Next)",
+    "quote": "If few visitors click through to the offer, the positioning may not be compelling enough.",
+    "point": "Fourthwall's vendor guide treats low click-through as a warning sign about positioning.",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K092",
+    "source_id": "S188",
+    "locator": "¶44 (§2. Look for Evidence of Existing Demand)",
+    "quote": "If the same problem comes up across multiple conversations or communities, people are actively searching for solutions, and some are already spending money to solve it, you have stronger evidence that there's existing demand.",
+    "point": "Fourthwall's vendor guide says recurring problems, active searching and spending together give stronger evidence of demand.",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K093",
+    "source_id": "S188",
+    "locator": "¶56 (§3. Analyze the Competition and Existing Alternatives)",
+    "quote": "People already paying for solutions can be evidence of demand.",
+    "point": "Fourthwall's vendor guide says existing paid solutions can count as demand evidence, not only as competition.",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K094",
+    "source_id": "S188",
+    "locator": "¶55 (§3. Analyze the Competition and Existing Alternatives)",
+    "quote": "If several popular products already solve the exact problem well at a similar price, you'll need a clearer reason for someone to choose yours.",
+    "point": "Fourthwall's vendor guide says a crowded field needs a clearer reason to choose the product.",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K095",
+    "source_id": "S188",
+    "locator": "¶95 (§6. Choose the Right Way to Test Your Product)",
+    "quote": "Choose the smallest test that can answer the question you still have about your idea.",
+    "point": "Fourthwall's vendor guide says to pick the smallest test that answers the open question.",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K096",
+    "source_id": "S188",
+    "locator": "¶96 (§7. Put the Offer in Front of the Right People)",
+    "quote": "A good test can still give you misleading results if you run it with people who were never likely to buy the product.",
+    "point": "Fourthwall's vendor guide warns that the audience for a test must match likely buyers.",
+    "stance": "supports",
+    "text_sha": "5beb358f86643ec2"
+  },
+  {
+    "id": "K097",
+    "source_id": "S098",
+    "locator": "p.2",
+    "quote": "The result of the experiment can reveal whether the original idea: i) is valid, in which case development can continue in the same direction or ii) is not valid, in which case the strategy has to change.",
+    "point": "Moogk's lean startup essay: an experiment on a minimum product can show whether the idea is valid or must change.",
+    "stance": "supports",
+    "text_sha": "057217aa53ee4a49"
+  },
+  {
+    "id": "K098",
+    "source_id": "S098",
+    "locator": "p.2",
+    "quote": "Developing a full product before testing a concept in the market is a risky proposition due to the extreme uncertainty associated with startup operations.",
+    "point": "Moogk argues that building the full product before a market test is risky under uncertainty.",
+    "stance": "supports",
+    "text_sha": "057217aa53ee4a49"
+  },
+  {
+    "id": "K099",
+    "source_id": "S098",
+    "locator": "p.3",
+    "quote": "It is important to emphasize that metrics designed to evaluate the impact of MVPs should measure the real business impact and not simply produce feel-good results through \"vanity metrics\".",
+    "point": "Moogk says test metrics should track real business impact rather than vanity metrics.",
+    "stance": "supports",
+    "text_sha": "057217aa53ee4a49"
+  },
+  {
+    "id": "K100",
+    "source_id": "S106",
+    "locator": "p.1",
+    "quote": "on average, the hypothetical bias is 21%",
+    "point": "Meta-analysis of 77 studies: stated willingness to pay exceeds real willingness to pay by 21% on average (hypothetical bias).",
+    "stance": "qualifies",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K101",
+    "source_id": "S106",
+    "locator": "p.1",
+    "quote": "In contrast with conventional wisdom, indirect methods actually overestimate RWTP significantly stronger than direct methods.",
+    "point": "Schmidt and Bijmolt find indirect methods overestimate real willingness to pay more than direct ones, against the common belief that indirect methods are more accurate.",
+    "stance": "contradicts",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K102",
+    "source_id": "S106",
+    "locator": "p.3",
+    "quote": "However, all methods that measure RWTP require a finished, sellable version of the product.",
+    "point": "Schmidt and Bijmolt say real willingness-to-pay methods need a finished product, so pre-build tests can only use stated measures.",
+    "stance": "qualifies",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K103",
+    "source_id": "S082",
+    "locator": "p.1",
+    "quote": "data on the search terms used can provide valuable measures and indicators of consumer interest in a market",
+    "point": "Kulkarni and colleagues argue that search-term data can indicate consumer interest in a market (films).",
+    "stance": "supports",
+    "text_sha": "b624686360929fd9"
+  },
+  {
+    "id": "K104",
+    "source_id": "S082",
+    "locator": "p.2",
+    "quote": "We find that search data offers significant forecasting power in opening-weekend box-office revenues.",
+    "point": "Kulkarni and colleagues report search data improves forecasts of opening-weekend film revenues (motion pictures, indirect to digital products).",
+    "stance": "supports",
+    "text_sha": "b624686360929fd9"
+  },
+  {
+    "id": "K105",
+    "source_id": "S082",
+    "locator": "p.13",
+    "quote": "A major advantage of search term data is that one is able to search for a product prior to its launch.",
+    "point": "Kulkarni and colleagues say search data can be collected before launch, allowing pre-launch signals.",
+    "stance": "supports",
+    "text_sha": "b624686360929fd9"
+  },
+  {
+    "id": "K106",
+    "source_id": "S082",
+    "locator": "p.33",
+    "quote": "Although the search volume does not capture any content or valence as a review does, we think that the advantage of having more pre-release data outweighs this.",
+    "point": "Kulkarni and colleagues admit search volume gives no sentiment, which limits what it shows about why people are interested.",
+    "stance": "qualifies",
+    "text_sha": "b624686360929fd9"
+  },
+  {
+    "id": "K107",
+    "source_id": "S086",
+    "locator": "p.1",
+    "quote": "Introducing the Google Trends index on pure time-series models enhances forecasts of the volume of arrivals to attractions.",
+    "point": "Volchek and colleagues found adding a Google Trends index improved visitor forecasts for London museums (tourism, indirect).",
+    "stance": "supports",
+    "text_sha": "4480b8d7d1a3a2c7"
+  },
+  {
+    "id": "K108",
+    "source_id": "S086",
+    "locator": "p.1",
+    "quote": "However, none of the applied models outperforms the others in all situations.",
+    "point": "Volchek and colleagues found no single forecasting model was best in all cases, so search data is not reliable alone.",
+    "stance": "qualifies",
+    "text_sha": "4480b8d7d1a3a2c7"
+  },
+  {
+    "id": "K109",
+    "source_id": "S086",
+    "locator": "p.28",
+    "quote": "The main limitation of this study is its sample size.",
+    "point": "Volchek and colleagues name a small sample as the main limit of their forecasts.",
+    "stance": "qualifies",
+    "text_sha": "4480b8d7d1a3a2c7"
+  },
+  {
+    "id": "K110",
+    "source_id": "S017",
+    "locator": "¶1",
+    "quote": "UGC is at least as valuable as a source of customer needs for product development, likely more-valuable, than conventional methods",
+    "point": "Timoshenko and Hauser report that online reviews are at least as valuable as interviews for finding customer needs, for one product category (oral care).",
+    "stance": "supports",
+    "text_sha": "5547f9612b3db78e"
+  },
+  {
+    "id": "K111",
+    "source_id": "S186",
+    "locator": "¶7 (§Mining Product Reviews)",
+    "quote": "almost all-97 percent-of the customer needs identified in the interviews and focus groups were also found in the Amazon reviews.",
+    "point": "Kellogg Insight reports the Timoshenko and Hauser finding of 97% overlap (same study as S017, not independent).",
+    "stance": "supports",
+    "text_sha": "e71c4b3d94cf46e4"
+  },
+  {
+    "id": "K112",
+    "source_id": "S186",
+    "locator": "¶7 (§Mining Product Reviews)",
+    "quote": "the Amazon reviews contained eight additional customer needs (nearly 10 percent of the total) that were not mentioned during the interviews",
+    "point": "Kellogg Insight reports eight extra needs found only in reviews, about 10% of the total (same study as S017).",
+    "stance": "supports",
+    "text_sha": "e71c4b3d94cf46e4"
+  },
+  {
+    "id": "K113",
+    "source_id": "S186",
+    "locator": "¶7 (§Mining Product Reviews)",
+    "quote": "So we might be missing some of the customer needs that are usually expressed in more neutral language.",
+    "point": "Timoshenko suspects reviews may miss neutral-toned needs because reviews skew to extremes (same study as S017).",
+    "stance": "qualifies",
+    "text_sha": "e71c4b3d94cf46e4"
+  },
+  {
+    "id": "K114",
+    "source_id": "S186",
+    "locator": "¶8 (§Machines Aiding Humans)",
+    "quote": "Non-informative sentences, which make up nearly half of all of the sentences in the corpus",
+    "point": "Kellogg Insight reports that nearly half of review sentences were non-informative, so review text needs filtering (same study as S017).",
+    "stance": "supports",
+    "text_sha": "e71c4b3d94cf46e4"
+  },
+  {
+    "id": "K115",
+    "source_id": "S186",
+    "locator": "¶9 (§Unexpected Benefits)",
+    "quote": "But the underlying customer need is wanting to know how much time to spend on various parts of your dental routine.",
+    "point": "Kellogg Insight says humans must translate a stated complaint into the underlying need (same study as S017).",
+    "stance": "supports",
+    "text_sha": "e71c4b3d94cf46e4"
+  },
+  {
+    "id": "K116",
+    "source_id": "S028",
+    "locator": "p.5",
+    "quote": "people with extreme experience (i.e., positive or negative experience) are more likely to give their feedback online than those who have a moderate experience",
+    "point": "Zhu and colleagues state that people with extreme experiences are more likely to post online reviews (self-selection bias).",
+    "stance": "supports",
+    "text_sha": "e5e1e4f2cee212f8"
+  },
+  {
+    "id": "K117",
+    "source_id": "S028",
+    "locator": "p.13",
+    "quote": "The J-shaped distribution is the typical distribution caused by self-selection bias as it has an extreme distribution with more 1-point and 5-point ratings",
+    "point": "Zhu and colleagues describe a J-shaped rating pattern as typical of self-selection bias (hotel reviews, London).",
+    "stance": "supports",
+    "text_sha": "e5e1e4f2cee212f8"
+  },
+  {
+    "id": "K118",
+    "source_id": "S028",
+    "locator": "p.3",
+    "quote": "Experimental results show that the design can raise people's awareness of the self-selection bias while also being thought of as helpful for making informed decisions.",
+    "point": "Zhu and colleagues found that making reviewer experience and extremity visible raised bias awareness in a between-subjects hotel study (n small, one city).",
+    "stance": "supports",
+    "text_sha": "e5e1e4f2cee212f8"
+  },
+  {
+    "id": "K119",
+    "source_id": "S031",
+    "locator": "p.2",
+    "quote": "people with extreme opinions are more motivated to share them than people with moderate opinions, resulting in biased distributions of reviews.",
+    "point": "Marinescu and colleagues state that people with extreme opinions are more likely to share reviews, biasing the distribution (employer reviews, US, Glassdoor and MTurk).",
+    "stance": "supports",
+    "text_sha": "977b9367b2995d72"
+  },
+  {
+    "id": "K120",
+    "source_id": "S031",
+    "locator": "p.2",
+    "quote": "Moreover, providing relatively high monetary rewards or a pro-social cue as incentives for reviewing reduces this bias.",
+    "point": "Marinescu and colleagues found that high monetary rewards or a pro-social cue reduce review bias (employer reviews, MTurk experiment).",
+    "stance": "supports",
+    "text_sha": "977b9367b2995d72"
+  },
+  {
+    "id": "K121",
+    "source_id": "S031",
+    "locator": "p.4",
+    "quote": "On average, voluntary reviews are 0.6 stars lower than forced reviews (p < 0.05).",
+    "point": "Marinescu and colleagues report voluntary employer reviews averaged 0.6 stars lower than forced reviews in an MTurk experiment (n=639 total).",
+    "stance": "supports",
+    "text_sha": "977b9367b2995d72"
+  },
+  {
+    "id": "K122",
+    "source_id": "S031",
+    "locator": "p.18",
+    "quote": "Whereas voluntary Glassdoor reviews had both more negative and more positive extremes, in the MTurk sample selection effects biased the distribution downwards.",
+    "point": "Marinescu and colleagues found the direction of review bias differs between Glassdoor and MTurk samples, so bias is not always toward both extremes.",
+    "stance": "qualifies",
+    "text_sha": "977b9367b2995d72"
+  },
+  {
+    "id": "K123",
+    "source_id": "S003",
+    "locator": "p.1",
+    "quote": "Consumer inertia has been explained both by the traditional law and economics literature and behavioural economics with switching costs, information costs and the status quo bias.",
+    "point": "Bastidas Venegas (law-and-economics review, not data) lists switching costs, information costs and status quo bias as causes of consumer inertia.",
+    "stance": "supports",
+    "text_sha": "e4c6462418613733"
+  },
+  {
+    "id": "K124",
+    "source_id": "S003",
+    "locator": "p.5",
+    "quote": "For that reason, consumers tend to stick to the status quo as a change may mean that they will end up in a situation worse-off.",
+    "point": "Bastidas Venegas says loss aversion makes consumers keep the status quo, because change may leave them worse off.",
+    "stance": "supports",
+    "text_sha": "e4c6462418613733"
+  },
+  {
+    "id": "K125",
+    "source_id": "S003",
+    "locator": "p.7",
+    "quote": "Even though the finding of different biases is backed up by empirical studies, it does not mean that such biases are applicable in the specific market(s) in a given case.",
+    "point": "Bastidas Venegas warns that inertia found in studies may not apply to a specific market, so it needs checking in context.",
+    "stance": "qualifies",
+    "text_sha": "e4c6462418613733"
+  },
+  {
+    "id": "K126",
+    "source_id": "S189",
+    "locator": "¶125 (§The Honest Truth: I'm Still Figuring This Out)",
+    "quote": "Competition validates demand. I was scared of Hunter and Apollo.",
+    "point": "A solo founder's post argues that existing competitors show demand exists (T5 testimony, illustrative only).",
+    "stance": "supports",
+    "text_sha": "207dce98067b9949"
+  },
+  {
+    "id": "K127",
+    "source_id": "S189",
+    "locator": "¶37 (§The Reddit Post That Changed Everything)",
+    "quote": "The sweet spot isn't an empty market. It's a crowded market with broken execution.",
+    "point": "A solo founder's post argues that a crowded market with weak execution is better than an empty one (T5, illustrative).",
+    "stance": "supports",
+    "text_sha": "207dce98067b9949"
+  },
+  {
+    "id": "K128",
+    "source_id": "S189",
+    "locator": "¶128 (§The Honest Truth: I'm Still Figuring This Out)",
+    "quote": "Solopreneurs can't afford to educate markets. Leave blue oceans to funded teams.",
+    "point": "A solo founder's post argues solo creators cannot afford market education (T5, illustrative).",
+    "stance": "supports",
+    "text_sha": "207dce98067b9949"
+  },
+  {
+    "id": "K129",
+    "source_id": "S189",
+    "locator": "¶49 (§The Nuance Nobody Talks About (Solopreneur Reality))",
+    "quote": "I have to do cold DM and cold email outreach for every. single. customer conversation.",
+    "point": "A solo founder describes reaching buyers only through cold outreach (T5, illustrative).",
+    "stance": "supports",
+    "text_sha": "207dce98067b9949"
+  },
+  {
+    "id": "K130",
+    "source_id": "S189",
+    "locator": "¶109 (§Step 3: Check Your Resources)",
+    "quote": "Time: Can you afford 6-12 months of market education?",
+    "point": "A solo founder's checklist asks whether the creator can afford months of market education (T5, illustrative).",
+    "stance": "supports",
+    "text_sha": "207dce98067b9949"
+  }
+]
