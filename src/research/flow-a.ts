@@ -268,14 +268,18 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
       return { competitors: { topics }, sources: [...reg.list()], dropped };
     },
 
-    // After the first ranking: the owner's checklist for the marketplace gate. One folder per
-    // shortlisted Topic and platform; the search phrase is competitor-analyst's first search.
+    // After the first ranking: the owner's checklist for the marketplace gate, for the top
+    // Topics by total that passed the hard filter. Not only the Shortlist: marketplace evidence
+    // can raise Buying Intent and Competition Gap, so a Topic just under the build bar must be
+    // checked too. One folder per Topic and platform; the search phrase is competitor-analyst's
+    // first search.
     flowAMarketPlan: (inputs) => {
       const work = String(inputs["work.json"]);
       const ranked = inputs["shortlist.json"] as Shortlist;
       const open = inputs["open.json"] as { id: string }[];
       const comp = inputs["competitors.json"] as { topics: { topic_id: string; searches: string[] }[] };
-      const ids = ranked.shortlist.slice(0, MARKET.topics);
+      const byTotal = ranked.topics.filter((t) => !t.skipped_by_filter && t.total !== null).sort((a, b) => b.total! - a.total!);
+      const ids = [...new Set([...ranked.shortlist, ...byTotal.map((t) => t.topic.id)])].slice(0, MARKET.topics);
       const checklist = ids.map((id) => {
         const t = ranked.topics.find((x) => x.topic.id === id)!.topic;
         const search = comp.topics.find((c) => c.topic_id === id)?.searches[0] ?? t.title;

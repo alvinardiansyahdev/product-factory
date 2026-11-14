@@ -99,6 +99,13 @@ describe("Flow A", () => {
     expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).not.toThrow();
   });
 
+  it("asks for screenshots of the top Topics by total even when none reaches the build bar", () => {
+    const t = (id: string, total: number | null, filtered = false) => ({ topic: { id, title: id, audience: "a" }, skipped_by_filter: filtered ? "YMYL" : null, dimensions: {}, total, verdict: "skip" });
+    const ranked = { shortlist: [], topics: [t("CT01", 2.1), t("CT02", 3.05), t("CT03", null, true), t("CT04", 2.9), t("CT05", 1), t("CT06", 2.5), t("CT07", 2.4), t("CT08", 2.0)] };
+    const plan = researchScripts({ workspace }).flowAMarketPlan!({ "work.json": workspace, "shortlist.json": ranked, "open.json": [], "competitors.json": { topics: [] } }) as { checklist: { topic_id: string }[] };
+    expect(plan.checklist.map((c) => c.topic_id)).toEqual(["CT02", "CT04", "CT06", "CT07", "CT01"]);
+  });
+
   it("keeps only verbatim evidence, builds 30+ Candidate Topics, probes research, and reaches the Topic gate", async () => {
     unstub(root);
     const d = deps();
