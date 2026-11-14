@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S119",
+    "locator": "05:43",
+    "quote": "I would recommend picking three to five shops that are similar to yours and sitting right next to you.",
+    "point": "Dylan Jahraus advises picking three to five similar competitor shops to follow.",
+    "stance": "supports",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K002",
+    "source_id": "S119",
+    "locator": "05:43",
+    "quote": "So, search your best performing keywords and take note of who appears on page one consistently.",
+    "point": "The first step is to search the niche's best-performing keywords and note which shops appear on page one.",
+    "stance": "supports",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K003",
+    "source_id": "S119",
+    "locator": "05:43",
+    "quote": "Every day, visit their shop homepage and look at the order number under their shop name.",
+    "point": "The seller checks competitors' public shop-level order counts daily; these are shop totals, not listing totals.",
+    "stance": "supports",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K004",
+    "source_id": "S114",
+    "locator": "01:33",
+    "quote": "click on a successful shop that offers that product and see what other products they offer in that same Niche",
+    "point": "A seller starts from a product idea in Etsy search, opens a successful shop, and reviews its other products in the niche.",
+    "stance": "supports",
+    "text_sha": "a83bf8a28683b523"
+  },
+  {
+    "id": "K005",
+    "source_id": "S114",
+    "locator": "02:35",
+    "quote": "I study these shops I read their reviews and I pay close attention to the negative feedback",
+    "point": "The seller also reads reviews of weaker shops to learn what buyers dislike.",
+    "stance": "supports",
+    "text_sha": "a83bf8a28683b523"
+  },
+  {
+    "id": "K006",
+    "source_id": "S136",
+    "locator": "¶92 (§✅Do This Instead)",
+    "quote": "Compare multiple listings in a niche, not just one, before drawing conclusions",
+    "point": "An anonymous guide advises comparing several listings before concluding; it gives no number or stopping rule.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K007",
+    "source_id": "S136",
+    "locator": "¶39 (§Check for the Bestseller Badge)",
+    "quote": "Study all 5-10 Bestseller listings in your niche - these are the demand leaders",
+    "point": "The guide suggests studying 5–10 bestseller listings; the number is not sourced.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K008",
+    "source_id": "S142",
+    "locator": "¶30 (§Shoppers' habits)",
+    "quote": "Searching for your own listings and comparing the results over time or across devices isn't an effective way to determine where your listings are appearing in search",
+    "point": "Etsy says a researcher's own search results are a small slice and are unreliable for judging placement over time or across devices.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K009",
+    "source_id": "S134",
+    "locator": "¶97",
+    "quote": "use any manual or automated software, devices or other processes (including but not limited to spiders, robots, scrapers, crawlers, avatars, data mining tools or the like) to \"scrape\" or download data from any web pages contained in the Services",
+    "point": "Gumroad's Terms prohibit using manual or automated software or processes to scrape or download data from pages in the Services.",
+    "stance": "supports",
+    "text_sha": "401e757d11227127"
+  },
+  {
+    "id": "K010",
+    "source_id": "S133",
+    "locator": "¶21 (§5. Your Use of the Service)",
+    "quote": "accessing or monitoring any material or information from the Service using any automated means, including robots, spiders, or scrapers; and scraping our services without our written consent.",
+    "point": "Whop's Terms prohibit automated access, monitoring, or scraping of the Service without written consent.",
+    "stance": "supports",
+    "text_sha": "8ba3178eeda7a814"
+  },
+  {
+    "id": "K011",
+    "source_id": "S148",
+    "locator": "¶59 (§6. Your Use of Our Services)",
+    "quote": "You agree not to use automated bots to access, scan, crawl, scrape, or spider any page of the Services",
+    "point": "Etsy's Terms prohibit automated bots from accessing, scanning, crawling, scraping, or spidering Services pages without express permission.",
+    "stance": "supports",
+    "text_sha": "9d6fd165f648338c"
+  },
+  {
+    "id": "K012",
+    "source_id": "S148",
+    "locator": "¶59 (§6. Your Use of Our Services)",
+    "quote": "you may not use, collect, store, or transmit any content, data, or information obtained from the Services - whether by automated or manual means - for the purpose of developing, training, fine-tuning, evaluating, benchmarking, testing, prompting, distilling, or otherwise contributing to any machine learning model",
+    "point": "Etsy's Terms also bar using data from the Services, by automated or manual means, for machine-learning purposes without permission.",
+    "stance": "supports",
+    "text_sha": "9d6fd165f648338c"
+  },
+  {
+    "id": "K013",
+    "source_id": "S148",
+    "locator": "¶55 (§6. Your Use of Our Services)",
+    "quote": "We may, in our sole discretion and at any time permit, condition, or prohibit the use of Automated Agents for any purpose, including browsing, data collection, account interaction, or transaction execution.",
+    "point": "Etsy keeps discretion to permit, condition, or prohibit automated data collection, so permission cannot be assumed.",
+    "stance": "qualifies",
+    "text_sha": "9d6fd165f648338c"
+  },
+  {
+    "id": "K014",
+    "source_id": "S146",
+    "locator": "¶46 (§Commercial Access Review Criteria#)",
+    "quote": "Applications must not sidestep the API to retrieve or post Etsy data. Screen-scraping is not allowed.",
+    "point": "Etsy's API review criteria say apps must not bypass the API to retrieve Etsy data, and screen-scraping is not allowed.",
+    "stance": "supports",
+    "text_sha": "8a177fb27f8d5633"
+  },
+  {
+    "id": "K015",
+    "source_id": "S146",
+    "locator": "¶21 (§Important limitation#)",
+    "quote": "It cannot be used to access other sellers' private shop data or to build applications for the broader Etsy seller community.",
+    "point": "Seller App access is limited to the authorising seller's own shop and does not cover other sellers' private data.",
+    "stance": "supports",
+    "text_sha": "8a177fb27f8d5633"
+  },
+  {
+    "id": "K016",
+    "source_id": "S072",
+    "locator": "p.4",
+    "quote": "whether researchers collect data through an API of or scrape data from websites, they have to agree and adhere to the terms of service (ToS) of the platform (and/or its API)",
+    "point": "Breuer et al. state that researchers who use an API or scrape must adhere to the platform's terms of service.",
+    "stance": "supports",
+    "text_sha": "417c4a47cf6da0cc"
+  },
+  {
+    "id": "K017",
+    "source_id": "S072",
+    "locator": "p.14",
+    "quote": "Notably, web scraping is not only more difficult (as typically requires at least some coding skills) but may also violate the ToS of a platform (or website).",
+    "point": "Breuer et al. note that scraping may violate a platform's ToS and typically needs coding skills.",
+    "stance": "supports",
+    "text_sha": "417c4a47cf6da0cc"
+  },
+  {
+    "id": "K018",
+    "source_id": "S072",
+    "locator": "p.14",
+    "quote": "he also notes that researchers should always try to use authorized (ToS-compliant) methods and be aware of the risks associated with violating ToS.",
+    "point": "Freelon, as quoted by Breuer et al., advises authorised, ToS-compliant methods.",
+    "stance": "supports",
+    "text_sha": "417c4a47cf6da0cc"
+  },
+  {
+    "id": "K019",
+    "source_id": "S069",
+    "locator": "p.6",
+    "quote": "In practice, most automatic crawlers do not heed these Terms, though they may provide some avenue of legal enforcement",
+    "point": "Longpre et al. report that most crawlers ignore website Terms in practice, though legal enforcement may be possible.",
+    "stance": "qualifies",
+    "text_sha": "6801bfb36a83a853"
+  },
+  {
+    "id": "K020",
+    "source_id": "S069",
+    "locator": "p.8",
+    "quote": "We found that in many cases, websites' robots.txt implementations fails to capture the intentions specified in their Terms of Service.",
+    "point": "A site's robots.txt and its Terms can disagree, so checking robots.txt alone may miss a restriction.",
+    "stance": "qualifies",
+    "text_sha": "6801bfb36a83a853"
+  },
+  {
+    "id": "K021",
+    "source_id": "S025",
+    "locator": "¶39 (§Data collection)",
+    "quote": "we complied with Amazon's API restrictions and did not violate any of the terms of the Amazon Developer Agreement and Policies",
+    "point": "Feng et al. state they collected data through Amazon's API within its restrictions and terms.",
+    "stance": "supports",
+    "text_sha": "0276834c6d3c8cbf"
+  },
+  {
+    "id": "K022",
+    "source_id": "S091",
+    "locator": "¶43 (§Research context and data collection)",
+    "quote": "We developed a Java script to scrape data on sellers' e-commerce operations and online community activities on Etsy.",
+    "point": "Wang and Wang report a custom script that scraped Etsy seller and follower pages; the text read does not discuss Etsy's terms of use.",
+    "stance": "qualifies",
+    "text_sha": "5f0153265d48e5fd"
+  },
+  {
+    "id": "K023",
+    "source_id": "S101",
+    "locator": "¶13 (§Data)",
+    "quote": "we begin by collecting data from the private Facebook groups in which sellers buy reviews",
+    "point": "He et al. collected data from private Facebook groups where sellers buy reviews; the paper does not address platform terms.",
+    "stance": "qualifies",
+    "text_sha": "99d79ed888897668"
+  },
+  {
+    "id": "K024",
+    "source_id": "S027",
+    "locator": "p.9",
+    "quote": "we scraped the attributes for each deal including its original and transaction prices",
+    "point": "Cao et al. describe scraping Groupon deal attributes alongside the Groupon API; the quoted passage does not address whether this complied with Groupon's terms.",
+    "stance": "qualifies",
+    "text_sha": "75c288a86450c4fd"
+  },
+  {
+    "id": "K025",
+    "source_id": "S137",
+    "locator": "¶4 (§What is Etsy’s “bestseller” badge?)",
+    "quote": "This item has had a high sales volume over the past 6 months.",
+    "point": "Listadum quotes Etsy's hover text for the Bestseller badge; Etsy's own help article was not retrieved, so this is a secondary report.",
+    "stance": "supports",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K026",
+    "source_id": "S136",
+    "locator": "¶34 (§Check for the Bestseller Badge)",
+    "quote": "These are currently outperforming category benchmarks on recent sales velocity",
+    "point": "An anonymous guide says bestseller listings beat category benchmarks on recent sales velocity; no source given.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K027",
+    "source_id": "S137",
+    "locator": "¶16 (§2. Sales threshold likely varies by category)",
+    "quote": "Some sellers believe that the threshold is relative, meaning a product doesn't need to hit a fixed number of sales, just more sales than most others in its category.",
+    "point": "Sellers believe the badge threshold is relative to category peers; this is seller belief, not an Etsy statement.",
+    "stance": "qualifies",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K028",
+    "source_id": "S137",
+    "locator": "¶17 (§3. The badge can disappear quickly)",
+    "quote": "Many sellers notice that as soon as their sales slow down, the badge disappears.",
+    "point": "Sellers report the badge disappears when sales slow, consistent with a recent-sales window.",
+    "stance": "supports",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K029",
+    "source_id": "S137",
+    "locator": "¶30 (§3. “It means Etsy favors your shop” ❌)",
+    "quote": "Etsy doesn't manually assign bestseller badges. It's an automated system based on sales performance.",
+    "point": "Listadum says the badge is automated from sales performance, citing Etsy's seller handbook.",
+    "stance": "supports",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K030",
+    "source_id": "S140",
+    "locator": "¶15 (§Does a Star Seller badge affect my search ranking?)",
+    "quote": "Star Seller badges do not directly impact your search ranking.",
+    "point": "Etsy says the Star Seller badge does not directly affect search ranking; it helps buyers identify and shop from Star Sellers.",
+    "stance": "supports",
+    "text_sha": "c8f91b7c1e250fc5"
+  },
+  {
+    "id": "K031",
+    "source_id": "S140",
+    "locator": "¶11 (§How your shop is evaluated for the Star Seller badge)",
+    "quote": "received at least 5 orders and $300 in sales over the past 3 months.",
+    "point": "Etsy describes the badge as recognising customer service, with at least 5 orders and $300 in sales over three months as the sales floor.",
+    "stance": "supports",
+    "text_sha": "c8f91b7c1e250fc5"
+  },
+  {
+    "id": "K032",
+    "source_id": "S137",
+    "locator": "¶28 (§1. “Once you get it, you always have it” ❌)",
+    "quote": "Not true. If sales drop, the badge disappears.",
+    "point": "A myth-check in the guide says the badge is lost when sales drop; unsourced.",
+    "stance": "qualifies",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K033",
+    "source_id": "S137",
+    "locator": "¶29 (§2. “You need thousands of sales to get it” ❌)",
+    "quote": "It depends on your category. Some products get the badge with a few hundred sales, while others need thousands.",
+    "point": "Sellers report badge thresholds differ by category, from a few hundred to thousands of sales.",
+    "stance": "qualifies",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K034",
+    "source_id": "S137",
+    "locator": "¶31 (§4. “It’s the only way to succeed on Etsy” ❌)",
+    "quote": "Plenty of successful Etsy shops don't have bestseller badges on their products.",
+    "point": "The guide says many successful shops have no bestseller badge, so the badge is not required to succeed.",
+    "stance": "supports",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K035",
+    "source_id": "S137",
+    "locator": "¶26 (§3. But it doesn’t guarantee quality or long-term success)",
+    "quote": "Just because an item has the badge doesn't mean it's the best option for a buyer.",
+    "point": "The badge reflects recent sales; it does not show that an item is the best choice.",
+    "stance": "supports",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K036",
+    "source_id": "S137",
+    "locator": "¶32 (§Final verdict: Does the bestseller badge matter?)",
+    "quote": "It's a reflection of recent sales performance, not necessarily quality or long-term success.",
+    "point": "The guide says the badge reflects recent sales, not necessarily quality or long-term success.",
+    "stance": "supports",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K037",
+    "source_id": "S137",
+    "locator": "¶18 (§3. The badge can disappear quickly)",
+    "quote": "seasonal items get a bestseller badge during a peak sales period (like Christmas ornaments in December) only to lose it a few months later when demand drops",
+    "point": "Seasonal items can gain and lose the badge with demand; anecdotal, unsourced in the text.",
+    "stance": "qualifies",
+    "text_sha": "d347d4ac71e88d1b"
+  },
+  {
+    "id": "K038",
+    "source_id": "S142",
+    "locator": "¶10",
+    "quote": "Running an Etsy Ads campaign does not influence where your listings appear in Etsy search outside of the designated advertising spaces in search results.",
+    "point": "Etsy says ads change placement only in designated ad spaces.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K039",
+    "source_id": "S142",
+    "locator": "¶28 (§Recency)",
+    "quote": "When a new listing is created, it gets a small, temporary boost in search results so that Etsy search can learn more about how buyers interact with it",
+    "point": "Etsy says new and renewed listings get a short temporary boost while it learns their engagement.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K040",
+    "source_id": "S142",
+    "locator": "¶28 (§Recency)",
+    "quote": "This temporary boost can last anywhere from a few hours to a few days, depending on how often people are searching for a particular item.",
+    "point": "Etsy says the boost's length varies with search demand for the item.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K041",
+    "source_id": "S142",
+    "locator": "¶26 (§Listing engagement rate)",
+    "quote": "We look at how well a listing converts-how many people view it and then make a purchase-to determine whether buyers are interested in it",
+    "point": "Etsy ranks partly on conversion (views to purchases), so sustained conversion matters to placement.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K042",
+    "source_id": "S123",
+    "locator": "03:38",
+    "quote": "that's where the views really start kicking up",
+    "point": "One seller's views rose sharply when a trending product launched; a single self-reported case.",
+    "stance": "qualifies",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K043",
+    "source_id": "S123",
+    "locator": "04:08",
+    "quote": "I think it's kind of just a way that's passing, but still getting some sales in there.",
+    "point": "The seller describes a trend-driven sales wave as passing, though it still produced some sales.",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K044",
+    "source_id": "S133",
+    "locator": "¶39 (§6. Services and Offerings)",
+    "quote": "Whop offers advertising tools that let you promote your business on and off of Whop, subject to our Ads Terms.",
+    "point": "Whop offers paid promotion tools; the Terms do not show how promotion affects listing placement.",
+    "stance": "qualifies",
+    "text_sha": "8ba3178eeda7a814"
+  },
+  {
+    "id": "K045",
+    "source_id": "S143",
+    "locator": "¶27 (§How to remove ratings)",
+    "quote": "To stop ratings from being visible on your product, simply go to the product's edit page, Share tab, and scroll down to the Discover settings.",
+    "point": "Gumroad lets sellers hide ratings from the product page through the Discover settings.",
+    "stance": "supports",
+    "text_sha": "5627e2cb1e5797b3"
+  },
+  {
+    "id": "K046",
+    "source_id": "S143",
+    "locator": "¶28 (§How to remove ratings)",
+    "quote": "Customers can still rate your products, but those ratings will be private.",
+    "point": "Ratings still come in when hidden, but they are private to the seller.",
+    "stance": "supports",
+    "text_sha": "5627e2cb1e5797b3"
+  },
+  {
+    "id": "K047",
+    "source_id": "S143",
+    "locator": "¶29 (§How to remove ratings)",
+    "quote": "Be aware that when you do this, your product will not show up in the Discover search anymore.",
+    "point": "Hiding ratings also removes a product from Discover, so absence from Discover can follow a seller's choice.",
+    "stance": "supports",
+    "text_sha": "5627e2cb1e5797b3"
+  },
+  {
+    "id": "K048",
+    "source_id": "S143",
+    "locator": "¶7",
+    "quote": "Customers can rate and leave a written review for your products within one year of their purchase.",
+    "point": "Gumroad lets buyers rate and review within one year of purchase.",
+    "stance": "supports",
+    "text_sha": "5627e2cb1e5797b3"
+  },
+  {
+    "id": "K049",
+    "source_id": "S144",
+    "locator": "¶44 (§Referrers)",
+    "quote": "For sales made through Gumroad Discover, the referrer will be listed as \"Recommended by Gumroad.",
+    "point": "Gumroad's dashboard labels Discover sales as 'Recommended by Gumroad'; this is seller-only data.",
+    "stance": "supports",
+    "text_sha": "5f2efd3847c465d5"
+  },
+  {
+    "id": "K050",
+    "source_id": "S144",
+    "locator": "¶147 (§How to read your CSV)",
+    "quote": "If the sale was made through the Gumroad Discover feature, that will be indicated in this column as a \"1",
+    "point": "The sales CSV flags Discover sales with a 1; the file is available only to the seller.",
+    "stance": "supports",
+    "text_sha": "5f2efd3847c465d5"
+  },
+  {
+    "id": "K051",
+    "source_id": "S123",
+    "locator": "02:35",
+    "quote": "Um you're showing, okay, I've had 261 sales. That encourages people to buy.",
+    "point": "A seller shows a sales count on the product page to encourage purchases; the count is seller-chosen and self-reported.",
+    "stance": "qualifies",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K052",
+    "source_id": "S025",
+    "locator": "¶54 (§PVAR analysis)",
+    "quote": "For online reviews, volume positively influences sales (0.082, p<0.05)",
+    "point": "Feng et al. find review volume positively associated with a sales-rank proxy across 120 Amazon laptops over three months; no review-to-sales ratio is estimated.",
+    "stance": "supports",
+    "text_sha": "0276834c6d3c8cbf"
+  },
+  {
+    "id": "K053",
+    "source_id": "S025",
+    "locator": "¶44 (§Product sales)",
+    "quote": "Due to the difficulty of obtaining actual real-time sales, we used sales rank as a proxy for actual sales.",
+    "point": "The study used Amazon best-seller rank as a sales proxy because real sales were unavailable.",
+    "stance": "supports",
+    "text_sha": "0276834c6d3c8cbf"
+  },
+  {
+    "id": "K054",
+    "source_id": "S025",
+    "locator": "¶17 (§Electronic word-of-mouth and sales)",
+    "quote": "there is still some disagreement on the conclusions",
+    "point": "The literature disagrees on whether eWOM volume or valence drives sales.",
+    "stance": "qualifies",
+    "text_sha": "0276834c6d3c8cbf"
+  },
+  {
+    "id": "K055",
+    "source_id": "S136",
+    "locator": "¶7 (§🛒Can You See How Many Sales an Etsy Product Has?)",
+    "quote": "Review count × 25-50 = estimated sales (digital downloads)",
+    "point": "An anonymous guide gives a 25–50× review-to-sales multiplier for digital downloads with no method or source.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K056",
+    "source_id": "S136",
+    "locator": "¶22 (§Reviews Are the Visible Proxy)",
+    "quote": "Since 3-8% of buyers leave reviews, a listing with 200 reviews has likely had 2,500-6,600 sales.",
+    "point": "The guide derives sales from a 3–8% review rate without saying where the rate comes from.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K057",
+    "source_id": "S136",
+    "locator": "¶48 (§Use the Etsy Sales Estimator Tool)",
+    "quote": "the review-count method can't make that distinction reliably",
+    "point": "The guide concedes review counts cannot reliably separate 50 from 500 sales a month.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K058",
+    "source_id": "S136",
+    "locator": "¶96 (§Frequently Asked Questions)",
+    "quote": "Review-to-sales multipliers are estimates based on observed patterns and may vary by category, niche, and time period.",
+    "point": "The same guide calls its multipliers estimates that vary by category, niche and period.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K059",
+    "source_id": "S136",
+    "locator": "¶82 (§Recent vs. Historical Performance)",
+    "quote": "Total reviews don't show recency. A listing with 800 reviews may have peaked 3 years ago and now earns almost nothing.",
+    "point": "Total review counts show no recency; review dates are needed to judge current sales.",
+    "stance": "supports",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K060",
+    "source_id": "S147",
+    "locator": "¶5 (§When a buyer can leave a review)",
+    "quote": "For digital items, the 100-days begins when the buyer downloads the file(s).",
+    "point": "Etsy's 100-day review window for digital items starts at download, so review counts lag the sale.",
+    "stance": "supports",
+    "text_sha": "62bf2bc2ffa03918"
+  },
+  {
+    "id": "K061",
+    "source_id": "S027",
+    "locator": "p.14",
+    "quote": "Review count increases the deals' sales, but average rating does not have a significant impact on sales.",
+    "point": "On Groupon deal vouchers, review count was associated with more sales and average rating was not significant; not digital products.",
+    "stance": "supports",
+    "text_sha": "75c288a86450c4fd"
+  },
+  {
+    "id": "K062",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "Brandes et al. (2022) report that only 11% of hotel guests leave reviews on traditional platforms, compared to approximately 70% on Airbnb",
+    "point": "Cited review participation ranges from 11% on traditional platforms to about 70% on Airbnb, so counts depend on platform design.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K063",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "The 11% who review are unlikely to be representative of all guests; they are more likely to have had extreme experiences (very good or very bad) that motivated the effort of writing a review.",
+    "point": "Reviewers are likely those with extreme experiences, so reviews are not a random sample.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K064",
+    "source_id": "S002",
+    "locator": "p.13",
+    "quote": "Schoenmueller et al. (2020) document that buyers with strong opinions - whether positive or negative - are more likely to rate, producing the characteristic J-shaped distributions observed for many products.",
+    "point": "Buyers with strong opinions are more likely to rate, which produces J-shaped rating distributions.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K065",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "Woolley and Sharif (2021) show that incentivized reviews contain more positive emotional language, suggesting that incentives do not merely increase volume but also shift the character of what is written.",
+    "point": "Incentivised reviews are more positive in tone, so incentives change content as well as volume.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K066",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "Fradkin and Holtz (2023) find that Airbnb coupons increased volume but made ratings more negative and less correlated with transaction quality",
+    "point": "Coupons raised review volume but made ratings more negative and less tied to quality, so volume alone is not better evidence.",
+    "stance": "qualifies",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K067",
+    "source_id": "S002",
+    "locator": "p.12",
+    "quote": "Karaman (2021) finds that solicitation increases volume and reduces selection bias without altering content, distinguishing the effects of asking for reviews from paying for them.",
+    "point": "Karaman finds asking for reviews reduces selection bias without changing content, unlike paying for them.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K068",
+    "source_id": "S008",
+    "locator": "p.4",
+    "quote": "individuals who had an extremely positive or negative experience with a product may be particularly inclined to post reviews",
+    "point": "Mayzlin et al. note extreme experiences make reviewing likelier, so an extreme opinion alone does not show a review is fake.",
+    "stance": "supports",
+    "text_sha": "6c81800f9f1a354a"
+  },
+  {
+    "id": "K069",
+    "source_id": "S115",
+    "locator": "09:25",
+    "quote": "But you just want to say thank you and also ask kindly if they can review the product when they get it in person.",
+    "point": "A seller advises asking buyers for a review in the thank-you message.",
+    "stance": "supports",
+    "text_sha": "a689c7043213fc0f"
+  },
+  {
+    "id": "K070",
+    "source_id": "S115",
+    "locator": "19:50",
+    "quote": "What I recommend having is a QR code that someone can scan to easily go to their review page and leave a review on your product.",
+    "point": "A seller recommends packing a QR code that links to the review page.",
+    "stance": "supports",
+    "text_sha": "a689c7043213fc0f"
+  },
+  {
+    "id": "K071",
+    "source_id": "S147",
+    "locator": "¶24 (§What if I receive an inappropriate review?)",
+    "quote": "Etsy employees may remove reviews that violate Etsy's policies or guidelines.",
+    "point": "Etsy may remove policy-violating reviews, and removed reviews cannot be reinstated.",
+    "stance": "supports",
+    "text_sha": "62bf2bc2ffa03918"
+  },
+  {
+    "id": "K072",
+    "source_id": "S123",
+    "locator": "01:03",
+    "quote": "As you can see, recommended made over $2,000 in sales.",
+    "point": "In one seller's self-reported dashboard, Discover ('recommended') sales were over $2,000; a single case.",
+    "stance": "qualifies",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K073",
+    "source_id": "S123",
+    "locator": "00:32",
+    "quote": "Medium has brought in over $1,500.",
+    "point": "The same seller's Medium-linked external content brought in over $1,500 in sales; a single self-reported case.",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K074",
+    "source_id": "S138",
+    "locator": "¶2",
+    "quote": "40.55% of Gumroad's desktop visits are direct, people typing the URL or using a bookmark.",
+    "point": "A T5 newsletter cites platform-level Similarweb data; it describes gumroad.com visits, not individual sellers' sales sources.",
+    "stance": "qualifies",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K075",
+    "source_id": "S145",
+    "locator": "¶2",
+    "quote": "gumroad discover is turned on for everything but it doesnt activate until you make your first sale.",
+    "point": "One anonymous newcomer reports Discover does not activate until a first sale; a single anecdote.",
+    "stance": "qualifies",
+    "text_sha": "3109d1cfb0f51d20"
+  },
+  {
+    "id": "K076",
+    "source_id": "S141",
+    "locator": "¶10 (§Discover eligibility)",
+    "quote": "Reach a balance of at least $100 USD from enough genuine sales (not self-purchases or asking your partner/housemates to buy your product).",
+    "point": "Discover requires a $100 balance from genuine sales, so a product with no sales history is not yet eligible.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K077",
+    "source_id": "S141",
+    "locator": "¶7",
+    "quote": "helping you grow beyond your existing audience and find even more people who might be interested in your work.",
+    "point": "Gumroad says Discover is meant to reach people beyond the seller's existing audience.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K078",
+    "source_id": "S119",
+    "locator": "04:10",
+    "quote": "Notice when it says bridal shower ideas, the traffic didn't come from Etsy, it came from Google.",
+    "point": "A seller reports some listing traffic came from Google rather than Etsy search; off-platform traffic.",
+    "stance": "supports",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K079",
+    "source_id": "S119",
+    "locator": "07:46 to 08:18",
+    "quote": "And then thanks to ManyHat, we drive thousands of visits to our opt-in links or our YouTube videos.",
+    "point": "A seller routes social-media viewers to owned opt-in links and videos, an own-audience channel.",
+    "stance": "supports",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K080",
+    "source_id": "S091",
+    "locator": "¶6 (§Introduction)",
+    "quote": "studies on Etsy, an electronic marketplace specializing in handmade products, suggest that the fewer followees and the more followers a seller has, the better the seller's sales performance",
+    "point": "Prior Etsy studies of handmade sellers associate more followers with better sales; association only, and not split from marketplace traffic.",
+    "stance": "qualifies",
+    "text_sha": "5f0153265d48e5fd"
+  },
+  {
+    "id": "K081",
+    "source_id": "S142",
+    "locator": "¶11 (§Query matching)",
+    "quote": "our search system takes a holistic view of your listing-including title, tags, attributes, descriptions, first photo, reviews, and more",
+    "point": "Etsy says search reads title, tags, attributes, description, photo and reviews together, so a title is not the only matching signal.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K082",
+    "source_id": "S142",
+    "locator": "¶16 (§Relevancy)",
+    "quote": "If those keywords are an exact match for the query, your listing may be ranked higher in results because it's seen as more relevant to the search.",
+    "point": "Etsy says an exact keyword match may raise a listing's relevance ranking.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K083",
+    "source_id": "S142",
+    "locator": "¶17 (§Relevancy)",
+    "quote": "make sure you're using accurate descriptors that follow our policies in your titles, descriptions, and tags.",
+    "point": "Etsy asks that keyword descriptors be accurate and policy-compliant, which argues against stuffing.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K084",
+    "source_id": "S114",
+    "locator": "06:42",
+    "quote": "just make sure that in your product title and in your product description that you're using keywords that your customers are typing in when they're looking for the product",
+    "point": "A seller advises titles and descriptions use buyer-typed keywords; this is his advice, not measured data.",
+    "stance": "qualifies",
+    "text_sha": "a83bf8a28683b523"
+  },
+  {
+    "id": "K085",
+    "source_id": "S119",
+    "locator": "04:10",
+    "quote": "We are going to find the longtail keywords that really have brought in at least 20 or more visits, but that are not found in your titles or your tags yet.",
+    "point": "The seller mines his own shop's search-term data for keywords; outsiders cannot see that data.",
+    "stance": "qualifies",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K086",
+    "source_id": "S119",
+    "locator": "05:12",
+    "quote": "We're not just keyword stuffing or using irrelevant keywords.",
+    "point": "The seller contrasts keyword stuffing with weaving terms in naturally; no test is given.",
+    "stance": "supports",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K087",
+    "source_id": "S123",
+    "locator": "03:38",
+    "quote": "a lot of people were searching how do I prompt Sora 2 for AI video.",
+    "point": "A seller saw search interest in a specific how-to phrase after a trend; evidence from one seller.",
+    "stance": "qualifies",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K088",
+    "source_id": "S027",
+    "locator": "p.2",
+    "quote": "A one-percent increase in a deal's discount decreases sales by 0.035-0.256 percent.",
+    "point": "On Groupon, a 1% larger discount is associated with 0.035–0.256% lower sales; deal vouchers, not digital products.",
+    "stance": "supports",
+    "text_sha": "75c288a86450c4fd"
+  },
+  {
+    "id": "K089",
+    "source_id": "S027",
+    "locator": "p.2",
+    "quote": "Our findings suggest that consumers are concerned about product quality and excessive discounts may reduce sales immediately.",
+    "point": "The authors read the discount effect as buyers' product-quality concern.",
+    "stance": "supports",
+    "text_sha": "75c288a86450c4fd"
+  },
+  {
+    "id": "K090",
+    "source_id": "S027",
+    "locator": "p.3",
+    "quote": "discounts, or discounted prices, are often considered a signal of low quality",
+    "point": "Prior literature treats discounts as a possible low-quality signal, which the Groupon study tests.",
+    "stance": "supports",
+    "text_sha": "75c288a86450c4fd"
+  },
+  {
+    "id": "K091",
+    "source_id": "S002",
+    "locator": "p.7",
+    "quote": "When consumers pay more, they may rate a given experience more harshly; when they pay less, they may be more forgiving.",
+    "point": "Price can shift ratings for the same experience, so ratings do not measure price-free quality.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K092",
+    "source_id": "S136",
+    "locator": "¶80 (§Pricing Benchmarks)",
+    "quote": "High-sales listings at specific price points confirm what the market will pay.",
+    "point": "The anonymous guide reads high-selling price points as confirming willingness to pay; no sales data is shown.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K093",
+    "source_id": "S136",
+    "locator": "¶88 (§❌Don't Do This)",
+    "quote": "Don't estimate revenue without knowing the actual price - high sales volume at $2 differs from $50",
+    "point": "The guide warns that sales volume at different prices gives different revenue.",
+    "stance": "supports",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K094",
+    "source_id": "S114",
+    "locator": "03:36",
+    "quote": "people didn't want to buy the product because they assumed that the value of the product was lower than my competitors whose products were priced higher",
+    "point": "One seller reports undercutting on price hurt sales because buyers read the lower price as lower value; an anecdote.",
+    "stance": "qualifies",
+    "text_sha": "a83bf8a28683b523"
+  },
+  {
+    "id": "K095",
+    "source_id": "S119",
+    "locator": "02:05",
+    "quote": "add a premiumpriced option that makes your main product look like a nobrainer.",
+    "point": "The seller recommends a premium-priced variant so the middle option looks like the best value; not measured.",
+    "stance": "qualifies",
+    "text_sha": "c71a42c88b37b397"
+  },
+  {
+    "id": "K096",
+    "source_id": "S123",
+    "locator": "02:05",
+    "quote": "the number one seller has been my bundles.",
+    "point": "For one seller, bundles were the top product by revenue.",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K097",
+    "source_id": "S123",
+    "locator": "03:07",
+    "quote": "rather than buying all them all individually for $30, you're getting it for one price at $15.",
+    "point": "The seller prices a bundle of expansion packs below their combined price to show value.",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K098",
+    "source_id": "S114",
+    "locator": "03:36",
+    "quote": "you should try to sell 30 templates for eight bucks or 50 templates for $10",
+    "point": "The seller advises adding more items per bundle rather than cutting price; advice, not data.",
+    "stance": "qualifies",
+    "text_sha": "a83bf8a28683b523"
+  },
+  {
+    "id": "K099",
+    "source_id": "S138",
+    "locator": "¶54 (§How Gumroad's traffic compares to a real marketplace)",
+    "quote": "Gumroad's audience skews 63.79% male, largely 18 to 24, and their top interest category is video game accessories, not digital products broadly.",
+    "point": "A T5 newsletter cites Similarweb audience data for gumroad.com as a whole, not per product or seller.",
+    "stance": "qualifies",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K100",
+    "source_id": "S002",
+    "locator": "p.13",
+    "quote": "Products with niche appeal may attract only their natural audience, yielding high ratings that overstate quality for the broader market.",
+    "point": "Niche products can receive high ratings that overstate broader quality, so a high rating alone does not show broad demand.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K101",
+    "source_id": "S027",
+    "locator": "p.2",
+    "quote": "Additional empirical analysis shows that deals displaying favorable third-party support, such as Facebook fans and online reviews, are more susceptible to this adverse discount effect.",
+    "point": "Deals with more review and fan support showed a stronger negative discount effect, so reviews and price signals can conflict.",
+    "stance": "supports",
+    "text_sha": "75c288a86450c4fd"
+  },
+  {
+    "id": "K102",
+    "source_id": "S002",
+    "locator": "p.26",
+    "quote": "When a certified product receives lower ratings, this could reflect (a) disappointment arising from inflated expectations, (b) actual quality decline due to reduced seller effort post-certification, or (c) compositional changes in the reviewing population.",
+    "point": "One rating drop can have three causes; the authors say separating them needs direct measurement or exogenous variation.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K103",
+    "source_id": "S136",
+    "locator": "¶81 (§Niche Saturation Signal)",
+    "quote": "If every top listing in a search has 2,000+ reviews and Bestseller badges, the niche has proven demand - but also strong competition.",
+    "point": "The anonymous guide reads many reviews and badges as both proven demand and high competition; unsourced.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K104",
+    "source_id": "S025",
+    "locator": "¶54 (§PVAR analysis)",
+    "quote": "This could be because online reviews, many of which may be published by the network water army, are suspected of being manipulated",
+    "point": "Feng et al. suggest review valence may be discounted because reviews may be manipulated, so Q&A valence showed the sales effect.",
+    "stance": "qualifies",
+    "text_sha": "0276834c6d3c8cbf"
+  },
+  {
+    "id": "K105",
+    "source_id": "S025",
+    "locator": "¶68 (§Limitations and future research)",
+    "quote": "due to the unavailability of real-time sales data from online retailers, we used only the Amazon best-seller ranking as a proxy variable for product sales available to the public",
+    "point": "The authors state sales rank is only a proxy because real-time sales were not available.",
+    "stance": "qualifies",
+    "text_sha": "0276834c6d3c8cbf"
+  },
+  {
+    "id": "K106",
+    "source_id": "S091",
+    "locator": "¶72 (§Limitations and future research)",
+    "quote": "Second, our empirical study is based on 4-month observations of 1023 sellers and their followees on Etsy.",
+    "point": "The Etsy study covers four months and 1023 sellers, and the authors caution about generalisability.",
+    "stance": "qualifies",
+    "text_sha": "5f0153265d48e5fd"
+  },
+  {
+    "id": "K107",
+    "source_id": "S136",
+    "locator": "¶79 (§Demand Validation)",
+    "quote": "Products with 500+ reviews in a competitive niche represent validated demand.",
+    "point": "An anonymous guide sets 500+ reviews as validated demand; no source or method is given.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K108",
+    "source_id": "S136",
+    "locator": "¶84 (§❌Don't Do This)",
+    "quote": "Don't assume a listing with many reviews is currently making many sales - check recent review dates",
+    "point": "Review totals do not show current sales; the guide advises checking review dates.",
+    "stance": "supports",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K109",
+    "source_id": "S136",
+    "locator": "¶87 (§❌Don't Do This)",
+    "quote": "Don't confuse shop-level total sales (visible on shop page) with individual listing sales (not public)",
+    "point": "Shop totals are visible; per-listing sales are not public, so listing sales cannot be read directly.",
+    "stance": "supports",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K110",
+    "source_id": "S101",
+    "locator": "¶12",
+    "quote": "implying that products using fake reviews tend to have more reviewers in common than other products",
+    "point": "On Amazon, products that buy fake reviews share more reviewers with each other than other products do.",
+    "stance": "supports",
+    "text_sha": "99d79ed888897668"
+  },
+  {
+    "id": "K111",
+    "source_id": "S101",
+    "locator": "¶14 (§Data)",
+    "quote": "Within these Facebook groups, sellers can obtain a five-star review that looks organic.",
+    "point": "In the groups observed, sellers obtain five-star reviews that look organic.",
+    "stance": "supports",
+    "text_sha": "99d79ed888897668"
+  },
+  {
+    "id": "K112",
+    "source_id": "S101",
+    "locator": "¶14 (§Data)",
+    "quote": "compensate the reviewer by refunding the cost of the product via a PayPal transaction after the five-star review has been posted",
+    "point": "Most observed buyers refund the reviewer after the five-star review is posted.",
+    "stance": "supports",
+    "text_sha": "99d79ed888897668"
+  },
+  {
+    "id": "K113",
+    "source_id": "S101",
+    "locator": "¶15 (§Data)",
+    "quote": "Among these groups, and during our entire observation period, we observe Amazon sellers buying only positive reviews.",
+    "point": "Observed sellers bought only positive reviews, not negative ones against rivals.",
+    "stance": "supports",
+    "text_sha": "99d79ed888897668"
+  },
+  {
+    "id": "K114",
+    "source_id": "S008",
+    "locator": "p.2",
+    "quote": "firms have an incentive to manufacture positive reviews for their own products and negative reviews for their rivals.",
+    "point": "Firms have incentives to post fake positive reviews for themselves and negative ones for rivals.",
+    "stance": "supports",
+    "text_sha": "6c81800f9f1a354a"
+  },
+  {
+    "id": "K115",
+    "source_id": "S008",
+    "locator": "p.2",
+    "quote": "While anyone can post a review on TripAdvisor, a consumer can only post a review of a hotel on Expedia if she actually booked at least one night at the hotel through the website.",
+    "point": "Where only verified buyers can review, posting fakes costs more; this is hotel data, so indirect for digital products.",
+    "stance": "qualifies",
+    "text_sha": "6c81800f9f1a354a"
+  },
+  {
+    "id": "K116",
+    "source_id": "S008",
+    "locator": "p.17",
+    "quote": "Each incremental promotional review posted increases the probability of getting caught.",
+    "point": "Each fake review adds detection risk; the authors use this to explain why larger entities post fewer.",
+    "stance": "supports",
+    "text_sha": "6c81800f9f1a354a"
+  },
+  {
+    "id": "K117",
+    "source_id": "S002",
+    "locator": "p.10",
+    "quote": "Luca and Zervas (2016) show that promotional reviews increase under intensified competition, with restaurants facing negative demand shocks particularly likely to engage in fraud.",
+    "point": "Promotional reviewing rises under competition; this is restaurant evidence.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K118",
+    "source_id": "S002",
+    "locator": "p.10",
+    "quote": "He et al. (2022b) uncover organized markets where sellers procure fakes via social media intermediaries in exchange for free products.",
+    "point": "Fake reviews can be bought through organised markets with intermediaries.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K119",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "Even when fake reviews are eventually detected and removed, their influence on algorithmic recommendations can persist, affecting which products consumers see and purchase long after the fakes are gone.",
+    "point": "Removing detected fakes does not automatically reverse their effect on recommendations, per the cited work.",
+    "stance": "supports",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K120",
+    "source_id": "S002",
+    "locator": "p.11",
+    "quote": "Mostagir and Siderius (2023) find that stricter auditing may unintentionally increase sellers' willingness to pay for fakes",
+    "point": "A theory result: stricter auditing may raise sellers' willingness to pay for fakes.",
+    "stance": "qualifies",
+    "text_sha": "61b03eee76af2563"
+  },
+  {
+    "id": "K121",
+    "source_id": "S148",
+    "locator": "¶50 (§5. Your Content)",
+    "quote": "You also agree not to post any content that is false and misleading or uses the Services in a manner that is fraudulent or deceptive.",
+    "point": "Etsy's Terms ban false, misleading, fraudulent or deceptive content; the text does not name reviews.",
+    "stance": "supports",
+    "text_sha": "9d6fd165f648338c"
+  },
+  {
+    "id": "K122",
+    "source_id": "S140",
+    "locator": "¶24 (§I had a Star Seller badge, but it’s been removed)",
+    "quote": "We have reason to believe you attempted to falsely inflate your Star Seller stats.",
+    "point": "Etsy lists falsely inflating Star Seller stats as grounds for removing the badge.",
+    "stance": "supports",
+    "text_sha": "c8f91b7c1e250fc5"
+  },
+  {
+    "id": "K123",
+    "source_id": "S133",
+    "locator": "¶23 (§5. Your Use of the Service)",
+    "quote": "This also includes submitting fake reviews, manipulating engagement or sales metrics, or making deceptive earnings claims.",
+    "point": "Whop's Terms prohibit fake reviews and manipulated sales metrics; this states the rule, not how it is enforced.",
+    "stance": "supports",
+    "text_sha": "8ba3178eeda7a814"
+  },
+  {
+    "id": "K124",
+    "source_id": "S134",
+    "locator": "¶97",
+    "quote": "fabricates, simulates or misrepresents social proof or demand for a Product, including by publishing reviews, ratings, testimonials or endorsements that are invented",
+    "point": "Gumroad's Terms prohibit invented reviews and misrepresented demand; this states rules, not enforcement.",
+    "stance": "supports",
+    "text_sha": "401e757d11227127"
+  },
+  {
+    "id": "K125",
+    "source_id": "S134",
+    "locator": "¶97",
+    "quote": "simulating purchase, sale, view, download, subscriber or reader activity that did not occur; or misstating the number of Buyers, sales or units available",
+    "point": "Gumroad also prohibits simulated activity and misstated sales counts.",
+    "stance": "supports",
+    "text_sha": "401e757d11227127"
+  },
+  {
+    "id": "K126",
+    "source_id": "S136",
+    "locator": "¶21 (§Shop Sales ARE Public)",
+    "quote": "Individual product breakdown is the hidden layer - accessible only to the shop owner in their Seller Dashboard.",
+    "point": "Per-product sales are visible only to the shop owner; outsiders see shop totals.",
+    "stance": "supports",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K127",
+    "source_id": "S135",
+    "locator": "¶5",
+    "quote": "Note that each figure in the \"Sales\" column is that shop's all-time total sales.",
+    "point": "eRank's Sales column shows all-time shop totals, not listing or recent sales.",
+    "stance": "supports",
+    "text_sha": "88b349dfd2e4955e"
+  },
+  {
+    "id": "K128",
+    "source_id": "S141",
+    "locator": "¶12 (§Discover eligibility)",
+    "quote": "Once the above criteria are satisfied, a product will be listed on Discover if:",
+    "point": "A product appears on Discover only when the criteria are met, so absence can mean ineligibility.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K129",
+    "source_id": "S142",
+    "locator": "¶31 (§Shoppers' habits)",
+    "quote": "Instead, dig into your shop stats to see which listings are bringing you the most traffic from Etsy search.",
+    "point": "Etsy points sellers to their own shop stats for search traffic, which outsiders cannot access.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K130",
+    "source_id": "S142",
+    "locator": "¶29 (§Shoppers' habits)",
+    "quote": "Our Context Specific Ranking technology learns what buyers are interested in to show them the items they're most likely to purchase.",
+    "point": "Results are personalised to the viewer, so a researcher's view is one slice.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K131",
+    "source_id": "S144",
+    "locator": "¶24 (§Selecting the date range)",
+    "quote": "When your selected date range is 7 days or less, an hourly view is available too, so you can follow how a launch performs hour by hour.",
+    "point": "Hourly launch analytics are seller-only; outsiders see listings, not this view.",
+    "stance": "supports",
+    "text_sha": "5f2efd3847c465d5"
+  },
+  {
+    "id": "K132",
+    "source_id": "S149",
+    "locator": "¶4 (§Gumroad's fees are simple)",
+    "quote": "Sales made through Gumroad's marketplace (discovery sales via Gumroad.com) are subject to a flat 30% fee, which includes all processing fees.",
+    "point": "Marketplace sales carry a flat 30% fee, against 10% + $0.50 on direct sales, so the same price nets differently by channel.",
+    "stance": "supports",
+    "text_sha": "1e9e7b47f644a3b6"
+  },
+  {
+    "id": "K133",
+    "source_id": "S115",
+    "locator": "04:14",
+    "quote": "there's a 6.5% transaction fee off of the price",
+    "point": "A 2025 seller video states Etsy's transaction fee as 6.5%; Etsy's own fee page was not retrieved.",
+    "stance": "qualifies",
+    "text_sha": "a689c7043213fc0f"
+  },
+  {
+    "id": "K134",
+    "source_id": "S134",
+    "locator": "¶61",
+    "quote": "Gumroad does not assess or collect \"listing\" or \"insertion\" fees",
+    "point": "Gumroad says it charges no listing or insertion fees; its fee is deducted from the buyer's payment.",
+    "stance": "supports",
+    "text_sha": "401e757d11227127"
+  },
+  {
+    "id": "K135",
+    "source_id": "S142",
+    "locator": "¶1",
+    "quote": "Etsy search is a powerful tool designed to match buyers with the items they're looking for, making it easy for them to make a purchase.",
+    "point": "Etsy describes search as matching buyer queries to listings.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K136",
+    "source_id": "S133",
+    "locator": "¶6 (§1. What is Whop?)",
+    "quote": "Users can buy and sell products and services (the \"Products\") in two separate ways",
+    "point": "Whop separates a marketplace from sales through sellers' own sites and checkouts.",
+    "stance": "supports",
+    "text_sha": "8ba3178eeda7a814"
+  },
+  {
+    "id": "K137",
+    "source_id": "S136",
+    "locator": "¶85 (§❌Don't Do This)",
+    "quote": "Don't ignore new listings with few reviews - they may be growing faster than established ones",
+    "point": "The guide warns against dismissing new listings; the claim is unsourced.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K138",
+    "source_id": "S136",
+    "locator": "¶83 (§❌Don't Do This)",
+    "quote": "Don't compare digital download review counts to physical product counts without adjusting your multiplier",
+    "point": "The guide warns against comparing product types on raw review counts.",
+    "stance": "supports",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K139",
+    "source_id": "S123",
+    "locator": "04:08",
+    "quote": "Some of these products aren't selling at all.",
+    "point": "A seller reports several of his products did not sell, so one hit does not predict the rest.",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K140",
+    "source_id": "S135",
+    "locator": "¶3",
+    "quote": "Hover your cursor over the bars of any keyword's graph to see its sales volume over the past 15 months.",
+    "point": "eRank's help shows 15-month keyword sales-volume graphs; the article does not explain how the figures are estimated.",
+    "stance": "supports",
+    "text_sha": "88b349dfd2e4955e"
+  },
+  {
+    "id": "K141",
+    "source_id": "S136",
+    "locator": "¶42 (§Use the Etsy Sales Estimator Tool)",
+    "quote": "the Sales Estimator uses listing age, review velocity, pricing, and category benchmarks to calculate a precise figure.",
+    "point": "A vendor says its estimator uses four inputs; no accuracy test is given.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K142",
+    "source_id": "S136",
+    "locator": "¶10 (§🛒Can You See How Many Sales an Etsy Product Has?)",
+    "quote": "Sales estimator tool = most accurate category-adjusted estimate",
+    "point": "The vendor's own guide calls its tool most accurate; this is an unsupported claim.",
+    "stance": "qualifies",
+    "text_sha": "1a1a9096b18bab05"
+  },
+  {
+    "id": "K143",
+    "source_id": "S135",
+    "locator": "¶16 (§How to interpret the graphs)",
+    "quote": "The shop's sales spike in November and December.",
+    "point": "eRank's guide describes a shop whose sales spike in November and December, read as holiday demand.",
+    "stance": "supports",
+    "text_sha": "88b349dfd2e4955e"
+  },
+  {
+    "id": "K144",
+    "source_id": "S135",
+    "locator": "¶24 (§Niche-wide downturns)",
+    "quote": "In some categories, a lot of top-selling shops experience low sales at the same time of year.",
+    "point": "Niche-wide downturns can hit top sellers together, so a slump may be seasonal.",
+    "stance": "supports",
+    "text_sha": "88b349dfd2e4955e"
+  },
+  {
+    "id": "K145",
+    "source_id": "S147",
+    "locator": "¶20 (§What does my review score mean?)",
+    "quote": "Reviews from the past 12 months are given the most weight, to best reflect your recent item quality and customer service.",
+    "point": "Etsy's shop score weights recent reviews most and halves each year's weight.",
+    "stance": "supports",
+    "text_sha": "62bf2bc2ffa03918"
+  },
+  {
+    "id": "K146",
+    "source_id": "S142",
+    "locator": "¶27 (§Listing engagement rate)",
+    "quote": "Sometimes you need to take a much-needed break, but when you return from vacation mode, you might not see the same traffic to your shop from search as before you went away.",
+    "point": "Search traffic can drop after a shop pauses, because Etsy re-gathers data on buyer interactions.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K147",
+    "source_id": "S091",
+    "locator": "¶72 (§Limitations and future research)",
+    "quote": "Using the 4-month data may result in inaccuracy in the market uncertainty assessment",
+    "point": "The authors say a short window may distort the measured market uncertainty.",
+    "stance": "qualifies",
+    "text_sha": "5f0153265d48e5fd"
+  },
+  {
+    "id": "K148",
+    "source_id": "S142",
+    "locator": "¶5",
+    "quote": "Ranking: Behind the scenes, we rank the matching listings based on a variety of factors",
+    "point": "Etsy search is query matching followed by ranking on many factors.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K149",
+    "source_id": "S142",
+    "locator": "¶14 (§Ranking)",
+    "quote": "That's why Etsy search currently takes into account your shop, customer service, and listing quality.",
+    "point": "Etsy names shop, customer service and listing quality as ranking inputs.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K150",
+    "source_id": "S142",
+    "locator": "¶21 (§Listing quality)",
+    "quote": "When determining how listings show up in search, we also consider shipping price as an overall factor for US sellers.",
+    "point": "Etsy says shipping price is a ranking factor for US listings, with an update planned.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K151",
+    "source_id": "S142",
+    "locator": "¶23 (§Customer service quality)",
+    "quote": "We include factors like a shop's average review rating, message response rate, and case rate from the past three months in our search ranking.",
+    "point": "Etsy ranks with review rating, response rate and case rate over three months.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K152",
+    "source_id": "S140",
+    "locator": "¶16 (§Will my shop be impacted if I'm not a Star Seller?)",
+    "quote": "Consistently not meeting these standards may impact your search visibility, and shop or account status.",
+    "point": "Sustained failure to meet service standards may reduce search visibility.",
+    "stance": "supports",
+    "text_sha": "c8f91b7c1e250fc5"
+  },
+  {
+    "id": "K153",
+    "source_id": "S141",
+    "locator": "¶11 (§Discover eligibility)",
+    "quote": "Be verified by our risk team in the risk review process, which can take on average 3 weeks after you pass the $100 threshold.",
+    "point": "Gumroad's risk-team verification can take about three weeks after the $100 threshold.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K154",
+    "source_id": "S141",
+    "locator": "¶13 (§Discover eligibility)",
+    "quote": "Made at least one successful sale (refunded sales don't count)",
+    "point": "A product needs one non-refunded sale to be listed on Discover.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K155",
+    "source_id": "S141",
+    "locator": "¶17 (§Discover eligibility)",
+    "quote": "Products on Discover are automatically opted into the Gumroad Affiliates Program.",
+    "point": "Products on Discover are automatically opted into Gumroad's affiliate program.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K156",
+    "source_id": "S141",
+    "locator": "¶20 (§Setting product categories and tags)",
+    "quote": "By default, Discover is enabled for all your products.",
+    "point": "Discover is on by default and can be turned off by removing the product's category.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  }
+]

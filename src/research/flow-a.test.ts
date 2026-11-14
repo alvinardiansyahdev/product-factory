@@ -96,7 +96,7 @@ const dims = (score: number, ids: string[]) =>
 
 describe("Flow A", () => {
   it("is not runnable while its agents' playbooks and skills are stubs", () => {
-    expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).toThrow(/market-scout playbook is a stub[\s\S]*skill marketplace-reading is a stub/);
+    expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).toThrow(/market-scout playbook is a stub[\s\S]*competitor-analyst playbook is a stub/);
   });
 
   it("keeps only verbatim evidence, builds 30+ Candidate Topics, probes research, and reaches the Topic gate", async () => {
