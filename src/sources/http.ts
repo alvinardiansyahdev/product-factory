@@ -30,6 +30,9 @@ export type HttpOptions = {
   cacheTtlMs?: number;
   // Headers sent only to one host, e.g. an API key that must not reach other services.
   hostHeaders?: Record<string, Record<string, string>>;
+  // Query parameters added only for one host (OpenAlex takes its key as `api_key`). Added at
+  // send time, so cache keys, logs and errors never hold them.
+  hostParams?: Record<string, Record<string, string>>;
   fetchImpl?: typeof fetch;
   sleep?: (ms: number) => Promise<void>;
   // Covers the whole request including the body. A timed-out request is not retried.
@@ -47,6 +50,12 @@ const DEFAULT_INTERVALS: Record<string, number> = {
 };
 
 export const MAX_RETRY_AFTER_S = 120;
+
+function withParams(url: string, params: Record<string, string>): string {
+  const u = new URL(url);
+  for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
+  return u.toString();
+}
 
 export function createHttp(opts: HttpOptions): Http {
   const fetchImpl = opts.fetchImpl ?? fetch;
@@ -95,7 +104,9 @@ export function createHttp(opts: HttpOptions): Http {
         let r: HttpResponse;
         let retryAfter: string | null = null;
         try {
-          const res = await fetchImpl(url, {
+          const params = opts.hostParams?.[host];
+          const target = params ? withParams(url, params) : url;
+          const res = await fetchImpl(target, {
             headers: { "user-agent": opts.userAgent, ...opts.hostHeaders?.[host], ...headers },
             redirect: "follow",
             signal: AbortSignal.timeout(timeoutMs),

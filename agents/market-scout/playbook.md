@@ -12,8 +12,11 @@ source-citation rules it applies; those rules are traced in each Skill's `trace.
 ## Purpose and definition of done
 
 Turn the seed Niche into specific audiences and collect places where they describe their
-problems. Done when there are at least 3 audiences, each with signals quoted word for word from
-pages you opened, YouTube searches whose comments hold their voice, and public forum threads.
+problems. Done when there are at least 3 audiences, each with at least 10 signals quoted word
+for word from pages you opened, every problem you name backed by at least 3 different pages,
+and each audience has at least 2 YouTube searches and 3 public forum threads. Later steps score
+Topics only from this evidence, so a thin collection makes every Topic fail (acceptance run
+2026-11-14: 15 signals for 4 audiences, every Topic skipped).
 
 ## Input checklist
 
@@ -40,7 +43,10 @@ Output: search phrases.
 
 ### S4. Collect signals from pages you opened
 Search the open web for complaints, questions, requests, workarounds and spend. Open each page
-and copy the sentence word for word. Never open Whop, Gumroad or Etsy pages.
+and copy the sentence word for word, exactly as the page shows it: no fixes to spelling or
+punctuation, no joined sentences. Quotes that differ from the page are dropped later. Keep
+searching until each audience has at least 10 signals from at least 3 different pages per
+problem. Never open Whop, Gumroad or Etsy pages.
 Uses: source-citation R3, R4; pain-framework R3
 Output: `signals`.
 
@@ -56,8 +62,9 @@ Uses: pain-framework R11, R14
 Output: more `signals`.
 
 ### S7. Check before delivery
-Every signal has a page you opened and a quote copied exactly. No audience is broad. Gaps (an
-audience with no signal, a search with no result) go in `gaps`.
+Every signal has a page you opened and a quote copied exactly. No audience is broad. Each
+audience has at least 10 signals, 2 YouTube searches and 3 threads; where you could not reach
+that after searching, say so in `gaps` with the searches you ran.
 Uses: source-citation R7; specificity R16
 Output: final `WebSignals`.
 

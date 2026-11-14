@@ -167,6 +167,17 @@ describe("http client", () => {
     expect(cached).not.toContain("SECRET");
   });
 
+  it("adds host-only query parameters at send time and keeps them out of the cache", async () => {
+    const seen: string[] = [];
+    const fetchImpl = (async (url: string) => (seen.push(url), new Response('{"ok":true}', { status: 200 }))) as unknown as typeof fetch;
+    const http = createHttp({ userAgent: "t", fetchImpl, sleep: async () => {}, cacheDir: join(dir, "cache-p"), hostParams: { "api.openalex.org": { api_key: "OAKEY" } } });
+    await http.get("https://api.openalex.org/works?search=x");
+    await http.get("https://example.org/page");
+    expect(seen).toEqual(["https://api.openalex.org/works?search=x&api_key=OAKEY", "https://example.org/page"]);
+    const fs = await import("node:fs");
+    for (const f of fs.readdirSync(join(dir, "cache-p"))) expect(readFileSync(join(dir, "cache-p", f), "utf8")).not.toContain("OAKEY");
+  });
+
   it("does not wait out a Retry-After longer than two minutes", async () => {
     let n = 0;
     const fetchImpl = (async () => (n++, new Response("later", { status: 429, headers: { "retry-after": "3600" } }))) as unknown as typeof fetch;
