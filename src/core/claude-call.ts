@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { MODEL_IDS, type AgentContract } from "./agents.ts";
+import { MARKETPLACE_HOSTS } from "../sources/marketplaces.ts";
 
 // `claude --json-schema` rejects Zod's default draft 2020-12 `$schema` URI, so output schemas
 // are always converted through here.
@@ -19,6 +20,9 @@ export const ALWAYS_DENIED = [
   "Task",
   "Glob",
   "Grep",
+  // Whop, Gumroad and Etsy forbid automated access (owner decision 2026-11-14); marketplace
+  // evidence comes from the owner's screenshots instead.
+  ...MARKETPLACE_HOSTS.map((h) => `WebFetch(domain:${h})` as const),
 ] as const;
 
 export const TOOLBOX_MCP_PREFIX = "mcp__toolbox";

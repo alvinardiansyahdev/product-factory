@@ -95,8 +95,8 @@ const dims = (score: number, ids: string[]) =>
   Object.fromEntries(AGENT_DIMENSIONS.map((d) => [d, { score, source_ids: ids, reason: "r" }]));
 
 describe("Flow A", () => {
-  it("is not runnable while its agents' playbooks and skills are stubs", () => {
-    expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).toThrow(/market-scout playbook is a stub[\s\S]*competitor-analyst playbook is a stub/);
+  it("is runnable: every agent has a playbook and Skills that are not stubs", () => {
+    expect(() => validateFlow(loadFlow(join(root, "flows", "flow-a.yaml")), deps())).not.toThrow();
   });
 
   it("keeps only verbatim evidence, builds 30+ Candidate Topics, probes research, and reaches the Topic gate", async () => {
@@ -122,18 +122,11 @@ describe("Flow A", () => {
         },
         gaps: [],
       }),
-      ok({
-        products: [
-          { audience_id: "A01", url: "https://shop.example.org/invoice-kit", platform: "gumroad", title: "Freelance Invoice Kit", price: "$19", positioning: "Invoice templates", complaints: [{ quote: REVIEW }, { quote: "This review was invented and is not on the page." }] },
-          { audience_id: "A02", url: "https://shop.example.org/gone", platform: "etsy", title: "Gone", price: null, positioning: "x", complaints: [] },
-        ],
-        gaps: [],
-      }),
       ok({ themes: [{ audience_id: "A01", kind: "complaint", theme: "Agencies pay months late", quotes: [{ source_id: "S002", quote: THREAD }] }] }),
       ok({
         pain_points: [
           { audience_id: "A01", statement: "Agencies pay invoices 60+ days late", pillar: "Wealth", motive: "pain", pain_level: "worsening", buying_intent: "high", buying_intent_reason: "They buy invoice kits", evidence: [{ source_id: "S001", quote: LATE }, { source_id: "S002", quote: THREAD }] },
-          { audience_id: "A01", statement: "No script for asking a deposit", pillar: "Wealth", motive: "pain", pain_level: "consistent", buying_intent: "medium", buying_intent_reason: "Reviews ask for it", evidence: [{ source_id: "S003", quote: REVIEW }] },
+          { audience_id: "A01", statement: "Rent missed when agencies pay late", pillar: "Wealth", motive: "pain", pain_level: "worsening", buying_intent: "medium", buying_intent_reason: "They chase agencies", evidence: [{ source_id: "S002", quote: THREAD }] },
           { audience_id: "A02", statement: "Invented pain", pillar: "Wealth", motive: "pain", pain_level: "consistent", buying_intent: "low", buying_intent_reason: "x", evidence: [{ source_id: "S001", quote: "This quote is nowhere in the stored page text." }] },
         ],
       }),
@@ -145,21 +138,46 @@ describe("Flow A", () => {
           topic(33, { pain_point_ids: ["PP999"] }),
         ],
       }),
-      ok({ topics: [{ topic_id: "CT01", searches: ["invoice kit freelancers"], products: [{ url: "https://shop.example.org/invoice-kit", title: "Kit", price: "$19", free: false, covers: "templates", weakness: "no deposit script" }, { url: "https://shop.example.org/dead", title: "Dead", price: null, free: true, covers: "x", weakness: null }], gap: "deposit scripts" }] }),
+      ok({ topics: [{ topic_id: "CT01", searches: ["invoice kit freelancers"], products: [{ url: "https://shop.example.org/invoice-kit", title: "Kit", price: "$19", free: false, covers: "templates", weakness: "no deposit script" }, { url: "https://shop.example.org/dead", title: "Dead", price: null, free: true, covers: "x", weakness: null }, { url: "https://maker.gumroad.com/l/kit", title: "Gumroad kit", price: "$9", free: false, covers: "x", weakness: null }], gap: "deposit scripts" }] }),
       ok({
-        scores: Array.from({ length: 30 }, (_, i) => ({ topic_id: `CT${String(i + 1).padStart(2, "0")}`, research_source_ids: i === 0 ? ["S004", "S005"] : [], dimensions: dims(i === 0 ? 5 : 4, ["S001", "S003"]) })),
+        scores: Array.from({ length: 30 }, (_, i) => ({ topic_id: `CT${String(i + 1).padStart(2, "0")}`, research_source_ids: i === 0 ? ["S003", "S004"] : [], dimensions: dims(i === 0 ? 5 : 4, ["S001", "S003"]) })),
       }),
     ];
-    const status = await resumeRun(runId, d);
-    expect(status, store.run().error).toBe("waiting_for_gate");
+    expect(await resumeRun(runId, d), store.run().error).toBe("waiting_for_gate");
+    expect(store.status("marketplace-gate").state).toBe("awaiting_approval");
+
+    // The owner saves two Gumroad screenshots for the first Topic and leaves Whop empty.
+    const plan = store.output("market-plan") as { checklist: { topic_id: string; platforms: { platform: string; folder: string }[] }[]; open: { id: string }[] };
+    expect(plan.checklist).toHaveLength(5);
+    expect(plan.open.map((t) => t.id)).toEqual(plan.checklist.map((c) => c.topic_id));
+    const gumroad = plan.checklist[0]!.platforms.find((p) => p.platform === "gumroad")!.folder;
+    writeFileSync(join(gumroad, "a.png"), Buffer.from([0x89, 0x50, 0x4e, 0x47]));
+    writeFileSync(join(gumroad, "b.png"), Buffer.from([0x89, 0x50, 0x4e, 0x47]));
+    writeFileSync(join(gumroad, "notes.txt"), "not an image");
+    decideGate(d, runId, "marketplace-gate", { approve: true });
+    const listing = (source_id: string) => ({ source_id, position: 1, title: "Freelance Invoice Kit", price: "$19", rating_average: null, rating_count: "213", sales_or_members: null, format: "template", promo_label: null, review_quotes: [] });
+    script = [
+      ok({
+        topics: [{ topic_id: "CT01", platform: "gumroad", listings: [listing("S006"), listing("S001")], reading: { signal: "s", shows: "s", does_not_prove: "sales", confidence: "low" } }],
+        gaps: ["CT01 whop: not checked"],
+      }),
+      ok({ scores: plan.checklist.map((c, i) => ({ topic_id: c.topic_id, research_source_ids: i === 0 ? ["S003", "S004"] : [], dimensions: dims(i === 0 ? 5 : 4, i === 0 ? ["S001", "S006"] : ["S001"]) })) }),
+    ];
+    expect(await resumeRun(runId, d), store.run().error).toBe("waiting_for_gate");
+    expect(store.status("topic-gate").state).toBe("awaiting_approval");
     const gather = store.output("gather-web") as { signals: unknown[]; dropped: { what: string; reason: string }[]; errors: string[]; community: { sources: { source_id: string }[] } };
     expect(gather.signals).toHaveLength(1);
     expect(gather.dropped.map((x) => x.reason).join("|")).toMatch(/quote not found verbatim.*unknown audience A09.*404/);
     expect(gather.errors.join()).toMatch(/no YOUTUBE_API_KEY/);
     expect(gather.community.sources.map((s) => s.source_id)).toEqual(["S002"]);
 
-    const market = store.output("check-marketplace") as { products: { source_id: string; complaints: unknown[] }[]; dropped: unknown[] };
-    expect(market.products).toEqual([expect.objectContaining({ source_id: "S003", complaints: [expect.objectContaining({ source_id: "S003" })] })]);
+    const shots = store.output("screenshots") as { index: { screenshots: { source_id: string; file: string }[]; missing: string[] } };
+    expect(shots.index.screenshots.map((x) => x.file)).toEqual(["S006.png", "S007.png"]);
+    expect(shots.index.missing).toContain(`${plan.checklist[0]!.topic_id} whop`);
+    expect(readdirSync(join(store.stepDir("marketplace"), "screenshots")).sort()).toEqual(["S006.png", "S007.png"]);
+    const market = store.output("check-marketplace") as { marketplace: { topics: { listings: { source_id: string }[] }[] }; dropped: { reason: string }[] };
+    expect(market.marketplace.topics[0]!.listings.map((l) => l.source_id)).toEqual(["S006"]);
+    expect(market.dropped.map((x) => x.reason)).toEqual(["S001 is not a screenshot from the gate"]);
 
     const pains = store.output("check-pain") as { pain_points: { id: string; frequency: number }[]; dropped: { reason: string }[] };
     expect(pains.pain_points.map((p) => [p.id, p.frequency])).toEqual([["PP001", 2], ["PP002", 1]]);
@@ -168,16 +186,18 @@ describe("Flow A", () => {
     const cands = store.output("candidates") as { count: number; open: { id: string; probe: { id: string }[] }[]; filtered: { id: string; reason: string }[]; candidates: { topics: { id: string; source_ids: string[] }[] } };
     expect(cands.count).toBe(32);
     expect(cands.filtered.map((f) => f.id)).toEqual(["CT31", "CT32"]);
-    expect(cands.candidates.topics[0]!.source_ids).toEqual(["S001", "S002", "S003"]);
-    expect(cands.open[0]!.probe.map((p) => p.id)).toEqual(["S004", "S005"]);
+    expect(cands.candidates.topics[0]!.source_ids).toEqual(["S001", "S002"]);
+    expect(cands.open[0]!.probe.map((p) => p.id)).toEqual(["S003", "S004"]);
 
-    const comp = store.output("check-competitors") as { competitors: { topics: { products: { source_id: string }[] }[] }; dropped: unknown[] };
-    expect(comp.competitors.topics[0]!.products.map((p) => p.source_id)).toEqual(["S003"]);
-    const ranked = store.output("rank") as Shortlist;
+    const comp = store.output("check-competitors") as { competitors: { topics: { products: { source_id: string }[] }[] }; dropped: { what: string; reason: string }[] };
+    expect(comp.competitors.topics[0]!.products.map((p) => p.source_id)).toEqual(["S005"]);
+    expect(comp.dropped.find((x) => x.what.includes("gumroad"))!.reason).toMatch(/forbids automated access/);
+    const ranked = store.output("rank-final") as Shortlist;
     const ct01 = ranked.topics.find((t) => t.topic.id === "CT01")!;
     const ct02 = ranked.topics.find((t) => t.topic.id === "CT02")!;
     expect(ct01.dimensions.research_backing!.score).toBeGreaterThan(ct02.dimensions.research_backing!.score);
     expect(ranked.recommended).toBe("CT01");
+    expect(ct01.dimensions.buying_intent!.source_ids).toEqual(["S001", "S006"]);
     expect(ranked.shortlist.length).toBeGreaterThanOrEqual(5);
     expect(ranked.shortlist.length).toBeLessThanOrEqual(10);
 

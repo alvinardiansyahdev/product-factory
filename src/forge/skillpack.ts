@@ -28,6 +28,7 @@ export const SOURCE_TYPE: Record<SourceKind, SourceType> = {
   pdf_upload: "practitioner_written",
   video: "practitioner_video",
   community_post: "community",
+  screenshot: "community",
 };
 // The owner's own framework (docs/sources/user-framework.md), listed as `owner_material` in a
 // skill request. It is quoted like any Source, but it backs [USER] rules only: it never counts

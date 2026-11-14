@@ -1,14 +1,15 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { ScriptFn } from "../core/registry.ts";
 import { findQuote } from "../forge/skillpack.ts";
-import { CandidateTopicList, CommunitySignals, CompetitorMap, MarketplaceSignals, PainPointList, WebSignals } from "../schemas/flow-a.ts";
-import { hardFilter, type CandidateTopic } from "../scoring/topic.ts";
+import { CandidateTopicList, CommunitySignals, CompetitorMap, MarketplaceObservations, PainPointList, WebSignals } from "../schemas/flow-a.ts";
+import { hardFilter, TopicScores, type CandidateTopic, type Shortlist } from "../scoring/topic.ts";
 import { loadSourceKeys, sourceHttp, type SourceKeys } from "../sources/config.ts";
 import { gatherYoutube, searchScholarly } from "../sources/gather.ts";
 import type { Http } from "../sources/http.ts";
 import type { Source, SourceKind } from "../sources/model.ts";
 import { SourceRegistry } from "../sources/store.ts";
+import { isMarketplaceUrl } from "../sources/marketplaces.ts";
 import { fetchWebPage, webCandidate } from "../sources/web.ts";
 
 // Flow A scripts. Agents find, judge, and cluster; these fetch every page an agent cites, keep
@@ -19,6 +20,9 @@ export type ResearchEnv = { workspace: string; http?: () => Http; keys?: () => S
 
 export const PROBE = { per_topic: 5, dbs: ["openalex", "pubmed"] } as const;
 const YOUTUBE = { videos: 3, comments: 40 } as const;
+// Owner decision 2026-11-14: screenshots only for the top shortlisted Topics, Gumroad and Whop only.
+export const MARKET = { topics: 5, platforms: ["gumroad", "whop"] as const, open: { gumroad: "https://gumroad.com/discover", whop: "https://whop.com/discover" } } as const;
+const IMAGE = /\.(png|jpe?g|webp)$/i;
 
 export type Cited = { source_id: string; locator: string; quote: string };
 export type Dropped = { what: string; reason: string };
@@ -33,6 +37,7 @@ function pages(reg: SourceRegistry, http: () => Http) {
     let p = seen.get(url);
     if (!p) {
       p = (async () => {
+        if (isMarketplaceUrl(url)) throw new Error(`not opened: ${new URL(url).hostname} forbids automated access; marketplace evidence comes from owner screenshots`);
         const page = await fetchWebPage(http(), url);
         if (!page.segments.length) throw new Error(`no text found at ${url}`);
         const { id } = reg.add(webCandidate(page, via, kind));
@@ -133,41 +138,11 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
       return { work_dir: work, audiences: found.audiences, signals, community: dump, dropped, errors, gaps: found.gaps };
     },
 
-    // After marketplace-analyst: a product counts only if its page opens; complaints only if
-    // they are on that page word for word.
-    flowAMarketplace: async (inputs) => {
-      const work = String(inputs["work.json"]);
-      const found = MarketplaceSignals.parse(inputs["marketplace-signals.json"]);
-      const reg = registryAt(work);
-      const page = pages(reg, http);
-      const dropped: Dropped[] = [];
-      const products = [];
-      for (const p of found.products) {
-        let source_id: string;
-        try {
-          source_id = await page(p.url, "web_page", `marketplace-analyst: ${p.platform}`);
-        } catch (e) {
-          dropped.push({ what: `product ${p.url}`, reason: err(e) });
-          continue;
-        }
-        const complaints: Cited[] = [];
-        for (const c of p.complaints) {
-          const r = cite(reg, source_id, c.quote);
-          if (typeof r === "string") dropped.push({ what: `complaint "${cut(c.quote)}"`, reason: r });
-          else complaints.push(r);
-        }
-        products.push({ ...p, source_id, complaints });
-      }
-      reg.save();
-      return { products, dropped, gaps: found.gaps };
-    },
-
     // After community-analyst: keeps verbatim quotes, then hands pain-analyst every signal
     // with its Sources.
     flowASignals: (inputs) => {
       const work = String(inputs["work.json"]);
       const web = inputs["web.json"] as { audiences: unknown[]; signals: (Cited & { audience_id: string; kind: string })[] };
-      const market = inputs["marketplace.json"] as { products: { audience_id: string; title: string; price: string | null; positioning: string; source_id: string; complaints: Cited[] }[] };
       const themes = CommunitySignals.parse(inputs["community-signals.json"]);
       const reg = registryAt(work);
       const dropped: Dropped[] = [];
@@ -182,14 +157,6 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
       });
       const signals = [
         ...web.signals.map(({ audience_id, kind, ...c }) => ({ origin: "web" as const, audience_id, kind, text: c.quote, evidence: [c] })),
-        ...market.products.map((p) => ({
-          origin: "marketplace" as const,
-          audience_id: p.audience_id,
-          kind: "spend",
-          text: `Sold: "${p.title}"${p.price ? ` at ${p.price}` : ""}. ${p.positioning}`,
-          evidence: p.complaints,
-          source_id: p.source_id,
-        })),
         ...community,
       ];
       return {
@@ -299,6 +266,91 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
       }
       reg.save();
       return { competitors: { topics }, sources: [...reg.list()], dropped };
+    },
+
+    // After the first ranking: the owner's checklist for the marketplace gate. One folder per
+    // shortlisted Topic and platform; the search phrase is competitor-analyst's first search.
+    flowAMarketPlan: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const ranked = inputs["shortlist.json"] as Shortlist;
+      const open = inputs["open.json"] as { id: string }[];
+      const comp = inputs["competitors.json"] as { topics: { topic_id: string; searches: string[] }[] };
+      const ids = ranked.shortlist.slice(0, MARKET.topics);
+      const checklist = ids.map((id) => {
+        const t = ranked.topics.find((x) => x.topic.id === id)!.topic;
+        const search = comp.topics.find((c) => c.topic_id === id)?.searches[0] ?? t.title;
+        const platforms = MARKET.platforms.map((platform) => {
+          const folder = join(work, "screenshots", id, platform);
+          mkdirSync(folder, { recursive: true });
+          return { platform, open: MARKET.open[platform], search, folder };
+        });
+        return { topic_id: id, title: t.title, audience: t.audience, platforms };
+      });
+      return {
+        checklist,
+        steps: [
+          "For each Topic and platform: open the link, search the phrase, keep the default sort.",
+          "Take a screenshot of the first screen of results, then scroll once and take another. Optional: open the top listing and screenshot its ratings and reviews.",
+          "Save the screenshots in that Topic and platform's folder, then approve. A folder left empty is read as 'not checked', not as 'no products'.",
+          "Do not log in to see more, and do not check Etsy.",
+        ],
+        open: open.filter((t) => ids.includes(t.id)),
+      };
+    },
+
+    // After the marketplace gate: every image the owner saved becomes a T5 screenshot Source.
+    flowAScreenshots: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const plan = inputs["plan.json"] as { checklist: { topic_id: string; title: string; audience: string; platforms: { platform: string; search: string; folder: string }[] }[] };
+      const reg = registryAt(work);
+      const images: Record<string, { copy: string }> = {};
+      const screenshots: { source_id: string; file: string; topic_id: string; platform: string; taken: string }[] = [];
+      const missing: string[] = [];
+      for (const t of plan.checklist)
+        for (const p of t.platforms) {
+          const files = existsSync(p.folder) ? readdirSync(p.folder).filter((f) => IMAGE.test(f)).sort() : [];
+          if (!files.length) missing.push(`${t.topic_id} ${p.platform}`);
+          for (const f of files) {
+            const path = join(p.folder, f);
+            const taken = statSync(path).mtime;
+            const { id } = reg.add({ kind: "screenshot", title: `${p.platform} search "${p.search}" for ${t.topic_id}: ${f}`, ids: {}, authors: ["owner"], year: taken.getUTCFullYear(), venue: p.platform, signals: {}, found_via: "owner screenshot at the Flow A marketplace gate" });
+            const file = `${id}${f.slice(f.lastIndexOf(".")).toLowerCase()}`;
+            images[file] = { copy: path };
+            screenshots.push({ source_id: id, file, topic_id: t.topic_id, platform: p.platform, taken: taken.toISOString() });
+          }
+        }
+      reg.save();
+      const topics = plan.checklist.map(({ topic_id, title, audience, platforms }) => ({ topic_id, title, audience, search: platforms[0]?.search ?? title }));
+      return { images, index: { topics, screenshots, missing }, count: screenshots.length };
+    },
+
+    // After marketplace-analyst: a listing counts only if it cites a screenshot of that Topic and
+    // platform. Screenshot text cannot be checked word for word, so values stay labelled as read
+    // by the agent from the owner's screenshot.
+    flowACheckMarketplace: (inputs) => {
+      const work = String(inputs["work.json"]);
+      const index = inputs["index.json"] as { screenshots: { source_id: string; topic_id: string; platform: string }[]; missing: string[] };
+      const found = MarketplaceObservations.parse(inputs["marketplace-observations.json"]);
+      const reg = registryAt(work);
+      const dropped: Dropped[] = [];
+      const topics = found.topics.map((t) => ({
+        ...t,
+        listings: t.listings.filter((l) => {
+          const s = index.screenshots.find((x) => x.source_id === l.source_id);
+          if (s && s.topic_id === t.topic_id && s.platform === t.platform) return true;
+          dropped.push({ what: `${t.topic_id} ${t.platform} "${cut(l.title)}"`, reason: s ? `${l.source_id} is a screenshot of ${s.topic_id} ${s.platform}` : `${l.source_id} is not a screenshot from the gate` });
+          return false;
+        }),
+        read_by: "agent from owner screenshot" as const,
+      }));
+      return { marketplace: { topics, not_checked: index.missing }, dropped, gaps: found.gaps, sources: [...reg.list()] };
+    },
+
+    // The rescored shortlisted Topics replace their first scores; every other Topic keeps its own.
+    flowAMergeScores: (inputs) => {
+      const first = TopicScores.parse(inputs["first.json"]).scores;
+      const again = TopicScores.parse(inputs["rescore.json"]).scores;
+      return { scores: first.map((s) => again.find((a) => a.topic_id === s.topic_id) ?? s) };
     },
   };
 }

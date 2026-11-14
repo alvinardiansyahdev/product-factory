@@ -15,20 +15,6 @@ steps:
       run-input.json: run.input
       web-signals.json: steps.scout.output
 
-  - id: marketplace
-    kind: agent
-    agent: marketplace-analyst
-    task: Record the products already sold to each audience in audiences.json.
-    inputs:
-      audiences.json: steps.gather-web.output.audiences
-
-  - id: check-marketplace
-    kind: script
-    script: flowAMarketplace
-    inputs:
-      work.json: steps.gather-web.output.work_dir
-      marketplace-signals.json: steps.marketplace.output
-
   - id: community
     kind: agent
     agent: community-analyst
@@ -42,7 +28,6 @@ steps:
     inputs:
       work.json: steps.gather-web.output.work_dir
       web.json: steps.gather-web.output
-      marketplace.json: steps.check-marketplace.output
       community-signals.json: steps.community.output
 
   - id: pain
@@ -108,15 +93,81 @@ steps:
       topic-scores.json: steps.score.output
       sources.json: steps.check-competitors.output.sources
 
+  # Marketplace evidence (owner decision 2026-11-14): Whop, Gumroad and Etsy forbid automated
+  # access, so the owner screenshots Gumroad and Whop results for the top shortlisted Topics and
+  # marketplace-analyst reads the screenshots. Those Topics are then scored again.
+  - id: market-plan
+    kind: script
+    script: flowAMarketPlan
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      shortlist.json: steps.rank.output
+      open.json: steps.candidates.output.open
+      competitors.json: steps.check-competitors.output.competitors
+
+  - id: marketplace-gate
+    kind: gate
+    prompt: Save Gumroad and Whop screenshots for each Topic in its folder (see steps), then approve. Empty folders are read as not checked.
+    show: steps.market-plan.output
+
+  - id: screenshots
+    kind: script
+    script: flowAScreenshots
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      plan.json: steps.market-plan.output
+
+  - id: marketplace
+    kind: agent
+    agent: marketplace-analyst
+    task: Read the owner's marketplace screenshots in screenshots/ for each Topic and platform listed in screenshots.json.
+    inputs:
+      screenshots/: steps.screenshots.output.images
+      screenshots.json: steps.screenshots.output.index
+
+  - id: check-marketplace
+    kind: script
+    script: flowACheckMarketplace
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      index.json: steps.screenshots.output.index
+      marketplace-observations.json: steps.marketplace.output
+
+  - id: rescore
+    kind: agent
+    agent: topic-scorer
+    task: Score each Topic in topics.json again on the five agent dimensions, now also using the marketplace observations in marketplace.json, and pick the probe papers that study its problem.
+    inputs:
+      topics.json: steps.market-plan.output.open
+      pain-points.json: steps.check-pain.output
+      competitors.json: steps.check-competitors.output.competitors
+      sources.json: steps.check-marketplace.output.sources
+      marketplace.json: steps.check-marketplace.output.marketplace
+
+  - id: merge-scores
+    kind: script
+    script: flowAMergeScores
+    inputs:
+      first.json: steps.score.output
+      rescore.json: steps.rescore.output
+
+  - id: rank-final
+    kind: script
+    script: scoreTopics
+    inputs:
+      candidate-topics.json: steps.candidates.output.candidates
+      topic-scores.json: steps.merge-scores.output
+      sources.json: steps.check-marketplace.output.sources
+
   - id: topic-gate
     kind: gate
     prompt: Pick the Topic to build. The recommended Topic is first; you may pick any Topic the hard filter did not block, and change the weights.
-    show: steps.rank.output
+    show: steps.rank-final.output
     view: topic-shortlist
 
   - id: confirm
     kind: script
     script: confirmTopic
     inputs:
-      shortlist.json: steps.rank.output
+      shortlist.json: steps.rank-final.output
       decision.json: steps.topic-gate.output

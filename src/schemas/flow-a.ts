@@ -34,20 +34,37 @@ export const WebSignals = z.strictObject({
   gaps: z.array(text),
 });
 
-// marketplace-analyst.
-export const MarketplaceSignals = z.strictObject({
-  products: z.array(
+// marketplace-analyst. Reads the owner's screenshots of Gumroad and Whop search results for the
+// shortlisted Topics; never opens a marketplace page. null always means "not shown".
+const shown = (what: string) => z.string().nullable().describe(`${what}, exactly as shown; null when the screenshot does not show it.`);
+export const MarketplaceObservations = z.strictObject({
+  topics: z.array(
     z.strictObject({
-      audience_id: AudienceId,
-      url,
-      platform: z.enum(["whop", "etsy", "gumroad", "other"]),
-      title: text,
-      price: z.string().nullable().describe("Exactly as shown on the page; null when no price is visible."),
-      positioning: text.describe("What the listing promises, in your words."),
-      complaints: z.array(z.strictObject({ quote })).describe("Weaknesses buyers name in reviews on that page."),
+      topic_id: z.string().regex(/^CT\d{2,}$/),
+      platform: z.enum(["gumroad", "whop"]),
+      listings: z.array(
+        z.strictObject({
+          source_id: SourceId.describe("The screenshot this listing is read from."),
+          position: z.number().int().min(1).nullable().describe("Place in the results, counted from the top of the first screenshot."),
+          title: text.describe("Copied as shown."),
+          price: shown("Price, including 'PWYW' or '/month'"),
+          rating_average: shown("Average rating"),
+          rating_count: shown("Number of ratings or reviews"),
+          sales_or_members: shown("Sales or member count, with its label"),
+          format: z.string().nullable().describe("Product type as the listing states it (template, course, ebook, community); null when not stated."),
+          promo_label: shown("A 'Featured', 'Promoted' or badge label"),
+          review_quotes: z.array(text).describe("Review text visible in the screenshot, copied as shown."),
+        }),
+      ),
+      reading: z.strictObject({
+        signal: text.describe("What the screenshots show, in one sentence."),
+        shows: text.describe("What this suggests about demand or competition."),
+        does_not_prove: text.describe("What it cannot show (sales, revenue, buyer intent)."),
+        confidence: z.enum(["low", "medium", "high"]),
+      }),
     }),
   ),
-  gaps: z.array(text),
+  gaps: z.array(text).describe("Topics or platforms with no usable screenshot, and anything unreadable."),
 });
 
 const Cited = z.strictObject({ source_id: SourceId, quote });
@@ -114,7 +131,7 @@ export const CompetitorMap = z.strictObject({
 });
 
 export type WebSignals = z.infer<typeof WebSignals>;
-export type MarketplaceSignals = z.infer<typeof MarketplaceSignals>;
+export type MarketplaceObservations = z.infer<typeof MarketplaceObservations>;
 export type CommunitySignals = z.infer<typeof CommunitySignals>;
 export type PainPointList = z.infer<typeof PainPointList>;
 export type CandidateTopicList = z.infer<typeof CandidateTopicList>;

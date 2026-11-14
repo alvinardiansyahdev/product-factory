@@ -1,5 +1,5 @@
 import { createHash, randomBytes } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { loadAgent, loadSkills, type Agent, type Skill } from "./agents.ts";
 import { buildTask, type AgentInvoker } from "./agent-call.ts";
@@ -162,13 +162,16 @@ export function materializeInputs(dir: string, values: Record<string, unknown>):
   }
 }
 
-// An input named `name/` is a folder: its value maps plain file names to text contents.
+// An input named `name/` is a folder: its value maps plain file names to text contents, or to
+// `{ copy: "/abs/path" }` for a binary file such as an owner's screenshot.
 function writeDirInput(path: string, value: unknown, name: string) {
   if (value === null || typeof value !== "object" || Array.isArray(value)) throw new Error(`input ${name} must be an object of file name to text`);
   mkdirSync(path, { recursive: true });
-  for (const [f, text] of Object.entries(value)) {
-    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(f) || typeof text !== "string") throw new Error(`input ${name}: '${f}' must be a plain file name with text content`);
-    writeFileSync(join(path, f), text);
+  for (const [f, content] of Object.entries(value)) {
+    const copy = typeof content === "object" && content !== null && typeof (content as { copy?: unknown }).copy === "string" ? (content as { copy: string }).copy : null;
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(f) || (typeof content !== "string" && !copy)) throw new Error(`input ${name}: '${f}' must be a plain file name with text content or { copy: path }`);
+    if (copy) copyFileSync(copy, join(path, f));
+    else writeFileSync(join(path, f), content as string);
   }
 }
 
