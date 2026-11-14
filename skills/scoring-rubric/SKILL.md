@@ -1,12 +1,103 @@
 ---
 name: scoring-rubric
-status: stub
-summary: 1-5 anchors for each agent-scored Topic dimension
+status: draft
+generation: 1
+summary: How the topic-scorer turns cited Sources into 1-5 scores on six dimensions. Every score quotes evidence and is matched to an anchor. Each dimension is judged on its own evidence. Thin or neighbouring-audience evidence lowers the score. Distribution and reference-set checks keep runs comparable.
 source_directions: USER weights; opportunity-assessment practice
 ---
 
 # scoring-rubric
 
-Status: stub. No rules yet. Content is built by the Skill Forge from traced Sources, never from model memory.
+The topic-scorer gives each Topic a score from 1 to 5 on Pain Intensity, Buying Intent, Market Demand, Competition Gap, Specificity and Reachability. It may use only the Sources gathered for that Topic and must cite their ids (K001). The owner's framework defines what the dimensions mean. Research on rating scales and LLM judges supplies the practices that keep scores consistent. Weights and Verdicts are computed by script and are out of scope.
 
-Source directions are leads for the Forge to verify, not content.
+## Rules
+
+### R1. Score only from cited Sources, and quote the evidence
+The owner's framework requires every score to cite existing source ids. Each score must rest on a short quote or a specific fact from those Sources, never on how plausible the Topic sounds. Free-form rationales can look interpretable without being faithful to the evidence (K077). Perceived credibility sways both human and LLM judges (K075). The quote is the check: if you cannot point to the words that justify the score, the score is not justified.
+Evidence: K001, K077, K075, [USER]
+
+### R2. Match the evidence to the written anchor for each level, and apply the anchors exactly as written
+Use the anchor descriptions for each level on each dimension. Name the anchor the evidence matches rather than picking a bare number. Behavioural anchors can reduce ambiguity (K041). Predefined descriptors are reported to make ratings more consistent (K055). Explicit standards for each rating level help calibrate raters (K039). Anchored 5-point scales describe each level, from 'not observed' to 'clearly and consistently observed' (K047, K030). Do not paraphrase, reorder or reinterpret the anchors during scoring. Judges that read the raw rubric shift more when it is reordered or reworded (K078). One small judge (Qwen3-8B) changed 46% of its scores when the rubric was reordered (K082). Stronger judges tend to be more robust (K081), and the direction of the bias differs by model (K069). Locking the rubric improved consistency in one study, but that study tested the authors' own method (K079). Rubrics help but are not always enough, and on two tasks they did worse than unguided judging (K066, K068). So anchors do not replace the checks in R13 and R14.
+Evidence: K030, K039, K041, K047, K055, K078, K079, K081, K082, K069, K066, K068
+
+### R3. Judge each dimension on its own evidence; do not let one pull the others
+Before choosing a number, write down the evidence for each dimension separately. A Topic can win on one dimension and lose on another (K141): severe pain with no reachable channel scores 5 and 1, not two 3s. Multi-dimension anchored scales are prone to halo errors, where raters fail to tell dimensions apart (K060, K021, K027). When an LLM scores several criteria in one prompt, the order of the criteria shifts the scores (K070). If most of a Topic's scores move together, check whether the evidence supports each one or whether one dimension is carrying the rest.
+Evidence: K141, K060, K070, K021, K027
+
+### R4. Ignore length, polish and authority cues in the Sources
+Score what a Source shows, not how it looks. LLM judges show position, verbosity and self-enhancement biases (K061). They are swayed by authority cues, by formatting such as markdown and emojis, and by fake references (K073, K074, K075). They may favour LLM-written text (K116). K061 and K116 come from stored abstracts only and have not been checked against the full papers. The S040 findings (K073-K075) back the rule on their own. A long, well-formatted listing or a confident blog post is not stronger evidence of pain or buying intent than a short, plain forum complaint that says the same thing.
+Evidence: K061, K073, K074, K075, K116
+
+### R5. Pain Intensity: frequency and Worsening versus Consistent
+The owner names two signals that raise pain. (1) Frequency: the more often the problem reminds the person, the more painful it is (K005). (2) Worsening versus Consistent: Consistent Pain feels the same each time; Worsening Pain grows and creates an urge to fix it (K006). Worsening also counts when the pain or its cost grows if nothing is done: money held up longer, pain spreading, burnout getting deeper. The buyer does not need to say it hurts more (K007). The owner links more pain with more willingness to pay (K006). Score higher for frequent reminders and Worsening Pain. The owner's pain map covers how the person feels, what they fear, what they avoid, and how they see themselves, meaning their identity and values, not the creator's image (K008, K009). Use the map only to recognise pain evidence in a Source. The owner uses it to describe Point A, not as a scoring criterion, so do not raise a score for covering more map points. The owner gives the direction of the scale but no exact 1/3/5 cut-offs. Until anchors are written, state which signals the quotes show (Q2).
+Evidence: K005, K006, K007, K008, K009, [USER]
+
+### R6. A struggle in the person's day is pain; there is no 'both'
+If a Source shows a struggle that comes up in the person's day, score it as pain. This holds even without a stated cost, and even when it comes with a wish for help (K011). A pleasure, or a wish or dream with nothing hurting, is not a Pain Point and earns no Pain Intensity (K010). Opportunity-mapping writing (Torres) also counts desires and wants as opportunities (K139, K140). We follow the owner's rule (see Disagreements).
+Evidence: K010, K011, K139, K140, [USER]
+
+### R7. Buying Intent: weigh effort and money spent above what people say they would pay
+Rank the signals by what they cost the buyer. An active search for a tool, team or help is effort already spent. The owner rates it medium, not low (K012); we read 'medium' as 3 on the 1-5 scale [HOUSE]. Stated willingness to pay is weaker evidence than real spending. Two meta-analyses find that hypothetical willingness to pay overstates real willingness to pay: by about 21% on average across 77 studies (K093), and by a median ratio of 1.35 across 28 studies (K091). The gap is larger for specialty goods and higher-valued products (K094). So a stated 'I'd pay for this' does not count as purchase evidence. The Sources do not say which signal is required for a 4 or a 5 (Q3).
+Evidence: K012, K093, K094, K091, K092, [USER], [HOUSE]
+
+### R8. Market Demand asks whether buyers exist; keep it separate from Reachability
+The owner separates the two. Market Demand asks whether buyers exist; Reachability asks whether we can get the product in front of them (K002). Score them from different evidence. Do not raise Reachability because demand is high, or the reverse. For Market Demand, prefer measured data in the Sources, such as search interest or counts of selling products, over guesses. This applies by analogy RICE's advice to use real measurements, which concerns a team's own product metrics (K136). In one seller's anecdote, a surge in searches for a trending topic drove traffic (K102). The Sources give no thresholds for each Market Demand level (Q4).
+Evidence: K002, K136, K102, [USER]
+
+### R9. Reachability counts only named channels cited by id; marketplace discovery alone is weak for a new product
+A channel counts only if a Source names it: a creator, community, newsletter or search channel that reaches this audience, cited by source id (K002). Without one, Reachability stays low. The owner's view is that marketplace listings rarely sell on their own and that buyers mostly come from an audience someone already has (K003). We infer from the platform rules that a new product gets little marketplace reach. Before any of a seller's products can appear on Gumroad Discover, the seller's account must reach a $100 balance from genuine sales and pass a risk review that takes about 3 weeks on average (K150, K149). A new seller with no sales therefore starts outside Discover. Etsy ranks search using listing conversion, review rating, message response rate and case rate (K146, K148), and gives new listings only a small, temporary boost (K147). Do not count 'it will be on Gumroad/Etsy' as reach. Gumroad presents Discover as a way to reach beyond the seller's own audience but gives no volume data (K152). In one seller's case, Gumroad 'recommended' made over $2,000 for an established product, while the seller's own page led sales by far (K099, K097; see Disagreements). How channel size and engagement map to 3 versus 5 is not yet backed (Q7, Q15).
+Evidence: K002, K003, K149, K150, K146, K147, K148, K152, K099, K097, [USER]
+
+### R10. Specificity: place the audience on the Broad, Narrower, Specific ladder, aiming for about 1 in 1,000
+Judge the audience the Topic names against the owner's ladder: Broad (Parents), Narrower (Dads), Specific (Divorced Dads with Teenage Sons) (K013). Aim for 'reasonably specific', which the owner puts at 'maybe 1 in 1000, not 1 in 1,000,000', so there is still volume to sell (K014). Score lower in both directions: when the audience is too broad, and when it is so narrow that volume would be lost. A vague qualifier does not make an audience specific. 'Busy Moms' is not specific because 'busy' is broad and has many definitions (K015).
+Evidence: K013, K014, K015, [USER]
+
+### R11. Evidence about a broader or neighbouring audience counts for less (house convention)
+If a dimension's Sources describe only a broader audience than the Topic's, say so in the justification and score that dimension lower. For example, 'parents' evidence for a 'divorced dads with teenage sons' Topic. The owner's ladder treats these as different audiences (K013). The ladder does not say how to score evidence about a broader audience, so the discount is a Product Factory convention [HOUSE], not a finding. The only research we hold is indirect. One study of prenatal-screening choices found larger gaps between predicted and actual choice among non-pregnant women, who were further from the decision (K095; T3, a medical decision, not buying). Apply the discount to whichever dimension rests on broader-audience evidence. Which dimensions it should cap, and by how much, is open (Q17).
+Evidence: K013, K095, [USER], [HOUSE]
+
+### R12. Lower the score when evidence is thin, and say why
+The pipeline requires scores to drop when evidence is thin [HOUSE]. One prioritisation framework, RICE, discounts estimates that lack supporting data with a confidence factor: 100% for high, 80% for medium, 50% for low (K132, K133). We do the same in spirit. When a dimension rests on a single anecdote, one forum post or inferred evidence, score below what the content alone would suggest, and state the reason in the justification. T5 Sources can illustrate but never lift a score on their own [HOUSE]. The Sources do not settle how many independent Sources a 3, 4 or 5 needs (Q8).
+Evidence: K132, K133, [HOUSE]
+
+### R13. Use the whole scale; check the run's distribution for clustering and leniency
+After scoring a batch, sort the scores and look again at any that seem too high or too low (K135). Check the distribution on each dimension. An inexperienced rater who gave nearly the same score to every subject hid real differences, a case of central tendency (K032, K033). Clustering near the top suggests ceiling effects (K046). Comparing a rater's average scores with other raters or with past runs shows leniency or stringency trends (K038). If one dimension is almost always 3, or almost always 4-5, review the anchors and the evidence before trusting the run. Two training studies bear on this. In a non-randomised study of essay raters (S013, T3, very low certainty), combined training was linked to lower central tendency (23% to 5%) and severity/leniency (77% to 59%) (K024, K023). In a small randomised trial of clinical raters (S012, T2, low certainty), a different, brief frame-of-reference training had no detectable effect on accuracy (K016). See Disagreements.
+Evidence: K032, K033, K046, K038, K135, K024, K023, K016
+
+### R14. Re-score a fixed reference set after any change, and remember that consistency is not validity
+Keep a fixed set of reference Topics with agreed scores. Re-score it periodically and after every change of prompt, rubric or model. One methodologist recommends periodic recalibration against standard cases in long studies (K036). Another study held brief calibration meetings to limit rater drift (K045). An LLM-evals practitioner re-reviews after each prompt, judge or rubric change (K112, T5, illustration only). Closed API models can change without notice (K065), and temperature 0 does not guarantee identical output (K088). Agreement across runs is necessary but not sufficient. A preprint found two small local judges (7-8B) 92-97% self-consistent yet weakly correlated with human ratings (K113). Agreement with humans varies by judge and task. Strong judges reached over 80% agreement with human preferences in pairwise tests (K062), and one model reached ICC 0.78 with teacher scores (K085). Even when average bias is small, individual scores can differ widely (K087). Rater training can reduce, but not eliminate, variability in rater behaviour (K026). No agreed threshold exists for this task. Common ICC bands are poor below 0.50, moderate 0.50-0.74, good 0.75-0.89 and excellent 0.90 or above (K042). One clinical scale tolerates ±1 point per item (K035).
+Evidence: K036, K045, K065, K088, K113, K062, K085, K087, K026, K042, K035, K112
+
+### R15. Product Factory justification format
+For each dimension, output the following. The score. The source ids. One short quote or fact per id. The anchor matched. Where they apply, the cap applied and why (R11, R12). Any conflict between Sources: both ids, what each says, which you weighted and why. Keep it short enough for a reviewer to check against the Sources. In one small pilot, a brief anchored six-domain form took a median of about 3 minutes (K052). Cite only source ids that exist in the Topic's pack (K001). Do not output weights, totals or Verdicts; scripts compute those.
+Evidence: K001, K077, K052, [HOUSE]
+
+## Worked examples
+
+- Topic 'Freelance designers chasing late client invoices'. S-a is a forum post: 'every month I spend two days chasing the same three clients, and rent is late again'. Pain: the problem recurs monthly, and its cost grows if nothing is done (money held up longer, rent late). That is frequent and Worsening, so Pain Intensity scores high, and the justification quotes both signals (R5, R1). S-b shows people asking 'what tool do you use to automate invoice reminders?'. That is an active search, so Buying Intent is medium (3) (R7). The pack has no paid-product review, so it does not go higher (R12).
+- Topic 'Divorced dads with teenage sons rebuilding weekend routines'. Specificity is Specific on the owner's ladder and plausibly around 1 in 1,000 (R10). The only pain Sources discuss 'parents after divorce'. Under the house convention, the justification says so and scores Pain Intensity below what the quotes alone suggest (R11, R12). Reachability: S-c names a 40k-member subreddit for divorced fathers, so it counts as a named channel and the score cites it. Market Demand is scored separately, from search-volume evidence (R8, R9).
+- A run of 30 Topics shows Buying Intent at 4 for 26 of them, and those 26 also scored 4 or more on Pain Intensity. The scorer re-reads the Buying Intent quotes. Most are pain statements, not search or spend signals. It rescores those Topics from their own evidence (R3, R13), then re-scores the reference set to check the prompt has not drifted (R14).
+
+## Counter-examples
+
+- 'Reachability 4: this would sell well on Etsy and Gumroad.' This names no channel and cites no id. A new seller's account cannot appear on Gumroad Discover until it reaches $100 in genuine sales and passes a risk review (R9, R1).
+- 'Buying Intent 5: survey respondents said they would pay $30.' Stated willingness to pay overstates real spending and is not purchase evidence (R7).
+- 'Pain Intensity 4: people want to feel more confident at the gym.' This is a wish with nothing hurting. Under the owner's rule it is not a Pain Point (R6).
+- 'Pain Intensity 5: the quotes cover feelings, fears, avoidance and identity.' Breadth across the owner's pain map is not a scoring criterion. Score on frequency and Worsening (R5).
+- 'Specificity 5: Busy Moms.' 'Busy' is broad and has many definitions (R10).
+
+## Disagreements
+
+**Does rater training or calibration improve rating quality?** (K016, K019, K020, K017, K018, K021, K022, K023, K024, K027, K026): The two studies measured different things and are reported separately. S012 (T2, low certainty) is a randomised trial of 21 clinical raters. A brief frame-of-reference training had no detectable effect on accuracy (K016, K019), though trained raters were more stringent and more aware of halo (K017, K018). S013 (T3, very low certainty) is a non-randomised study of 45 essay raters. Combined rater-error and frame-of-reference training was linked to fewer severity, leniency, central-tendency and halo errors (K021, K023, K024, K027), and its authors claim more valid measurements. The trainings differ, and both settings are indirect to scoring Topics. We use anchors, reference examples and calibration to reduce rater errors (R2, R13, R14). We do not claim they make individual scores accurate, and we keep checking runs instead of trusting the training.
+
+**Do wishes and desires count as pain?** (K010, K011, K139, K140): Torres (S156, S157) counts needs, pain points, desires and wants as opportunities. The owner's framework says a wish with nothing hurting is not a Pain Point, and there is no 'both': a daily struggle is pain even when it comes with a wish. We follow the owner, because Pain Intensity is scored only for pain-only Topics in this pipeline (R6).
+
+**Do rubrics make LLM judges more reliable?** (K066, K068, K079, K080, K078): S036 found rubrics or references helpful but not always sufficient, and rubric judging did worse than unguided judging on two tasks. S041 found that locking a rubric improved consistency, though not on every benchmark (K080), and it evaluates the authors' own method. We keep anchored rubrics because the owner fixed a 1-5 anchored scale and evidence grounding fits R1. We do not assume rubrics alone are enough, so R13 and R14 check the results.
+
+**How closely do LLM judges agree with humans?** (K062, K085, K113, K114, K089): Strong judges reached over 80% agreement with human preferences in pairwise tests (K062, abstract only). One model reached ICC 0.78 with teacher scores (K085). Two small local judges correlated weakly with humans despite high self-consistency (K113, K114, preprint), and ChatGPT-4 agreed poorly with physicians on OSCE domains (K089). Agreement depends on the judge and the task, and none of these studies scored Topics. We do not assume either level for our scorer. R14 measures it against our own reference set.
+
+**How much does stated willingness to pay overstate real spending?** (K091, K092, K093, K094): The common belief is a factor of two to three. One meta-analysis (S104) finds a median ratio of 1.35 with strong skew. Another (S108) finds about 21% on average. The two agree on the direction and differ on size. R7 relies only on the direction (stated willingness to pay counts for less than spending) and uses no specific discount figure.
+
+**Do marketplace listings sell without an existing audience?** (K003, K099, K097, K152): The owner says marketplace listings rarely sell on their own. In one seller's case (S120, T4, a single case), Gumroad 'recommended' brought in over $2,000, while the seller's own page, reached from Medium links, led sales by far. Gumroad presents Discover as a way to reach beyond the seller's own audience but gives no volume data. We follow the owner. The seller's product already had a sales history, and Discover requires the seller's account to have prior genuine sales (R9). This one case does not show how often marketplaces sell on their own.
+
+**Should scoring be absolute 1-5 numbers, pairwise, or categorical, and should judgments be quantified at all?** (K001, K064, K084, K117, K118, K142): Surveys and benchmarks report that pairwise comparison is more consistent (S034, S043). One vendor test found categorical grades more reproducible than numeric scores, but with less resolution (S149). Torres warns that quantifying subjective judgments makes people treat them as truth (S157). The owner's framework fixes 1-5 scores on six dimensions, so we follow the owner. We reduce these risks with anchors (R2), quoted evidence (R1), and checks on distribution and calibration (R13, R14).

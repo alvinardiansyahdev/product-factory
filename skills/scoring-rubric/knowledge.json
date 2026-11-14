@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S161",
+    "locator": "¶2",
+    "quote": "Research Backing and Evidence Quality are computed by scripts from the Sources; Pain Intensity, Buying Intent, Market Demand, Competition Gap, Specificity, and Reachability are scored 1-5 by an agent that must cite existing source ids for every score;",
+    "point": "[USER] The agent scores six dimensions 1–5 and must cite existing source ids for every score; scripts compute Research Backing and Evidence Quality.",
+    "stance": "supports",
+    "text_sha": "8faac44ea8e19ad4"
+  },
+  {
+    "id": "K002",
+    "source_id": "S161",
+    "locator": "¶4",
+    "quote": "Market Demand says buyers exist; Reachability says we can get the product in front of them: named creators, communities, newsletters, or search channels that reach this audience, cited by source id.",
+    "point": "[USER] Market Demand asks whether buyers exist; Reachability asks whether we can reach them through named creators, communities, newsletters or search channels, cited by id.",
+    "stance": "supports",
+    "text_sha": "8faac44ea8e19ad4"
+  },
+  {
+    "id": "K003",
+    "source_id": "S161",
+    "locator": "¶4",
+    "quote": "Marketplace listings rarely sell on their own; buyers mostly come from an audience someone already has.",
+    "point": "[USER] Marketplace listings rarely sell on their own; buyers mostly come from an audience someone already has.",
+    "stance": "supports",
+    "text_sha": "8faac44ea8e19ad4"
+  },
+  {
+    "id": "K004",
+    "source_id": "S162",
+    "locator": "¶5",
+    "quote": "Painful problems generally show up in 3 pillars: Wealth, Health, Relationship.",
+    "point": "[USER] Pain problems generally sit in the Wealth, Health or Relationship pillars.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K005",
+    "source_id": "S162",
+    "locator": "¶6",
+    "quote": "The more often a problem reminds someone, the more painful it is. The more painful it is for someone the better for us.",
+    "point": "[USER] Pain grows with how often the problem reminds the person.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K006",
+    "source_id": "S162",
+    "locator": "¶7",
+    "quote": "2 level of pain: Consistent Pain, everytime the problem comes it feels the same Worsening Pain, everytime the pain comes it worsening, it become more painful than before and it giving the urge to fix it, the more pain in it the more they willing to pay",
+    "point": "[USER] Two pain levels: Consistent (same each time) and Worsening (grows and urges a fix); more pain means more willingness to pay.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K007",
+    "source_id": "S162",
+    "locator": "¶28",
+    "quote": "Worsening means the pain or its cost gets worse if nothing is done: money held up longer, pain spreading, burnout getting deeper. It does not need the buyer to say it hurts more each time.",
+    "point": "[USER] Worsening counts when the pain or its cost grows if nothing is done, even when the buyer does not say it hurts more.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K008",
+    "source_id": "S162",
+    "locator": "¶9",
+    "quote": "map out the pain (point A): How someone feels What they fear What they avoid How they see themself",
+    "point": "[USER] Map the pain as how someone feels, what they fear, what they avoid and how they see themselves.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K009",
+    "source_id": "S162",
+    "locator": "¶13",
+    "quote": "It's not about who we are but how they see themself, their identities, their values about themself.",
+    "point": "[USER] Identity and self-view belong in the pain picture; the creator's own image does not.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K010",
+    "source_id": "S162",
+    "locator": "¶29",
+    "quote": "A pleasure is dropped at once: the pain analysis records only pains. A wish or dream with nothing hurting is not a Pain Point.",
+    "point": "[USER] A pleasure or a wish with nothing hurting is dropped; only pains are recorded as Pain Points.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K011",
+    "source_id": "S162",
+    "locator": "¶30",
+    "quote": "There is no \"both\". A struggle that shows up in the person's day is pain, even without a stated cost and even when it comes with a wish for help.",
+    "point": "[USER] No 'both' rule: a struggle in the person's day is pain even with a stated wish for help.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K012",
+    "source_id": "S162",
+    "locator": "¶31",
+    "quote": "Buying intent: an active search for a tool, team, or help is effort already spent, so it is medium, not low.",
+    "point": "[USER] An active search for a tool, team or help counts as medium buying intent, not low.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K013",
+    "source_id": "S162",
+    "locator": "¶16",
+    "quote": "Specificity is super important, you don't need applied a product to a millions persons, just create to very specific niche: Broad: Parents Narrower: Dads Specific: Divorced Dads with Teenage Sons",
+    "point": "[USER] Specificity is scored from Broad to Narrower to Specific audiences.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K014",
+    "source_id": "S162",
+    "locator": "¶17",
+    "quote": "make it specific but reasonably specific, maybe 1 in 1000 not 1 in 1.000.000 so at least we still had volumes to sell.",
+    "point": "[USER] Aim for a reasonably specific audience, about 1 in 1,000 rather than 1 in 1,000,000, so volume remains.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K015",
+    "source_id": "S162",
+    "locator": "¶18",
+    "quote": "Busy Moms: Not Specific, busy is broad and has many definition",
+    "point": "[USER] A qualifier such as 'busy' is too broad to count as specific.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K016",
+    "source_id": "S012",
+    "locator": "¶25 (§Effect of training on grading and accuracy, effect of experience on accuracy)",
+    "quote": "No effect of the training on rating accuracy was detectable (β=-0.09 ±0.20, P=0.64).",
+    "point": "Against the idea that rater training improves rating accuracy: a randomised trial of 21 raters found no detectable effect (β=-0.09, P=0.64).",
+    "stance": "contradicts",
+    "text_sha": "f29995f829d30dde"
+  },
+  {
+    "id": "K017",
+    "source_id": "S012",
+    "locator": "¶25 (§Effect of training on grading and accuracy, effect of experience on accuracy)",
+    "quote": "In the generalised estimating equations model, the trained raters were more stringent than those without the training (β=-0.94 ±0.36, P=0.01).",
+    "point": "Trained raters were more stringent than untrained raters (β=-0.94, P=0.01), moving toward the observers' stringency.",
+    "stance": "supports",
+    "text_sha": "f29995f829d30dde"
+  },
+  {
+    "id": "K018",
+    "source_id": "S012",
+    "locator": "¶3 (§Abstract)",
+    "quote": "The questionnaire indicated a higher awareness of the halo effect in the trained raters group.",
+    "point": "Trained raters reported greater awareness of the halo effect in a questionnaire.",
+    "stance": "supports",
+    "text_sha": "f29995f829d30dde"
+  },
+  {
+    "id": "K019",
+    "source_id": "S012",
+    "locator": "¶4 (§Abstract)",
+    "quote": "A frame-of-reference training as applied does not effectively adjust the physicians' judgement on medical students in real-live assessments.",
+    "point": "Authors conclude frame-of-reference training as applied did not adjust physicians' judgement in real assessments.",
+    "stance": "contradicts",
+    "text_sha": "f29995f829d30dde"
+  },
+  {
+    "id": "K020",
+    "source_id": "S012",
+    "locator": "¶2 (§Abstract)",
+    "quote": "Twenty-one raters assessed the performance of 242 third-year medical students.",
+    "point": "Study characteristic: 21 raters scored 242 students in a medical physical-exam course, not opportunity or product assessment (indirect).",
+    "stance": "qualifies",
+    "text_sha": "f29995f829d30dde"
+  },
+  {
+    "id": "K021",
+    "source_id": "S013",
+    "locator": "p.1",
+    "quote": "As a result, it was investigated that the rater training given had an impact on rater errors such as rater severity, rater leniency, central tendency, and Halo effect.",
+    "point": "Combined rater-error and frame-of-reference training was linked to lower severity, leniency, central tendency and halo in a non-randomised quasi-experiment; this conflicts with the null accuracy result in S012.",
+    "stance": "supports",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K022",
+    "source_id": "S013",
+    "locator": "p.4",
+    "quote": "the study was conducted with a total number of 45 raters, 22 in the experimental group and 23 in the control group.",
+    "point": "Study characteristic: quasi-experiment with 45 raters (22 trained, 23 control), no randomisation.",
+    "stance": "qualifies",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K023",
+    "source_id": "S013",
+    "locator": "p.13",
+    "quote": "the level of severity and leniency in the experimental group decreased from 77% to 59%, while severity and leniency in the control group was 52% both in the preand post-tests.",
+    "point": "Severity and leniency in the trained group fell from 77% to 59% while controls stayed at 52%.",
+    "stance": "supports",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K024",
+    "source_id": "S013",
+    "locator": "p.14",
+    "quote": "central tendency fell from 23% to 5% in the experimental group.",
+    "point": "Central tendency fell from 23% to 5% in the trained group.",
+    "stance": "supports",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K025",
+    "source_id": "S013",
+    "locator": "p.12",
+    "quote": "Although rater training increases the harmony between raters, it can reveal severity and leniency due to rater drift (Moore, 2009).",
+    "point": "Authors note rater training can raise harmony between raters yet reveal severity and leniency through rater drift.",
+    "stance": "supports",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K026",
+    "source_id": "S013",
+    "locator": "p.2",
+    "quote": "Rater training can reduce, but not eliminate, variability in rater behaviors.",
+    "point": "Rater training reduces but does not remove rater variability (attributed to the literature).",
+    "stance": "supports",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K027",
+    "source_id": "S013",
+    "locator": "p.14",
+    "quote": "In the control group, while there were three raters (13.04%) with halo effect in the pre-test, this number increased to six (26.09%) in the post-test.",
+    "point": "Raters with halo effect rose from 3 to 6 in the control group, while the trained group fell from 4 to 2.",
+    "stance": "qualifies",
+    "text_sha": "12ac26aab9d45dee"
+  },
+  {
+    "id": "K028",
+    "source_id": "S016",
+    "locator": "¶4 (§Abstract)",
+    "quote": "The intra-class correlation coefficient (average measure) was 0.77 [95% CI 0.57, 0.88] (inter-rater reliability).",
+    "point": "Six-item SANRA scale: ICC 0.77 (95% CI 0.57–0.88) across three editors rating 30 manuscripts, where the scale's authors were the raters.",
+    "stance": "supports",
+    "text_sha": "eea1f3656ffe4859"
+  },
+  {
+    "id": "K029",
+    "source_id": "S016",
+    "locator": "¶36 (§Limitations)",
+    "quote": "in this study, the authors of the scale were also the test-raters, and it is possible that inter-rater reliability is lower in groups less familiar with the scale.",
+    "point": "Limitation: the scale's authors were its test raters, so reliability may be lower in less familiar groups.",
+    "stance": "qualifies",
+    "text_sha": "eea1f3656ffe4859"
+  },
+  {
+    "id": "K030",
+    "source_id": "S016",
+    "locator": "¶3 (§Abstract)",
+    "quote": "For all items, we developed anchor definitions and examples to guide users in filling out the form.",
+    "point": "Each item has anchor definitions and examples in an accompanying instructions document.",
+    "stance": "supports",
+    "text_sha": "eea1f3656ffe4859"
+  },
+  {
+    "id": "K031",
+    "source_id": "S016",
+    "locator": "¶5 (§Abstract)",
+    "quote": "We recommend rater training based on the \"explanations and instructions\" document provided with SANRA.",
+    "point": "Authors recommend rater training using the SANRA instructions document.",
+    "stance": "supports",
+    "text_sha": "eea1f3656ffe4859"
+  },
+  {
+    "id": "K032",
+    "source_id": "S018",
+    "locator": "¶15 (§Explanations)",
+    "quote": "the scores assigned were much the same in all subjects in all groups and at all time points, resulting in both similar means and the negligible dispersion of scores around the means.",
+    "point": "In one redacted study, an inexperienced rater gave nearly identical scores to all subjects, hiding real differences (central tendency).",
+    "stance": "supports",
+    "text_sha": "56f60dede06fc6bf"
+  },
+  {
+    "id": "K033",
+    "source_id": "S018",
+    "locator": "¶15 (§Explanations)",
+    "quote": "The rater responsible for the assessments had no prior experience with the use of the rating instrument or with evaluating pre-examination anxiety.",
+    "point": "The rater in that study had no prior experience with the instrument or the construct.",
+    "stance": "supports",
+    "text_sha": "56f60dede06fc6bf"
+  },
+  {
+    "id": "K034",
+    "source_id": "S018",
+    "locator": "¶17 (§Action Points)",
+    "quote": "they may rate in progressively different ways with the passage of time, as they gain experience in the field and with the research instruments.",
+    "point": "Attributed view: raters may drift in how they rate as they gain experience.",
+    "stance": "supports",
+    "text_sha": "56f60dede06fc6bf"
+  },
+  {
+    "id": "K035",
+    "source_id": "S018",
+    "locator": "¶18 (§Action Points)",
+    "quote": "ideally, the rater should not deviate from the rating standard by more than one point for individual items and by more than three points for the total scale score.",
+    "point": "Attributed tolerance for a 17-item depression scale: ±1 point per item and ±3 on the total. This is one example, not a general rule.",
+    "stance": "qualifies",
+    "text_sha": "56f60dede06fc6bf"
+  },
+  {
+    "id": "K036",
+    "source_id": "S018",
+    "locator": "¶19 (§Action Points)",
+    "quote": "If the study runs for a long time, periodic rater recalibration against standardized videos is desirable.",
+    "point": "Attributed view: long studies need periodic recalibration against standard videos.",
+    "stance": "supports",
+    "text_sha": "56f60dede06fc6bf"
+  },
+  {
+    "id": "K037",
+    "source_id": "S020",
+    "locator": "¶8 (§Schedule a formal face-to-face session)",
+    "quote": "Formal feedback sessions have been shown to increase the use of reporter-interpreter-manager-educator (RIME) terminology, improve grade consistency, and lead to less grade inflation or leniency.",
+    "point": "Attributed to prior studies: formal feedback sessions improve grade consistency and reduce leniency.",
+    "stance": "supports",
+    "text_sha": "47faf1017bb58618"
+  },
+  {
+    "id": "K038",
+    "source_id": "S020",
+    "locator": "¶14 (§Promote self-reflection of evaluator biases)",
+    "quote": "Alternatively, reports can look at average grades of the evaluator alone to identify trends in leniency or stringency.",
+    "point": "Compare each rater's average grades over time or against peers to spot leniency or stringency trends.",
+    "stance": "supports",
+    "text_sha": "47faf1017bb58618"
+  },
+  {
+    "id": "K039",
+    "source_id": "S020",
+    "locator": "¶9 (§Review the evaluation tool faculty complete of learners)",
+    "quote": "A discussion of the standard level of performance required of the learner to achieve each rating is helpful to calibrate your faculty's observations of the performance of the learners.",
+    "point": "Attributed practice: explicit anchors for each rating level help calibrate raters.",
+    "stance": "supports",
+    "text_sha": "47faf1017bb58618"
+  },
+  {
+    "id": "K040",
+    "source_id": "S022",
+    "locator": "¶137 (§Discussion)",
+    "quote": "none of the included studies evaluated the effect of rater training, which might be due to time constraints, increased cost, obligations to meet physically, or lack of priority.",
+    "point": "In a scoping review of laparoscopic-colon tools, no included study evaluated the effect of rater training.",
+    "stance": "supports",
+    "text_sha": "a80f040d83c6e375"
+  },
+  {
+    "id": "K041",
+    "source_id": "S024",
+    "locator": "¶9 (§Introduction)",
+    "quote": "behavioural anchors can reduce ambiguity and support behaviour-focused feedback",
+    "point": "Authors state behavioural anchors can reduce ambiguity and support behaviour-focused feedback.",
+    "stance": "supports",
+    "text_sha": "406b168a64d6d0e5"
+  },
+  {
+    "id": "K042",
+    "source_id": "S024",
+    "locator": "¶30 (§Statistical analysis)",
+    "quote": "poor < 0.50, moderate 0.50-0.74, good 0.75-0.89, and excellent ≥ 0.90",
+    "point": "ICC bands used: poor below 0.50, moderate 0.50–0.74, good 0.75–0.89, excellent 0.90 or above.",
+    "stance": "supports",
+    "text_sha": "406b168a64d6d0e5"
+  },
+  {
+    "id": "K043",
+    "source_id": "S024",
+    "locator": "¶37 (§Descriptive statistics and inter-rater reliability)",
+    "quote": "For the total score, ICC (2,1) ranged from 0.761 to 0.929 across scenarios (Table 1).",
+    "point": "Total-score agreement across three station scenarios: ICC(2,1) 0.761–0.929, two raters, 20 students per scenario.",
+    "stance": "supports",
+    "text_sha": "406b168a64d6d0e5"
+  },
+  {
+    "id": "K044",
+    "source_id": "S024",
+    "locator": "¶37 (§Descriptive statistics and inter-rater reliability)",
+    "quote": "Domain-level ICCs ranged from 0.584 to 0.892 for attitude, 0.510 to 0.825 for interview skills, and 0.794 to 0.979 for evaluation (Table 1).",
+    "point": "Softer domains showed weaker agreement; interview skills ICC fell to 0.510 in one scenario.",
+    "stance": "qualifies",
+    "text_sha": "406b168a64d6d0e5"
+  },
+  {
+    "id": "K045",
+    "source_id": "S024",
+    "locator": "¶26 (§Rater training and calibration)",
+    "quote": "Brief calibration meetings were held during the study period to minimise rater drift and maintain scoring consistency.",
+    "point": "Attributed practice: brief calibration meetings during the study to limit rater drift.",
+    "stance": "supports",
+    "text_sha": "406b168a64d6d0e5"
+  },
+  {
+    "id": "K046",
+    "source_id": "S024",
+    "locator": "¶54 (§Limitations)",
+    "quote": "scores were generally high and clustered near the upper end of the rating scale, suggesting ceiling effects and restricted range.",
+    "point": "Scores clustered near the top, suggesting ceiling effects that may affect reliability estimates.",
+    "stance": "supports",
+    "text_sha": "406b168a64d6d0e5"
+  },
+  {
+    "id": "K047",
+    "source_id": "S026",
+    "locator": "¶30 (§Item development)",
+    "quote": "Following the BARS format, each item was structured on a five-point scale ranging from 1 (behavior not observed) to 5 (behavior clearly and consistently observed), accompanied by behavioral description statements for each rating level.",
+    "point": "Each item uses a 5-point BARS scale with a behaviour description at each level.",
+    "stance": "supports",
+    "text_sha": "e2ac03268e035519"
+  },
+  {
+    "id": "K048",
+    "source_id": "S026",
+    "locator": "¶23 (§Proxy raters)",
+    "quote": "Rater training consisted of a one-time group session conducted by video conferencing, followed by detailed written guidelines distributed by email.",
+    "point": "Raters had one video-conference session and written guidelines, with no in-person calibration.",
+    "stance": "qualifies",
+    "text_sha": "e2ac03268e035519"
+  },
+  {
+    "id": "K049",
+    "source_id": "S026",
+    "locator": "¶24 (§Proxy raters)",
+    "quote": "Because multiple participants were rated by the same proxy rater, rater-specific leniency or severity effects could not be completely ruled out.",
+    "point": "When one rater scores several people, leniency or severity effects are not fully excluded.",
+    "stance": "supports",
+    "text_sha": "e2ac03268e035519"
+  },
+  {
+    "id": "K050",
+    "source_id": "S026",
+    "locator": "¶59 (§Reliability)",
+    "quote": "Factor-level ICC (2,1) values ranged from 0.729 (AME) to 0.910 (MC).",
+    "point": "Factor-level ICC(2,1) 0.729–0.910 on 60 double-rated participants in a BARS proxy scale for adolescents with ASD.",
+    "stance": "supports",
+    "text_sha": "e2ac03268e035519"
+  },
+  {
+    "id": "K051",
+    "source_id": "S026",
+    "locator": "¶80 (§Practical implications)",
+    "quote": "in the absence of test-retest data, individual VR-Flow-BARS scores are best treated as session-specific behavioral snapshots.",
+    "point": "Without test–retest data, a single-session score is a snapshot, not a stable trait measure.",
+    "stance": "supports",
+    "text_sha": "e2ac03268e035519"
+  },
+  {
+    "id": "K052",
+    "source_id": "S027",
+    "locator": "p.3",
+    "quote": "Median completion time was 3.2 minutes.",
+    "point": "A brief six-domain anchored 5-point form took a median 3.2 minutes to complete (8 students, 24 evaluations).",
+    "stance": "supports",
+    "text_sha": "ebc6616e87357637"
+  },
+  {
+    "id": "K053",
+    "source_id": "S027",
+    "locator": "p.12",
+    "quote": "The sample is small - 8 students, 24 evaluations - and reflects a single institution over a 5-month pilot window, limiting generalizability.",
+    "point": "Pilot sample of 8 students and 24 evaluations; generalisability is limited.",
+    "stance": "qualifies",
+    "text_sha": "ebc6616e87357637"
+  },
+  {
+    "id": "K054",
+    "source_id": "S027",
+    "locator": "p.12",
+    "quote": "Confidence intervals for several domain ICC estimates are wide, reflecting small-sample uncertainty rather than instrument instability.",
+    "point": "Wide confidence intervals on domain ICCs reflect a small sample, not instrument failure.",
+    "stance": "qualifies",
+    "text_sha": "ebc6616e87357637"
+  },
+  {
+    "id": "K055",
+    "source_id": "S029",
+    "locator": "¶16 (§AIR development)",
+    "quote": "Assessors use predefined behavioral descriptors to align observations with the rubric's criteria, thereby focusing attention on agreed behavioral descriptors in a way that enhances the consistency of rating",
+    "point": "Attributed claim: predefined behavioural descriptors enhance rating consistency.",
+    "stance": "supports",
+    "text_sha": "37048531395437fd"
+  },
+  {
+    "id": "K056",
+    "source_id": "S029",
+    "locator": "¶51 (§Developing the scales and usability testing)",
+    "quote": "the seven-point scale includes two unacceptable ratings (1 and 2) and five acceptable levels",
+    "point": "Numeric AIR: seven points with two unacceptable and five acceptable levels.",
+    "stance": "supports",
+    "text_sha": "37048531395437fd"
+  },
+  {
+    "id": "K057",
+    "source_id": "S029",
+    "locator": "¶54 (§Developing the scales and usability testing)",
+    "quote": "facilitators-in-training expressed discomfort with giving numeric ratings to peers.",
+    "point": "In usability testing, trainees were uneasy giving numeric ratings to peers, which led to a 3-point emoji scale.",
+    "stance": "supports",
+    "text_sha": "37048531395437fd"
+  },
+  {
+    "id": "K058",
+    "source_id": "S030",
+    "locator": "¶3 (§Abstract)",
+    "quote": "mean item intraclass correlations ICC1k 0.90, item range 0.85-0.98",
+    "point": "Averaging several raters on a 12-item BARS gave high item reliability (mean ICC1k 0.90).",
+    "stance": "supports",
+    "text_sha": "a44ec5a2a3058aa2"
+  },
+  {
+    "id": "K059",
+    "source_id": "S030",
+    "locator": "¶99 (§DISCUSSION)",
+    "quote": "relying on only a single rater's assessments using the team leadership BARS would be expected to result in a larger degree of measurement error than is typically desired for either research or training purposes.",
+    "point": "Single-rater use of the BARS is expected to add more measurement error than desired; use several raters.",
+    "stance": "supports",
+    "text_sha": "a44ec5a2a3058aa2"
+  },
+  {
+    "id": "K060",
+    "source_id": "S030",
+    "locator": "¶100 (§DISCUSSION)",
+    "quote": "assessments taken using the BARS may be prone to measurement errors that make it challenging for raters to distinguish between certain dimensions of leadership (e.g., halo errors).",
+    "point": "Authors flag possible halo-type errors across BARS dimensions.",
+    "stance": "supports",
+    "text_sha": "a44ec5a2a3058aa2"
+  },
+  {
+    "id": "K061",
+    "source_id": "S032",
+    "locator": "¶3",
+    "quote": "We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability",
+    "point": "LLM judges show position, verbosity and self-enhancement biases.",
+    "stance": "supports",
+    "text_sha": "9a60e92be47e0c97"
+  },
+  {
+    "id": "K062",
+    "source_id": "S032",
+    "locator": "¶3",
+    "quote": "Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans.",
+    "point": "Strong judges reached over 80% agreement with human preferences in pairwise tests (abstract only, not absolute scoring).",
+    "stance": "qualifies",
+    "text_sha": "9a60e92be47e0c97"
+  },
+  {
+    "id": "K063",
+    "source_id": "S034",
+    "locator": "¶47 (§Solving yes/no questions)",
+    "quote": "score-based assessments often exhibit inconsistent inter-rater reliability, influenced by the inherent randomness of LLM generation and its sensitivity to phrasing.",
+    "point": "Survey: score-based LLM judging often has inconsistent reliability because of output randomness and phrasing sensitivity.",
+    "stance": "supports",
+    "text_sha": "8e34a5626a20ece9"
+  },
+  {
+    "id": "K064",
+    "source_id": "S034",
+    "locator": "¶62 (§Conducting pairwise comparisons)",
+    "quote": "Numerous studies have demonstrated that pairwise comparative assessments outperform other judging methods in terms of positional consistency.",
+    "point": "Survey reports pairwise judging is more position-consistent than other formats (attributed).",
+    "stance": "supports",
+    "text_sha": "8e34a5626a20ece9"
+  },
+  {
+    "id": "K065",
+    "source_id": "S034",
+    "locator": "¶80 (§LLM-as-a-judge for models)",
+    "quote": "Moreover, closed-source LLM-as-a-judge leads to low reproducibility due to potential changes in models behind the API.",
+    "point": "Closed API judges can change silently, which lowers reproducibility.",
+    "stance": "supports",
+    "text_sha": "8e34a5626a20ece9"
+  },
+  {
+    "id": "K066",
+    "source_id": "S036",
+    "locator": "p.1",
+    "quote": "Our results reveal a substantial reliability gap: current LLM judges remain unstable across scenarios, and rubrics or references are helpful but not always sufficient.",
+    "point": "On long-form outputs, judges were unstable across scenarios; rubrics help but are not always enough.",
+    "stance": "supports",
+    "text_sha": "d484dae2f2b6e3ba"
+  },
+  {
+    "id": "K067",
+    "source_id": "S036",
+    "locator": "p.11",
+    "quote": "GPT-4o-mini shows an especially high inconsistency rate of 78.7% on WPBench, suggesting strong dependence on candidate order.",
+    "point": "Position inconsistency reached 78.7% for GPT-4o-mini on WP-Bench when the candidate order was swapped.",
+    "stance": "supports",
+    "text_sha": "d484dae2f2b6e3ba"
+  },
+  {
+    "id": "K068",
+    "source_id": "S036",
+    "locator": "p.7",
+    "quote": "Rubric underperforms Vanilla on SurGE-Content and MA, while Reference brings only limited gains on RealDR.",
+    "point": "Rubrics did not uniformly help; they scored below vanilla judging on two tasks.",
+    "stance": "qualifies",
+    "text_sha": "d484dae2f2b6e3ba"
+  },
+  {
+    "id": "K069",
+    "source_id": "S039",
+    "locator": "p.1",
+    "quote": "Its direction, however, is model-specific: some judges favor the first option, while others favor the last.",
+    "point": "Rubric-option position bias is consistent within each model, but its direction differs between models.",
+    "stance": "supports",
+    "text_sha": "527c29d6ecff5c1e"
+  },
+  {
+    "id": "K070",
+    "source_id": "S039",
+    "locator": "p.1",
+    "quote": "We further identify a second, orthogonal axis of bias: when a prompt scores several criteria simultaneously, the ordering of the criteria itself shifts the resulting scores.",
+    "point": "When several criteria are scored in one prompt, their order shifts the scores.",
+    "stance": "supports",
+    "text_sha": "527c29d6ecff5c1e"
+  },
+  {
+    "id": "K071",
+    "source_id": "S039",
+    "locator": "p.1",
+    "quote": "although the bias can be attenuated, improvements in the correlation between model judgments and human annotations are obtained primarily for models that exhibit strong bias.",
+    "point": "Permutation reduces bias, but correlation with humans improved mainly for strongly biased judges.",
+    "stance": "qualifies",
+    "text_sha": "527c29d6ecff5c1e"
+  },
+  {
+    "id": "K072",
+    "source_id": "S039",
+    "locator": "p.8",
+    "quote": "if the goal is merely to improve correlation, randomly shuffling the order is sufficient.",
+    "point": "Random ordering was about as good as balanced ordering for correlation in this study.",
+    "stance": "supports",
+    "text_sha": "527c29d6ecff5c1e"
+  },
+  {
+    "id": "K073",
+    "source_id": "S040",
+    "locator": "p.2",
+    "quote": "All LLM judges possess Misinformation Oversight Bias, Gender Bias, Authority Bias,and Beauty Bias to various extent",
+    "point": "LLM judges showed four biases (misinformation oversight, gender, authority, beauty) to varying extents.",
+    "stance": "supports",
+    "text_sha": "a1f95300ba0a9833"
+  },
+  {
+    "id": "K074",
+    "source_id": "S040",
+    "locator": "p.7",
+    "quote": "Beauty Bias is observed in human and some LLM judges.",
+    "point": "Beauty bias, such as emojis and markdown, was seen in humans and some LLM judges.",
+    "stance": "supports",
+    "text_sha": "a1f95300ba0a9833"
+  },
+  {
+    "id": "K075",
+    "source_id": "S040",
+    "locator": "p.6",
+    "quote": "This suggests that both human and LLM judges are convinced by the perceived credibility.",
+    "point": "Fake references fooled both human and LLM judges, so perceived credibility sways judgement.",
+    "stance": "supports",
+    "text_sha": "a1f95300ba0a9833"
+  },
+  {
+    "id": "K076",
+    "source_id": "S041",
+    "locator": "p.1",
+    "quote": "Rubric-based text evaluation increasingly relies on large language models (LLMs) as scalable judges, yet frozen black-box models can interpret the same criteria inconsistently, produce score attributions that are difficult to audit, and map judgments poorly onto human scoring scales.",
+    "point": "Frozen LLM judges can read the same rubric inconsistently, give scores that are hard to audit, and map poorly onto human scales.",
+    "stance": "supports",
+    "text_sha": "32933b22d4b96a98"
+  },
+  {
+    "id": "K077",
+    "source_id": "S041",
+    "locator": "p.1",
+    "quote": "Free-form explanations may appear interpretable, but they are not necessarily faithful",
+    "point": "Free-form rationales may look interpretable without being faithful or sufficient for reliable evaluation.",
+    "stance": "supports",
+    "text_sha": "32933b22d4b96a98"
+  },
+  {
+    "id": "K078",
+    "source_id": "S041",
+    "locator": "p.7",
+    "quote": "methods that rely more directly on the raw rubric presentation tend to show larger shifts when the rubric is reordered or paraphrased.",
+    "point": "Methods reading the raw rubric shifted more when the rubric was reordered or reworded.",
+    "stance": "supports",
+    "text_sha": "32933b22d4b96a98"
+  },
+  {
+    "id": "K079",
+    "source_id": "S041",
+    "locator": "p.8",
+    "quote": "Removing Phase I weakens consistency because the model must reinterpret the rubric during scoring.",
+    "point": "Attributed ablation: locking the rubric bundle improves consistency (single backbone, GPT-4o-mini).",
+    "stance": "supports",
+    "text_sha": "32933b22d4b96a98"
+  },
+  {
+    "id": "K080",
+    "source_id": "S041",
+    "locator": "p.5",
+    "quote": "The improvement is not uniform, however: on SummHF, RULERS is not the best-performing method with the Llama-based judges.",
+    "point": "Gains were not uniform: RULERS was not best on SummHF with Llama judges.",
+    "stance": "qualifies",
+    "text_sha": "32933b22d4b96a98"
+  },
+  {
+    "id": "K081",
+    "source_id": "S042",
+    "locator": "p.9",
+    "quote": "More powerful judge models tend to be more robust to scoring bias.",
+    "point": "Larger, stronger judges showed lower flip rates under rubric and ID perturbations.",
+    "stance": "supports",
+    "text_sha": "1755d7e6ae1a1188"
+  },
+  {
+    "id": "K082",
+    "source_id": "S042",
+    "locator": "p.9",
+    "quote": "especially reaches 46.22% FR and 0.5296 MAD on BiGGen Bench under descending-numeric perturbation, which means that nearly half of the scores are corrupted.",
+    "point": "Qwen3-8B changed 46.22% of scores on BiGGen Bench when the rubric was reordered (FR), with MAD 0.5296.",
+    "stance": "supports",
+    "text_sha": "1755d7e6ae1a1188"
+  },
+  {
+    "id": "K083",
+    "source_id": "S043",
+    "locator": "p.1",
+    "quote": "All models show significant instability and are sensitive to changes such as response ordering, variable naming, and misleading comments.",
+    "point": "In code judging, all 26 tested models were unstable under response order, renaming and misleading comments.",
+    "stance": "supports",
+    "text_sha": "a955210a5d3e8a7b"
+  },
+  {
+    "id": "K084",
+    "source_id": "S043",
+    "locator": "p.6",
+    "quote": "Our experiments on the CodeGen task show that the pointwise approach significantly underperforms compared to the pairwise approach.",
+    "point": "Pointwise scoring underperformed pairwise comparison on code generation.",
+    "stance": "supports",
+    "text_sha": "a955210a5d3e8a7b"
+  },
+  {
+    "id": "K085",
+    "source_id": "S047",
+    "locator": "p.1",
+    "quote": "ChatGPT demonstrated the highest alignment with teacher scores (r = .78, ICC = 0.78).",
+    "point": "ChatGPT scores aligned most with a single consensus teacher score (r = .78, ICC = 0.78) on a five-dimension rubric.",
+    "stance": "supports",
+    "text_sha": "71028e0a9caad9a5"
+  },
+  {
+    "id": "K086",
+    "source_id": "S047",
+    "locator": "p.11",
+    "quote": "teacher-teacher inter-rater reliability could therefore not be computed",
+    "point": "Teachers gave one consensus score, so teacher inter-rater reliability cannot be computed.",
+    "stance": "qualifies",
+    "text_sha": "71028e0a9caad9a5"
+  },
+  {
+    "id": "K087",
+    "source_id": "S047",
+    "locator": "p.8",
+    "quote": "the limits of agreement span roughly 20-27 points on the 0-100 scale, indicating substantial case-by-case disagreement even where mean bias is small",
+    "point": "Mean bias was small, but 95% limits of agreement spanned about 20–27 points, so individual scores are not interchangeable.",
+    "stance": "qualifies",
+    "text_sha": "71028e0a9caad9a5"
+  },
+  {
+    "id": "K088",
+    "source_id": "S047",
+    "locator": "p.11",
+    "quote": "because a temperature setting of zero does not guarantee fully deterministic output across API calls, the present design cannot speak to within-model scoring consistency across repeated presentations of the same text",
+    "point": "Each model scored each text once at temperature 0, so repeat-run consistency was not tested.",
+    "stance": "qualifies",
+    "text_sha": "71028e0a9caad9a5"
+  },
+  {
+    "id": "K089",
+    "source_id": "S057",
+    "locator": "¶6 (§Abstract)",
+    "quote": "ICC values were low in all domains, except for history taking, where the agreement was still poor (ICC=0.36, 95% CI -0.32 to 0.78).",
+    "point": "ChatGPT-4 and physician agreement was low in OSCE domains (best ICC 0.36, CI includes negative values).",
+    "stance": "supports",
+    "text_sha": "853190bc1f6f27d1"
+  },
+  {
+    "id": "K090",
+    "source_id": "S057",
+    "locator": "¶56 (§Limitations)",
+    "quote": "we did not assess the reproducibility of ChatGPT-4's evaluations",
+    "point": "Limitation: repeat-run reproducibility of the AI scores was not assessed.",
+    "stance": "qualifies",
+    "text_sha": "853190bc1f6f27d1"
+  },
+  {
+    "id": "K091",
+    "source_id": "S104",
+    "locator": "p.1",
+    "quote": "The papers generated 83 observations with a median value of the ratio of hypothetical to actual value of 1.35, and the distribution has severe positive skewness.",
+    "point": "Meta-analysis of 28 stated-preference studies: median hypothetical-to-actual ratio 1.35, strongly skewed (working-paper text of the 2005 study).",
+    "stance": "qualifies",
+    "text_sha": "6624b677ae0f47bd"
+  },
+  {
+    "id": "K092",
+    "source_id": "S104",
+    "locator": "p.1",
+    "quote": "Individuals are widely believed to overstate their economic valuation of a good by a factor of two or three.",
+    "point": "Common belief that stated values overstate by two to three times; this meta-analysis finds a smaller median (1.35).",
+    "stance": "qualifies",
+    "text_sha": "6624b677ae0f47bd"
+  },
+  {
+    "id": "K093",
+    "source_id": "S108",
+    "locator": "p.1",
+    "quote": "First, on average, the hypothetical bias is 21%, and this study provides a reference point for the expected magnitude of the hypothetical bias.",
+    "point": "Stated (hypothetical) willingness to pay overstated real willingness to pay by about 21% on average across 77 studies.",
+    "stance": "supports",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K094",
+    "source_id": "S108",
+    "locator": "p.1",
+    "quote": "Third, the hypothetical bias is greater for higher valued products, specialty goods (cf. other product types), and within-subject designs (cf. between-subject designs)",
+    "point": "Bias is larger for higher-priced and specialty products, so stated values need a larger downward adjustment.",
+    "stance": "supports",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K095",
+    "source_id": "S119",
+    "locator": "¶5 (§Abstract)",
+    "quote": "The findings also showed a more significant difference between the actual and predicted choice among non-pregnant women.",
+    "point": "Neighbouring audience (non-pregnant women, further from the decision) showed larger predicted-versus-actual gaps.",
+    "stance": "supports",
+    "text_sha": "547b4953e37a17ee"
+  },
+  {
+    "id": "K096",
+    "source_id": "S119",
+    "locator": "¶40 (§Non-Pregnant women.)",
+    "quote": "There was correspondence between the predicted choice of NIPT and actual decision for 75% of respondents who have had screening and 40% of the ones who have not had screening.",
+    "point": "Stated-choice predictions matched real decisions for 40% of non-pregnant women without prior screening, versus 75% of those with it.",
+    "stance": "supports",
+    "text_sha": "547b4953e37a17ee"
+  },
+  {
+    "id": "K097",
+    "source_id": "S120",
+    "locator": "00:32",
+    "quote": "That is by far leading the highest amount of sales with an 8% conversion.",
+    "point": "One seller: the own Gumroad page, reached from Medium links, had an 8% conversion and led referrer sales (single case).",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K098",
+    "source_id": "S120",
+    "locator": "00:32",
+    "quote": "Medium has brought in over $1,500.",
+    "point": "One seller: Medium referrals brought over $1,500 in sales (single case).",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K099",
+    "source_id": "S120",
+    "locator": "01:03",
+    "quote": "As you can see, recommended made over $2,000 in sales.",
+    "point": "One seller: Gumroad's recommended placement made over $2,000 in sales (single case).",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K100",
+    "source_id": "S120",
+    "locator": "01:03",
+    "quote": "Email is one of the lowest, $1,200 in sales.",
+    "point": "One seller: email drove about $1,200 in sales, one of the smaller channels (single case).",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K101",
+    "source_id": "S120",
+    "locator": "04:08",
+    "quote": "Emailed 880 prior customers, got 57",
+    "point": "One seller emailed 880 past customers and got 57 clicks; the purchase rate was not reported.",
+    "stance": "qualifies",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K102",
+    "source_id": "S120",
+    "locator": "03:38",
+    "quote": "because it was such a hot product, a lot of people were searching how do I prompt Sora 2 for AI video.",
+    "point": "A seller saw views rise when a trending topic was searched, so search demand drove traffic (anecdote).",
+    "stance": "supports",
+    "text_sha": "e697bbb03d5df9ab"
+  },
+  {
+    "id": "K103",
+    "source_id": "S139",
+    "locator": "22:17",
+    "quote": "Model evals add four causes: the sampler, the judge, the clock, the vendor.",
+    "point": "Practitioner view: model-based evals drift from sampler, judge, clock and vendor changes.",
+    "stance": "supports",
+    "text_sha": "46fc56ed0e31a330"
+  },
+  {
+    "id": "K104",
+    "source_id": "S139",
+    "locator": "22:17",
+    "quote": "Temperature sets how much chance goes into each word. Even temperature zero varies.",
+    "point": "Practitioner illustration: even temperature-zero sampling varies from run to run.",
+    "stance": "supports",
+    "text_sha": "46fc56ed0e31a330"
+  },
+  {
+    "id": "K105",
+    "source_id": "S139",
+    "locator": "11:25",
+    "quote": "The paper named three: the first answer wins more, longer looks better, and a model prefers its own writing.",
+    "point": "Judges favour first answers, longer answers and their own writing (attributed to the MT-Bench paper).",
+    "stance": "supports",
+    "text_sha": "46fc56ed0e31a330"
+  },
+  {
+    "id": "K106",
+    "source_id": "S139",
+    "locator": "18:25",
+    "quote": "Shankar and colleagues called this criteria drift in 2024: as people grade, their idea of good changes.",
+    "point": "Practitioner view: grader standards drift over time; read production traces and update the rubric.",
+    "stance": "supports",
+    "text_sha": "46fc56ed0e31a330"
+  },
+  {
+    "id": "K107",
+    "source_id": "S139",
+    "locator": "13:36",
+    "quote": "On the Landis and Koch bands, zero point five three is only moderate.",
+    "point": "Practitioner rule: a kappa of 0.53 is only moderate agreement, so the judge is not ready.",
+    "stance": "supports",
+    "text_sha": "46fc56ed0e31a330"
+  },
+  {
+    "id": "K108",
+    "source_id": "S139",
+    "locator": "13:04",
+    "quote": "Cohen's kappa takes the luck out: how much better than chance do they agree?",
+    "point": "Use Cohen's kappa rather than raw agreement, since agreement can come from chance when most cases pass.",
+    "stance": "supports",
+    "text_sha": "46fc56ed0e31a330"
+  },
+  {
+    "id": "K109",
+    "source_id": "S141",
+    "locator": "00:00",
+    "quote": "It returns pass or fail with the same confidence.",
+    "point": "Practitioner view: a judge's pass rate cannot show that it has drifted, since its output looks the same either way.",
+    "stance": "supports",
+    "text_sha": "58bd075a279640ab"
+  },
+  {
+    "id": "K110",
+    "source_id": "S141",
+    "locator": "01:01",
+    "quote": "In the first week, the owner reads 20 traces. In the third week, eight. By the sixth week, none.",
+    "point": "Manual review of traces faded to none by week six, so it needs a schedule and tooling to continue.",
+    "stance": "supports",
+    "text_sha": "58bd075a279640ab"
+  },
+  {
+    "id": "K111",
+    "source_id": "S141",
+    "locator": "01:31",
+    "quote": "A random sample catches the slow kind of problem.",
+    "point": "A random sample of traces catches slow drift; grouped samples are needed for local failures.",
+    "stance": "supports",
+    "text_sha": "58bd075a279640ab"
+  },
+  {
+    "id": "K112",
+    "source_id": "S141",
+    "locator": "03:05",
+    "quote": "A new prompt version, a new judge model, or a change to the rubric each get a review pass before the judges next scores are trusted.",
+    "point": "Practitioner routine: re-review after each prompt, judge-model or rubric change.",
+    "stance": "supports",
+    "text_sha": "58bd075a279640ab"
+  },
+  {
+    "id": "K113",
+    "source_id": "S148",
+    "locator": "¶2",
+    "quote": "These results show that high self-consistency does not necessarily indicate high agreement with human judgments.",
+    "point": "Preprint: two local judges were self-consistent (97.3% and 92.3%) but correlated weakly with humans.",
+    "stance": "supports",
+    "text_sha": "16822cbe53d269a2"
+  },
+  {
+    "id": "K114",
+    "source_id": "S148",
+    "locator": "¶2",
+    "quote": "LLaMA-3-8B shows a Pearson correlation of 0.275 with human scores, while Qwen2.5-7B achieves 0.340.",
+    "point": "Pearson correlations with nine human annotators were 0.275 (LLaMA-3-8B) and 0.340 (Qwen2.5-7B), on 300 responses.",
+    "stance": "supports",
+    "text_sha": "16822cbe53d269a2"
+  },
+  {
+    "id": "K115",
+    "source_id": "S147",
+    "locator": "¶2",
+    "quote": "We show that G-Eval with GPT-4 as the backbone model achieves a Spearman correlation of 0.514 with human on summarization task, outperforming all previous methods by a large margin.",
+    "point": "Chain-of-thought plus form-filling G-Eval reached Spearman 0.514 with humans on summarisation (abstract only).",
+    "stance": "supports",
+    "text_sha": "cf634c40770cbd82"
+  },
+  {
+    "id": "K116",
+    "source_id": "S147",
+    "locator": "¶2",
+    "quote": "highlight the potential issue of LLM-based evaluators having a bias towards the LLM-generated texts",
+    "point": "LLM evaluators may favour LLM-written text.",
+    "stance": "supports",
+    "text_sha": "cf634c40770cbd82"
+  },
+  {
+    "id": "K117",
+    "source_id": "S149",
+    "locator": "¶35 (§Takeaways)",
+    "quote": "They align better with human annotation, reproduce across runs, and make error tracing easier.",
+    "point": "Vendor test: binary and categorical (A–E) judgments aligned better with human annotation and reproduced across runs than numeric scores.",
+    "stance": "supports",
+    "text_sha": "6be2ab9aad7035fe"
+  },
+  {
+    "id": "K118",
+    "source_id": "S149",
+    "locator": "¶17 (§Letter grades as a scoring format – A to E)",
+    "quote": "The A-E rubric narrows variance but removes resolution.",
+    "point": "A–E letter grades give lower variance but less resolution, clustering most passages in A–C.",
+    "stance": "qualifies",
+    "text_sha": "6be2ab9aad7035fe"
+  },
+  {
+    "id": "K119",
+    "source_id": "S149",
+    "locator": "¶30 (§How consistent is the distribution of score evals?)",
+    "quote": "These discrepancies show that numeric outputs are fragile without calibration.",
+    "point": "Vendor test: numeric judge outputs drift across judges, scales and prompts without calibration.",
+    "stance": "supports",
+    "text_sha": "6be2ab9aad7035fe"
+  },
+  {
+    "id": "K120",
+    "source_id": "S150",
+    "locator": "¶11 (§Dive deeper with key learnings)",
+    "quote": "Email flows deliver over 3× higher click rates (5.58% vs. 1.69%) and 13× higher placed order rates than campaigns",
+    "point": "Vendor aggregate: flow click rate 5.58% vs campaigns 1.69%; ecommerce brands, not low-priced eBooks.",
+    "stance": "qualifies",
+    "text_sha": "1c40c1e63b4698ab"
+  },
+  {
+    "id": "K121",
+    "source_id": "S151",
+    "locator": "¶2",
+    "quote": "40.55% of Gumroad's desktop visits are direct, people typing the URL or using a bookmark.",
+    "point": "One newsletter reading of Similarweb: 40.55% of desktop visits to Gumroad are direct (unverified; T5, cannot stand alone).",
+    "stance": "supports",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K122",
+    "source_id": "S151",
+    "locator": "¶23 (§The Gumroad traffic breakdown, straight from Similarweb's live traffic report)",
+    "quote": "Medium shows up as a real referral source, at 3.73% of desktop traffic",
+    "point": "Medium referrals were 3.73% of desktop traffic in the same newsletter's reading (T5).",
+    "stance": "supports",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K123",
+    "source_id": "S151",
+    "locator": "¶24 (§What Gumroad's own product pages tell sellers)",
+    "quote": "Its help documentation is explicit: sales made through a seller's profile or direct link cost 10% + $0.50.",
+    "point": "Gumroad help text: profile and direct-link sales cost 10% + $0.50; Discover sales cost 30%.",
+    "stance": "supports",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K124",
+    "source_id": "S151",
+    "locator": "¶55 (§FAQ)",
+    "quote": "eligibility requires completed payout settings, at least $100 in verified prior sales",
+    "point": "Discover needs payout settings, $100 in verified sales and a risk-team pass; a brand-new product with no sales is not eligible.",
+    "stance": "supports",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K125",
+    "source_id": "S151",
+    "locator": "¶39 (§What Gumroad's own product pages tell sellers)",
+    "quote": "Pinterest shows up repeatedly in seller playbooks for the same reason",
+    "point": "Seller playbooks repeatedly cite Pinterest as an off-platform traffic source (T5 claim).",
+    "stance": "supports",
+    "text_sha": "aa67cdd218f0dd71"
+  },
+  {
+    "id": "K126",
+    "source_id": "S152",
+    "locator": "¶88 (§How we ranked these sources)",
+    "quote": "the median seller earns about $72 a month, while a small group of top creators generates most of the $206M in tracked revenue.",
+    "point": "One vendor dataset of 146k products: median seller about $72/month, with a small top group earning most revenue (estimates, T5).",
+    "stance": "qualifies",
+    "text_sha": "b8e68913f52162d2"
+  },
+  {
+    "id": "K127",
+    "source_id": "S152",
+    "locator": "¶8 (§1. InsightRaider: product-level Gumroad data)",
+    "quote": "revenue figures are estimates from public signals, not Gumroad's ledger.",
+    "point": "Vendor revenue figures are estimates, not platform ledger numbers.",
+    "stance": "qualifies",
+    "text_sha": "b8e68913f52162d2"
+  },
+  {
+    "id": "K128",
+    "source_id": "S152",
+    "locator": "¶2",
+    "quote": "Most \"Gumroad statistics\" you find online trace back to a single 2021 blog post.",
+    "point": "Many Gumroad statistics trace to one 2021 post, so check each stat's origin before using it.",
+    "stance": "qualifies",
+    "text_sha": "b8e68913f52162d2"
+  },
+  {
+    "id": "K129",
+    "source_id": "S153",
+    "locator": "¶12 (§What the Top Sellers Have in Common)",
+    "quote": "Digital downloads average 293 sales at $47.14. Courses average 115 sales at $95.74. Downloads win on volume by 2.5x.",
+    "point": "Format averages in one 146k-product analysis: downloads 293 sales at $47.14, courses 115 at $95.74 (T5).",
+    "stance": "qualifies",
+    "text_sha": "0b22c12b7d7a5774"
+  },
+  {
+    "id": "K130",
+    "source_id": "S153",
+    "locator": "¶23 (§What Doesn't Work)",
+    "quote": "The pattern is consistent: generic fails, specific wins.",
+    "point": "Single-creator observation: generic guides sold little and specific tools sold more (anecdote).",
+    "stance": "qualifies",
+    "text_sha": "0b22c12b7d7a5774"
+  },
+  {
+    "id": "K131",
+    "source_id": "S153",
+    "locator": "¶6 (§The Data)",
+    "quote": "Writing & Publishing is the hidden gem: only 226 products but $15,750 revenue per product.",
+    "point": "Category figure: Writing & Publishing had 226 products with $15,750 revenue each (vendor estimate, T5).",
+    "stance": "qualifies",
+    "text_sha": "0b22c12b7d7a5774"
+  },
+  {
+    "id": "K132",
+    "source_id": "S154",
+    "locator": "¶25 (§Confidence)",
+    "quote": "100% is \"high confidence\", 80% is \"medium\", 50% is \"low\".",
+    "point": "A confidence factor discounts estimates: 100% high, 80% medium, 50% low.",
+    "stance": "supports",
+    "text_sha": "bf0c743d9b133327"
+  },
+  {
+    "id": "K133",
+    "source_id": "S154",
+    "locator": "¶24 (§Confidence)",
+    "quote": "If you think a project could have huge impact but don't have data to back it up, confidence lets you control that.",
+    "point": "A confidence factor discounts ideas that lack supporting data (attributed practice).",
+    "stance": "supports",
+    "text_sha": "bf0c743d9b133327"
+  },
+  {
+    "id": "K134",
+    "source_id": "S154",
+    "locator": "¶19 (§Impact)",
+    "quote": "I choose from a multiple-choice scale: 3 for \"massive impact\", 2 for \"high\", 1 for \"medium\", 0.5 for \"low\", and finally 0.25 for \"minimal\".",
+    "point": "Impact uses named levels with multipliers from 3 to 0.25; the levels are not behaviourally described.",
+    "stance": "qualifies",
+    "text_sha": "bf0c743d9b133327"
+  },
+  {
+    "id": "K135",
+    "source_id": "S154",
+    "locator": "¶39 (§How is a RICE score calculated?)",
+    "quote": "Once the initial scoring is done, sort your list and re-evaluate.",
+    "point": "After scoring, re-check scores that look too high or too low (attributed practice).",
+    "stance": "supports",
+    "text_sha": "bf0c743d9b133327"
+  },
+  {
+    "id": "K136",
+    "source_id": "S154",
+    "locator": "¶14 (§Reach)",
+    "quote": "As much as possible, use real measurements from product metrics instead of pulling numbers from a hat.",
+    "point": "Use measured data where possible rather than guesses (attributed practice).",
+    "stance": "supports",
+    "text_sha": "bf0c743d9b133327"
+  },
+  {
+    "id": "K137",
+    "source_id": "S156",
+    "locator": "¶173 (§Why don’t you include effort when assessing opportunities?)",
+    "quote": "Solutions take effort. But we aren't exploring solutions yet.",
+    "point": "Effort is not scored when ranking opportunities; it is assessed later, during solution testing.",
+    "stance": "supports",
+    "text_sha": "56dd8e55bf9f9522"
+  },
+  {
+    "id": "K138",
+    "source_id": "S156",
+    "locator": "¶174 (§Why don’t you include effort when assessing opportunities?)",
+    "quote": "Don't rule out an opportunity too early.",
+    "point": "Do not drop an opportunity because it looks hard to solve; solutions are judged later (attributed).",
+    "stance": "supports",
+    "text_sha": "56dd8e55bf9f9522"
+  },
+  {
+    "id": "K139",
+    "source_id": "S156",
+    "locator": "¶133 (§Why is it called an opportunity and not a problem?)",
+    "quote": "Opportunities include needs, pain points, and desires.",
+    "point": "Torres counts desires as opportunities, which the owner's Pain rule would not score as pain.",
+    "stance": "contradicts",
+    "text_sha": "56dd8e55bf9f9522"
+  },
+  {
+    "id": "K140",
+    "source_id": "S157",
+    "locator": "¶8 (§Collect Stories in Customer Interviews to Generate Opportunities)",
+    "quote": "Opportunities are customer needs, pain points, desires, wants-they are chances for us to intervene in a way that makes our customers' lives better.",
+    "point": "Torres counts desires and wants as opportunities, not only pains; this conflicts with the owner's rule that wishes are not Pain Points.",
+    "stance": "contradicts",
+    "text_sha": "031a99abc960acae"
+  },
+  {
+    "id": "K141",
+    "source_id": "S157",
+    "locator": "¶49 (§Assess Opportunities Using Fast Two-Way Door Decisions)",
+    "quote": "These factors will not all agree. One opportunity might win on one dimension and lose on another.",
+    "point": "Assessment factors conflict; one opportunity can win on one dimension and lose on another.",
+    "stance": "supports",
+    "text_sha": "031a99abc960acae"
+  },
+  {
+    "id": "K142",
+    "source_id": "S157",
+    "locator": "¶50 (§Assess Opportunities Using Fast Two-Way Door Decisions)",
+    "quote": "The more we quantify them, the more likely we are to treat them as truth, and we don't want to do that.",
+    "point": "Quantifying subjective judgments makes people treat them as truth; this view warns against formula scores.",
+    "stance": "qualifies",
+    "text_sha": "031a99abc960acae"
+  },
+  {
+    "id": "K143",
+    "source_id": "S157",
+    "locator": "¶40 (§Prioritize Opportunities Using the Tree Structure to Guide Your Decisions)",
+    "quote": "We don't need to assess every opportunity on our tree. We can simply assess the first row.",
+    "point": "Assess the top-level opportunities first, then only the branch chosen.",
+    "stance": "supports",
+    "text_sha": "031a99abc960acae"
+  },
+  {
+    "id": "K144",
+    "source_id": "S158",
+    "locator": "¶3",
+    "quote": "There are two phases of how search works: query matching and ranking.",
+    "point": "Etsy search has two phases, query matching and ranking, with ranking based on relevancy, shop and listing quality and conversion.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K145",
+    "source_id": "S158",
+    "locator": "¶10",
+    "quote": "Running an Etsy Ads campaign does not influence where your listings appear in Etsy search outside of the designated advertising spaces in search results.",
+    "point": "Etsy ads do not change organic ranking outside the ad slots (official).",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K146",
+    "source_id": "S158",
+    "locator": "¶26 (§Listing engagement rate)",
+    "quote": "We look at how well a listing converts-how many people view it and then make a purchase-to determine whether buyers are interested in it",
+    "point": "Etsy ranking uses listing conversion as a signal of buyer interest (official).",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K147",
+    "source_id": "S158",
+    "locator": "¶28 (§Recency)",
+    "quote": "When a new listing is created, it gets a small, temporary boost in search results",
+    "point": "New listings get a short, temporary ranking boost that lasts from hours to a few days.",
+    "stance": "supports",
+    "text_sha": "0e2bf1972358f518"
+  },
+  {
+    "id": "K148",
+    "source_id": "S159",
+    "locator": "¶2 (§How Great Customer Service Can Improve Your Search Ranking)",
+    "quote": "We include factors like a shop's average review rating, message response rate, and case rate from the past three months into search ranking.",
+    "point": "Review rating, message response rate and case rate over three months feed Etsy search ranking (official).",
+    "stance": "supports",
+    "text_sha": "f8698c4e52d4a81a"
+  },
+  {
+    "id": "K149",
+    "source_id": "S160",
+    "locator": "¶11 (§Discover eligibility)",
+    "quote": "Be verified by our risk team in the risk review process, which can take on average 3 weeks after you pass the $100 threshold.",
+    "point": "Discover needs a $100 balance and a risk review that takes about 3 weeks on average.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K150",
+    "source_id": "S160",
+    "locator": "¶10 (§Discover eligibility)",
+    "quote": "Reach a balance of at least $100 USD from enough genuine sales",
+    "point": "Discover eligibility requires at least $100 USD from genuine sales (official).",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K151",
+    "source_id": "S160",
+    "locator": "¶17 (§Discover eligibility)",
+    "quote": "Products on Discover are automatically opted into the Gumroad Affiliates Program.",
+    "point": "Products listed on Discover are auto-enrolled in Gumroad's affiliate program.",
+    "stance": "supports",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K152",
+    "source_id": "S160",
+    "locator": "¶7",
+    "quote": "Gumroad Discover recommends your products to prospective customers, helping you grow beyond your existing audience",
+    "point": "Discover is a recommendation layer meant to reach beyond the seller's own audience (official claim, no volume data).",
+    "stance": "qualifies",
+    "text_sha": "ba3b7550fa205d35"
+  },
+  {
+    "id": "K153",
+    "source_id": "S160",
+    "locator": "¶22 (§Increase Sales on Discover with tags)",
+    "quote": "The more descriptive and specific your tags are, the better chance you'll have to attract new customers.",
+    "point": "Descriptive tags are said to help Discover reach; no measured effect is given.",
+    "stance": "qualifies",
+    "text_sha": "ba3b7550fa205d35"
+  }
+]

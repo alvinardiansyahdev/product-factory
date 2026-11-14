@@ -1,0 +1,47 @@
+{
+  "name": "grep-snippets",
+  "version": 1,
+  "purpose": "Search files in a directory under /work for regex patterns and return short character-window snippets around each match, capped per file.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "dir": {
+        "type": "string"
+      },
+      "patterns": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "window": {
+        "type": "integer"
+      },
+      "max_per_file": {
+        "type": "integer"
+      },
+      "files": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "dir",
+      "patterns"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "results": {
+        "type": "array"
+      }
+    }
+  },
+  "created_by": "source-vetter",
+  "created_at": "2026-11-13T07:02:36.765Z",
+  "why_not_existing": "grep-context returns whole lines; source texts are long single-line paragraphs, so output overflows. This returns fixed-width windows with a per-file cap and optional file filter."
+}
