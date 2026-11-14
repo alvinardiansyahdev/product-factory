@@ -9,7 +9,7 @@ import type { SourceCandidate } from "./model.ts";
 import { fromCrossref, fromEuropePmc, fromOpenAlex, fromPubmed, fromS2, openAlexQuery, unpaywall } from "./scholarly.ts";
 import { SourceRegistry } from "./store.ts";
 import { classifyTier, tierFromPubmedTypes } from "./tiering.ts";
-import { htmlToPage } from "./web.ts";
+import { hnToPage, htmlToPage } from "./web.ts";
 import { parseTrendsCsv, summarizeTimeline } from "./trends.ts";
 
 const FIX = new URL("./fixtures/", import.meta.url).pathname;
@@ -406,6 +406,18 @@ describe("Google Trends CSV", () => {
 });
 
 describe("web pages", () => {
+  it("reads every comment of a Hacker News thread, one segment per paragraph", () => {
+    const page = hnToPage({ id: 1, author: "op", title: "Ask HN: Late invoices?", text: null, created_at: "2026-01-01T00:00:00Z", children: [
+      { id: 2, author: "a", title: null, text: "Switched to 50% upfront.<p>Lost a couple of prospects &amp; it&#x27;s fine.", created_at: "", children: [{ id: 3, author: "b", title: null, text: "Same here.", created_at: "", children: [] }] },
+    ] });
+    expect(page.segments).toEqual([
+      { locator: "story 1 title", text: "Ask HN: Late invoices?" },
+      { locator: "comment 2 by a ¶1", text: "Switched to 50% upfront." },
+      { locator: "comment 2 by a ¶2", text: "Lost a couple of prospects & it's fine." },
+      { locator: "comment 3 by b ¶1", text: "Same here." },
+    ]);
+  });
+
   it("reads an article that a script-rendered page keeps only inside <noscript>", () => {
     const para = "Discover recommends your products to prospective customers beyond your existing audience. ".repeat(4);
     const html = `<html><head><title>Help</title></head><body><noscript><article><h1>Discover</h1><h3>Eligibility</h3><p>${para}</p><p>${para}</p></article></noscript><div id="app"></div></body></html>`;

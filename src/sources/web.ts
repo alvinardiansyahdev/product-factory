@@ -44,7 +44,31 @@ export function htmlToPage(html: string, url: string): Omit<WebPage, "url"> {
   };
 }
 
+// Hacker News threads keep their comments in table markup that the article parser drops, so
+// a thread read as an article loses every reply. The official HN API (hn.algolia.com) returns
+// the whole tree; each paragraph of each comment becomes one segment.
+const HN_ITEM = /^https?:\/\/news\.ycombinator\.com\/item\?id=(\d+)/;
+type HnItem = { id: number; author: string | null; title: string | null; text: string | null; created_at: string; children: HnItem[] };
+
+export function hnToPage(item: HnItem): Omit<WebPage, "url"> {
+  const segments: TextSegment[] = [];
+  const add = (it: HnItem) => {
+    const paras = (it.text ?? "").split(/<p>/i).map((p) => clean(parseHTML(`<div>${p}</div>`).document.querySelector("div")?.textContent ?? ""));
+    paras.forEach((text, i) => text && segments.push({ locator: `comment ${it.id}${it.author ? ` by ${it.author}` : ""} ¶${i + 1}`, text }));
+    for (const c of it.children ?? []) add(c);
+  };
+  if (item.title) segments.push({ locator: `story ${item.id} title`, text: clean(item.title) });
+  add(item);
+  return { title: clean(item.title ?? `Hacker News item ${item.id}`), site: "Hacker News", published: item.created_at, segments };
+}
+
 export async function fetchWebPage(http: Http, url: string): Promise<WebPage> {
+  const hn = HN_ITEM.exec(url);
+  if (hn) {
+    const r = await http.get(`https://hn.algolia.com/api/v1/items/${hn[1]}`, { accept: "application/json" });
+    if (r.status !== 200) throw new Error(`HTTP ${r.status} fetching Hacker News item ${hn[1]}`);
+    return { url, ...hnToPage(JSON.parse(r.body.toString("utf8")) as HnItem) };
+  }
   if (/\.pdf($|\?)/i.test(url)) return { url, title: url.split("/").pop()!, segments: await downloadPdfSegments(http, url) };
   const r = await http.get(url, { accept: "text/html,application/xhtml+xml,application/pdf" });
   if (r.status !== 200) throw new Error(`HTTP ${r.status} fetching ${redact(url)}`);
