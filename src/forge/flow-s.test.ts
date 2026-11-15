@@ -252,7 +252,10 @@ describe("forgeGather carry_sources_from", () => {
     const g = forgeScripts(env).forgeGather!;
     const cand = (urls: string[]) => ({ queries: [], candidates: urls.map((url) => ({ title: url, url, kind: "web_page", publisher: null, found_via: "web", question_ids: ["Q1"], why: "x" })), owner_requests: [], gaps: [] });
     const first = (await g({ "skill-scope.json": scope, "source-candidates.json": cand([pages[0]!.url, pages[1]!.url]) })) as { work_dir: string };
-    forgeScripts(env).forgeApplyVetting!({ "work.json": first.work_dir, "vetted-source-pack.json": { decisions: [{ source_id: "S002", decision: "exclude", tier: "T5", who: "x", lateral_check: "x", conflicts: null, recency: null, reason: "off topic" }], gaps: [] } });
+    const dec = (source_id: string, decision: string, reason: string) => ({ source_id, decision, tier: "T4", who: "x", lateral_check: "x", conflicts: null, recency: null, reason });
+    const applied = forgeScripts(env).forgeApplyVetting!({ "work.json": first.work_dir, "vetted-source-pack.json": { decisions: [dec("S002", "exclude", "off topic")], gaps: [] } }) as { summary: { sources: { id: string; included: boolean }[] } };
+    expect(applied.summary.sources.find((s) => s.id === "S001")!.included).toBe(false);
+    forgeScripts(env).forgeApplyVetting!({ "work.json": first.work_dir, "vetted-source-pack.json": { decisions: [dec("S001", "include", "on topic"), dec("S002", "exclude", "off topic")], gaps: [] } });
     const name = first.work_dir.split("/").pop()!;
     const second = (await g({ "skill-request.json": { carry_sources_from: [name, "missing-run"] }, "skill-scope.json": scope, "source-candidates.json": cand([pages[2]!.url, pages[0]!.url]) })) as {
       pack: { title: string; found_via: string[] }[];
