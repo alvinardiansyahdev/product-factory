@@ -1,3 +1,4 @@
+import { TopicScores } from "../scoring/topic.ts";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
@@ -83,6 +84,31 @@ export const forgeEvalChecks: Record<string, EvalCheck> = {
       const unknown = rule.evidence.filter((id) => !items.has(id));
       const sources = new Set(rule.evidence.flatMap((id) => items.get(id)?.source_id ?? []).filter((s) => tiers.get(s) !== "T5"));
       return [...unknown.map((id) => `${rule.id} cites unknown item ${id}`), ...(sources.size < 2 ? [`${rule.id} is backed by ${sources.size} T1-T4 Source(s)`] : [])];
+    });
+  },
+  // topic-scorer: one score per input Topic, and every cited id is a Source in sources.json.
+  scores_cite_inputs: (result, inputs) => {
+    const r = TopicScores.safeParse(result);
+    if (!r.success) return ["result is not TopicScores"];
+    const known = new Set((inputs["sources.json"] as { id: string }[]).map((s) => s.id));
+    const want = (inputs["topics.json"] as { id: string }[]).map((t) => t.id).sort();
+    const got = r.data.scores.map((s) => s.topic_id).sort();
+    const out = want.join() === got.join() ? [] : [`scored Topics ${got.join(",")} differ from input Topics ${want.join(",")}`];
+    for (const s of r.data.scores)
+      for (const [d, v] of Object.entries(s.dimensions)) for (const id of v.source_ids) if (!known.has(id)) out.push(`${s.topic_id}.${d} cites ${id}, not in sources.json`);
+    return out;
+  },
+  // topic-scorer sanity ordering: a Topic built to be weaker never scores above its stronger
+  // twin on the named dimensions, and scores below it on at least one.
+  ordered: (result, _inputs, value) => {
+    const r = TopicScores.safeParse(result);
+    if (!r.success) return ["result is not TopicScores"];
+    const score = (id: string, d: string) => (r.data.scores.find((s) => s.topic_id === id)?.dimensions as Record<string, { score: number }> | undefined)?.[d]?.score;
+    return (value as { low: string; high: string; dims: string[] }[]).flatMap(({ low, high, dims }) => {
+      const pairs = dims.map((d) => [d, score(low, d), score(high, d)] as const);
+      const out = pairs.filter(([, l, h]) => l === undefined || h === undefined || l > h).map(([d, l, h]) => `${d}: ${low} ${l} > ${high} ${h}`);
+      if (!out.length && !pairs.some(([, l, h]) => l! < h!)) out.push(`${low} ties ${high} on ${dims.join(", ")}`);
+      return out;
     });
   },
 };

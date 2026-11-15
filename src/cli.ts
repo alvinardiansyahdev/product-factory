@@ -117,6 +117,7 @@ async function main(): Promise<void> {
       );
       for (const r of report.runs) console.log(`${r.pass ? "PASS" : "FAIL"} ${r.case_id}#${r.repeat}${r.failures.map((f) => `\n  - ${f}`).join("")}`);
       const unstable = Object.entries(report.stable).filter(([, ok]) => !ok).map(([id]) => id);
+      for (const [id, sp] of Object.entries(report.spread ?? {})) console.log(`spread ${id}: widest ${sp.widest}${sp.over.map((o) => `\n  - ${o}`).join("")}`);
       console.log(`\n${a} on ${report.model}: ${Math.round(report.pass_rate * 100)}% of ${report.runs.length} runs passed${unstable.length ? `; unstable: ${unstable.join(", ")}` : ""}`);
       console.log(`saved ${saveReport(repo, report)}`);
       if (report.pass_rate < 1) process.exitCode = 1;

@@ -33,6 +33,9 @@ export const EvalCase = z.strictObject({
   compare: z.strictObject({ show: z.string().min(1), max: z.number().int().min(1).max(20).default(6) }).optional(),
   inputs: z.record(z.string(), z.unknown()),
   expect: z.array(Expectation).min(1),
+  // Scores that must agree across repeats: each path selects one number, and its range over
+  // the repeats may not exceed max (e.g. topic-scorer: same input x 3, spread <= 1).
+  spread: z.strictObject({ paths: z.array(z.string()).min(1), max: z.number().min(0) }).optional(),
 });
 export type EvalCase = z.infer<typeof EvalCase>;
 export type Expectation = z.infer<typeof Expectation>;
@@ -108,7 +111,7 @@ export function checkExpectation(result: unknown, inputs: Record<string, unknown
 
 // --- running ----------------------------------------------------------------------------
 // `observed` holds what each expectation's path selected, so the owner can label from it.
-export type CaseRun = { case_id: string; repeat: number; pass: boolean; failures: string[]; steps_done: string[]; result_keys: string[]; observed: unknown[][]; shown?: unknown[] };
+export type CaseRun = { case_id: string; repeat: number; pass: boolean; failures: string[]; steps_done: string[]; result_keys: string[]; observed: unknown[][]; shown?: unknown[]; spread_values?: unknown[] };
 export type EvalReport = {
   agent: string;
   model: string;
@@ -118,6 +121,8 @@ export type EvalReport = {
   runs: CaseRun[];
   pass_rate: number;
   stable: Record<string, boolean>;
+  // Per case with a spread rule: the widest range seen and the paths over the limit.
+  spread?: Record<string, { widest: number; over: string[] }>;
 };
 
 const sha = (f: string) => createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 12);
@@ -197,6 +202,7 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
           run.failures.push(...missingMandatorySteps(env.playbook_trace, agent.playbook.front.mandatory_steps).map((s) => `mandatory step ${s} not done`));
           for (const e of c.expect) run.failures.push(...checkExpectation(env.result, inputs, e, deps.checks));
           run.observed = c.expect.map((e) => (e.op === "check" ? [] : select(env.result, e.path)));
+          if (c.spread) run.spread_values = c.spread.paths.map((p) => select(env.result, p)[0]);
           if (c.compare) run.shown = [...new Set(select(env.result, c.compare.show).map((v) => JSON.stringify(v)))].slice(0, c.compare.max).map((v) => JSON.parse(v) as unknown);
         }
       }
@@ -204,12 +210,14 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
       runs.push(run);
     }
   }
-  // Stable: every repeat of a case did the same Playbook steps and returned the same shape.
+  const spread = Object.fromEntries(cases.flatMap((c) => (c.spread ? [[c.id, spreadOf(c.spread, runs.filter((r) => r.case_id === c.id))]] : [])));
+  // Stable: every repeat of a case did the same Playbook steps, returned the same shape, and
+  // kept its scores within the case's spread limit.
   const stable = Object.fromEntries(
     cases.map((c) => {
       const rs = runs.filter((r) => r.case_id === c.id);
       const sig = (r: CaseRun) => `${r.steps_done.join(",")}|${r.result_keys.join(",")}`;
-      return [c.id, rs.every((r) => sig(r) === sig(rs[0]!))];
+      return [c.id, rs.every((r) => sig(r) === sig(rs[0]!)) && !spread[c.id]?.over.length];
     }),
   );
   return {
@@ -221,7 +229,23 @@ export async function runEval(agentName: string, deps: EvalDeps, opts: { caseId?
     runs,
     pass_rate: runs.filter((r) => r.pass).length / runs.length,
     stable,
+    spread,
   };
+}
+
+// A path missing from any repeat that returned a result counts as over the limit.
+export function spreadOf(rule: { paths: string[]; max: number }, runs: CaseRun[]): { widest: number; over: string[] } {
+  const done = runs.filter((r) => r.spread_values);
+  let widest = 0;
+  const over: string[] = [];
+  rule.paths.forEach((p, i) => {
+    const vs = done.map((r) => r.spread_values![i]);
+    if (vs.some((v) => typeof v !== "number")) return void over.push(`${p}: missing`);
+    const range = Math.max(...(vs as number[])) - Math.min(...(vs as number[]));
+    widest = Math.max(widest, range);
+    if (range > rule.max) over.push(`${p}: ${(vs as number[]).join("/")}`);
+  });
+  return { widest, over };
 }
 
 // Expectations met out of expectations checked, across all runs.

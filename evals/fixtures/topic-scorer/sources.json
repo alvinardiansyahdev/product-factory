@@ -1,0 +1,982 @@
+[
+ {
+  "kind": "web_page",
+  "title": "Ask HN: Freelancer's Dilemma – Client Won't Pay Despite Clear Agreement",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=40943343"
+  },
+  "authors": [],
+  "year": 2024,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S001",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: freelancer client hasn't paid invoice overdue (HN/StackExchange domains)"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Ask HN: What would you do? Unpaid invoice",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=4443251"
+  },
+  "authors": [],
+  "year": 2012,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S002",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: freelancer client hasn't paid invoice overdue (HN/StackExchange domains)"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Ask HN: How do you handle clients who don't pay on time?",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=47638685"
+  },
+  "authors": [],
+  "year": 2026,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S003",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: freelancer client hasn't paid invoice overdue (HN/StackExchange domains)"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Living on Last Month: For Freelancers",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=8767157"
+  },
+  "authors": [],
+  "year": 2014,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S004",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: Ask HN freelancers income uncertainty feast famine"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Ask HN: How bad is freelancing?",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=19133864"
+  },
+  "authors": [],
+  "year": 2019,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S005",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: Ask HN freelancers income uncertainty feast famine"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Ask HN: Freelancers what is your average monthly income?",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=13671532"
+  },
+  "authors": [],
+  "year": 2017,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S006",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: Ask HN freelancers income uncertainty feast famine"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Why Freelancing Isn't the Dream It's Made Out to Be",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=41956374"
+  },
+  "authors": [],
+  "year": 2024,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S007",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: Ask HN freelancers income uncertainty feast famine"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Ask HN: Any freelancers here? I need burnout advice",
+  "ids": {
+   "url": "https://news.ycombinator.com/item?id=36988192"
+  },
+  "authors": [],
+  "year": 2023,
+  "venue": "Hacker News",
+  "signals": {},
+  "id": "S008",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "market-scout: web search: Ask HN freelancing burnout, can't switch off, isolation"
+  ]
+ },
+ {
+  "kind": "community_post",
+  "title": "Comments on \"How to Deal With a Client That Won't Pay! | Chasing Freelance Payments\"",
+  "ids": {
+   "url": "https://www.youtube.com/watch?v=gkeCbgYN0_0#comments"
+  },
+  "authors": [],
+  "year": 2022,
+  "venue": "YouTube comments",
+  "signals": {},
+  "metrics": {
+   "comments": 11
+  },
+  "id": "S013",
+  "tier": {
+   "tier": "T5",
+   "reason": "community content",
+   "by": "rule"
+  },
+  "found_via": [
+   "youtube-comments:gkeCbgYN0_0"
+  ]
+ },
+ {
+  "kind": "community_post",
+  "title": "Comments on \"What To Do if a Client Doesn't Pay You\"",
+  "ids": {
+   "url": "https://www.youtube.com/watch?v=yMw-k2QMNgg#comments"
+  },
+  "authors": [],
+  "year": 2022,
+  "venue": "YouTube comments",
+  "signals": {},
+  "metrics": {
+   "comments": 25
+  },
+  "id": "S015",
+  "tier": {
+   "tier": "T5",
+   "reason": "community content",
+   "by": "rule"
+  },
+  "found_via": [
+   "youtube-comments:yMw-k2QMNgg"
+  ]
+ },
+ {
+  "kind": "community_post",
+  "title": "Comments on \"How to Budget on an Irregular Income\"",
+  "ids": {
+   "url": "https://www.youtube.com/watch?v=RLgm_wkaAEw#comments"
+  },
+  "authors": [],
+  "year": 2023,
+  "venue": "YouTube comments",
+  "signals": {},
+  "metrics": {
+   "comments": 9
+  },
+  "id": "S023",
+  "tier": {
+   "tier": "T5",
+   "reason": "community content",
+   "by": "rule"
+  },
+  "found_via": [
+   "youtube-comments:RLgm_wkaAEw"
+  ]
+ },
+ {
+  "kind": "community_post",
+  "title": "Comments on \"how i coped with burnout as a freelancer (symptoms & stages of burnout + tips)\"",
+  "ids": {
+   "url": "https://www.youtube.com/watch?v=h_Jk6TmYVuE#comments"
+  },
+  "authors": [],
+  "year": 2022,
+  "venue": "YouTube comments",
+  "signals": {},
+  "metrics": {
+   "comments": 6
+  },
+  "id": "S033",
+  "tier": {
+   "tier": "T5",
+   "reason": "community content",
+   "by": "rule"
+  },
+  "found_via": [
+   "youtube-comments:h_Jk6TmYVuE"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "High-skilled freelance platforms: The impact of trust building mechanisms on attracting top freelance software professionals",
+  "ids": {
+   "openalex": "W2894783879"
+  },
+  "authors": [
+   "Jaakko Taskinen"
+  ],
+  "year": 2018,
+  "signals": {
+   "openalex_type": "article"
+  },
+  "metrics": {
+   "citations": 3
+  },
+  "id": "S040",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:late payment freelancers client non-payment invoice self-employed software developers"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "The Role of Freelancers in the 21st Century British Economy",
+  "ids": {
+   "openalex": "W2895081899"
+  },
+  "authors": [
+   "Andrew Burke"
+  ],
+  "year": 2012,
+  "venue": "Arrow@dit (Dublin Institute of Technology)",
+  "signals": {
+   "openalex_type": "report"
+  },
+  "open_access_url": "http://hdl.handle.net/2262/84051",
+  "metrics": {
+   "citations": 30
+  },
+  "id": "S041",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: report)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:late payment freelancers client non-payment invoice self-employed software developers"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Understanding the careers of freelancers on digital labor platforms: The case of IT work",
+  "ids": {
+   "doi": "10.1111/isj.12509",
+   "openalex": "W4391612950"
+  },
+  "authors": [
+   "Lisa Gussek",
+   "Manuel Wiesche"
+  ],
+  "year": 2024,
+  "venue": "Information Systems Journal",
+  "abstract": "Abstract Online freelancing, an alternative form of work where independent workers offer services on digital labor platforms, gains increasing importance in IS research. While the general understanding of this form of work is growing, research lacks understanding careers on digital labor platforms. However, these differ from careers in offline labor markets due to volatility, global matching and platform mediation, the digital and temporary nature of work, and algorithmic management as particular platform working conditions. Therefore, to understand how working conditions on digital labor platforms influence the dynamic career paths of freelancers, we conduct an exploratory analysis using 35 interviews with freelancers and clients on digital labor platforms. We thus contribute to the body of knowledge on alternative forms of work on digital labor platforms by developing a long‐term freelancing career model and outlining the dynamics of advancement, decline, and exit within platform careers. We also illustrate mechanisms between career phases in terms of platform lock‐in effects, which arise from the career advancement dynamics and career exit dynamics.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/isj.12509",
+  "metrics": {
+   "citations": 35
+  },
+  "id": "S042",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:late payment freelancers client non-payment invoice self-employed software developers"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "“Those things are written by lawyers, and programmers are reading that.” Mapping the Communication Gap Between Software Developers and Privacy Experts",
+  "ids": {
+   "doi": "10.56553/popets-2024-0010",
+   "openalex": "W4387857410"
+  },
+  "authors": [
+   "Stefan Albert Horstmann",
+   "Samuel Domiks",
+   "Marco Gutfleisch",
+   "Mindy Tran",
+   "Yasemin Acar",
+   "Veelasha Moonsamy",
+   "Alena Naiakshina"
+  ],
+  "year": 2023,
+  "venue": "Proceedings on Privacy Enhancing Technologies",
+  "abstract": "To ensure data-privacy compliance, it is common for companies to consult privacy experts for the identification and communication of privacy requirements to software developers. However, developers often fail to fulfill those requirements resulting in companies regularly being fined for violations due to non-compliance with privacy data regulations. To investigate why software developers struggle with the implementation of privacy requirements and explore their communication modality, we conducted a qualitative semi-structured interview study with 30 participants involving 10 software developers, 10 privacy experts, and 10 team coordinators with an average experience of nine years in the privacy communication and implementation process within a company context. We found a communication gap between software developers and privacy experts, suggesting a lack of proper procedural steps during the software development process to guarantee that the privacy requirements have been adequately addressed. We also uncovered that since privacy requirements were mostly communicated in a uni-directional manner, they were often perceived as a hindrance during software development, thus fostering an adversarial relationship between privacy experts and developers. Therefore, in order to fulfill the experts' requirements, software developers requested concrete steps to take during the software development process, as observed in the security field. However, privacy experts often lacked the technical knowledge to provide such instructions. This work contributes an explanatory theory on the communication gap between software developers and privacy experts. We discuss common obstacles in the communication of privacy experts and software developers and provide guidance on how to address them.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://petsymposium.org/popets/2024/popets-2024-0010.pdf",
+  "metrics": {
+   "citations": 34
+  },
+  "id": "S043",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:late payment freelancers client non-payment invoice self-employed software developers"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "AI-Assisted Financial Document Processing for Self-Employed",
+  "ids": {
+   "openalex": "W7163464903"
+  },
+  "authors": [
+   "Kaluarachchige Chamin Dinusha Kaluarachchi"
+  ],
+  "year": 2026,
+  "venue": "Theseus (Ammattikorkeakoulujen)",
+  "abstract": "Self-employed workers on platform jobs in Finland such as Wolt couriers, Uber taxi drivers and Bolt taxi drivers must manage earnings statements, fuel receipts, parking fees, repair bills and other financial documents for taxation purposes. Many workers pay third-party accountants to handle this paperwork. This thesis is practice-based and motivated by the author’s personal experience working for Wolt in Finland. The thesis presents a local-first financial-document automation prototype that operates entirely on a consumer-grade Windows computer without recurring subscription costs or cloud-based data processing. The system uses n8n workflow automation, Tesseract OCR, JavaScript-based extraction rules, SQLite database storage and a local Llama 3.2 model through Ollama as an AI fallback mechanism. Two separate workflows were developed for expense receipts and income invoices. The processed data is displayed through a browser-based dashboard showing profit, VAT liabilities, expenses by category and a review queue for low-confidence documents. Survey responses were collected from 15 Finnish self-employed workers using HAMK survey Platform. The prototype was tested using 54 expense documents and one Wolt income invoice. The results showed that deterministic rule-based extraction performed effectively for predictable vendor formats, while the AI fallback improved handling of uncertain cases. The system successfully demonstrated that AI-assisted financial-document processing can operate fully locally while reducing manual administrative work for self-employed platform workers.",
+  "signals": {
+   "openalex_type": "dissertation"
+  },
+  "open_access_url": "http://www.theseus.fi/bitstream/10024/923976/2/Kaluarachchi_Kaluarachchige_Chamin_Dinusha.pdf",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S044",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: dissertation)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:late payment freelancers client non-payment invoice self-employed software developers"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Management of Account Receivable and Payable for Improved Financial Performance of Small Scale Industries in Imo State, Nigeria",
+  "ids": {
+   "doi": "10.47772/ijriss.2022.6408",
+   "openalex": "W4225753283"
+  },
+  "authors": [
+   "Honesta Chidiebere Anorue",
+   "Ernest O. Ugwoke"
+  ],
+  "year": 2022,
+  "venue": "International Journal of Research and Innovation in Social Science",
+  "abstract": "The study was conducted to determine management of account receivable and payable for improved financial performance of small enterprises in Imo state. The study used a survey research design, with 1390 participants, including 70 Accounting lecturers, 1,300 small scale enterprises operators and 20 professional accountants. The study used a multistage sampling procedure to draw a sample size of 396 participants. To answer the research questions, the collected data were analyzed using mean and standard deviation while the ANOVA statistic was used to test the two null hypotheses at the 0.05 level of significance. In particular, the research identified effective ways for managing account payable and receivable of small scale enterprises for financial performance in Imo state. Based on the research findings, it was proposed, among other things, that a retraining initiative for the owners or potential owners of small scale enterprises in the state be established to educate them on the effective ways to manage accounts payable and receivable for efficient financial performance and business success.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://doi.org/10.47772/ijriss.2022.6408",
+  "metrics": {
+   "citations": 8
+  },
+  "id": "S055",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:accounts receivable management small business late payment collection practices sole traders"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "The impact of online accounting software as a credit management tool on small business cash flow",
+  "ids": {
+   "doi": "10.25401/cardiffmet.21070201",
+   "openalex": "W2901857912"
+  },
+  "authors": [
+   "Olamide Osinowo"
+  ],
+  "year": 2018,
+  "venue": "Figshare",
+  "abstract": "Late payments occur frequently amongst businesses, and poor credit management processes are part of the fundamental causes of late payment. However, small businesses lack sufficient debt collection procedures as they operate without a credit control department. As such, they tend to experience eccentrically late payments and defaults by debtors. This is a major concern for small business growth. Online Accounting Software is the latest development in management accounting and information systems, however, the leading vendors of this software claim that it can manage credit sales for small businesses and can help to improve their cash flow position. In addition, the software is distributed in a standard format and can be modified to include a credit management add-on (provided from other vendors) to further help small firms with their trade credit management efforts. This study tests the claims of such standard software vendors in terms of the effectiveness of the standard software in helping to improve the cash flow of small firms. It also examines the extent to which small business respondents who have modified their standard software have experienced improvements to their cash flow using a unified framework; specifically the Credit Management Activity Model. A descriptive quantitative methodology using multivariate ordinal logistic (logit) regression was employed to analyse data which were collected using SPSS 24 with median-centered variables. The results showed that the standard software was very effective in terms of improving the cash flow of small firms, and this supports the claims of the vendors. Moreover, users of the standard software experienced delayed increases to their cash flows after the implementation of the software. Nonetheless, the modified software helped its users to cope with the increasing complexities of trade credit management. This study has made trade credit management in small business to business relationships more understandable, and has also enriched the existing body of knowledge in relation to financial management information systems by providing information as to the use of Online Accounting Software using small businesses in the UK as a point of reference. Future research can investigate the relationship between Online Accounting Software and the length of the operating cycle of small businesses. Future research should also explore the impact of such software on short and medium-term productivity increases, and the control issues that emerge from the safety and security of business data in relation to this software.",
+  "signals": {
+   "openalex_type": "dissertation"
+  },
+  "open_access_url": "https://figshare.com/articles/thesis/The_impact_of_online_accounting_software_as_a_credit_management_tool_on_small_business_cash_flow/21070201",
+  "metrics": {
+   "citations": 3
+  },
+  "id": "S056",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: dissertation)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:accounts receivable management small business late payment collection practices sole traders"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Management Accounting Systems for Small Business's Competitive Advantage",
+  "ids": {
+   "openalex": "W3124546531"
+  },
+  "authors": [
+   "Renato Alcazar"
+  ],
+  "year": 2020,
+  "venue": "ScholarWorks (Walden University)",
+  "abstract": "AbstractSmall businesses providing ancillary services to the motion picture industry fail at alarming rates due to leadership's lack of strategies for service diversification and business expansion. Grounded in the contingency theory of management accounting, the purpose of this qualitative multiple case study was to explore management accounting systems (MAS) strategies leaders of ancillary service providers use for business diversification. The data collection included face-to-face semistructured interviews with 10 small business owners who successfully used MAS strategies for business diversification in California. The data analysis entailed using keyword frequency comparisons and coding techniques that facilitated the verification and triangulation of key themes. The emerging themes were procedures to monitor production and business operation, techniques to anticipate business growth and development using service diversity, up-to-date information technology system for diversity, and measures to understand risks and uncertainties in decision-making. Proper planning and application that addressed all 4 themes were essential to attain business success or improve business performance using MAS. The implications for positive social change include the potential to increased employment and reduced poverty in local communities by giving small business leaders a framework in decision-making to increase economic sustainability and growth.",
+  "signals": {
+   "openalex_type": "dissertation"
+  },
+  "open_access_url": "https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=10958&context=dissertations",
+  "metrics": {
+   "citations": 5
+  },
+  "id": "S057",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: dissertation)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:accounts receivable management small business late payment collection practices sole traders"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Accounting management decision tool in business",
+  "ids": {
+   "doi": "10.5281/zenodo.6518040",
+   "openalex": "W4225429723"
+  },
+  "authors": [
+   "Gabriela Ignat",
+   "Nicu Constantin Sargu"
+  ],
+  "year": 2022,
+  "venue": "PhilPapers (PhilPapers Foundation)",
+  "abstract": "The book is addressed to those who want to open a business in Romania, to become entrepreneurs or managers and to accumulate necessary accounting information on starting and managing a business. Accounting is the \"ace up the sleeve\" of any manager because, with the information provided, one can know the past, present and predict the future of a company. This paper presents the theoretical elements of the concepts used in accounting necessary for any manager. The book is intended for those interested in this field whose training can be completed with the ABC of accounting.",
+  "signals": {
+   "openalex_type": "book"
+  },
+  "open_access_url": "https://philpapers.org/archive/IGNAMD.pdf",
+  "metrics": {
+   "citations": 1
+  },
+  "id": "S058",
+  "tier": {
+   "tier": "T4",
+   "reason": "book or chapter: expert opinion",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:accounts receivable management small business late payment collection practices sole traders"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Impact of making tax digital on small businesses",
+  "ids": {
+   "doi": "10.5897/jat2021.0503",
+   "openalex": "W3214489721"
+  },
+  "authors": [
+   "Sadiq M."
+  ],
+  "year": 2021,
+  "venue": "Journal of Accounting and Taxation",
+  "abstract": "Making Tax Digital (MTD), an initiative announced in 2015 by MP George Osborne in his autumn statement, brings with it the most impactful change to the UK tax administration for a generation. The Making Tax Digital vision aims to revolutionise the way businesses, landlords, individuals, and tax accountants interact with Her Majesty’s Revenue and Customs (HMRC). Making Tax Digital is intended to aid the government’s tax simplification agenda, which commits to making the UK tax system fully digitalised. Given this background, this research aims to examine the impact of making tax digital. This research has used a combination of primary quantitative and qualitative data that is triangulated across taxpayers, accountants and interdisciplinary practitioners. Questionnaires and semi-structured interviews were employed to collect raw data from a sample of 202 taxpayers, 20 accounting and 4 interdisciplinary practitioners. A particular need identified is for support and clearer guidance on compliance for the 3.5 million sole trader businesses which generate £1.9 trillion of wealth for the United Kingdom. This has to be backed by a strong anti-avoidance business support system for sole proprietary businesses to enable then to adapt to new way of reporting and paying taxes. It is further recommended that HMRC develops a strong communication strategy that encourages and helps sole trader overcome challenges of Making Tax Digital. Key word: Digital taxation, Making Tax Digital, tax policy.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://academicjournals.org/journal/JAT/article-full-text-pdf/257267D68115.pdf",
+  "metrics": {
+   "citations": 8
+  },
+  "id": "S059",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:accounts receivable management small business late payment collection practices sole traders"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "What Do We Know About Income and Earnings Volatility?",
+  "ids": {
+   "doi": "10.1111/roiw.70013",
+   "openalex": "W4409391940"
+  },
+  "authors": [
+   "Mike Brewer",
+   "Nye Cominetti",
+   "Stephen P. Jenkins"
+  ],
+  "year": 2025,
+  "venue": "Review of Income and Wealth",
+  "abstract": "ABSTRACT We first review research about income and earnings volatility and second provide new UK evidence about the latter using high‐quality administrative record data. The USA stands out as a high‐volatility country relative to the UK and other high‐income countries, but volatility levels have remained constant in these countries recently. Almost all research has considered volatility from an annual perspective whereas we provide new evidence about month‐to‐month earnings volatility. There is a distinct within‐year seasonal pattern to volatility, and volatility is highest for the top and bottom tenths of earners. High earnings volatility among top earners and its seasonality reflect pay bonus patterns whereas, for low earners, the instability of hours including zero‐hours contracts likely plays important roles. Our findings have relevance to the design of cash transfer support in the UK because the monthly reference periods it uses do not align with many earners' pay periods.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/roiw.70013",
+  "metrics": {
+   "citations": 8
+  },
+  "id": "S082",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:income volatility budgeting self-employed financial management irregular earnings"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Income predictability and budgeting",
+  "ids": {
+   "doi": "10.1111/joca.12568",
+   "openalex": "W4392285269"
+  },
+  "authors": [
+   "C. Yiwei Zhang",
+   "Abigail B. Sussman"
+  ],
+  "year": 2024,
+  "venue": "Journal of Consumer Affairs",
+  "abstract": "Abstract Unpredictable income poses a significant threat to economic stability for many U.S. households. While budgeting may help to mitigate some of the negative effects of unpredictable income, the process of budgeting can also be more challenging under such circumstances. This paper presents new descriptive evidence on the relationship between income predictability, financial wellbeing, and budgeting behavior using data from a nationally‐representative survey of nearly 4000 U.S. adults. We document a strong negative relationship between income unpredictability and financial wellbeing. However, the strength of this negative relationship is substantially attenuated for those who budget. This suggests that budgeting may be a useful tool for mitigating the adverse effects of unpredictable income. Despite these benefits, the propensity to budget is significantly lower among those with the most unpredictable income. These findings indicate the need for policy reforms that insure households against unpredictable income in addition to efforts targeting individual‐level financial management strategies.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/joca.12568",
+  "metrics": {
+   "citations": 15
+  },
+  "id": "S083",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:income volatility budgeting self-employed financial management irregular earnings",
+   "openalex:low and irregular income household budgeting gig workers financial strain"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Navigating then Adoption Intention of Volatile Income Group Consumers for the Adaptive AI Driven Budgeting System",
+  "ids": {
+   "doi": "10.22214/ijraset.2025.71118",
+   "openalex": "W4410540122"
+  },
+  "authors": [
+   "Sneha Shukla"
+  ],
+  "year": 2025,
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://doi.org/10.22214/ijraset.2025.71118",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S084",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:income volatility budgeting self-employed financial management irregular earnings"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Developing personalized finance tools for income management, savings optimization, and budgeting",
+  "ids": {
+   "doi": "10.70593/978-93-49910-98-0_7",
+   "openalex": "W4411366065"
+  },
+  "authors": [
+   "Srinivasa Rao Challa"
+  ],
+  "year": 2025,
+  "abstract": "In today's world, finance is an essential aspect of daily life. The flow of money is a requisite for survival and almost all individuals must make income, budget or savings related decisions every day. Given these keystone aspects of most people's lives, tools that alleviate some of the costs associated with these tasks should be incredibly popular. However, the personal finance tools available suffer from a number of deficiencies that seem counterintuitive given how broadly applicable they are. Most commonly used financial tools such as low-interest rate checking and savings accounts have not changed in many decades; home equity loan or credit card products involve high interest rates that are not available to many individuals; short and long-term savings accounts, retirement funding tools and checking accounts rarely pay any interest at all; and most budgeting software tools are tedious to set up and require frequent oversight and tweaking to maintain. Moreover, the tools are not widely utilized. An estimated 40% of households have no savings and omit savings from their budgets; the average credit card debt is about 9000; and 67% of Americans rely on financial institutions for loans with an average interest of 36%.",
+  "signals": {
+   "openalex_type": "book-chapter"
+  },
+  "open_access_url": "https://deepscienceresearch.com/dsr/catalog/download/179/1045/2110",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S085",
+  "tier": {
+   "tier": "T4",
+   "reason": "book or chapter: expert opinion",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:income volatility budgeting self-employed financial management irregular earnings"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "How does financial distress affect accrual earnings management",
+  "ids": {
+   "openalex": "W2917097142"
+  },
+  "authors": [
+   "Yitong Li",
+   "X. Li",
+   "David Xiang",
+   "Hadrian Geri Djajadikerta"
+  ],
+  "year": 2017,
+  "venue": "Australasian Journal of Paramedicine",
+  "abstract": "This paper investigates how financial distress influences accrual earnings management and how internal control quality moderates the above relation using a sample of listed firms from 2007 to 2013 in China. This paper finds a positive relationship between financial distress and accrual earnings management. Internal control exerts a moderation effect on the relation between financial distress and earnings management by restraining accrual earnings management. This studyprovides additional insights on earnings management and internal control in financially distressed firms from the perspective of an emerging economy.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://ro.ecu.edu.au/ecuworkspost2013/5387",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S086",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:income volatility budgeting self-employed financial management irregular earnings"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Influence of Work Environment Factors on Burnout Syndrome Among Freelancers",
+  "ids": {
+   "doi": "10.3390/psychiatryint6030095",
+   "openalex": "W4413132944"
+  },
+  "authors": [
+   "Youri Ianakiev",
+   "Teodora Medneva"
+  ],
+  "year": 2025,
+  "venue": "Psychiatry International",
+  "abstract": "The problem associated with the manifestation of burnout syndrome is the subject of ongoing interest. In recent years, occupational burnout has been actively studied among professionals in the helping professions (teachers, physicians, social workers, psychologists, prison officers, etc.). However, the phenomenon has been poorly studied among freelancers. Therefore, the aim of this study is to fill this gap by determining the level of burnout syndrome among Bulgarian freelancers and investigate the influence of some work environment factors on professional burnout in the sample. A survey of 1138 freelancers was carried out using the Burnout Self-Assessment Questionnaire developed by Maslach and a questionnaire developed in-house to explore the factors of the occupational environment and ask questions related to socio-demographic factors. Hypotheses are tested using correlation analysis and structural equation modelling. The study reveals high levels of emotional exhaustion (40.91%, n = 484). High values on the scale of depersonalization were reported for 26,3% of the respondents (n = 311). Only 3.1% of the respondents (n = 37) had high values on the reduced personal accomplishment scale. The high levels of burnout among freelancers could be influenced by the specific characteristics of their work environment and the nature of their tasks.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://www.mdpi.com/2673-5318/6/3/95/pdf?version=1754380539",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S125",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:boundary management freelancers burnout client demands self-employed"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "The Mediating Role of Burnout Between Perceived Role Ambiguity, Work Performance, and Resilience Among Freelancers",
+  "ids": {
+   "doi": "10.63363/aijfr.2026.v07i03.5370",
+   "openalex": "W7160754055"
+  },
+  "authors": [
+   "Bea Ann Therese Basco",
+   "Katie Ken Malit",
+   "Renzo Montemayor",
+   "Maveric Lei Ballesta",
+   "Eleighn Grace Vanessa Castro"
+  ],
+  "year": 2026,
+  "venue": "Advanced International Journal for Research",
+  "abstract": "The gig economy has transformed the workforce, as freelancers frequently operate without traditional supervision. While freelancing provides flexibility, uncertain roles can cause stress, affecting professional performance and resilience. This study examined how burnout influences the relationship between perceived role ambiguity, work performance, and resilience among 254 Filipino virtual service freelancers in Metro Manila aged 20 to 40 who had at least one year of experience in fields such as customer service, graphic design, virtual assistance, and IT development. Using Structural Equation Modeling (SEM), the study discovered that higher perceived role ambiguity significantly increases burnout, which in turn reduces work performance and resilience, indicating that burnout mediates the relationship between role ambiguity and these outcomes. These findings emphasize the importance of clear role definitions, structured guidance, and balanced workloads to support freelancers’ well-being and effectiveness",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://aijfr.com/papers/2026/3/5370.pdf",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S126",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:boundary management freelancers burnout client demands self-employed"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Navigating the freelance life: How perceptions of newswork mediate work-related stressors of self-employed journalists",
+  "ids": {
+   "doi": "10.1177/14648849251365123",
+   "openalex": "W4413121732"
+  },
+  "authors": [
+   "Erwin van ‘t Hof",
+   "Mark Deuze"
+  ],
+  "year": 2025,
+  "venue": "Journalism",
+  "abstract": "This study explores how Dutch self-employed journalists’ perceptions of what newswork is moderate or exacerbate three health-compromising stressors they experience on the job: lack of reciprocity, low organizational justice and high work demands. An inductive analysis of 47 semi-structured interviews with both earlier and later career Dutch self-employed journalists suggests that a traditional newsroom-centric perception of journalism is related to experiencing languish on the job. On the other hand, freelance reporters with a more flexible or “liquidˮ perception of newswork are related to flourishing in today’s complex, multi-platform news industry. As such, this research appreciates how the precarious organization of work for many in the news industry shapes and influences freelancers’ perceptions of newswork as well as their well-being. In conclusion, we discuss the implications of our findings for journalism studies and education.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://doi.org/10.1177/14648849251365123",
+  "metrics": {
+   "citations": 1
+  },
+  "id": "S127",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:boundary management freelancers burnout client demands self-employed"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "Work for self or others? Two different kinds of burnout in China",
+  "ids": {
+   "doi": "10.1371/journal.pone.0334394",
+   "pmid": "41218089",
+   "pmcid": "PMC12604786",
+   "openalex": "W4416114212"
+  },
+  "authors": [
+   "Mengjiao Yin",
+   "Yingying Xia"
+  ],
+  "year": 2025,
+  "venue": "PLoS ONE",
+  "abstract": "Although much research has been done on occupational burnout, most studies focus on employees (EM), with insufficient attention given to the self-employed (SE). This study adopts a novel quantitative approach using methods like the entropy weight method, multiple linear regression, and the Boruta algorithm to analyze burnout differences between EM and SE. Results indicate that EM are more influenced by stress and external, deficiency-induced burnout, while SE are driven by interest and internal, imbalance-induced burnout. Social network support is a key factor in predicting burnout for both groups. Interestingly, increased financial support from family raises burnout risk for EM, while greater social network support increases burnout risk for SE. These findings reflect inherent differences in work patterns and resource mobilization strategies. This research expands the application of the Job Demands-Resources model and provides insights for tailored mental health interventions across different occupational contexts.",
+  "signals": {
+   "pubmed_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://doi.org/10.1371/journal.pone.0334394",
+  "metrics": {
+   "citations": 2
+  },
+  "id": "S128",
+  "tier": {
+   "tier": "T3",
+   "reason": "PubMed publication type: Journal Article (no design type)",
+   "by": "pubmed"
+  },
+  "found_via": [
+   "openalex:boundary management freelancers burnout client demands self-employed"
+  ]
+ },
+ {
+  "kind": "paper",
+  "title": "The Lived Experience of Freelance Job Insecurity: Psychological Impacts and Employment Social Security Protection Implications",
+  "ids": {
+   "doi": "10.61401/simo.v7.n3.p621-638.2026",
+   "openalex": "W7225391347"
+  },
+  "authors": [
+   "Ihsanudin Ihsanudin",
+   "Tarimantan Sanberto Saragih",
+   "Mochammad Andika Putra",
+   "Denny Siregar",
+   "Andi Siti Nur Aisyah",
+   "An Nisa Pramasanti",
+   "Fergie Stevi Mahaganti",
+   "Fadly Eka Pradana",
+   "Rendra HF Hutabarat"
+  ],
+  "year": 2026,
+  "venue": "Studi Ilmu Manajemen dan Organisasi",
+  "abstract": "Purpose: This study examines Indonesian freelance workers’ experiences of job insecurity, its psychological consequences, and implications for social security protection, particularly participation in BPJS Ketenagakerjaan for non-wage earners (BPU).Research Methodology: The study employed a qualitative phenomenological approach, using thematic analysis of in-depth interviews with 30 Indonesian freelance workers in digital and mobility-based occupations.Results: The findings revealed multidimensional job insecurity, including AI-driven competition and relational exploitation, which contribute to psychological distress, such as burnout, anxiety, and reduced self-confidence.Conclusions: The study concludes that job insecurity among freelance workers extends beyond employment instability and constitutes a significant psychological and social protection challenge.Limitations: This study was limited to 30 freelance workers operating in selected digital and mobility-based occupations in Indonesia.Contributions: This study proposes a new theoretical framework linking job insecurity, psychological distress, and social security protection, highlighting how AI-driven competition, relational exploitation, and employment uncertainty shape freelance workers’ vulnerability in the Global South.",
+  "signals": {
+   "openalex_type": "article"
+  },
+  "open_access_url": "https://jurnal.stiekrakatau.ac.id/journals/index.php/simo/article/download/6860/2649",
+  "metrics": {
+   "citations": 0
+  },
+  "id": "S129",
+  "tier": {
+   "tier": "T3",
+   "reason": "primary research article (OpenAlex type: article)",
+   "by": "heuristic"
+  },
+  "found_via": [
+   "openalex:boundary management freelancers burnout client demands self-employed"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Demand Letters for Unpaid Invoices: A Practical Guide for Freelancers and Agencies",
+  "ids": {
+   "url": "https://www.terms.law/2025/03/19/demand-letters-for-unpaid-invoices-a-practical-guide-for-freelancers-and-agencies/"
+  },
+  "authors": [],
+  "venue": "terms.law",
+  "signals": {},
+  "id": "S165",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "competitor-analyst: CT01"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Freelance Unpaid Invoice Complete Guide - InvoiceOwl",
+  "ids": {
+   "url": "https://invoiceowl.com/invoicing-guide/freelance-unpaid-invoice/"
+  },
+  "authors": [
+   "Jeel Patel"
+  ],
+  "year": 2021,
+  "venue": "InvoiceOwl",
+  "signals": {},
+  "id": "S166",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "competitor-analyst: CT01"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "How to Spot & Overcome Self-Employed Burnout – Peak Freelance",
+  "ids": {
+   "url": "https://peakfreelance.com/blog/freelancer-burnout/"
+  },
+  "authors": [
+   "Elise Dopson"
+  ],
+  "venue": "peakfreelance.com",
+  "signals": {},
+  "id": "S169",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "competitor-analyst: CT07"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "The Baseline Method",
+  "ids": {
+   "url": "https://www.getly.store/product/the-baseline-method"
+  },
+  "authors": [
+   "Getly"
+  ],
+  "venue": "Getly",
+  "signals": {},
+  "id": "S170",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "competitor-analyst: CT14"
+  ]
+ },
+ {
+  "kind": "web_page",
+  "title": "Monthly Budget Template for Freelancers | FinancialAha!",
+  "ids": {
+   "url": "https://www.financialaha.com/spreadsheet-templates/budgeting/monthly-budgeting/freelancers"
+  },
+  "authors": [],
+  "venue": "FinancialAha!",
+  "signals": {},
+  "id": "S171",
+  "tier": {
+   "tier": "T5",
+   "reason": "not vetted yet; a vetter may raise an identified expert or official body",
+   "by": "rule"
+  },
+  "found_via": [
+   "competitor-analyst: CT14"
+  ]
+ }
+]

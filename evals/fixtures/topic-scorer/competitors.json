@@ -1,0 +1,152 @@
+{
+ "topics": [
+  {
+   "topic_id": "CT01",
+   "searches": [
+    "freelancer client not paying invoice what to do guide demand letter template",
+    "late payment reminder email templates freelancers polite follow-up"
+   ],
+   "products": [
+    {
+     "url": "https://www.terms.law/2025/03/19/demand-letters-for-unpaid-invoices-a-practical-guide-for-freelancers-and-agencies/",
+     "title": "Demand Letters for Unpaid Invoices: A Practical Guide for Freelancers and Agencies (Terms.Law, 19 Mar 2025)",
+     "price": null,
+     "free": true,
+     "covers": "When to send a demand letter, its parts, common disputes, Upwork-specific issues, delivery methods and what happens after.",
+     "weakness": "General to freelancers and agencies, not developers. It says attorney-drafted letters carry more weight and cost several hundred dollars at minimum.",
+     "source_id": "S165"
+    },
+    {
+     "url": "https://invoiceowl.com/invoicing-guide/freelance-unpaid-invoice/",
+     "title": "Freelance Unpaid Invoice: How to Deal With It (A Complete Guide) (InvoiceOwl)",
+     "price": null,
+     "free": true,
+     "covers": "Checking the invoice arrived, re-contacting through every channel, a formal written warning, collection agency and court.",
+     "weakness": "Promotes its own invoicing app. It is generic advice with no leverage specific to developers, such as withholding code or repository access.",
+     "source_id": "S166"
+    }
+   ],
+   "gap": "Thesis: no opened page ties the silent-client escalation to what a developer holds (code, repository or deployment access, IP transfer on payment). That is what separates this audience's job from the generic freelancer guides found. Limits: two searches and two opened pages. The Freelancers Union collection-letter PDF and an Upwork guide could not be read, so they are not assessed. Free guides clearly cover the generic job, so this gap is a narrow positioning angle, not an open market."
+  },
+  {
+   "topic_id": "CT05",
+   "searches": [
+    "automatic invoice reminders software freelancers free plan late payment follow-up",
+    "late payment reminder email templates freelancers polite follow-up"
+   ],
+   "products": [
+    {
+     "url": "https://invoiceowl.com/invoicing-guide/freelance-unpaid-invoice/",
+     "title": "Freelance Unpaid Invoice: How to Deal With It (A Complete Guide) (InvoiceOwl)",
+     "price": null,
+     "free": true,
+     "covers": "A manual sequence: check receipt, contact, reissue, formal warning, collections.",
+     "weakness": "The article gives no timetable or tracker; the page links to a separate InvoiceOwl pricing page that I did not open.",
+     "source_id": "S166"
+    }
+   ],
+   "gap": "Thesis, weak: search results show many vendor reminder tools and template sets, which suggests the job is well served. Reminder automation is often paid or limited on free plans per the search summaries (RemindFox $19/month, Nudge $9.99/month, Invoice Ninja Pro $10/month). I did not open any tool pricing page, so those prices are unverified. What I did not find is a tool-free system, such as a calendar sequence with a fixed ledger, for people who chase by hand. Limits: only one page opened for this Topic. The Upwork and Hello Bonsai guides returned 403."
+  },
+  {
+   "topic_id": "CT14",
+   "searches": [
+    "budgeting irregular income freelancers spreadsheet template baseline budget"
+   ],
+   "products": [
+    {
+     "url": "https://www.getly.store/product/the-baseline-method",
+     "title": "The Baseline Method (Budget Planner for Irregular Income)",
+     "price": "$14.00",
+     "free": false,
+     "covers": "XLSX with a 6-month income tracker (worst, average and best month), baseline budget, bonus allocation and debt and savings trackers.",
+     "weakness": "The Reviews tab showed no content, so buyer weaknesses are unknown. It tracks 6 months and 8 sources, which may not fit multi-month droughts.",
+     "source_id": "S170"
+    },
+    {
+     "url": "https://www.financialaha.com/spreadsheet-templates/budgeting/monthly-budgeting/freelancers",
+     "title": "Monthly Budget Template for Freelancers (FinancialAha!)",
+     "price": "$29",
+     "free": false,
+     "covers": "Income by source, tax set-aside, budget vs actual using average or minimum income, and savings goals.",
+     "weakness": "Covers one month at a time and does not forecast income. The page itself says it is not accounting software.",
+     "source_id": "S171"
+    }
+   ],
+   "gap": null
+  },
+  {
+   "topic_id": "CT25",
+   "searches": [
+    "freelancer burnout recovery guide saying no to clients boundaries"
+   ],
+   "products": [
+    {
+     "url": "https://peakfreelance.com/blog/freelancer-burnout/",
+     "title": "Freelance Burnout: How to Spot & Overcome Self-Employed Burnout (Peak Freelance, 14 Jul 2025)",
+     "price": null,
+     "free": true,
+     "covers": "Setting boundaries, declining scope creep and off-hours calls, and a sample client-expectations email.",
+     "weakness": "A blog post drawn mostly from the author's experience, with tips that point to paid products.",
+     "source_id": "S169"
+    }
+   ],
+   "gap": "Thesis, weak: free guides cover saying no in general, so the job is partly served. What I did not find is scripts for declining specific client pressures when the freelancer fears losing income. Only one page opened."
+  },
+  {
+   "topic_id": "CT91",
+   "searches": [
+    "freelancer client not paying invoice what to do guide demand letter template",
+    "late payment reminder email templates freelancers polite follow-up"
+   ],
+   "products": [
+    {
+     "url": "https://www.terms.law/2025/03/19/demand-letters-for-unpaid-invoices-a-practical-guide-for-freelancers-and-agencies/",
+     "title": "Demand Letters for Unpaid Invoices: A Practical Guide for Freelancers and Agencies (Terms.Law, 19 Mar 2025)",
+     "price": null,
+     "free": true,
+     "covers": "When to send a demand letter, its parts, common disputes, Upwork-specific issues, delivery methods and what happens after.",
+     "weakness": "General to freelancers and agencies, not developers. It says attorney-drafted letters carry more weight and cost several hundred dollars at minimum.",
+     "source_id": "S165"
+    },
+    {
+     "url": "https://invoiceowl.com/invoicing-guide/freelance-unpaid-invoice/",
+     "title": "Freelance Unpaid Invoice: How to Deal With It (A Complete Guide) (InvoiceOwl)",
+     "price": null,
+     "free": true,
+     "covers": "Checking the invoice arrived, re-contacting through every channel, a formal written warning, collection agency and court.",
+     "weakness": "Promotes its own invoicing app. It is generic advice with no leverage specific to developers, such as withholding code or repository access.",
+     "source_id": "S166"
+    }
+   ],
+   "gap": "Thesis: no opened page ties the silent-client escalation to what a developer holds (code, repository or deployment access, IP transfer on payment). That is what separates this audience's job from the generic freelancer guides found. Limits: two searches and two opened pages. The Freelancers Union collection-letter PDF and an Upwork guide could not be read, so they are not assessed. Free guides clearly cover the generic job, so this gap is a narrow positioning angle, not an open market."
+  },
+  {
+   "topic_id": "CT92",
+   "searches": [
+    "freelancer client not paying invoice what to do guide demand letter template",
+    "late payment reminder email templates freelancers polite follow-up"
+   ],
+   "products": [
+    {
+     "url": "https://www.terms.law/2025/03/19/demand-letters-for-unpaid-invoices-a-practical-guide-for-freelancers-and-agencies/",
+     "title": "Demand Letters for Unpaid Invoices: A Practical Guide for Freelancers and Agencies (Terms.Law, 19 Mar 2025)",
+     "price": null,
+     "free": true,
+     "covers": "When to send a demand letter, its parts, common disputes, Upwork-specific issues, delivery methods and what happens after.",
+     "weakness": "General to freelancers and agencies, not developers. It says attorney-drafted letters carry more weight and cost several hundred dollars at minimum.",
+     "source_id": "S165"
+    },
+    {
+     "url": "https://invoiceowl.com/invoicing-guide/freelance-unpaid-invoice/",
+     "title": "Freelance Unpaid Invoice: How to Deal With It (A Complete Guide) (InvoiceOwl)",
+     "price": null,
+     "free": true,
+     "covers": "Checking the invoice arrived, re-contacting through every channel, a formal written warning, collection agency and court.",
+     "weakness": "Promotes its own invoicing app. It is generic advice with no leverage specific to developers, such as withholding code or repository access.",
+     "source_id": "S166"
+    }
+   ],
+   "gap": "Thesis: no opened page ties the silent-client escalation to what a developer holds (code, repository or deployment access, IP transfer on payment). That is what separates this audience's job from the generic freelancer guides found. Limits: two searches and two opened pages. The Freelancers Union collection-letter PDF and an Upwork guide could not be read, so they are not assessed. Free guides clearly cover the generic job, so this gap is a narrow positioning angle, not an open market."
+  }
+ ]
+}

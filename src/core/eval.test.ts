@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { AgentInvoker, AgentRequest, AgentResponse } from "./agent-call.ts";
-import { checkExpectation, runEval, saveReport, select, type EvalDeps } from "./eval.ts";
+import { checkExpectation, runEval, spreadOf, saveReport, select, type EvalDeps } from "./eval.ts";
 import { registry as toyRegistry } from "../../spikes/toy/registry.ts";
 
 const result = {
@@ -68,6 +68,12 @@ describe("runEval", () => {
     replies = [];
   });
   afterEach(() => rmSync(join(root, ".."), { recursive: true, force: true }));
+
+  it("flags a score whose range over repeats exceeds the spread limit, or that a repeat left out", () => {
+    const run = (spread_values: unknown[]) => ({ case_id: "c", repeat: 1, pass: true, failures: [], steps_done: [], result_keys: [], observed: [], spread_values });
+    const out = spreadOf({ paths: ["a", "b", "c"], max: 1 }, [run([3, 2, 4]), run([4, 4, 4]), run([3, 3, undefined])]);
+    expect(out).toEqual({ widest: 2, over: ["b: 2/4/3", "c: missing"] });
+  });
 
   it("runs each case, resolves input references, scores, and reports stability over repeats", async () => {
     replies = [reply(["a", "b"]), reply(["a"]), reply(["a", "b"], trace.slice(0, 2))];
