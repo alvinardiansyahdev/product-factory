@@ -1,0 +1,956 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S195",
+    "locator": "¶8",
+    "quote": "Transformation, they buy not because it looks valuable, they buy because it transforms them, it's to move them from A (with problem) to B (without the problem), use their perspective not us.",
+    "point": "Owner: buyers buy for the move from Point A (with the problem) to Point B (without it), seen from the buyer's perspective and not the creator's.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K002",
+    "source_id": "S195",
+    "locator": "¶9",
+    "quote": "map out the pain (point A): How someone feels What they fear What they avoid How they see themself",
+    "point": "Owner's framework lists four parts of Point A: how the buyer feels, what they fear, what they avoid, and how they see themselves.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K003",
+    "source_id": "S195",
+    "locator": "¶11",
+    "quote": "example in football carrer they: knee hurts after every match (feels) they're worried they'll have to give up football (fear)",
+    "point": "Owner's football example tags one feeling ('feels') and one fear ('fear') in the buyer's own situation.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K004",
+    "source_id": "S195",
+    "locator": "¶12",
+    "quote": "then we move them to point B: They play a full batch without pain",
+    "point": "Owner's example states Point B as a concrete, observable outcome: playing a full batch without pain.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K005",
+    "source_id": "S195",
+    "locator": "¶13",
+    "quote": "It's not about who we are but how they see themself, their identities, their values about themself.",
+    "point": "Owner: the identity that matters is the buyer's self-view and values, not the creator's identity.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K006",
+    "source_id": "S195",
+    "locator": "¶14",
+    "quote": "they buy the product because they're don't have to fear to play football and can see themself as a football player again.",
+    "point": "Owner's example says buyers pay so they no longer fear a problem and can see themselves in the identity again.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K007",
+    "source_id": "S195",
+    "locator": "¶15",
+    "quote": "make it simple: What is Point A What is Point B What is the transformation?",
+    "point": "Owner's simplest test: name Point A, Point B and the transformation between them.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K008",
+    "source_id": "S195",
+    "locator": "¶19",
+    "quote": "the matter is the pain is fixed, if 5 pages can fix it then that is enough.",
+    "point": "Owner: shorter is better; if a few pages fix the pain, that is enough.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K009",
+    "source_id": "S195",
+    "locator": "¶4",
+    "quote": "20 pages with dense high quality information is more valuable than generic 200 pages",
+    "point": "Owner: dense, targeted content is preferred to a longer generic product.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K010",
+    "source_id": "S195",
+    "locator": "¶20",
+    "quote": "Reason 2: Logic, before buy they will question how long it will take until they see a result, the shorter the time to the result the easier the decision to purchase",
+    "point": "Owner: buyers weigh how long it takes to see a result; a shorter time makes the purchase easier.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K011",
+    "source_id": "S195",
+    "locator": "¶20",
+    "quote": "if a product promises an unrealistic timeline for a result people don't trust the product.",
+    "point": "Owner: an unrealistic timeline makes buyers distrust the product.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K012",
+    "source_id": "S195",
+    "locator": "¶20",
+    "quote": "How quickly could someone realistically start seeing a result?",
+    "point": "Owner's question for setting the time: how quickly could someone realistically start seeing a result?",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K013",
+    "source_id": "S195",
+    "locator": "¶20",
+    "quote": "then identify a smaller first win they can reach sooner, A quicker first win builds trust, and trust makes your product more valuable.",
+    "point": "Owner: identify a smaller first win that can be reached sooner; a quicker first win builds trust.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K014",
+    "source_id": "S195",
+    "locator": "¶22",
+    "quote": "Product Promise: Who The Problem The Result The Time I help [who], with [a problem that's getting worse], get to [Point B], in [how long].",
+    "point": "Owner's Product Promise template: who, problem, result (Point B) and time.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K015",
+    "source_id": "S195",
+    "locator": "¶23",
+    "quote": "example: I help first-time parents of 4 to 6-month-olds, whose nights get harder every week, get their baby sleeping through the night in 7 nights.",
+    "point": "Owner's worked example of the promise filled in, with a time of 7 nights.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K016",
+    "source_id": "S195",
+    "locator": "¶6",
+    "quote": "The more often a problem reminds someone, the more painful it is.",
+    "point": "Owner: how often a problem reminds the buyer is a criterion for how painful it is (upstream pain criterion, used here for Q3).",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K017",
+    "source_id": "S195",
+    "locator": "¶7",
+    "quote": "Worsening Pain, everytime the pain comes it worsening, it become more painful than before and it giving the urge to fix it",
+    "point": "Owner: a worsening pain creates an urge to fix it; worsening is a criterion for choosing which pain to centre on.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K018",
+    "source_id": "S195",
+    "locator": "¶26",
+    "quote": "even gathering 100-200 sources; it can be research papers, studies, videos, articles, courses etc and then create simple solutions into PDF.",
+    "point": "Owner's method for scattered evidence: collect many sources (100-200 is mentioned) and synthesise a simple solution.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K019",
+    "source_id": "S195",
+    "locator": "¶3",
+    "quote": "create a product that has a value that is related to the user NOT TO YOU",
+    "point": "Owner: the product's value is framed around the user's problem, not the creator.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K020",
+    "source_id": "S189",
+    "locator": "¶4 (§The equation of switching)",
+    "quote": "Push + Pull > Anxiety + Habit",
+    "point": "The JTBD site states that a switch happens when push and pull outweigh anxiety and habit (web page, unnamed author, T5: illustration only).",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K021",
+    "source_id": "S189",
+    "locator": "¶13 (§Who created the Forces of Progress?)",
+    "quote": "Bob Moesta and Chris Spiek developed the four-forces model as part of the Jobs-to-be-Done interviewing method.",
+    "point": "The page attributes the four-forces model to Moesta and Spiek within the JTBD interview method.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K022",
+    "source_id": "S189",
+    "locator": "¶6 (§1. Push of the situation)",
+    "quote": "The push is the problem with the current situation.",
+    "point": "The page defines push as the problem in the current situation that makes someone start looking.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K023",
+    "source_id": "S189",
+    "locator": "¶8 (§3. Anxiety of the new solution)",
+    "quote": "Anxiety is the most underestimated force in business.",
+    "point": "The page calls anxiety the most underestimated force; this is the site's own assertion, not a measured finding.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K024",
+    "source_id": "S189",
+    "locator": "¶10 (§Push and pull versus anxiety and habit)",
+    "quote": "Increase push and pull, and decrease anxiety and habit.",
+    "point": "The page says a product should both increase push and pull and decrease anxiety and habit.",
+    "stance": "supports",
+    "text_sha": "e2bdb5acbe9df99a"
+  },
+  {
+    "id": "K025",
+    "source_id": "S190",
+    "locator": "¶4 (§Key takeaways)",
+    "quote": "Pull is the energy that comes from the product.",
+    "point": "Pull is described as the magnetism of the product; there is no pull until a solution is seen (Moesta and Spiek, JTBD radio, T4).",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K026",
+    "source_id": "S190",
+    "locator": "¶5 (§Key takeaways)",
+    "quote": "Push is the situation; pull is the attraction.",
+    "point": "Push is the situation; pull works once the solution connects to a push that already exists.",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K027",
+    "source_id": "S190",
+    "locator": "¶6 (§Key takeaways)",
+    "quote": "More features can increase anxiety.",
+    "point": "The speakers say that adding features can raise anxiety rather than lower it.",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K028",
+    "source_id": "S190",
+    "locator": "¶7 (§Key takeaways)",
+    "quote": "Money-back guarantees, no-questions-asked returns, free trials, expert opinions, and including moving as standard all worked by removing anxiety rather than adding pull.",
+    "point": "The speakers say anxiety-reducing moves worked in the cases they cite; these are anecdotal interview examples, not tested results.",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K029",
+    "source_id": "S190",
+    "locator": "¶121 (§The iPad mini standoff: pull, anxiety, and non-consumption)",
+    "quote": "One is to give him an iPad to try for the weekend just so he can see.",
+    "point": "The speakers propose a weekend trial to get a buyer past doubt; a proposal from one interview, not a tested result.",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K030",
+    "source_id": "S190",
+    "locator": "¶122 (§The iPad mini standoff: pull, anxiety, and non-consumption)",
+    "quote": "You find a lot of people in interviews tip when they get the expert opinion.",
+    "point": "A speaker reports that buyers often switch after an expert's opinion (anecdotal).",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K031",
+    "source_id": "S190",
+    "locator": "¶148 (§Find the anxiety: selling houses, first Macs, and BJ Fogg)",
+    "quote": "Find out where the anxiety is.",
+    "point": "The speaker advises locating the anxiety that holds a buyer back, rather than adding pull.",
+    "stance": "supports",
+    "text_sha": "7df733a52c4e1440"
+  },
+  {
+    "id": "K032",
+    "source_id": "S191",
+    "locator": "¶4 (§How do I run customer interviews that reveal why people buy?)",
+    "quote": "Interview recent buyers about the events that led to their purchase.",
+    "point": "Recommended evidence source for Point A and Point B: recent buyers, with the timeline of their purchase reconstructed (Business of Software talk summary; same speaker as S151 and S154).",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K033",
+    "source_id": "S191",
+    "locator": "¶4 (§How do I run customer interviews that reveal why people buy?)",
+    "quote": "Reconstruct the timeline, ask what changed, and clarify vague words with specific examples.",
+    "point": "Advice: rebuild the timeline and turn vague words into specific examples.",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K034",
+    "source_id": "S191",
+    "locator": "¶5 (§How do I find the job customers hire my product to do?)",
+    "quote": "Explore the functional, emotional and social sides of that progress, rather than treating a list of requested features as the job.",
+    "point": "The job is defined as progress with functional, emotional and social sides, not a feature list.",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K035",
+    "source_id": "S191",
+    "locator": "¶55 (§Want more of these insightful talks?)",
+    "quote": "three sources of motivation, social, emotional and functional.",
+    "point": "Speaker names three sources of motivation: social, emotional and functional.",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K036",
+    "source_id": "S191",
+    "locator": "¶60 (§Want more of these insightful talks?)",
+    "quote": "we only talk to people who have already bought a freaking car",
+    "point": "Speaker says interviews are held only with people who have already bought, so the trade-offs have been made.",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K037",
+    "source_id": "S191",
+    "locator": "¶50 (§Force 1: Fuel)",
+    "quote": "the push has nothing to do with my condo. It has everything to do with their life.",
+    "point": "Speaker says the push comes from the buyer's life, not from the product.",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K038",
+    "source_id": "S191",
+    "locator": "¶43 (§Want more of these insightful talks?)",
+    "quote": "The greatest competitor to a new mattress is a bottle of zee quill.",
+    "point": "Speaker says the greatest competitor is a workaround (a topper, fans, blankets) rather than another mattress brand.",
+    "stance": "supports",
+    "text_sha": "ac5a40186a865a12"
+  },
+  {
+    "id": "K039",
+    "source_id": "S193",
+    "locator": "¶3 (§Abstract)",
+    "quote": "When action feels identity-congruent, experienced difficulty highlights that the behavior is important and meaningful.",
+    "point": "Identity-based motivation model: when a behavior feels identity-congruent, difficulty reads as importance. Studies are school-age children and adolescents in urban US schools, so applicability to adult buyers is qualified.",
+    "stance": "supports",
+    "text_sha": "85627b82b8a74b7d"
+  },
+  {
+    "id": "K040",
+    "source_id": "S193",
+    "locator": "¶3 (§Abstract)",
+    "quote": "When action feels identity-incongruent, the same difficulty suggests that the behavior is pointless",
+    "point": "The same model predicts the opposite reading when a behavior feels identity-incongruent.",
+    "stance": "supports",
+    "text_sha": "85627b82b8a74b7d"
+  },
+  {
+    "id": "K041",
+    "source_id": "S193",
+    "locator": "¶33 (§Identities and interpretation of meta-cognitive experience)",
+    "quote": "If the path to an identity is blocked, no matter what one does, the identity will not be attained.",
+    "point": "The model claims that if the path is blocked whatever the effort, the identity is not reached; relevant to factors outside the product's control.",
+    "stance": "supports",
+    "text_sha": "85627b82b8a74b7d"
+  },
+  {
+    "id": "K042",
+    "source_id": "S193",
+    "locator": "¶36 (§Identities and interpretation of meta-cognitive experience)",
+    "quote": "Difficulty can also provide evidence of progress",
+    "point": "Difficulty may be read as evidence of progress, depending on how the difficulty is interpreted.",
+    "stance": "supports",
+    "text_sha": "85627b82b8a74b7d"
+  },
+  {
+    "id": "K043",
+    "source_id": "S193",
+    "locator": "¶36 (§Identities and interpretation of meta-cognitive experience)",
+    "quote": "If difficulty and failures along the way are viewed as critical to eventual success, then difficulty is evidence of striving.",
+    "point": "The model says that if failures are read as part of success, striving continues.",
+    "stance": "supports",
+    "text_sha": "85627b82b8a74b7d"
+  },
+  {
+    "id": "K044",
+    "source_id": "S193",
+    "locator": "¶34 (§Identities and interpretation of meta-cognitive experience)",
+    "quote": "Thus, feelings of ease and difficulty are not separate from identity, rather they are integral to identity and influence whether an identity is pursued or abandoned.",
+    "point": "The model says that ease and difficulty shape whether an identity is pursued or dropped.",
+    "stance": "supports",
+    "text_sha": "85627b82b8a74b7d"
+  },
+  {
+    "id": "K045",
+    "source_id": "S167",
+    "locator": "03:13",
+    "quote": "So backward design is a way of thinking, a way of planning",
+    "point": "Speaker frames backward design as planning from the intended end state (understanding and transfer) (McTighe, T4).",
+    "stance": "supports",
+    "text_sha": "c29155fc2a41ab05"
+  },
+  {
+    "id": "K046",
+    "source_id": "S167",
+    "locator": "02:42",
+    "quote": "And the end is understanding and transfer.",
+    "point": "In UbD the desired end state (understanding and transfer) is set before planning.",
+    "stance": "supports",
+    "text_sha": "c29155fc2a41ab05"
+  },
+  {
+    "id": "K047",
+    "source_id": "S167",
+    "locator": "04:18",
+    "quote": "think big, start small, and go for an early win.",
+    "point": "Advice to teachers adopting a framework: start with a favourite unit for an early win; the analogy to buyers is not tested.",
+    "stance": "supports",
+    "text_sha": "c29155fc2a41ab05"
+  },
+  {
+    "id": "K048",
+    "source_id": "S168",
+    "locator": "01:39",
+    "quote": "big part of uvd is gathering evidence of student understanding and transfer",
+    "point": "Speaker says UbD includes gathering evidence of understanding and transfer, which is the evidence of the target result (auto-captions; 'uvd' is as written).",
+    "stance": "supports",
+    "text_sha": "23f56e6e64ca35b9"
+  },
+  {
+    "id": "K049",
+    "source_id": "S185",
+    "locator": "06:46",
+    "quote": "the number one driver of posit positive inner work life is simply making progress a meaningful work even if that progress is a small win",
+    "point": "Amabile reports, from a diary study of 238 creative professionals (observational), that progress in meaningful work was the top driver of positive inner work life.",
+    "stance": "supports",
+    "text_sha": "707137074cd4fbd4"
+  },
+  {
+    "id": "K050",
+    "source_id": "S185",
+    "locator": "06:46 to 07:19",
+    "quote": "a small win is a step forward in the work that when it happens it looks so incremental it seems almost trivial and yet even progress events like that can boost in a work life tremendously",
+    "point": "Amabile says small wins can look trivial yet raise inner work life; observational diary data from employees, not buyers.",
+    "stance": "supports",
+    "text_sha": "707137074cd4fbd4"
+  },
+  {
+    "id": "K051",
+    "source_id": "S157",
+    "locator": "00:30",
+    "quote": "define point B as one single actionable result",
+    "point": "An anonymous creator video advises one single actionable result as Point B (T5: illustration only, never sole support).",
+    "stance": "supports",
+    "text_sha": "f7720b4948e12951"
+  },
+  {
+    "id": "K052",
+    "source_id": "S157",
+    "locator": "00:00",
+    "quote": "This creates a bloated web of information that overwhelms a buyer",
+    "point": "Anonymous video: a broad course overwhelms the buyer (T5: illustration only).",
+    "stance": "supports",
+    "text_sha": "f7720b4948e12951"
+  },
+  {
+    "id": "K053",
+    "source_id": "S157",
+    "locator": "00:30",
+    "quote": "you only teach the exact steps connecting point A to point B",
+    "point": "Anonymous video advises teaching only the steps from Point A to Point B (T5: illustration only).",
+    "stance": "supports",
+    "text_sha": "f7720b4948e12951"
+  },
+  {
+    "id": "K054",
+    "source_id": "S154",
+    "locator": "36:49",
+    "quote": "just because people complain about it doesn't mean they want to do anything about it",
+    "point": "Speaker: complaints alone are not switching; the signal to look for is action, such as workarounds (Moesta, T4 auto-transcript).",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K055",
+    "source_id": "S154",
+    "locator": "36:49",
+    "quote": "look for where people have workarounds for things",
+    "point": "Speaker advises looking for workarounds as evidence of real struggle.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K056",
+    "source_id": "S154",
+    "locator": "08:52",
+    "quote": "it's the context and the outcome together that determines the value the progress they're trying to make",
+    "point": "Speaker: the value of a product is set by the context plus the progress the buyer wants.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K057",
+    "source_id": "S154",
+    "locator": "37:51",
+    "quote": "think about the progress they're trying to make before we think about the product or service",
+    "point": "Speaker: define the buyer's progress before the product.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K058",
+    "source_id": "S154",
+    "locator": "37:51",
+    "quote": "try to figure out the things that you don't that don't matter at all that you can suck at",
+    "point": "Speaker: identify what the buyer does not need so the product can leave it out.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K059",
+    "source_id": "S154",
+    "locator": "26:28",
+    "quote": "find the the widest group of 10 people who recently bought your your your product",
+    "point": "Speaker: talk to about ten recent buyers of an existing product about why they bought.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K060",
+    "source_id": "S154",
+    "locator": "30:05",
+    "quote": "not about statistical significance it's about identifying the variables",
+    "point": "Speaker: a few interviews aim to identify the variables, not to reach statistical significance.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K061",
+    "source_id": "S154",
+    "locator": "30:37",
+    "quote": "by 10 to 12 we usually cover 80% of the variables we need",
+    "point": "Speaker's own practice: about 10-12 interviews cover around 80% of the variables. Not a measured study.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K062",
+    "source_id": "S154",
+    "locator": "31:09",
+    "quote": "it's really about building the alignment of the language",
+    "point": "Speaker: cross-functional interviews align what words mean across teams.",
+    "stance": "supports",
+    "text_sha": "2e8bdcc7b0418ddd"
+  },
+  {
+    "id": "K063",
+    "source_id": "S151",
+    "locator": "00:00",
+    "quote": "the struggling moment is the seed for all Innovation where your customer struggle is actually where all the gold is",
+    "point": "Speaker claims the struggling moment is the source of innovation; a practitioner view with no data shown.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K064",
+    "source_id": "S151",
+    "locator": "09:23",
+    "quote": "the idea is more of the outcomes of what they're looking for",
+    "point": "Speaker: a struggle leads to switching only when the buyer has an idea of the outcome on the other side.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K065",
+    "source_id": "S151",
+    "locator": "09:55",
+    "quote": "without understanding the context they're in how fast they need to get there",
+    "point": "Speaker: understanding context and how fast the buyer needs to get there comes before building.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K066",
+    "source_id": "S151",
+    "locator": "10:56",
+    "quote": "the LIE is build it and they will come",
+    "point": "Speaker names 'build it and they will come' as a myth and a novice error.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K067",
+    "source_id": "S151",
+    "locator": "15:34",
+    "quote": "once we actually solved the paying problem then they would have a payroll problem then they have a loan problem",
+    "point": "Speaker (company example, self-reported): solving one problem reveals the next, which sets the order of later steps.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K068",
+    "source_id": "S151",
+    "locator": "43:45",
+    "quote": "every time you solve one set of struggling moments there are now a new set of struggling moments",
+    "point": "Speaker: each solved struggle reveals a new one, so later steps emerge after earlier ones.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K069",
+    "source_id": "S151",
+    "locator": "44:48",
+    "quote": "think about the the progress that people are trying to make versus the product or the service",
+    "point": "Speaker: define the progress before the product or service.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K070",
+    "source_id": "S151",
+    "locator": "45:51",
+    "quote": "at it's okay not to be perfect",
+    "point": "Speaker: it is acceptable to be imperfect in parts the buyer does not need; the advice is 'learn what to suck at'.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K071",
+    "source_id": "S151",
+    "locator": "30:14",
+    "quote": "when they wanted to fix support they were competing with something called zenes",
+    "point": "Speaker (company example): competitors' pricing led to splitting the offer by job; an anecdote from the speaker's own company.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K072",
+    "source_id": "S151",
+    "locator": "36:59",
+    "quote": "by the time you get to 10 it all starts to repeat from a discovery perspective",
+    "point": "Speaker: about 10 interviews start to repeat; diversity of interviewees matters more than sample size.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K073",
+    "source_id": "S151",
+    "locator": "37:31",
+    "quote": "surveys don't work here because here's the thing is we in surveys we put the answers we want to hear",
+    "point": "Speaker: surveys let creators put in the answers they want to hear; he prefers interviews for this work.",
+    "stance": "supports",
+    "text_sha": "3d4a7dbcf6f4ec2f"
+  },
+  {
+    "id": "K074",
+    "source_id": "S194",
+    "locator": "¶13",
+    "quote": "Ask what your students will still know, do, and value three to five years after the course. Your answer is the outcome every lesson serves.",
+    "point": "Vendor practitioner advice (Ruzuku course platform, commercial interest): a long-horizon question defines the outcome.",
+    "stance": "supports",
+    "text_sha": "8f08cd3736a73e78"
+  },
+  {
+    "id": "K075",
+    "source_id": "S194",
+    "locator": "¶36 (§Stage 3: Plan Learning Experiences & Balanced Dosing)",
+    "quote": "If an interesting theoretical topic does not directly assist the student in completing a milestone, cut it ruthlessly.",
+    "point": "Vendor advice: cut content that does not serve a milestone.",
+    "stance": "supports",
+    "text_sha": "8f08cd3736a73e78"
+  },
+  {
+    "id": "K076",
+    "source_id": "S194",
+    "locator": "¶41 (§4. What are the 3 non-negotiable milestones?)",
+    "quote": "Constrain your core curriculum to just three sequential breakthroughs.",
+    "point": "Vendor advice: a core course of three sequential milestones.",
+    "stance": "supports",
+    "text_sha": "8f08cd3736a73e78"
+  },
+  {
+    "id": "K077",
+    "source_id": "S194",
+    "locator": "¶43 (§6. Draft your ideal future student testimonial)",
+    "quote": "If you cannot write a crisp review, your outcome is still too diffuse.",
+    "point": "Vendor advice: if the outcome cannot be written as a crisp testimonial, it is still too vague.",
+    "stance": "supports",
+    "text_sha": "8f08cd3736a73e78"
+  },
+  {
+    "id": "K078",
+    "source_id": "S194",
+    "locator": "¶40 (§3. What is the vivid “After” state?)",
+    "quote": "Describe the tangible capabilities, operational efficiency, or psychological confidence the graduate will permanently possess.",
+    "point": "Vendor advice: the outcome can be a capability or a confidence state.",
+    "stance": "supports",
+    "text_sha": "8f08cd3736a73e78"
+  },
+  {
+    "id": "K079",
+    "source_id": "S194",
+    "locator": "¶31 (§Stage 2: Determine Acceptable Evidence (The Assessment Rubric))",
+    "quote": "Self-Efficacy Benchmarks: Before-and-after Likert self-assessments tracking behavioral confidence.",
+    "point": "Vendor suggests before-and-after self-assessments to track confidence; no effect data is given.",
+    "stance": "supports",
+    "text_sha": "8f08cd3736a73e78"
+  },
+  {
+    "id": "K080",
+    "source_id": "S017",
+    "locator": "¶62 (§Goal setting phases and components)",
+    "quote": "The five main goal setting phases identified were (1) preparation, (2) formulation of goals, (3) formulation of action plan, (4) coping planning, and (5) follow-up",
+    "point": "Scoping review of 58 self-management articles found five phases; 33% of articles included all of them (clinical context).",
+    "stance": "supports",
+    "text_sha": "db2caf0dfa3146b1"
+  },
+  {
+    "id": "K081",
+    "source_id": "S017",
+    "locator": "¶67 (§Strategies for formulation of an action planning)",
+    "quote": "Implementation intentions include the three action plan characteristics of indicating when, where and how the action is to be carried out.",
+    "point": "Scoping review of clinical self-management: action plans specify when, where and how.",
+    "stance": "supports",
+    "text_sha": "db2caf0dfa3146b1"
+  },
+  {
+    "id": "K082",
+    "source_id": "S007",
+    "locator": "p.2",
+    "quote": "Implementation intentions are if-then plans that connect good opportunities to act with responses that will be effective in accomplishing one's goals.",
+    "point": "Chapter definition: implementation intentions are if-then plans linking opportunities with effective responses (secondary chapter, T4).",
+    "stance": "supports",
+    "text_sha": "900dc9d10b3bb2c0"
+  },
+  {
+    "id": "K083",
+    "source_id": "S007",
+    "locator": "p.2",
+    "quote": "an implementation intention spells out the when, where, and how of what one will do",
+    "point": "Chapter: an implementation intention specifies when, where and how, beyond the goal intention.",
+    "stance": "supports",
+    "text_sha": "900dc9d10b3bb2c0"
+  },
+  {
+    "id": "K084",
+    "source_id": "S007",
+    "locator": "p.4",
+    "quote": "The mean deviation from the intended start time was five times greater in the control condition (8 hours) compared to the implementation intention condition (1.5 hours).",
+    "point": "Chapter reports, citing Oettingen et al. (2000), that an if-then wording reduced the gap between intended and actual start time (8 h vs 1.5 h).",
+    "stance": "supports",
+    "text_sha": "900dc9d10b3bb2c0"
+  },
+  {
+    "id": "K085",
+    "source_id": "S007",
+    "locator": "p.4",
+    "quote": "Thus, the effect of implementation intention formation on the attainment of health goals is of medium-to-large magnitude.",
+    "point": "Chapter reports the health-goal meta-analysis subset as medium-to-large, attributed to Gollwitzer and Sheeran (2006).",
+    "stance": "supports",
+    "text_sha": "900dc9d10b3bb2c0"
+  },
+  {
+    "id": "K086",
+    "source_id": "S007",
+    "locator": "p.6",
+    "quote": "In sum, implementation intentions appear to be effective in promoting health behaviors no matter whether relevant performances are wanted or unwanted, frequent or infrequent, or novel, familiar, or persistent.",
+    "point": "Chapter's summary across health-behaviour studies; a secondary review of primary trials.",
+    "stance": "supports",
+    "text_sha": "900dc9d10b3bb2c0"
+  },
+  {
+    "id": "K087",
+    "source_id": "S002",
+    "locator": "p.1",
+    "quote": "Implementation intentions are formed to support the realization of goal intentions by specifying when, where, and how goal-directed responses should be initiated.",
+    "point": "Paper (T2 experiments): implementation intentions are when/where/how plans that support goal intentions.",
+    "stance": "supports",
+    "text_sha": "e9d0fdca7b4c8596"
+  },
+  {
+    "id": "K088",
+    "source_id": "S002",
+    "locator": "p.12",
+    "quote": "Implementation intentions can be formed on the spot",
+    "point": "Authors note that participants formed if-then plans on the spot without difficulty (Study 2 remark).",
+    "stance": "supports",
+    "text_sha": "e9d0fdca7b4c8596"
+  },
+  {
+    "id": "K089",
+    "source_id": "S002",
+    "locator": "p.4",
+    "quote": "Thus, participants who formed if-then plans achieved their goal, unlike participants with equivalent goal intentions who did not plan.",
+    "point": "Study 1 (N = 92 undergraduates, dieting goal): the plan group reached the halving goal; this is the authors' claim.",
+    "stance": "supports",
+    "text_sha": "e9d0fdca7b4c8596"
+  },
+  {
+    "id": "K090",
+    "source_id": "S002",
+    "locator": "p.4",
+    "quote": "The main effect of Implementation Intention was not significant",
+    "point": "In the same study, the main effect of forming a plan on consumption was not significant; the authors report only an interaction.",
+    "stance": "qualifies",
+    "text_sha": "e9d0fdca7b4c8596"
+  },
+  {
+    "id": "K091",
+    "source_id": "S004",
+    "locator": "p.18",
+    "quote": "Forming implementation intentions is indeed a powerful self-regulatory tool for overcoming problems of getting started with goal-directed actions",
+    "point": "Authors' summary: plans help people start goal-directed actions (experiments with students and young adults).",
+    "stance": "supports",
+    "text_sha": "f1c1cdc1016222eb"
+  },
+  {
+    "id": "K092",
+    "source_id": "S004",
+    "locator": "p.20",
+    "quote": "writing the curriculum vitae became four times more likely when the goal intention to write a curriculum vitae was furnished with a relevant implementation intention",
+    "point": "Experiment 2: 20 recruited young adults (N = 18 analysed; 8 of 10 vs 2 of 10 completed the task); a very small sample.",
+    "stance": "supports",
+    "text_sha": "f1c1cdc1016222eb"
+  },
+  {
+    "id": "K093",
+    "source_id": "S008",
+    "locator": "¶54 (§Conclusions)",
+    "quote": "MCII can effectively promote individual goal achievement, with a small to medium overall effect size (g = 0.336)",
+    "point": "Meta-analysis of 24 studies (21 articles, N = 15,907): mental contrasting with implementation intentions has a small-to-medium effect (g = 0.336).",
+    "stance": "supports",
+    "text_sha": "6066b08c7fe239e2"
+  },
+  {
+    "id": "K094",
+    "source_id": "S008",
+    "locator": "¶35 (§Publication Bias Analysis)",
+    "quote": "Egger's regression test (t = 5.46, p < 0.01) indicated that there might be publication bias.",
+    "point": "The authors report possible publication bias; their trim-and-fill adjusted value is 0.242.",
+    "stance": "qualifies",
+    "text_sha": "6066b08c7fe239e2"
+  },
+  {
+    "id": "K095",
+    "source_id": "S008",
+    "locator": "¶42 (§Moderator Analysis)",
+    "quote": "document interventions (g = 0.277) had a significantly lower effect size than experimenter interventions",
+    "point": "Moderator: document-delivered MCII (closest to an eBook) had a smaller effect (g = 0.277) than face-to-face delivery.",
+    "stance": "supports",
+    "text_sha": "6066b08c7fe239e2"
+  },
+  {
+    "id": "K096",
+    "source_id": "S015",
+    "locator": "p.13",
+    "quote": "Given that self-efficacy was high, implementation intentions compared to goal intentions improved performance only on difficult items, but not on the easy or the medium-difficult task items.",
+    "point": "Lab study (N = 58 students): the plan effect appeared only on difficult items and only with high self-efficacy.",
+    "stance": "supports",
+    "text_sha": "291fae7bc55dbd4a"
+  },
+  {
+    "id": "K097",
+    "source_id": "S015",
+    "locator": "p.12",
+    "quote": "It is only with difficult tasks that implementation intentions matter",
+    "point": "Authors: the plan effect mattered only on difficult tasks; easy tasks showed none.",
+    "stance": "supports",
+    "text_sha": "291fae7bc55dbd4a"
+  },
+  {
+    "id": "K098",
+    "source_id": "S015",
+    "locator": "p.12",
+    "quote": "Only in high self-efficacy participants do implementation intentions reveal their performance enhancing effects",
+    "point": "Self-efficacy moderated the plan effect in this lab study; it is a moderator, not a direct effect of small wins.",
+    "stance": "supports",
+    "text_sha": "291fae7bc55dbd4a"
+  },
+  {
+    "id": "K099",
+    "source_id": "S018",
+    "locator": "p.2",
+    "quote": "Of the four studies that used an if-then plan only one, with people with epilepsy, looked at the intervention as a stand-alone strategy.",
+    "point": "Systematic review: only four trials of if-then plans in patients; only one tested the plan alone. This qualifies any generalisation to adult buyers.",
+    "stance": "qualifies",
+    "text_sha": "8257f5ef6abb918c"
+  },
+  {
+    "id": "K100",
+    "source_id": "S018",
+    "locator": "p.4",
+    "quote": "If-then plans are constructed relating to the specific nature of the difficulty",
+    "point": "Review's description: if-then plans are built around the specific barrier (failing to start, getting derailed, environmental barriers).",
+    "stance": "supports",
+    "text_sha": "8257f5ef6abb918c"
+  },
+  {
+    "id": "K101",
+    "source_id": "S020",
+    "locator": "¶75 (§DISCUSSION)",
+    "quote": "Excluding studies characterized by small sample sizes and unusually large effects that were flagged as outliers decreased the estimated effect size to g = 0.18.",
+    "point": "Sensitivity analysis: removing outliers lowers the pooled effect to g = 0.18, so the main estimate is sensitive to study selection.",
+    "stance": "qualifies",
+    "text_sha": "96b6b5f6ebe82b28"
+  },
+  {
+    "id": "K102",
+    "source_id": "S035",
+    "locator": "p.1",
+    "quote": "goal setting did not have an impact on motivation or selfefficacy",
+    "point": "This quasi-experiment (70 children aged 8-10, 8 weeks) found no change in motivation or self-efficacy from goal setting with weekly progress tracking. This contradicts the claim that progress raises self-efficacy.",
+    "stance": "contradicts",
+    "text_sha": "ee9c6d25e447609c"
+  },
+  {
+    "id": "K103",
+    "source_id": "S039",
+    "locator": "p.26",
+    "quote": "2. Are the goals too challenging? What will happen if goals are not met?",
+    "point": "The essay's warning checklist asks whether failure will harm motivation and self-efficacy; this is a warning, not a measured effect.",
+    "stance": "supports",
+    "text_sha": "b043c5b009e5ffd3"
+  },
+  {
+    "id": "K104",
+    "source_id": "S039",
+    "locator": "p.13",
+    "quote": "These goal-induced reductions in self-efficacy can be highly detrimental",
+    "point": "The essay argues that goal-induced loss of self-efficacy is harmful (citing Mussweiler and Strack, 2000); a T4 argument.",
+    "stance": "supports",
+    "text_sha": "b043c5b009e5ffd3"
+  },
+  {
+    "id": "K105",
+    "source_id": "S146",
+    "locator": "¶5 (§Abstract)",
+    "quote": "participants who failed the high and specific goal showed a decrease in affect, self-esteem, and motivation compared to participants who attained that goal.",
+    "point": "Two experiments (N = 185; N = 86) with manipulated goal failure: failing a high goal lowered affect, self-esteem and motivation (self-report and task choice).",
+    "stance": "supports",
+    "text_sha": "5bf21918b5837aa9"
+  },
+  {
+    "id": "K106",
+    "source_id": "S146",
+    "locator": "¶91 (§Limitations and Future Research)",
+    "quote": "When employees attain easy goals on previous tasks, goal-commitment increases through enactive mastery.",
+    "point": "The discussion proposes easy early goals to build commitment; a proposal drawn from prior research and not tested in these studies.",
+    "stance": "supports",
+    "text_sha": "5bf21918b5837aa9"
+  }
+]
