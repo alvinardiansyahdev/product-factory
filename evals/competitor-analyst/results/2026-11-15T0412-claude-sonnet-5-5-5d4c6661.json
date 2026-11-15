@@ -1,0 +1,42 @@
+{
+  "agent": "competitor-analyst",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-15T04:12:04.425Z",
+  "hashes": {
+    "agents/competitor-analyst/agent.md": "faf5168ad74f",
+    "agents/competitor-analyst/playbook.md": "152ebc767ce0",
+    "skills/marketplace-reading/SKILL.md": "8d8345a592b5",
+    "skills/positioning/SKILL.md": "3e1c00ce0100",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "topics-freelancers",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "topics"
+      ],
+      "observed": [
+        [],
+        []
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "topics-freelancers": true
+  },
+  "spread": {}
+}
