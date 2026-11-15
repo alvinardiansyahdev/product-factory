@@ -22,12 +22,14 @@ the probe papers that study the Topic's problem. Done when every Topic has all s
 - `topics.json` (Topics with linked Pain Points and the scholarly probe), `pain-points.json`,
   `competitors.json`, `sources.json`. Missing or empty: return `blocked`.
 - `marketplace.json` (rescore pass only): the owner's screenshots read by marketplace-analyst.
+- `channels.json` (rescore pass only): YouTube videos on each Topic's problem and the channels
+  behind them, with subscriber counts.
 
 ## Procedure
 
 ### S1. Gather each Topic's evidence
 For each Topic, collect its Pain Points with their quotes, its competitor map, its probe papers
-and, on the rescore pass, its marketplace readings. Use only Sources in `sources.json`.
+and, on the rescore pass, its marketplace readings and YouTube channels. Use only Sources in `sources.json`.
 Uses: scoring-rubric R1; source-citation R4
 Output: one evidence set per Topic.
 
