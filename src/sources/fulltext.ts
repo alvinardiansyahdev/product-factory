@@ -130,49 +130,50 @@ export function youtubeId(input: string): string {
   throw new Error(`not a YouTube video id or URL: ${input}`);
 }
 
+type VideoInfo = {
+  title: string;
+  channel?: string;
+  upload_date?: string;
+  duration?: number;
+  subtitles?: Record<string, unknown>;
+  automatic_captions?: Record<string, unknown>;
+};
+
+// One caption track per video: the uploader's English captions, else YouTube's automatic
+// captions in the spoken language (en-orig), else automatic English. Asking for several tracks
+// at once, or for "en" when it is a machine-translated variant, trips YouTube's 429 limit.
+export function captionChoice(info: Pick<VideoInfo, "subtitles" | "automatic_captions">): { lang: string; automatic: boolean } | null {
+  const manual = ["en", "en-US", "en-GB"].find((l) => info.subtitles?.[l]);
+  if (manual) return { lang: manual, automatic: false };
+  const auto = ["en-orig", "en"].find((l) => info.automatic_captions?.[l]);
+  return auto ? { lang: auto, automatic: true } : null;
+}
+
 export async function fetchTranscript(videoIdOrUrl: string): Promise<Transcript> {
   const id = youtubeId(videoIdOrUrl);
   const dir = mkdtempSync(join(tmpdir(), "pf-ytdlp-"));
+  const url = `https://www.youtube.com/watch?v=${id}`;
+  const out = join(dir, "%(id)s.%(ext)s");
   try {
-    const args = [
-      ...ytDlpArgs(),
-      "--skip-download",
-      "--write-subs",
-      "--write-auto-subs",
-      "--sub-langs",
-      // Not "en.*": that also matches every machine-translated track (en-pt, en-de, ...),
-      // one request each, which trips YouTube's 429 rate limit.
-      "en,en-US,en-GB,en-orig",
-      "--sub-format",
-      "vtt",
-      "--write-info-json",
-      "--no-warnings",
-      "-o",
-      join(dir, "%(id)s.%(ext)s"),
-      `https://www.youtube.com/watch?v=${id}`,
-    ];
-    await run("yt-dlp", args, { timeout: 180_000, maxBuffer: 64 * 1024 * 1024 });
-    const files = readdirSync(dir);
-    const info = JSON.parse(readFileSync(join(dir, `${id}.info.json`), "utf8")) as {
-      title: string;
-      channel?: string;
-      upload_date?: string;
-      duration?: number;
-      subtitles?: Record<string, unknown>;
-    };
-    const vtts = files.filter((f) => f.endsWith(".vtt"));
-    const lang = (f: string) => f.slice(id.length + 1, -4);
-    const manual = vtts.find((f) => info.subtitles?.[lang(f)]);
-    const pick = manual ?? vtts.find((f) => lang(f) === "en-orig") ?? vtts.find((f) => lang(f) === "en") ?? vtts[0];
-    if (!pick) throw new Error(`video ${id} has no English captions`);
+    await run("yt-dlp", [...ytDlpArgs(), "--skip-download", "--write-info-json", "--no-warnings", "-o", out, url], { timeout: 180_000, maxBuffer: 64 * 1024 * 1024 });
+    const info = JSON.parse(readFileSync(join(dir, `${id}.info.json`), "utf8")) as VideoInfo;
+    const choice = captionChoice(info);
+    if (!choice) throw new Error(`video ${id} has no English captions`);
+    const subs = choice.automatic ? "--write-auto-subs" : "--write-subs";
+    await run("yt-dlp", [...ytDlpArgs(), "--skip-download", subs, "--sub-langs", choice.lang, "--sub-format", "vtt", "--sleep-subtitles", "5", "--no-warnings", "-o", out, url], {
+      timeout: 180_000,
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    const pick = readdirSync(dir).find((f) => f === `${id}.${choice.lang}.vtt`);
+    if (!pick) throw new Error(`video ${id}: yt-dlp wrote no ${choice.lang} captions`);
     return {
       video_id: id,
       title: info.title,
       ...(info.channel ? { channel: info.channel } : {}),
       ...(info.upload_date ? { upload_year: Number(info.upload_date.slice(0, 4)) } : {}),
       ...(info.duration ? { duration_s: info.duration } : {}),
-      language: lang(pick),
-      automatic: !manual,
+      language: choice.lang,
+      automatic: choice.automatic,
       segments: parseVtt(readFileSync(join(dir, pick), "utf8")),
     };
   } finally {
