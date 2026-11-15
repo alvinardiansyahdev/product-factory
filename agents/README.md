@@ -24,7 +24,7 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 | market-scout | Expands seed Niches into specific audiences inside the Wealth, Health, and Relationship pillars and collects open-web demand signals. | Read, WebSearch, WebFetch | pain-framework, specificity, query-design, source-citation | claude-sonnet-5-5 | WebSignals | approved |
 | marketplace-analyst | Reads the owner's Gumroad and Whop screenshots for each shortlisted Topic and records what the listings show and do not prove. | Read | marketplace-reading, buyer-language, source-citation | claude-sonnet-5-5 | MarketplaceObservations | approved |
 | opportunity-generator | Clusters Pain Points into at least 30 Candidate Topics, each for a reasonably specific audience. | Read | pain-framework, specificity | claude-opus-5-5 | CandidateTopicList | approved |
-| pain-analyst | Turns collected signals into evidenced Pain Points with pillar, Pain Level, frequency, and buying intent. | Read | pain-framework, buyer-language, source-citation | claude-sonnet-5-5 | PainPointList | draft |
+| pain-analyst | Turns collected signals into evidenced Pain Points with pillar, Pain Level, frequency, and buying intent. | Read | pain-framework, buyer-language, source-citation | claude-sonnet-5-5 | PainPointList | approved |
 | topic-scorer | Scores each Topic from 1 to 5 on Pain Intensity, Buying Intent, Market Demand, Competition Gap, Specificity, and Reachability, citing evidence for every score. | Read | scoring-rubric, pain-framework, source-citation | claude-opus-5-5 | TopicScores | approved |
 
 ## Flow B — Product Strategist

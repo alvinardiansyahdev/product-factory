@@ -1,6 +1,6 @@
 ---
 agent: pain-analyst
-status: draft
+status: approved
 mandatory_steps: [S1, S2, S8]
 ---
 
