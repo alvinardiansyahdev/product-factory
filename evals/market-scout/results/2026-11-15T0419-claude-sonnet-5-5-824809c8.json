@@ -1,0 +1,71 @@
+{
+  "agent": "market-scout",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-15T04:19:09.099Z",
+  "hashes": {
+    "agents/market-scout/agent.md": "1244c46d3ae3",
+    "agents/market-scout/playbook.md": "fa9e94cafacd",
+    "skills/pain-framework/SKILL.md": "566c7dfcceb2",
+    "skills/specificity/SKILL.md": "9f60c86e03b7",
+    "skills/query-design/SKILL.md": "67880c807856",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "seed-freelancers",
+      "repeat": 1,
+      "pass": false,
+      "failures": [
+        "signals_per_audience: A02 has 9 signals, target 10",
+        "signals_per_audience: A03 has 6 signals, target 10"
+      ],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "audiences",
+        "community",
+        "gaps",
+        "signals"
+      ],
+      "observed": [
+        [],
+        [],
+        [
+          [
+            {
+              "id": "A01",
+              "name": "Freelancers with a regular client whose accounts department pays weeks late",
+              "pillar": "Wealth",
+              "situation": "They deliver on time for a repeat client, then wait weeks or months for payment, with no contract or leverage, while watching their bank balance and chasing."
+            },
+            {
+              "id": "A02",
+              "name": "Former W-2 employees in their first year of freelancing who missed quarterly estimated tax payments",
+              "pillar": "Wealth",
+              "situation": "They left salaried work, learned late that US estimated taxes are due quarterly, and now face missed quarters, penalties and unclear rules."
+            },
+            {
+              "id": "A03",
+              "name": "Newly self-employed solo developers and designers working from home who go days without talking to anyone",
+              "pillar": "Health",
+              "situation": "After leaving an office job they work alone at home, live alone or far from friends, and feel lonely and low."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 0,
+  "stable": {
+    "seed-freelancers": true
+  },
+  "spread": {}
+}

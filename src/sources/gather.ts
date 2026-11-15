@@ -145,14 +145,18 @@ export async function addTranscript(reg: SourceRegistry, videoIdOrUrl: string, f
   return { id, segments: t.segments.length, automatic: t.automatic };
 }
 
-export async function addPdfUpload(reg: SourceRegistry, file: string, meta: { title?: string; authors?: string[]; year?: number }): Promise<{ id: string; pages: number }> {
+// An uploaded PDF is practitioner writing unless the owner says it is a paper, book or guideline.
+export const PDF_KINDS = ["pdf_upload", "paper", "book", "guideline"] as const;
+export type PdfKind = (typeof PDF_KINDS)[number];
+
+export async function addPdfUpload(reg: SourceRegistry, file: string, meta: { kind?: PdfKind; title?: string; authors?: string[]; year?: number; doi?: string }): Promise<{ id: string; pages: number }> {
   const hash = createHash("sha256").update(readFileSync(file)).digest("hex").slice(0, 16);
   const segments: TextSegment[] = await pdfToSegments(file);
   if (!segments.length) throw new Error(`${file} has no extractable text (scanned images need OCR first)`);
   const { id } = reg.add({
-    kind: "pdf_upload",
+    kind: meta.kind ?? "pdf_upload",
     title: meta.title ?? basename(file).replace(/\.pdf$/i, ""),
-    ids: { file: `sha256:${hash}` },
+    ids: { file: `sha256:${hash}`, ...(meta.doi ? { doi: meta.doi } : {}) },
     authors: meta.authors ?? [],
     ...(meta.year ? { year: meta.year } : {}),
     signals: {},

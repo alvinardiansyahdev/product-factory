@@ -54,8 +54,11 @@ export function fromOpenAlex(w: OAWork, via: string): SourceCandidate | undefine
   });
 }
 
+// OpenAlex's default (stemmed) search refuses wildcards, so "e-book*" becomes "e-book".
+export const openAlexQuery = (query: string) => query.replace(/(\w)[*?]/g, "$1");
+
 export async function searchOpenAlex(http: Http, query: string, o: ScholarlyOptions): Promise<SourceCandidate[]> {
-  const url = `https://api.openalex.org/works?${qs({ search: query, per_page: o.limit ?? 25, mailto: o.contactEmail })}`;
+  const url = `https://api.openalex.org/works?${qs({ search: openAlexQuery(query), per_page: o.limit ?? 25, mailto: o.contactEmail })}`;
   const r = await getJson<{ results: OAWork[] }>(http, url);
   return r.results.flatMap((w) => fromOpenAlex(w, `openalex:${query}`) ?? []);
 }

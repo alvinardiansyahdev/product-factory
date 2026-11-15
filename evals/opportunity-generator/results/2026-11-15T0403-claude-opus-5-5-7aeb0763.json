@@ -1,0 +1,414 @@
+{
+  "agent": "opportunity-generator",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-15T04:03:56.402Z",
+  "hashes": {
+    "agents/opportunity-generator/agent.md": "823170f5e03d",
+    "agents/opportunity-generator/playbook.md": "88365e01c28d",
+    "skills/pain-framework/SKILL.md": "566c7dfcceb2",
+    "skills/specificity/SKILL.md": "9f60c86e03b7"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "all-freelancer-pains",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "topics"
+      ],
+      "observed": [
+        [
+          [
+            {
+              "title": "Taking a break from editing without ending up broke",
+              "audience": "freelance wedding video editors who've lost their love for the work",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP001"
+              ],
+              "research_query": "freelancer burnout income insecurity taking time off self-employed creative workers financial precarity"
+            },
+            {
+              "title": "Getting back to loving editing after burnout",
+              "audience": "freelance wedding video editors who can barely work right now",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": "mental_health_condition",
+              "pain_point_ids": [
+                "PP001"
+              ],
+              "research_query": "burnout recovery self-employed creative professionals work disengagement video editors"
+            },
+            {
+              "title": "Keeping client work moving when burnout means you can barely work",
+              "audience": "solo freelance video editors working alone",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP001"
+              ],
+              "research_query": "burnout work capacity freelance video production self-employed workload management"
+            },
+            {
+              "title": "Can't afford to stop, can't keep working: a plan for burned-out freelancers",
+              "audience": "solo freelancers living on project income who feel burned out",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP001"
+              ],
+              "research_query": "income volatility burnout self-employed gig workers financial strain recovery time"
+            },
+            {
+              "title": "Asking for late payment without feeling awkward",
+              "audience": "freelancers who dread sending payment reminders to direct clients",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP002"
+              ],
+              "research_query": "late payment freelancers client communication payment reminders self-employed discomfort"
+            },
+            {
+              "title": "Sending your first overdue-invoice reminder",
+              "audience": "first-year freelancers with their first overdue invoice",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP002"
+              ],
+              "research_query": "novice freelancers late payment collection practices early-career self-employed"
+            },
+            {
+              "title": "Getting paid when a client is a month overdue and blames 'their pay schedule'",
+              "audience": "freelancers with a client 30+ days overdue",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP007"
+              ],
+              "research_query": "payment delays freelancers client power asymmetry overdue invoices gig economy"
+            },
+            {
+              "title": "Holding your ground when a client guilt-trips you about late pay",
+              "audience": "freelancers whose direct clients push back when asked to pay",
+              "pillar": "Relationship",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP007",
+                "PP002"
+              ],
+              "research_query": "freelancer client conflict manipulation boundary setting payment disputes"
+            },
+            {
+              "title": "Payment terms in your freelance contract that stop month-long delays",
+              "audience": "freelancers who have already been paid a month late",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": "legal_advice",
+              "pain_point_ids": [
+                "PP007"
+              ],
+              "research_query": "freelance contracts payment terms late payment protection independent contractors"
+            },
+            {
+              "title": "Escalating an unpaid invoice once reminders fail",
+              "audience": "freelancers with a client who still hasn't paid after repeated reminders",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": "legal_advice",
+              "pain_point_ids": [
+                "PP007"
+              ],
+              "research_query": "unpaid invoices freelancers debt recovery small claims independent contractors nonpayment"
+            },
+            {
+              "title": "Chasing couples for the final payment on a wedding video",
+              "audience": "freelance wedding video editors waiting on couples' final payments",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP002",
+                "PP001"
+              ],
+              "research_query": "wedding industry freelancers payment collection creative services client payment behaviour"
+            },
+            {
+              "title": "Chasing agencies that pay translators late",
+              "audience": "freelance translators working for agencies",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP002",
+                "PP007"
+              ],
+              "research_query": "freelance translators payment practices agencies late payment working conditions"
+            },
+            {
+              "title": "Putting payment reminders on autopilot so you never have to chase",
+              "audience": "freelancers invoicing direct clients by email",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP002",
+                "PP008"
+              ],
+              "research_query": "invoice automation small business late payment reduction self-employed"
+            },
+            {
+              "title": "Invoicing clients outside Upwork and Fiverr",
+              "audience": "freelancers moving clients off Upwork and Fiverr",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP008"
+              ],
+              "research_query": "platform disintermediation freelancers Upwork Fiverr off-platform transactions invoicing"
+            },
+            {
+              "title": "Setting up invoicing for your first direct client",
+              "audience": "Fiverr and Upwork freelancers landing their first off-platform client",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP008"
+              ],
+              "research_query": "online labour platform workers transition direct clients financial management"
+            },
+            {
+              "title": "Tracking which direct clients have paid and which are late",
+              "audience": "freelancers juggling several direct clients outside platforms",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP008",
+                "PP002"
+              ],
+              "research_query": "self-employed bookkeeping accounts receivable tracking freelancers financial organisation"
+            },
+            {
+              "title": "Organizing payments from couples and other direct clients",
+              "audience": "freelance video editors billing their own clients",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP008",
+                "PP001"
+              ],
+              "research_query": "creative freelancers financial administration invoicing practices video production"
+            },
+            {
+              "title": "Making sure you get outside when you work from home alone",
+              "audience": "home-based freelancers who go days without leaving the house",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP003"
+              ],
+              "research_query": "home-based teleworkers outdoor time physical activity sedentary behaviour self-employed"
+            },
+            {
+              "title": "Not going 3-4 days without leaving the house in winter",
+              "audience": "home-based freelancers in cold, dark winter months",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP003"
+              ],
+              "research_query": "seasonal variation outdoor exposure remote workers winter daylight home-based work"
+            },
+            {
+              "title": "Ending loneliness as a freelance translator",
+              "audience": "freelance translators working alone from home",
+              "pillar": "Relationship",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP004"
+              ],
+              "research_query": "professional isolation freelance translators loneliness social support"
+            },
+            {
+              "title": "Finding or forming a translators team online",
+              "audience": "freelance translators who've searched for a team online and found none",
+              "pillar": "Relationship",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP004"
+              ],
+              "research_query": "translator networks collaboration communities of practice freelance translation"
+            },
+            {
+              "title": "Building a peer circle in your first year as a freelance translator",
+              "audience": "first-year freelance translators",
+              "pillar": "Relationship",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP004"
+              ],
+              "research_query": "early-career translators professional socialization peer networks freelance"
+            },
+            {
+              "title": "Getting team-like belonging without giving up freelancing",
+              "audience": "solo freelancers who miss being part of a team",
+              "pillar": "Relationship",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP004"
+              ],
+              "research_query": "freelancer loneliness coworking communities belonging independent workers"
+            },
+            {
+              "title": "Breaking a week of isolation when you work from home alone",
+              "audience": "solo freelancers who see no colleagues all week",
+              "pillar": "Relationship",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP004",
+                "PP003"
+              ],
+              "research_query": "social isolation remote self-employed workers wellbeing social contact"
+            },
+            {
+              "title": "Relieving neck pain from long days at a desk",
+              "audience": "desk workers whose neck pain has used up their time off",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": "diagnosis_or_treatment",
+              "pain_point_ids": [
+                "PP005"
+              ],
+              "research_query": "occupational neck pain computer workers sickness absence intervention"
+            },
+            {
+              "title": "Getting your employer to make your desk ergonomic",
+              "audience": "employees with neck pain asking their employer for an ergonomic desk",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP005"
+              ],
+              "research_query": "workplace ergonomic accommodation requests office workers musculoskeletal complaints"
+            },
+            {
+              "title": "Setting up an ergonomic home desk when no employer pays for it",
+              "audience": "freelancers paying for their own home-office setup",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP005",
+                "PP006"
+              ],
+              "research_query": "home office ergonomics self-employed workstation setup musculoskeletal"
+            },
+            {
+              "title": "Picking an office chair with real mid-back support",
+              "audience": "home-office workers shopping for a desk chair",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP006"
+              ],
+              "research_query": "office chair lumbar thoracic support seated posture computer workers"
+            },
+            {
+              "title": "Choosing the second chair after returning the first",
+              "audience": "desk workers who returned a chair that lacked back support",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP006"
+              ],
+              "research_query": "office seating selection fit criteria user evaluation chair comfort"
+            },
+            {
+              "title": "An ergonomic editing station for long edit sessions",
+              "audience": "freelance video editors editing for hours at a desk",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP005",
+                "PP006"
+              ],
+              "research_query": "video editors computer work posture neck strain workstation ergonomics"
+            },
+            {
+              "title": "Stopping neck pain from eating into your paid time off",
+              "audience": "office employees who have used up their PTO on neck pain",
+              "pillar": "Health",
+              "motive": "pain",
+              "ymyl": "diagnosis_or_treatment",
+              "pain_point_ids": [
+                "PP005"
+              ],
+              "research_query": "neck pain productivity loss absenteeism office employees ergonomic intervention"
+            },
+            {
+              "title": "Covering the gap when a late client leaves you short",
+              "audience": "freelancers who fear going broke while waiting on overdue invoices",
+              "pillar": "Wealth",
+              "motive": "pain",
+              "ymyl": null,
+              "pain_point_ids": [
+                "PP007",
+                "PP001"
+              ],
+              "research_query": "cash flow shortfalls freelancers payment delays financial stress self-employed"
+            }
+          ]
+        ]
+      ],
+      "shown": [
+        "freelance wedding video editors who've lost their love for the work",
+        "freelance wedding video editors who can barely work right now",
+        "solo freelance video editors working alone",
+        "solo freelancers living on project income who feel burned out",
+        "freelancers who dread sending payment reminders to direct clients",
+        "first-year freelancers with their first overdue invoice",
+        "freelancers with a client 30+ days overdue",
+        "freelancers whose direct clients push back when asked to pay"
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "all-freelancer-pains": true
+  },
+  "spread": {}
+}

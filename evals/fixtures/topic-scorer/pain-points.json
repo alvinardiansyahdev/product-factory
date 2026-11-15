@@ -1,0 +1,164 @@
+{
+ "pain_points": [
+  {
+   "id": "PP001",
+   "audience_id": "A01",
+   "statement": "The client ignores my emails and calls and my invoice goes unpaid for months, so I am out thousands of dollars.",
+   "pillar": "Wealth",
+   "motive": "pain",
+   "pain_level": "worsening",
+   "buying_intent": "medium",
+   "buying_intent_reason": "Writers spent weeks or months chasing, sent reminders and escalated to collection agencies, and asked whether to go to court. These are time and effort spent. Money paid for a fix is shown only in the legal-costs pain point.",
+   "evidence": [
+    {
+     "source_id": "S001",
+     "locator": "comment 40943343 by alexliu518 ¶2",
+     "quote": "Despite having a clear written agreement and delivering everything as agreed, they're ignoring my emails and calls."
+    },
+    {
+     "source_id": "S002",
+     "locator": "comment 4443251 by jamesjguthrie ¶2",
+     "quote": "My first software development client invoice has went unpaid for a month now."
+    },
+    {
+     "source_id": "S015",
+     "locator": "comment UgzmFgMaoTyqc9bN1BB4AaABAg (0 likes) https://www.youtube.com/watch?v=yMw-k2QMNgg&lc=UgzmFgMaoTyqc9bN1BB4AaABAg",
+     "quote": "4 months passed by, no reply to emails and calls."
+    },
+    {
+     "source_id": "S001",
+     "locator": "comment 40946355 by papaver ¶2",
+     "quote": "i was screwed out of over 6 months of pay north of $50k."
+    }
+   ],
+   "frequency": 3
+  },
+  {
+   "id": "PP002",
+   "audience_id": "A01",
+   "statement": "Chasing late payments is awkward and mentally exhausting, and for months I couldn't focus on work or find new clients.",
+   "pillar": "Wealth",
+   "motive": "pain",
+   "pain_level": "worsening",
+   "buying_intent": "medium",
+   "buying_intent_reason": "Writers spent 8 months dealing with it and are asking how others handled it. That is time and effort spent, with no payment seen.",
+   "evidence": [
+    {
+     "source_id": "S001",
+     "locator": "comment 40944256 by woutr_be ¶2",
+     "quote": "For months I couldn't focus on work, and just wasn't mentally able to find new clients."
+    },
+    {
+     "source_id": "S001",
+     "locator": "comment 40944256 by woutr_be ¶1",
+     "quote": "I've recently dealt with this over a 8 month period, and it was mentally exhausting."
+    },
+    {
+     "source_id": "S013",
+     "locator": "comment UgzQgdlwQP0cacta5aF4AaABAg (2 likes) https://www.youtube.com/watch?v=gkeCbgYN0_0&lc=UgzQgdlwQP0cacta5aF4AaABAg",
+     "quote": "I always find chasing late payments SUPER awkward!"
+    },
+    {
+     "source_id": "S003",
+     "locator": "comment 47638685 by Hustlr786 ¶1",
+     "quote": "chasing overdue invoices is manual, awkward, and nobody has a good system for it."
+    }
+   ],
+   "frequency": 3
+  },
+  {
+   "id": "PP005",
+   "audience_id": "A02",
+   "statement": "You can't anticipate how much money you will get in a month: two months of no work, then several offers at once, so budgeting is nearly impossible.",
+   "pillar": "Wealth",
+   "motive": "pain",
+   "pain_level": "consistent",
+   "buying_intent": "medium",
+   "buying_intent_reason": "Writers built workarounds (paying themselves a fixed monthly amount, keeping savings) and ask how to set a monthly income and reserve. That is effort already spent, with no money paid for a product.",
+   "evidence": [
+    {
+     "source_id": "S005",
+     "locator": "comment 19134153 by lexda15 ¶4",
+     "quote": "You can't anticipate how much money you can get for a month."
+    },
+    {
+     "source_id": "S005",
+     "locator": "comment 19134048 by ekidd ¶9",
+     "quote": "You'll have 2 months of no work, followed 3 simultaneous offers for highly-paid jobs."
+    },
+    {
+     "source_id": "S004",
+     "locator": "comment 8768448 by andy_adams ¶2",
+     "quote": "I make a good living and am fairly tight with my spending, and this is nearly impossible for me."
+    },
+    {
+     "source_id": "S023",
+     "locator": "comment UgxLoc_1rua-J51gp3h4AaABAg (6 likes) https://www.youtube.com/watch?v=RLgm_wkaAEw&lc=UgxLoc_1rua-J51gp3h4AaABAg",
+     "quote": "I am experiencing a challenge of budgeting on my lowest earnings"
+    },
+    {
+     "source_id": "S006",
+     "locator": "comment 13671532 by Bashmaistora ¶1",
+     "quote": "The unstable income is the main barrier that is stopping me at the moment."
+    }
+   ],
+   "frequency": 4
+  },
+  {
+   "id": "PP009",
+   "audience_id": "A03",
+   "statement": "I'm seriously burned out, can't say no to clients or truly disconnect, and it turned into depression.",
+   "pillar": "Health",
+   "motive": "pain",
+   "pain_level": "worsening",
+   "buying_intent": "medium",
+   "buying_intent_reason": "One writer posted asking for validation and ideas. Others describe career breaks and job changes as ways they dealt with it. Effort is shown, but no money spent on a product.",
+   "evidence": [
+    {
+     "source_id": "S008",
+     "locator": "comment 36988781 by clay_the_ripper ¶1",
+     "quote": "Seriously burned out, like to the max."
+    },
+    {
+     "source_id": "S008",
+     "locator": "comment 36989421 by Gnarl ¶1",
+     "quote": "Did develop burnout that morphed into depression."
+    },
+    {
+     "source_id": "S033",
+     "locator": "comment UgzL4X7IHrNrejdvhCF4AaABAg (1 likes) https://www.youtube.com/watch?v=h_Jk6TmYVuE&lc=UgzL4X7IHrNrejdvhCF4AaABAg",
+     "quote": "going through burn out rn. its so horrible. i cant say no to clients, like bad psychology...."
+    },
+    {
+     "source_id": "S007",
+     "locator": "comment 41957222 by rkagerer ¶7",
+     "quote": "I always struggled to be 'truly' disconnected"
+    },
+    {
+     "source_id": "S008",
+     "locator": "comment 36989151 by lostlogin ¶2",
+     "quote": "exhaustion comes to dominates weekends and evenings."
+    }
+   ],
+   "frequency": 3
+  },
+  {
+   "id": "PP091",
+   "audience_id": "A01",
+   "statement": "The client ignores my emails and calls and my invoice goes unpaid for months, so I am out thousands of dollars.",
+   "pillar": "Wealth",
+   "motive": "pain",
+   "pain_level": "consistent",
+   "buying_intent": "low",
+   "buying_intent_reason": "One comment describes the problem; it shows no money, time or search spent.",
+   "evidence": [
+    {
+     "source_id": "S001",
+     "locator": "comment 40943343 by alexliu518 ¶2",
+     "quote": "Despite having a clear written agreement and delivering everything as agreed, they're ignoring my emails and calls."
+    }
+   ],
+   "frequency": 1
+  }
+ ]
+}

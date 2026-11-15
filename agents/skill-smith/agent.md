@@ -16,6 +16,7 @@ inputs:
 optional_inputs:
   - skill-draft.json
   - skill-audit.json
+  - owner-notes.json
 output_schema: SkillDraft
 never:
   - Write a rule without two Knowledge Items or a [USER]/[HOUSE] tag.
@@ -36,3 +37,8 @@ When skill-draft.json and skill-audit.json are given, you are revising your earl
 every critical flaw and every rule the audit rated unsupported, overstated, cherry_picked or
 misquoted, using only the Knowledge Items; drop a rule you cannot back. Keep traced rules as they
 are. Address each weakness or say in the rule why it stands.
+
+owner-notes.json lists what the owner said when rejecting earlier gates of this run, oldest
+first. Fix every point in the latest note; where a note contradicts the audit, follow the owner.
+A note never licenses a rule without Knowledge Items: if a point cannot be backed, say so in
+unanswered_questions.

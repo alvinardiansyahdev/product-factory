@@ -19,8 +19,13 @@ function Result({ pass }: { pass: boolean | undefined }) {
   );
 }
 
-export function EvalsPage() {
-  const [view, setView] = useState<AgentEvals[]>();
+// "motive" from "pain_points[*].motive": the field the owner is asked about.
+const fieldName = (path: string) => (path.split(".").pop() ?? path).replace(/\[.*\]/, "").replace(/_/g, " ");
+const show = (v: unknown) => (typeof v === "string" ? v : JSON.stringify(v));
+
+export function EvalsPage({ only }: { only?: string }) {
+  const [all, setView] = useState<AgentEvals[]>();
+  const view = only ? all?.filter((a) => a.agent === only) : all;
   const [picked, setPicked] = useState<Picked>();
   const [error, setError] = useState<string>();
   const [message, setMessage] = useState<string>();
@@ -35,7 +40,7 @@ export function EvalsPage() {
   const save = (row: LabelRow, value: unknown, why: string) =>
     post<{ ok: true }>("/api/evals/label", { agent: agent!.agent, case_id: kase!.id, index: row.index, value, why }).then(
       () => {
-        setMessage(`Saved the label for ${row.path}.`);
+        setMessage(`Saved: ${fieldName(row.path)} = ${show(value)}.`);
         setError(undefined);
         void load();
       },
@@ -92,6 +97,10 @@ export function EvalsPage() {
 }
 
 function CasePanel({ agent, kase, onSave }: { agent: AgentEvals; kase: CaseView; onSave: (row: LabelRow, value: unknown, why: string) => Promise<void> }) {
+  const open = kase.expectations.filter((e) => e.op !== "check" && !e.labelled_by);
+  const confirmAll = async () => {
+    for (const row of open) await onSave(row, row.value, row.why);
+  };
   return (
     <section className="panel">
       <header className="panel-head">
@@ -104,17 +113,33 @@ function CasePanel({ agent, kase, onSave }: { agent: AgentEvals; kase: CaseView;
           </p>
         </div>
       </header>
-      <p>{kase.task}</p>
+      {kase.brief ? (
+        <blockquote className="case-brief">
+          {kase.brief.split("\n").map((line, i) => (
+            <p key={i} className={i ? "muted" : undefined}>
+              {line}
+            </p>
+          ))}
+        </blockquote>
+      ) : (
+        <p>{kase.task}</p>
+      )}
+      <div className="tool-actions">
+        <span className="muted small">
+          {kase.expectations.length - open.length} of {kase.expectations.length} labelled by you
+        </span>
+        {open.length > 0 && <button onClick={() => void confirmAll()}>Confirm all suggestions</button>}
+      </div>
       <ol className="expect-list">
-        {kase.expectations.map((row) => (
-          <Expectation key={row.index} row={row} onSave={onSave} />
+        {kase.expectations.map((row, i) => (
+          <Expectation key={row.index} row={row} onSave={onSave} showWhy={i === 0 || row.why !== kase.expectations[i - 1]!.why} />
         ))}
       </ol>
     </section>
   );
 }
 
-function Expectation({ row, onSave }: { row: LabelRow; onSave: (row: LabelRow, value: unknown, why: string) => Promise<void> }) {
+function Expectation({ row, onSave, showWhy }: { row: LabelRow; onSave: (row: LabelRow, value: unknown, why: string) => Promise<void>; showWhy: boolean }) {
   const [text, setText] = useState(json(row.value));
   const [why, setWhy] = useState(row.why);
   const [bad, setBad] = useState<string>();
@@ -127,6 +152,51 @@ function Expectation({ row, onSave }: { row: LabelRow; onSave: (row: LabelRow, v
       return { ok: false as const };
     }
   };
+  if (row.choices) {
+    const picked = (c: unknown) => JSON.stringify(c) === JSON.stringify(row.value);
+    return (
+      <li className="expect">
+        <div className="expect-head">
+          <b>{fieldName(row.path)}</b>
+          {row.failures !== undefined && <Result pass={row.failures.length === 0} />}
+          {row.labelled_by ? <span className="badge s-stable">your label</span> : <span className="badge">suggested</span>}
+        </div>
+        <div className="chips" role="radiogroup" aria-label={fieldName(row.path)}>
+          {row.choices.map((c) => (
+            <button
+              key={show(c)}
+              className="chip choice"
+              role="radio"
+              aria-checked={picked(c)}
+              onClick={() => submit(c, picked(c) ? why : "owner's label")}
+            >
+              {show(c)}
+            </button>
+          ))}
+        </div>
+        {showWhy && <p className="muted small">{row.why}</p>}
+        {row.observed && <p className="small">Agent answered: {row.observed.map(show).join(", ") || "nothing"}</p>}
+      </li>
+    );
+  }
+  // "At most 0 items": the owner only confirms that nothing should come out.
+  if (row.op === "max_items" && row.value === 0) {
+    return (
+      <li className="expect">
+        <div className="expect-head">
+          <b>expected: no {fieldName(row.path)}</b>
+          {row.failures !== undefined && <Result pass={row.failures.length === 0} />}
+          {row.labelled_by ? <span className="badge s-stable">your label</span> : <span className="badge">suggested</span>}
+        </div>
+        <p className="muted small">{row.why}</p>
+        {!row.labelled_by && (
+          <div className="tool-actions">
+            <button onClick={() => submit(0)}>Confirm</button>
+          </div>
+        )}
+      </li>
+    );
+  }
   return (
     <li className="expect">
       <div className="expect-head">

@@ -1,0 +1,14 @@
+{
+  "skill": "buyer-language",
+  "purpose": "M6: forge generation 1 for the Flow A agents.",
+  "used_by": [
+    "marketplace-analyst",
+    "community-analyst",
+    "pain-analyst"
+  ],
+  "request": "How to capture a buyer's problem in their own words and tell real commitment from polite interest: what to quote from community posts, reviews, and comments; which statements show past behaviour, money or time spent, and switching; and which are compliments, hypotheticals, or wishes that do not signal buying.",
+  "existing_material": [],
+  "carry_sources_from": [
+    "owner-additions"
+  ]
+}

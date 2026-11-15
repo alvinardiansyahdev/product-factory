@@ -28,7 +28,14 @@ export const SOURCE_TYPE: Record<SourceKind, SourceType> = {
   pdf_upload: "practitioner_written",
   video: "practitioner_video",
   community_post: "community",
+  screenshot: "community",
 };
+// The owner's own framework (docs/sources/user-framework.md), listed as `owner_material` in a
+// skill request. It is quoted like any Source, but it backs [USER] rules only: it never counts
+// towards the sourcing bar or as research backing for an untagged rule.
+export const OWNER_MATERIAL = "owner material";
+export const isOwnerMaterial = (s: { found_via: readonly string[] }) => s.found_via.includes(OWNER_MATERIAL);
+
 export const REQUIRED_TYPES: readonly SourceType[] = ["research", "practitioner_written", "practitioner_video"];
 
 export type Rule = { id: string; title: string; text: string; evidence: string[]; tags: ("USER" | "HOUSE")[] };

@@ -1,8 +1,9 @@
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { stringify } from "yaml";
 import { loadAgents, skillFromMarkdown, type Skill } from "../core/agents.ts";
-import { latestReport, scoreReport, type EvalReport } from "../core/eval.ts";
+import { latestReport, loadCases, scoreReport, type EvalReport } from "../core/eval.ts";
 import { parseFrontmatter } from "../core/frontmatter.ts";
 import type { CheckFn, ScriptFn } from "../core/registry.ts";
 import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "../schemas/forge.ts";
@@ -10,10 +11,10 @@ import { loadSourceKeys, sourceHttp, type SourceKeys } from "../sources/config.t
 import { fetchTranscript, youtubeId, type Transcript } from "../sources/fulltext.ts";
 import { addTranscript, addWebPage, fetchFullText, gatherYoutube, searchScholarly, type WebKind } from "../sources/gather.ts";
 import type { Http } from "../sources/http.ts";
-import type { Source, SourceText } from "../sources/model.ts";
+import type { Source, SourceText, TextSegment } from "../sources/model.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { checkSourcingBar, renderTrace, type BarReport } from "./lint.ts";
-import { evalFixtureDir, evalFixtureTextDir, findQuote, forgeTextDir, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
+import { evalFixtureDir, evalFixtureTextDir, findQuote, forgeTextDir, isOwnerMaterial, OWNER_MATERIAL, KnowledgeItem, normalize, parseRules, SOURCE_TYPE, textSha } from "./skillpack.ts";
 
 // Flow S scripts. Agents judge and write; these do everything that must be exact: running
 // queries, fetching texts, assigning ids, checking quotes verbatim, rendering, publishing.
@@ -30,11 +31,34 @@ export type ForgeEnv = {
   evalAgent?: (agent: string, skills: Record<string, Skill>) => Promise<EvalReport>;
 };
 
+// One blind pair for the owner: the same case run with the published Skill and with the draft,
+// in an order fixed by a hash of the forge work dir, so the page never reveals it.
+export type ComparePair = { agent: string; case_id: string; brief: string; a: unknown[]; b: unknown[] };
+export type ComparePick = "A" | "B" | "tie";
+
 export type DraftEval = {
   eval_verdict: string;
   worse: boolean;
   agents: { agent: string; passed: number; total: number; published: { passed: number; total: number } | null; failures: string[] }[];
+  compare?: ComparePair[];
 };
+
+// Which side holds the draft: fixed per work dir and case, so a rerun shows the same order.
+const draftSide = (work: string, agent: string, caseId: string): "A" | "B" => (createHash("sha256").update(`${work}|${agent}|${caseId}`).digest()[0]! % 2 ? "A" : "B");
+
+// The owner's picks against the hidden key: how often the draft won, lost, or tied.
+export function compareTally(work: string, pairs: ComparePair[], picks: Record<string, ComparePick | undefined>) {
+  const missing = pairs.filter((p) => !picks[`${p.agent}/${p.case_id}`]).map((p) => `${p.agent}/${p.case_id}`);
+  let wins = 0;
+  let losses = 0;
+  for (const p of pairs) {
+    const pick = picks[`${p.agent}/${p.case_id}`];
+    if (!pick || pick === "tie") continue;
+    if (pick === draftSide(work, p.agent, p.case_id)) wins++;
+    else losses++;
+  }
+  return { missing, wins, losses, ties: pairs.length - missing.length - wins - losses };
+}
 
 const PER_QUERY = { scholarly: 8, youtube: 4 } as const;
 
@@ -54,7 +78,39 @@ function packView(reg: SourceRegistry) {
   return { pack, texts };
 }
 
-const err = (e: unknown) => (e as Error).message.split("\n")[0]!.slice(0, 200);
+// Owner material is listed in a skill request as "path/in/repo.md#Heading start", e.g.
+// "docs/sources/user-framework.md#U5": the section under the `## ` heading that starts that way.
+export function readOwnerMaterial(root: string, entry: string): { title: string; file: string; segments: TextSegment[] } {
+  const [path, start] = entry.split("#") as [string, string | undefined];
+  const lines = readFileSync(join(root, path), "utf8").split("\n");
+  let from = 0;
+  let to = lines.length;
+  let title = path;
+  if (start) {
+    from = lines.findIndex((l) => l.startsWith(`## ${start}`));
+    if (from < 0) throw new Error(`owner material ${entry}: no "## ${start}" heading in ${path}`);
+    title = lines[from]!.slice(3).trim();
+    const next = lines.findIndex((l, i) => i > from && l.startsWith("## "));
+    if (next > 0) to = next;
+    from++;
+  }
+  const paragraphs = lines.slice(from, to).map((l) => l.replace(/^>\s?/, "")).join("\n").split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim()).filter(Boolean);
+  if (!paragraphs.length) throw new Error(`owner material ${entry} is empty`);
+  return { title: `Owner framework: ${title}`, file: entry, segments: paragraphs.map((text, i) => ({ locator: `¶${i + 1}`, text })) };
+}
+// Idempotent: the same entry keeps its Source id, and its text is re-read from the repo, so an
+// owner clarification added after gather reaches the next extraction.
+function registerOwnerMaterial(root: string, reg: SourceRegistry, request: unknown) {
+  for (const entry of ownerEntries(request)) {
+    const m = readOwnerMaterial(root, entry);
+    const r = reg.add({ kind: "pdf_upload", title: m.title, ids: { file: m.file }, authors: ["Product Factory owner"], signals: {}, found_via: OWNER_MATERIAL });
+    reg.setTier(r.id, { tier: "T4", reason: "The owner's framework. Backs [USER] rules only.", by: "owner" });
+    reg.saveText({ source_id: r.id, origin: m.file, segments: m.segments });
+  }
+}
+const ownerEntries = (request: unknown) => ((request ?? {}) as { owner_material?: string[] }).owner_material ?? [];
+
+const err = (e: unknown) => (e instanceof Error ? e.message : String(e)).split("\n")[0]!.slice(0, 200);
 
 export function renderSkillMarkdown(skill: string, draft: SkillDraft, sourceDirections: string): string {
   const rules = draft.rules.flatMap((r) => [`### ${r.id}. ${r.title}`, r.text.trim(), `Evidence: ${[...r.evidence, ...r.tags.map((t) => `[${t}]`)].join(", ")}`, ""]);
@@ -108,6 +164,16 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
   const now = env.now ?? (() => new Date());
 
   return {
+    // The owner's material as files for the skill-architect, so the scope covers the owner's terms.
+    forgeOwnerMaterial: (inputs) => ({
+      texts: Object.fromEntries(
+        ownerEntries(inputs["skill-request.json"]).map((entry, i) => {
+          const m = readOwnerMaterial(env.root, entry);
+          return [`owner-${i + 1}.md`, [`# ${m.title}`, "", `From: ${m.file}`, "", ...m.segments.map((x) => `[${x.locator}] ${x.text}\n`)].join("\n")];
+        }),
+      ),
+    }),
+
     // Runs the scout's queries, adds the pages it located, and fetches every text it can.
     forgeGather: async (inputs) => {
       const scope = SkillScope.parse(inputs["skill-scope.json"]);
@@ -149,11 +215,12 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       let carried = 0;
       for (const name of request.carry_sources_from ?? []) {
         const dir = join(env.workspace, "forge-runs", scope.skill, name);
-        if (!existsSync(join(dir, "source-pack.json"))) {
-          errors.push(`carry ${name}: no forge run with that name for ${scope.skill}`);
+        // A forge run keeps source-pack.json; a pack built with `pf sources --into` keeps sources.json.
+        const old = existsSync(join(dir, "source-pack.json")) ? registryAt(dir) : existsSync(join(dir, "sources.json")) ? new SourceRegistry(dir) : undefined;
+        if (!old) {
+          errors.push(`carry ${name}: no forge run or Source pack with that name for ${scope.skill}`);
           continue;
         }
-        const old = registryAt(dir);
         for (const s of old.list()) {
           const t = old.text(s.id);
           if (s.excluded_reason || !t) continue;
@@ -163,6 +230,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
           carried++;
         }
       }
+      registerOwnerMaterial(env.root, reg, inputs["skill-request.json"]);
       reg.save();
       for (const s of reg.list()) {
         if (s.excluded_reason || reg.text(s.id)) continue;
@@ -185,13 +253,15 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       const vetted = VettedSourcePack.parse(inputs["vetted-source-pack.json"]);
       const reg = registryAt(work);
       for (const d of vetted.decisions) {
-        if (!reg.get(d.source_id)) continue;
+        const s = reg.get(d.source_id);
+        if (!s || isOwnerMaterial(s)) continue;
         reg.setTier(d.source_id, { tier: d.tier, reason: d.reason, by: "vetter" });
         if (d.decision === "exclude") reg.exclude(d.source_id, d.reason);
       }
+      registerOwnerMaterial(env.root, reg, inputs["skill-request.json"]);
       reg.save();
       const view = packView(reg);
-      const counted = view.pack.filter((s) => s.tier.tier !== "T5");
+      const counted = view.pack.filter((s) => s.tier.tier !== "T5" && !isOwnerMaterial(s));
       const coverage = { research: 0, practitioner_written: 0, practitioner_video: 0 } as Record<string, number>;
       for (const s of counted) coverage[SOURCE_TYPE[s.kind]] = (coverage[SOURCE_TYPE[s.kind]] ?? 0) + 1;
       const shortfall = [
@@ -239,6 +309,11 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
         const item = KnowledgeItem.parse({ id: `K${String(items.length + 1).padStart(3, "0")}`, source_id: k.source_id, locator: hit.locator, quote: hit.quote, point: k.point, stance: k.stance, text_sha: textSha(t.segments) });
         items.push({ ...item, question_ids: k.question_ids });
       }
+      // [USER] rules must cite the owner's own words, so a pass that skipped the owner's material
+      // cannot produce a publishable Skill. Stop here instead of after drafting and auditing.
+      const unread = reg.list().filter((s) => isOwnerMaterial(s) && !s.excluded_reason && !items.some((k) => k.source_id === s.id));
+      if (unread.length)
+        throw new Error(`no Knowledge Item survived from the owner's material (${unread.map((s) => s.id).join(", ")}); rerun extract`);
       writeFileSync(join(work, "knowledge.json"), `${JSON.stringify(items.map(({ question_ids: _q, ...k }) => k), null, 2)}\n`);
       return { work_dir: work, items, dropped, unanswered_questions: out.unanswered_questions };
     },
@@ -267,15 +342,36 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       if (!env.evalAgent || !users.length) return { eval_verdict: "NOT RUN: no agent with eval cases uses this Skill", worse: false, agents: [] };
       const draft = skillFromMarkdown(rendered.markdown, rendered.work_dir);
       const agents: DraftEval["agents"] = [];
-      for (const a of users) {
-        const name = a.contract.name;
-        const report = await env.evalAgent(name, { [rendered.skill]: draft });
+      const compare: ComparePair[] = [];
+      const finished = (name: string, report: EvalReport) => {
         const failures = report.runs.flatMap((r) => r.failures.map((f) => `${r.case_id}: ${f}`));
         const broken = failures.find((f) => f.includes("agent call failed"));
         if (broken) throw new Error(`eval of ${name} did not finish; ${broken}`);
+        return failures;
+      };
+      for (const a of users) {
+        const name = a.contract.name;
+        const report = await env.evalAgent(name, { [rendered.skill]: draft });
+        const failures = finished(name, report);
         writeFileSync(join(rendered.work_dir, `eval-${name}.json`), `${JSON.stringify(report, null, 2)}\n`);
         const base = latestReport(env.root, a);
         agents.push({ agent: name, ...scoreReport(report), published: base ? scoreReport(base) : null, failures: failures.slice(0, 30) });
+        const cases = loadCases(env.root, name).filter((c) => c.compare);
+        if (!cases.length) continue;
+        // Free-text output: the same cases with the published Skill, shown to the owner blind.
+        const published = await env.evalAgent(name, {});
+        finished(name, published);
+        writeFileSync(join(rendered.work_dir, `eval-${name}-published.json`), `${JSON.stringify(published, null, 2)}\n`);
+        for (const c of cases) {
+          const d = report.runs.find((r) => r.case_id === c.id)?.shown ?? [];
+          const p = published.runs.find((r) => r.case_id === c.id)?.shown ?? [];
+          const draftIsA = draftSide(rendered.work_dir, name, c.id) === "A";
+          compare.push({ agent: name, case_id: c.id, brief: c.brief ?? c.task, a: draftIsA ? d : p, b: draftIsA ? p : d });
+        }
+      }
+      if (compare.length) {
+        const line = agents.map((a) => `${a.agent} ${a.passed}/${a.total}`).join("; ");
+        return { eval_verdict: `OWNER COMPARE: pick A, B or tie for ${compare.length} blind pairs (checks: ${line})`, worse: false, agents, compare };
       }
       const rate = (s: { passed: number; total: number }) => (s.total ? s.passed / s.total : 0);
       const worse = agents.some((a) => a.published && rate(a) < rate(a.published));
@@ -297,8 +393,16 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
     // After owner approval: replaces the Skill in skills/<skill>/ and its stored texts.
     forgePublish: (inputs) => {
       const work = String(inputs["work.json"]);
-      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string }; evals?: DraftEval };
+      const review = inputs["review.json"] as { skill: string; markdown: string; audit: { verdict: string }; evals?: DraftEval; compare_picks?: Record<string, ComparePick> };
       const decision = inputs["decision.json"] as { note?: string | null } | undefined;
+      let compared = "";
+      if (review.evals?.compare?.length) {
+        const t = compareTally(work, review.evals.compare, review.compare_picks ?? {});
+        if (t.missing.length) throw new Error(`not published; pick A, B or tie for every pair first (missing: ${t.missing.join(", ")})`);
+        compared = `draft won ${t.wins}, lost ${t.losses}, tied ${t.ties}`;
+        if (t.losses > t.wins && !decision?.note?.trim())
+          throw new Error(`not published; in your blind comparison the ${compared}. Reject the gate, or approve with a note saying why you accept it`);
+      }
       if (review.audit.verdict === "reject" && !decision?.note?.trim())
         throw new Error("not published; the auditor rejected this draft. Reject the gate, or approve with a note saying why you accept it");
       if (review.evals?.worse && !decision?.note?.trim())
@@ -322,7 +426,7 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       mkdirSync(join(texts, ".."), { recursive: true });
       cpSync(join(work, "text"), texts, { recursive: true });
       rmSync(join(work, "text"), { recursive: true, force: true });
-      return { published: dir, rules: bar.rules, cited_sources: bar.cited_sources, audit_verdict: review.audit.verdict };
+      return { published: dir, rules: bar.rules, cited_sources: bar.cited_sources, audit_verdict: review.audit.verdict, ...(compared ? { blind_compare: compared } : {}) };
     },
   };
 }

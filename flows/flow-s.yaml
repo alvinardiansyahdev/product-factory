@@ -1,12 +1,19 @@
 name: flow-s
 description: Skill Forge. Scopes a Skill, finds and vets Sources, extracts verbatim Knowledge Items, drafts and audits the Skill, and publishes it after owner review.
 steps:
+  - id: owner-material
+    kind: script
+    script: forgeOwnerMaterial
+    inputs:
+      skill-request.json: run.input
+
   - id: scope
     kind: agent
     agent: skill-architect
-    task: Scope the Skill described in skill-request.json.
+    task: Scope the Skill described in skill-request.json. Files in owner-material/, if any, are the owner's own framework for this Skill.
     inputs:
       skill-request.json: run.input
+      owner-material/: steps.owner-material.output.texts
 
   - id: approve-scope
     kind: gate
@@ -41,6 +48,7 @@ steps:
     kind: script
     script: forgeApplyVetting
     inputs:
+      skill-request.json: run.input
       work.json: steps.gather.output.work_dir
       vetted-source-pack.json: steps.vet.output
 
@@ -52,7 +60,7 @@ steps:
   - id: extract
     kind: agent
     agent: knowledge-extractor
-    task: Extract Knowledge Items for the Skill Scope from the Sources in source-pack.json. Texts are in source-texts/.
+    task: Extract Knowledge Items for the Skill Scope from the Sources in source-pack.json. Texts are in source-texts/. Read the owner's material (found_via "owner material") first, and extract every owner rule the scope needs from it; [USER] rules can cite only those items.
     inputs:
       skill-scope.json: steps.approve-scope.output.approved
       source-pack.json: steps.apply-vetting.output.pack
@@ -74,6 +82,7 @@ steps:
       skill-scope.json: steps.approve-scope.output.approved
       knowledge-items.json: steps.verify-quotes.output.items
       source-pack.json: steps.apply-vetting.output.pack
+      owner-notes.json: run.owner_notes
     checks: [draftRuleBacking]
 
   - id: render
@@ -98,13 +107,14 @@ steps:
   - id: revise
     kind: agent
     agent: skill-smith
-    task: Revise the Skill draft in skill-draft.json to fix what the audit in skill-audit.json found, using only the Knowledge Items in knowledge-items.json.
+    task: Revise the Skill draft in skill-draft.json to fix what the audit in skill-audit.json and the owner's notes in owner-notes.json found, using only the Knowledge Items in knowledge-items.json.
     inputs:
       skill-scope.json: steps.approve-scope.output.approved
       knowledge-items.json: steps.verify-quotes.output.items
       source-pack.json: steps.apply-vetting.output.pack
       skill-draft.json: steps.draft.output
       skill-audit.json: steps.audit.output
+      owner-notes.json: run.owner_notes
     checks: [draftRuleBacking]
 
   - id: render-revised

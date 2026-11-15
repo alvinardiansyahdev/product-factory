@@ -6,9 +6,10 @@ import { pdfToSegments, parseVtt, youtubeId } from "./fulltext.ts";
 import { addPdfUpload, addTranscript, addTrendsCsv, enrichPubmedTypes, gatherYoutube, searchScholarly } from "./gather.ts";
 import { createHttp, redact, type Http } from "./http.ts";
 import type { SourceCandidate } from "./model.ts";
-import { fromCrossref, fromEuropePmc, fromOpenAlex, fromPubmed, fromS2, unpaywall } from "./scholarly.ts";
+import { fromCrossref, fromEuropePmc, fromOpenAlex, fromPubmed, fromS2, openAlexQuery, unpaywall } from "./scholarly.ts";
 import { SourceRegistry } from "./store.ts";
 import { classifyTier, tierFromPubmedTypes } from "./tiering.ts";
+import { hnToPage, htmlToPage } from "./web.ts";
 import { parseTrendsCsv, summarizeTimeline } from "./trends.ts";
 
 const FIX = new URL("./fixtures/", import.meta.url).pathname;
@@ -46,6 +47,12 @@ beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), "pf-sources-"));
 });
 afterEach(() => rmSync(dir, { recursive: true, force: true }));
+
+describe("OpenAlex queries", () => {
+  it("drops wildcards, which OpenAlex's stemmed search refuses", () => {
+    expect(openAlexQuery('("niche demand" OR "e-book*") AND tailor*')).toBe('("niche demand" OR "e-book") AND tailor');
+  });
+});
 
 describe("adapters parse the real responses", () => {
   it("OpenAlex", () => {
@@ -158,6 +165,27 @@ describe("http client", () => {
     expect(seen.at(-1)!.headers["x-api-key"]).toBeUndefined();
     const cached = readFileSync(join(dir, "cache", (await import("node:fs")).readdirSync(join(dir, "cache"))[0]!), "utf8");
     expect(cached).not.toContain("SECRET");
+  });
+
+  it("adds host-only query parameters at send time and keeps them out of the cache", async () => {
+    const seen: string[] = [];
+    const fetchImpl = (async (url: string) => (seen.push(url), new Response('{"ok":true}', { status: 200 }))) as unknown as typeof fetch;
+    const http = createHttp({ userAgent: "t", fetchImpl, sleep: async () => {}, cacheDir: join(dir, "cache-p"), hostParams: { "api.openalex.org": { api_key: "OAKEY" } } });
+    await http.get("https://api.openalex.org/works?search=x");
+    await http.get("https://example.org/page");
+    expect(seen).toEqual(["https://api.openalex.org/works?search=x&api_key=OAKEY", "https://example.org/page"]);
+    const fs = await import("node:fs");
+    for (const f of fs.readdirSync(join(dir, "cache-p"))) expect(readFileSync(join(dir, "cache-p", f), "utf8")).not.toContain("OAKEY");
+  });
+
+  it("does not wait out a Retry-After longer than two minutes", async () => {
+    let n = 0;
+    const fetchImpl = (async () => (n++, new Response("later", { status: 429, headers: { "retry-after": "3600" } }))) as unknown as typeof fetch;
+    const sleeps: number[] = [];
+    const http = createHttp({ userAgent: "t", fetchImpl, sleep: async (ms) => void sleeps.push(ms) });
+    expect((await http.get("https://example.org/x")).status).toBe(429);
+    expect(n).toBe(1);
+    expect(sleeps).toEqual([]);
   });
 
   it("gives up on a hung server after the timeout instead of waiting forever", async () => {
@@ -301,6 +329,12 @@ describe("full text", () => {
     expect((await addPdfUpload(reg, join(FIX, "two-pages.pdf"), {})).id).toBe("S001");
   });
 
+  it("an uploaded research paper keeps its kind and DOI", async () => {
+    const reg = new SourceRegistry(dir);
+    await addPdfUpload(reg, join(FIX, "two-pages.pdf"), { kind: "paper", title: "Long tail", doi: "10.1287/mnsc.1110.1371", year: 2011, authors: ["Brynjolfsson"] });
+    expect(reg.get("S001")).toMatchObject({ kind: "paper", year: 2011, authors: ["Brynjolfsson"], ids: { doi: "10.1287/mnsc.1110.1371" } });
+  });
+
   it("automatic captions: rolling repeats removed, timestamps kept", () => {
     const segs = parseVtt(fixture("auto-captions.vtt"));
     expect(segs[0]!.locator).toBe("00:12");
@@ -368,5 +402,27 @@ describe("Google Trends CSV", () => {
     expect(reg.get(r.id)!.kind).toBe("dataset");
     expect(reg.text(r.id)!.segments.find((s) => s.locator === "2021-12-05")!.text).toBe("freelance=100, upwork=40");
     expect(() => parseTrendsCsv("a,b\n1,2\n")).toThrow(/not a Google Trends export/);
+  });
+});
+
+describe("web pages", () => {
+  it("reads every comment of a Hacker News thread, one segment per paragraph", () => {
+    const page = hnToPage({ id: 1, author: "op", title: "Ask HN: Late invoices?", text: null, created_at: "2026-01-01T00:00:00Z", children: [
+      { id: 2, author: "a", title: null, text: "Switched to 50% upfront.<p>Lost a couple of prospects &amp; it&#x27;s fine.", created_at: "", children: [{ id: 3, author: "b", title: null, text: "Same here.", created_at: "", children: [] }] },
+    ] });
+    expect(page.segments).toEqual([
+      { locator: "story 1 title", text: "Ask HN: Late invoices?" },
+      { locator: "comment 2 by a ¶1", text: "Switched to 50% upfront." },
+      { locator: "comment 2 by a ¶2", text: "Lost a couple of prospects & it's fine." },
+      { locator: "comment 3 by b ¶1", text: "Same here." },
+    ]);
+  });
+
+  it("reads an article that a script-rendered page keeps only inside <noscript>", () => {
+    const para = "Discover recommends your products to prospective customers beyond your existing audience. ".repeat(4);
+    const html = `<html><head><title>Help</title></head><body><noscript><article><h1>Discover</h1><h3>Eligibility</h3><p>${para}</p><p>${para}</p></article></noscript><div id="app"></div></body></html>`;
+    const page = htmlToPage(html, "https://example.com/help");
+    expect(page.segments.length).toBeGreaterThanOrEqual(2);
+    expect(page.segments[0]?.text).toContain("prospective customers");
   });
 });

@@ -55,7 +55,8 @@ Output: weaknesses.
 
 ### S6. Check house rules
 For each `[HOUSE]` or `[USER]` rule, confirm it is a Product Factory convention or owner decision,
-not an unbacked claim about the world.
+not an unbacked claim about the world. A `[USER]` rule that cites items from a Source whose
+`found_via` is `owner material` must say what those quotes say, no more.
 Uses: skill-auditing R10
 Output: per-rule `house` or `unsupported`.
 

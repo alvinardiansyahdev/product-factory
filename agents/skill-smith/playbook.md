@@ -19,6 +19,7 @@ counter-examples. A script renders SKILL.md and runs `pf forge lint`.
 ## Input checklist
 
 - `skill-scope.json`, `knowledge-items.json`, `source-pack.json`. Missing: return `blocked`.
+- `owner-notes.json`, when given: the owner's notes from rejected gates. Empty means none.
 
 ## Procedure
 
@@ -37,7 +38,10 @@ Output: per-group judgement.
 ### S3. Write each rule
 One rule per practice a practitioner applies. Title states the practice; body says how. Wording
 no stronger than its weakest needed item. Cite the item ids. A rule backed by only one Source is
-merged, dropped, or tagged `[HOUSE]` with the reason in its text.
+merged, dropped, or tagged `[HOUSE]` with the reason in its text. A Source whose
+`found_via` is `owner material` is the owner's own framework: a rule that rests on its items
+carries `[USER]`, cites those items, and keeps the owner's meaning and terms. Where research
+Sources disagree with the owner's framework, follow the owner and record it in S6.
 Uses: skill-writing R1, R6; counter-evidence R11
 Output: `rules`.
 

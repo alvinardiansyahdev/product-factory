@@ -8,6 +8,8 @@ import { runEval } from "./src/core/eval.ts";
 import { forgeEvalChecks, forgeInputResolver } from "./src/forge/evals.ts";
 import { forgeChecks, forgeScripts } from "./src/forge/flow-s.ts";
 import { OUTPUT_SCHEMAS } from "./src/schemas/registry.ts";
+import { researchScripts } from "./src/research/flow-a.ts";
+import { scoringScripts } from "./src/scoring/topic.ts";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 const workspace = process.env.PF_WORKSPACE ?? join(root, "workspace");
@@ -21,6 +23,8 @@ export const registry: Registry = {
       evalAgent: (agent, skills) =>
         runEval(agent, { root, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(root, workspace), checks: forgeEvalChecks }, { skills }),
     }),
+    ...researchScripts({ workspace }),
+    ...scoringScripts,
   },
   checks: { ...forgeChecks },
 };

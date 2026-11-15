@@ -1,0 +1,211 @@
+{
+  "agent": "topic-scorer",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-15T03:43:11.345Z",
+  "hashes": {
+    "agents/topic-scorer/agent.md": "f4f2025b9a8b",
+    "agents/topic-scorer/playbook.md": "5b90b354f959",
+    "skills/scoring-rubric/SKILL.md": "639525e88e97",
+    "skills/pain-framework/SKILL.md": "566c7dfcceb2",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "freelancers-six-topics",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "result_keys": [
+        "scores"
+      ],
+      "observed": [
+        [],
+        []
+      ],
+      "spread_values": [
+        4,
+        3,
+        2,
+        2,
+        4,
+        2,
+        4,
+        3,
+        2,
+        1,
+        3,
+        2,
+        3,
+        3,
+        3,
+        1,
+        4,
+        2,
+        4,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case_id": "freelancers-six-topics",
+      "repeat": 2,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "result_keys": [
+        "scores"
+      ],
+      "observed": [
+        [],
+        []
+      ],
+      "spread_values": [
+        4,
+        3,
+        3,
+        2,
+        4,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        4,
+        1,
+        4,
+        2,
+        4,
+        2,
+        3,
+        2,
+        3,
+        2,
+        2,
+        1,
+        2,
+        2,
+        4,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case_id": "freelancers-six-topics",
+      "repeat": 3,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "result_keys": [
+        "scores"
+      ],
+      "observed": [
+        [],
+        []
+      ],
+      "spread_values": [
+        4,
+        3,
+        2,
+        2,
+        4,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        1,
+        4,
+        2,
+        4,
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        4,
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "freelancers-six-topics": true
+  },
+  "spread": {
+    "freelancers-six-topics": {
+      "widest": 1,
+      "over": []
+    }
+  }
+}

@@ -3,6 +3,8 @@ import type { Activity, RunView, StepDetail, StepNode } from "../../src/server/a
 import { ago, api, go, post, useSnapshot } from "./api.ts";
 import { FlowCanvas } from "./FlowCanvas.tsx";
 import { GateCard } from "./GateCard.tsx";
+import { TopicGate } from "./TopicGate.tsx";
+import type { Shortlist } from "../../src/scoring/topic.ts";
 import { DocumentView, duration, Icon, JsonView, StateBadge } from "./ui.tsx";
 
 const flatten = (nodes: StepNode[]): StepNode[] => nodes.flatMap((n) => [n, ...(n.iterations ?? []).flatMap((i) => flatten(i.steps))]);
@@ -40,6 +42,7 @@ function OpenGate({ runId, node }: { runId: string; node: StepNode }) {
     api<StepDetail>(`/api/runs/${runId}/step?path=${encodeURIComponent(node.path)}`).then(setDetail);
   }, [runId, node.path, node.updated_at]);
   if (!detail?.gate) return <div className="gate loading">Loading the decision…</div>;
+  if (detail.gate.view === "topic-shortlist") return <TopicGate key={node.updated_at} runId={runId} path={node.path} prompt={detail.gate.prompt} shortlist={detail.gate.show as Shortlist} />;
   return <GateCard key={node.updated_at} runId={runId} path={node.path} prompt={detail.gate.prompt} show={detail.gate.show} />;
 }
 
@@ -117,7 +120,7 @@ function StepPanel({ runId, node, driven }: { runId: string; node: StepNode; dri
   const took = node.started_at && node.updated_at && node.state === "done" ? duration(Date.parse(node.updated_at) - Date.parse(node.started_at)) : undefined;
 
   return (
-    <section className="panel" aria-label={`Step ${node.path}`}>
+    <section className="panel step-panel" aria-label={`Step ${node.path}`}>
       <header className="panel-head">
         <div>
           <h2>{node.path.replaceAll("/", " › ")}</h2>

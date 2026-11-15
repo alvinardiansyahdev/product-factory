@@ -4,7 +4,7 @@ export const TIERS = ["T1", "T2", "T3", "T4", "T5"] as const;
 export const Tier = z.enum(TIERS);
 export type Tier = z.infer<typeof Tier>;
 
-export const SourceKind = z.enum(["paper", "guideline", "book", "video", "web_page", "community_post", "pdf_upload", "dataset"]);
+export const SourceKind = z.enum(["paper", "guideline", "book", "video", "web_page", "community_post", "pdf_upload", "dataset", "screenshot"]);
 export type SourceKind = z.infer<typeof SourceKind>;
 
 // Identifiers used to recognise the same Source found by different adapters.

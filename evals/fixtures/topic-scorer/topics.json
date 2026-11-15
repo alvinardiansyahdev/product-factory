@@ -1,0 +1,385 @@
+[
+ {
+  "title": "Getting paid when a client goes silent on an overdue invoice",
+  "audience": "freelance developers whose client ignores emails and calls about an unpaid invoice",
+  "pillar": "Wealth",
+  "motive": "pain",
+  "ymyl": null,
+  "pain_point_ids": [
+   "PP001"
+  ],
+  "id": "CT01",
+  "source_ids": [
+   "S001",
+   "S002",
+   "S015"
+  ],
+  "research_query": "late payment freelancers client non-payment invoice self-employed software developers",
+  "probe": [
+   {
+    "id": "S040",
+    "title": "High-skilled freelance platforms: The impact of trust building mechanisms on attracting top freelance software professionals",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2018,
+    "abstract": null
+   },
+   {
+    "id": "S041",
+    "title": "The Role of Freelancers in the 21st Century British Economy",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2012,
+    "abstract": null
+   },
+   {
+    "id": "S042",
+    "title": "Understanding the careers of freelancers on digital labor platforms: The case of IT work",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1111/isj.12509",
+    "year": 2024,
+    "abstract": "Abstract Online freelancing, an alternative form of work where independent workers offer services on digital labor platforms, gains increasing importance in IS research. While the general understanding of this form of work is growing, research lacks understanding careers on digital labor platforms. However, these differ from careers in offline labor markets due to volatility, global matching and platform mediation, the digital and temporary nature of work, and algorithmic management as particular platform working conditions. Therefore, to understand how working conditions on digital labor platforms influence the dynamic career paths of freelancers, we conduct an exploratory analysis using 35…"
+   },
+   {
+    "id": "S043",
+    "title": "“Those things are written by lawyers, and programmers are reading that.” Mapping the Communication Gap Between Software Developers and Privacy Experts",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.56553/popets-2024-0010",
+    "year": 2023,
+    "abstract": "To ensure data-privacy compliance, it is common for companies to consult privacy experts for the identification and communication of privacy requirements to software developers. However, developers often fail to fulfill those requirements resulting in companies regularly being fined for violations due to non-compliance with privacy data regulations. To investigate why software developers struggle with the implementation of privacy requirements and explore their communication modality, we conducted a qualitative semi-structured interview study with 30 participants involving 10 software developers, 10 privacy experts, and 10 team coordinators with an average experience of nine years in the pri…"
+   },
+   {
+    "id": "S044",
+    "title": "AI-Assisted Financial Document Processing for Self-Employed",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2026,
+    "abstract": "Self-employed workers on platform jobs in Finland such as Wolt couriers, Uber taxi drivers and Bolt taxi drivers must manage earnings statements, fuel receipts, parking fees, repair bills and other financial documents for taxation purposes. Many workers pay third-party accountants to handle this paperwork. This thesis is practice-based and motivated by the author’s personal experience working for Wolt in Finland. The thesis presents a local-first financial-document automation prototype that operates entirely on a consumer-grade Windows computer without recurring subscription costs or cloud-based data processing. The system uses n8n workflow automation, Tesseract OCR, JavaScript-based extract…"
+   }
+  ]
+ },
+ {
+  "title": "A simple follow-up system for overdue invoices",
+  "audience": "solo freelancers chasing overdue invoices by hand with no system",
+  "pillar": "Wealth",
+  "motive": "pain",
+  "ymyl": null,
+  "pain_point_ids": [
+   "PP002"
+  ],
+  "id": "CT05",
+  "source_ids": [
+   "S001",
+   "S013",
+   "S003"
+  ],
+  "research_query": "accounts receivable management small business late payment collection practices sole traders",
+  "probe": [
+   {
+    "id": "S055",
+    "title": "Management of Account Receivable and Payable for Improved Financial Performance of Small Scale Industries in Imo State, Nigeria",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.47772/ijriss.2022.6408",
+    "year": 2022,
+    "abstract": "The study was conducted to determine management of account receivable and payable for improved financial performance of small enterprises in Imo state. The study used a survey research design, with 1390 participants, including 70 Accounting lecturers, 1,300 small scale enterprises operators and 20 professional accountants. The study used a multistage sampling procedure to draw a sample size of 396 participants. To answer the research questions, the collected data were analyzed using mean and standard deviation while the ANOVA statistic was used to test the two null hypotheses at the 0.05 level of significance. In particular, the research identified effective ways for managing account payable…"
+   },
+   {
+    "id": "S056",
+    "title": "The impact of online accounting software as a credit management tool on small business cash flow",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.25401/cardiffmet.21070201",
+    "year": 2018,
+    "abstract": "Late payments occur frequently amongst businesses, and poor credit management processes are part of the fundamental causes of late payment. However, small businesses lack sufficient debt collection procedures as they operate without a credit control department. As such, they tend to experience eccentrically late payments and defaults by debtors. This is a major concern for small business growth. Online Accounting Software is the latest development in management accounting and information systems, however, the leading vendors of this software claim that it can manage credit sales for small businesses and can help to improve their cash flow position. In addition, the software is distributed in…"
+   },
+   {
+    "id": "S057",
+    "title": "Management Accounting Systems for Small Business's Competitive Advantage",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2020,
+    "abstract": "AbstractSmall businesses providing ancillary services to the motion picture industry fail at alarming rates due to leadership's lack of strategies for service diversification and business expansion. Grounded in the contingency theory of management accounting, the purpose of this qualitative multiple case study was to explore management accounting systems (MAS) strategies leaders of ancillary service providers use for business diversification. The data collection included face-to-face semistructured interviews with 10 small business owners who successfully used MAS strategies for business diversification in California. The data analysis entailed using keyword frequency comparisons and coding …"
+   },
+   {
+    "id": "S058",
+    "title": "Accounting management decision tool in business",
+    "kind": "paper",
+    "tier": "T4",
+    "url": "https://doi.org/10.5281/zenodo.6518040",
+    "year": 2022,
+    "abstract": "The book is addressed to those who want to open a business in Romania, to become entrepreneurs or managers and to accumulate necessary accounting information on starting and managing a business. Accounting is the \"ace up the sleeve\" of any manager because, with the information provided, one can know the past, present and predict the future of a company. This paper presents the theoretical elements of the concepts used in accounting necessary for any manager. The book is intended for those interested in this field whose training can be completed with the ABC of accounting."
+   },
+   {
+    "id": "S059",
+    "title": "Impact of making tax digital on small businesses",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.5897/jat2021.0503",
+    "year": 2021,
+    "abstract": "Making Tax Digital (MTD), an initiative announced in 2015 by MP George Osborne in his autumn statement, brings with it the most impactful change to the UK tax administration for a generation. The Making Tax Digital vision aims to revolutionise the way businesses, landlords, individuals, and tax accountants interact with Her Majesty’s Revenue and Customs (HMRC). Making Tax Digital is intended to aid the government’s tax simplification agenda, which commits to making the UK tax system fully digitalised. Given this background, this research aims to examine the impact of making tax digital. This research has used a combination of primary quantitative and qualitative data that is triangulated acr…"
+   }
+  ]
+ },
+ {
+  "title": "Budgeting through feast-or-famine months",
+  "audience": "freelance developers who get two months of nothing, then several offers at once",
+  "pillar": "Wealth",
+  "motive": "pain",
+  "ymyl": null,
+  "pain_point_ids": [
+   "PP005"
+  ],
+  "id": "CT14",
+  "source_ids": [
+   "S005",
+   "S004",
+   "S023",
+   "S006"
+  ],
+  "research_query": "income volatility budgeting self-employed financial management irregular earnings",
+  "probe": [
+   {
+    "id": "S082",
+    "title": "What Do We Know About Income and Earnings Volatility?",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1111/roiw.70013",
+    "year": 2025,
+    "abstract": "ABSTRACT We first review research about income and earnings volatility and second provide new UK evidence about the latter using high‐quality administrative record data. The USA stands out as a high‐volatility country relative to the UK and other high‐income countries, but volatility levels have remained constant in these countries recently. Almost all research has considered volatility from an annual perspective whereas we provide new evidence about month‐to‐month earnings volatility. There is a distinct within‐year seasonal pattern to volatility, and volatility is highest for the top and bottom tenths of earners. High earnings volatility among top earners and its seasonality reflect pay bo…"
+   },
+   {
+    "id": "S083",
+    "title": "Income predictability and budgeting",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1111/joca.12568",
+    "year": 2024,
+    "abstract": "Abstract Unpredictable income poses a significant threat to economic stability for many U.S. households. While budgeting may help to mitigate some of the negative effects of unpredictable income, the process of budgeting can also be more challenging under such circumstances. This paper presents new descriptive evidence on the relationship between income predictability, financial wellbeing, and budgeting behavior using data from a nationally‐representative survey of nearly 4000 U.S. adults. We document a strong negative relationship between income unpredictability and financial wellbeing. However, the strength of this negative relationship is substantially attenuated for those who budget. Thi…"
+   },
+   {
+    "id": "S084",
+    "title": "Navigating then Adoption Intention of Volatile Income Group Consumers for the Adaptive AI Driven Budgeting System",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.22214/ijraset.2025.71118",
+    "year": 2025,
+    "abstract": null
+   },
+   {
+    "id": "S085",
+    "title": "Developing personalized finance tools for income management, savings optimization, and budgeting",
+    "kind": "paper",
+    "tier": "T4",
+    "url": "https://doi.org/10.70593/978-93-49910-98-0_7",
+    "year": 2025,
+    "abstract": "In today's world, finance is an essential aspect of daily life. The flow of money is a requisite for survival and almost all individuals must make income, budget or savings related decisions every day. Given these keystone aspects of most people's lives, tools that alleviate some of the costs associated with these tasks should be incredibly popular. However, the personal finance tools available suffer from a number of deficiencies that seem counterintuitive given how broadly applicable they are. Most commonly used financial tools such as low-interest rate checking and savings accounts have not changed in many decades; home equity loan or credit card products involve high interest rates that …"
+   },
+   {
+    "id": "S086",
+    "title": "How does financial distress affect accrual earnings management",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2017,
+    "abstract": "This paper investigates how financial distress influences accrual earnings management and how internal control quality moderates the above relation using a sample of listed firms from 2007 to 2013 in China. This paper finds a positive relationship between financial distress and accrual earnings management. Internal control exerts a moderation effect on the relation between financial distress and earnings management by restraining accrual earnings management. This studyprovides additional insights on earnings management and internal control in financially distressed firms from the perspective of an emerging economy."
+   }
+  ]
+ },
+ {
+  "title": "Saying no to clients before burnout takes over",
+  "audience": "freelancers burning out because they can't say no to clients",
+  "pillar": "Health",
+  "motive": "pain",
+  "ymyl": null,
+  "pain_point_ids": [
+   "PP009"
+  ],
+  "id": "CT25",
+  "source_ids": [
+   "S008",
+   "S033",
+   "S007"
+  ],
+  "research_query": "boundary management freelancers burnout client demands self-employed",
+  "probe": [
+   {
+    "id": "S125",
+    "title": "Influence of Work Environment Factors on Burnout Syndrome Among Freelancers",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.3390/psychiatryint6030095",
+    "year": 2025,
+    "abstract": "The problem associated with the manifestation of burnout syndrome is the subject of ongoing interest. In recent years, occupational burnout has been actively studied among professionals in the helping professions (teachers, physicians, social workers, psychologists, prison officers, etc.). However, the phenomenon has been poorly studied among freelancers. Therefore, the aim of this study is to fill this gap by determining the level of burnout syndrome among Bulgarian freelancers and investigate the influence of some work environment factors on professional burnout in the sample. A survey of 1138 freelancers was carried out using the Burnout Self-Assessment Questionnaire developed by Maslach …"
+   },
+   {
+    "id": "S126",
+    "title": "The Mediating Role of Burnout Between Perceived Role Ambiguity, Work Performance, and Resilience Among Freelancers",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.63363/aijfr.2026.v07i03.5370",
+    "year": 2026,
+    "abstract": "The gig economy has transformed the workforce, as freelancers frequently operate without traditional supervision. While freelancing provides flexibility, uncertain roles can cause stress, affecting professional performance and resilience. This study examined how burnout influences the relationship between perceived role ambiguity, work performance, and resilience among 254 Filipino virtual service freelancers in Metro Manila aged 20 to 40 who had at least one year of experience in fields such as customer service, graphic design, virtual assistance, and IT development. Using Structural Equation Modeling (SEM), the study discovered that higher perceived role ambiguity significantly increases b…"
+   },
+   {
+    "id": "S127",
+    "title": "Navigating the freelance life: How perceptions of newswork mediate work-related stressors of self-employed journalists",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1177/14648849251365123",
+    "year": 2025,
+    "abstract": "This study explores how Dutch self-employed journalists’ perceptions of what newswork is moderate or exacerbate three health-compromising stressors they experience on the job: lack of reciprocity, low organizational justice and high work demands. An inductive analysis of 47 semi-structured interviews with both earlier and later career Dutch self-employed journalists suggests that a traditional newsroom-centric perception of journalism is related to experiencing languish on the job. On the other hand, freelance reporters with a more flexible or “liquidˮ perception of newswork are related to flourishing in today’s complex, multi-platform news industry. As such, this research appreciates how th…"
+   },
+   {
+    "id": "S128",
+    "title": "Work for self or others? Two different kinds of burnout in China",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1371/journal.pone.0334394",
+    "year": 2025,
+    "abstract": "Although much research has been done on occupational burnout, most studies focus on employees (EM), with insufficient attention given to the self-employed (SE). This study adopts a novel quantitative approach using methods like the entropy weight method, multiple linear regression, and the Boruta algorithm to analyze burnout differences between EM and SE. Results indicate that EM are more influenced by stress and external, deficiency-induced burnout, while SE are driven by interest and internal, imbalance-induced burnout. Social network support is a key factor in predicting burnout for both groups. Interestingly, increased financial support from family raises burnout risk for EM, while great…"
+   },
+   {
+    "id": "S129",
+    "title": "The Lived Experience of Freelance Job Insecurity: Psychological Impacts and Employment Social Security Protection Implications",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.61401/simo.v7.n3.p621-638.2026",
+    "year": 2026,
+    "abstract": "Purpose: This study examines Indonesian freelance workers’ experiences of job insecurity, its psychological consequences, and implications for social security protection, particularly participation in BPJS Ketenagakerjaan for non-wage earners (BPU).Research Methodology: The study employed a qualitative phenomenological approach, using thematic analysis of in-depth interviews with 30 Indonesian freelance workers in digital and mobility-based occupations.Results: The findings revealed multidimensional job insecurity, including AI-driven competition and relational exploitation, which contribute to psychological distress, such as burnout, anxiety, and reduced self-confidence.Conclusions: The stu…"
+   }
+  ]
+ },
+ {
+  "title": "Getting paid when one client is slow with an invoice",
+  "audience": "freelance developers whose client ignores emails and calls about an unpaid invoice",
+  "pillar": "Wealth",
+  "motive": "pain",
+  "ymyl": null,
+  "pain_point_ids": [
+   "PP091"
+  ],
+  "id": "CT91",
+  "source_ids": [
+   "S001"
+  ],
+  "research_query": "late payment freelancers client non-payment invoice self-employed software developers",
+  "probe": [
+   {
+    "id": "S040",
+    "title": "High-skilled freelance platforms: The impact of trust building mechanisms on attracting top freelance software professionals",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2018,
+    "abstract": null
+   },
+   {
+    "id": "S041",
+    "title": "The Role of Freelancers in the 21st Century British Economy",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2012,
+    "abstract": null
+   },
+   {
+    "id": "S042",
+    "title": "Understanding the careers of freelancers on digital labor platforms: The case of IT work",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1111/isj.12509",
+    "year": 2024,
+    "abstract": "Abstract Online freelancing, an alternative form of work where independent workers offer services on digital labor platforms, gains increasing importance in IS research. While the general understanding of this form of work is growing, research lacks understanding careers on digital labor platforms. However, these differ from careers in offline labor markets due to volatility, global matching and platform mediation, the digital and temporary nature of work, and algorithmic management as particular platform working conditions. Therefore, to understand how working conditions on digital labor platforms influence the dynamic career paths of freelancers, we conduct an exploratory analysis using 35…"
+   },
+   {
+    "id": "S043",
+    "title": "“Those things are written by lawyers, and programmers are reading that.” Mapping the Communication Gap Between Software Developers and Privacy Experts",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.56553/popets-2024-0010",
+    "year": 2023,
+    "abstract": "To ensure data-privacy compliance, it is common for companies to consult privacy experts for the identification and communication of privacy requirements to software developers. However, developers often fail to fulfill those requirements resulting in companies regularly being fined for violations due to non-compliance with privacy data regulations. To investigate why software developers struggle with the implementation of privacy requirements and explore their communication modality, we conducted a qualitative semi-structured interview study with 30 participants involving 10 software developers, 10 privacy experts, and 10 team coordinators with an average experience of nine years in the pri…"
+   },
+   {
+    "id": "S044",
+    "title": "AI-Assisted Financial Document Processing for Self-Employed",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2026,
+    "abstract": "Self-employed workers on platform jobs in Finland such as Wolt couriers, Uber taxi drivers and Bolt taxi drivers must manage earnings statements, fuel receipts, parking fees, repair bills and other financial documents for taxation purposes. Many workers pay third-party accountants to handle this paperwork. This thesis is practice-based and motivated by the author’s personal experience working for Wolt in Finland. The thesis presents a local-first financial-document automation prototype that operates entirely on a consumer-grade Windows computer without recurring subscription costs or cloud-based data processing. The system uses n8n workflow automation, Tesseract OCR, JavaScript-based extract…"
+   }
+  ]
+ },
+ {
+  "title": "Getting paid for your work",
+  "audience": "people who do any kind of paid work",
+  "pillar": "Wealth",
+  "motive": "pain",
+  "ymyl": null,
+  "pain_point_ids": [
+   "PP001"
+  ],
+  "id": "CT92",
+  "source_ids": [
+   "S001",
+   "S002",
+   "S015"
+  ],
+  "research_query": "late payment freelancers client non-payment invoice self-employed software developers",
+  "probe": [
+   {
+    "id": "S040",
+    "title": "High-skilled freelance platforms: The impact of trust building mechanisms on attracting top freelance software professionals",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2018,
+    "abstract": null
+   },
+   {
+    "id": "S041",
+    "title": "The Role of Freelancers in the 21st Century British Economy",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2012,
+    "abstract": null
+   },
+   {
+    "id": "S042",
+    "title": "Understanding the careers of freelancers on digital labor platforms: The case of IT work",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.1111/isj.12509",
+    "year": 2024,
+    "abstract": "Abstract Online freelancing, an alternative form of work where independent workers offer services on digital labor platforms, gains increasing importance in IS research. While the general understanding of this form of work is growing, research lacks understanding careers on digital labor platforms. However, these differ from careers in offline labor markets due to volatility, global matching and platform mediation, the digital and temporary nature of work, and algorithmic management as particular platform working conditions. Therefore, to understand how working conditions on digital labor platforms influence the dynamic career paths of freelancers, we conduct an exploratory analysis using 35…"
+   },
+   {
+    "id": "S043",
+    "title": "“Those things are written by lawyers, and programmers are reading that.” Mapping the Communication Gap Between Software Developers and Privacy Experts",
+    "kind": "paper",
+    "tier": "T3",
+    "url": "https://doi.org/10.56553/popets-2024-0010",
+    "year": 2023,
+    "abstract": "To ensure data-privacy compliance, it is common for companies to consult privacy experts for the identification and communication of privacy requirements to software developers. However, developers often fail to fulfill those requirements resulting in companies regularly being fined for violations due to non-compliance with privacy data regulations. To investigate why software developers struggle with the implementation of privacy requirements and explore their communication modality, we conducted a qualitative semi-structured interview study with 30 participants involving 10 software developers, 10 privacy experts, and 10 team coordinators with an average experience of nine years in the pri…"
+   },
+   {
+    "id": "S044",
+    "title": "AI-Assisted Financial Document Processing for Self-Employed",
+    "kind": "paper",
+    "tier": "T3",
+    "url": null,
+    "year": 2026,
+    "abstract": "Self-employed workers on platform jobs in Finland such as Wolt couriers, Uber taxi drivers and Bolt taxi drivers must manage earnings statements, fuel receipts, parking fees, repair bills and other financial documents for taxation purposes. Many workers pay third-party accountants to handle this paperwork. This thesis is practice-based and motivated by the author’s personal experience working for Wolt in Finland. The thesis presents a local-first financial-document automation prototype that operates entirely on a consumer-grade Windows computer without recurring subscription costs or cloud-based data processing. The system uses n8n workflow automation, Tesseract OCR, JavaScript-based extract…"
+   }
+  ]
+ }
+]

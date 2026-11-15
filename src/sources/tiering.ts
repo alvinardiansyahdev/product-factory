@@ -88,6 +88,8 @@ export function classifyTier(c: ClassifyInput): Classified {
   switch (c.kind) {
     case "community_post":
       return { tier: "T5", reason: "community content", by: "rule" };
+    case "screenshot":
+      return { tier: "T5", reason: "owner screenshot of a marketplace listing: seller-controlled, partial signals", by: "rule" };
     case "video":
     case "web_page":
       return { tier: "T5", reason: "not vetted yet; a vetter may raise an identified expert or official body", by: "rule" };

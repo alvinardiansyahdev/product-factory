@@ -1,0 +1,185 @@
+name: flow-a
+description: Opportunity Research. Turns a seed Niche into evidenced Pain Points, at least 30 Candidate Topics, and a scored Shortlist; the owner picks the Topic.
+steps:
+  - id: scout
+    kind: agent
+    agent: market-scout
+    task: Expand the seed Niche in run-input.json into specific audiences and collect open-web demand signals and community places to read.
+    inputs:
+      run-input.json: run.input
+
+  - id: gather-web
+    kind: script
+    script: flowAGatherWeb
+    inputs:
+      run-input.json: run.input
+      web-signals.json: steps.scout.output
+
+  - id: community
+    kind: agent
+    agent: community-analyst
+    task: Find the recurring questions and frustrations in community-dump.json.
+    inputs:
+      community-dump.json: steps.gather-web.output.community
+
+  - id: signals
+    kind: script
+    script: flowASignals
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      web.json: steps.gather-web.output
+      community-signals.json: steps.community.output
+
+  - id: pain
+    kind: agent
+    agent: pain-analyst
+    task: Turn the signals in signals.json into evidenced Pain Points.
+    inputs:
+      signals.json: steps.signals.output.signals
+      sources.json: steps.signals.output.sources
+
+  - id: check-pain
+    kind: script
+    script: flowAPainPoints
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      pain-point-list.json: steps.pain.output
+
+  - id: generate
+    kind: agent
+    agent: opportunity-generator
+    task: Cluster the Pain Points in pain-points.json into at least 30 Candidate Topics.
+    inputs:
+      pain-points.json: steps.check-pain.output
+
+  - id: candidates
+    kind: script
+    script: flowACandidates
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      candidate-topic-list.json: steps.generate.output
+      pain-points.json: steps.check-pain.output
+
+  - id: competitors
+    kind: agent
+    agent: competitor-analyst
+    task: Map existing products and free alternatives for each Topic in topics.json.
+    inputs:
+      topics.json: steps.candidates.output.open
+
+  - id: check-competitors
+    kind: script
+    script: flowACompetitors
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      competitor-map.json: steps.competitors.output
+      candidates.json: steps.candidates.output.candidates
+
+  - id: score
+    kind: agent
+    agent: topic-scorer
+    task: Score each Topic in topics.json on the five agent dimensions and pick the probe papers that study its problem.
+    inputs:
+      topics.json: steps.candidates.output.open
+      pain-points.json: steps.check-pain.output
+      competitors.json: steps.check-competitors.output.competitors
+      sources.json: steps.check-competitors.output.sources
+
+  - id: rank
+    kind: script
+    script: scoreTopics
+    inputs:
+      candidate-topics.json: steps.candidates.output.candidates
+      topic-scores.json: steps.score.output
+      sources.json: steps.check-competitors.output.sources
+
+  # Reachability evidence (owner decision 2026-11-15): YouTube creators who already reach the
+  # top 10 Topics' audiences, from the YouTube Data API.
+  - id: channels
+    kind: script
+    script: flowAChannels
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      shortlist.json: steps.rank.output
+      open.json: steps.candidates.output.open
+      competitors.json: steps.check-competitors.output.competitors
+
+  # Marketplace evidence (owner decision 2026-11-14): Whop, Gumroad and Etsy forbid automated
+  # access, so the owner screenshots Gumroad and Whop results for the top shortlisted Topics and
+  # marketplace-analyst reads the screenshots. Those Topics are then scored again.
+  - id: market-plan
+    kind: script
+    script: flowAMarketPlan
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      shortlist.json: steps.rank.output
+      open.json: steps.candidates.output.open
+      competitors.json: steps.check-competitors.output.competitors
+
+  - id: marketplace-gate
+    kind: gate
+    prompt: Save Gumroad and Whop screenshots for each Topic in its folder (see steps), then approve. Empty folders are read as not checked.
+    show: steps.market-plan.output
+
+  - id: screenshots
+    kind: script
+    script: flowAScreenshots
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      plan.json: steps.market-plan.output
+
+  - id: marketplace
+    kind: agent
+    agent: marketplace-analyst
+    task: Read the owner's marketplace screenshots in screenshots/ for each Topic and platform listed in screenshots.json.
+    inputs:
+      screenshots/: steps.screenshots.output.images
+      screenshots.json: steps.screenshots.output.index
+
+  - id: check-marketplace
+    kind: script
+    script: flowACheckMarketplace
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      index.json: steps.screenshots.output.index
+      marketplace-observations.json: steps.marketplace.output
+
+  - id: rescore
+    kind: agent
+    agent: topic-scorer
+    task: Score each Topic in topics.json again on the six agent dimensions, now also using the marketplace observations in marketplace.json and the YouTube channels in channels.json, and pick the probe papers that study its problem.
+    inputs:
+      topics.json: steps.channels.output.open
+      pain-points.json: steps.check-pain.output
+      competitors.json: steps.check-competitors.output.competitors
+      sources.json: steps.check-marketplace.output.sources
+      marketplace.json: steps.check-marketplace.output.marketplace
+      channels.json: steps.channels.output.channels
+
+  - id: merge-scores
+    kind: script
+    script: flowAMergeScores
+    inputs:
+      first.json: steps.score.output
+      rescore.json: steps.rescore.output
+
+  - id: rank-final
+    kind: script
+    script: scoreTopics
+    inputs:
+      candidate-topics.json: steps.candidates.output.candidates
+      topic-scores.json: steps.merge-scores.output
+      sources.json: steps.check-marketplace.output.sources
+
+  - id: topic-gate
+    kind: gate
+    prompt: Pick the Topic to build. The recommended Topic is first; you may pick any Topic the hard filter did not block, and change the weights.
+    show: steps.rank-final.output
+    view: topic-shortlist
+
+  - id: confirm
+    kind: script
+    script: confirmTopic
+    inputs:
+      shortlist.json: steps.rank-final.output
+      decision.json: steps.topic-gate.output

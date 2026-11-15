@@ -1,4 +1,6 @@
 import type { z } from "zod";
+import { TopicScores } from "../scoring/topic.ts";
+import { CandidateTopicList, CommunitySignals, CompetitorMap, MarketplaceObservations, PainPointList, WebSignals } from "./flow-a.ts";
 import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "./forge.ts";
 
 // Output schemas named by agent contracts. `null` means the schema is not designed yet; the
@@ -6,13 +8,13 @@ import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, V
 // schema). Listed by flow so the gap is visible.
 export const OUTPUT_SCHEMAS: Record<string, z.ZodType | null> = {
   // Flow A — M6
-  WebSignals: null,
-  MarketplaceSignals: null,
-  CommunitySignals: null,
-  PainPointList: null,
-  CandidateTopicList: null,
-  CompetitorMap: null,
-  TopicScores: null,
+  WebSignals,
+  MarketplaceObservations,
+  CommunitySignals,
+  PainPointList,
+  CandidateTopicList,
+  CompetitorMap,
+  TopicScores,
   // Flow B — M7
   Blueprint: null,
   // Flow C — M8

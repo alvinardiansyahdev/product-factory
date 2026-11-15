@@ -1,5 +1,5 @@
 import { createHash, randomBytes } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { loadAgent, loadSkills, type Agent, type Skill } from "./agents.ts";
 import { buildTask, type AgentInvoker } from "./agent-call.ts";
@@ -19,7 +19,7 @@ export type RunnerDeps = {
   invokeAgent: AgentInvoker;
 };
 
-type Scope = { input: unknown; outputs: Map<string, unknown>; item?: unknown };
+type Scope = { input: unknown; outputs: Map<string, unknown>; item?: unknown; owner_notes: unknown[] };
 type Outcome = "continue" | "stop";
 
 const sha256 = (path: string) => createHash("sha256").update(readFileSync(path)).digest("hex").slice(0, 16);
@@ -113,7 +113,7 @@ export async function resumeRun(runId: string, deps: RunnerDeps, opts: { allowDr
     // An accepted drift becomes the new pin, so later resumes (e.g. after a gate) need no flag.
     store.updateRun({ state: "running", error: undefined, resume_after: undefined, ...(drift.length ? { pins } : {}) });
     const skills = loadSkills(deps.root);
-    const scope: Scope = { input: run.input, outputs: new Map() };
+    const scope: Scope = { input: run.input, outputs: new Map(), owner_notes: run.owner_notes };
     try {
       const outcome = await execSteps(flow.steps, "", scope, { store, deps, skills });
       if (outcome === "continue") store.updateRun({ state: "done" });
@@ -162,13 +162,16 @@ export function materializeInputs(dir: string, values: Record<string, unknown>):
   }
 }
 
-// An input named `name/` is a folder: its value maps plain file names to text contents.
+// An input named `name/` is a folder: its value maps plain file names to text contents, or to
+// `{ copy: "/abs/path" }` for a binary file such as an owner's screenshot.
 function writeDirInput(path: string, value: unknown, name: string) {
   if (value === null || typeof value !== "object" || Array.isArray(value)) throw new Error(`input ${name} must be an object of file name to text`);
   mkdirSync(path, { recursive: true });
-  for (const [f, text] of Object.entries(value)) {
-    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(f) || typeof text !== "string") throw new Error(`input ${name}: '${f}' must be a plain file name with text content`);
-    writeFileSync(join(path, f), text);
+  for (const [f, content] of Object.entries(value)) {
+    const copy = typeof content === "object" && content !== null && typeof (content as { copy?: unknown }).copy === "string" ? (content as { copy: string }).copy : null;
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(f) || (typeof content !== "string" && !copy)) throw new Error(`input ${name}: '${f}' must be a plain file name with text content or { copy: path }`);
+    if (copy) copyFileSync(copy, join(path, f));
+    else writeFileSync(join(path, f), content as string);
   }
 }
 
@@ -207,7 +210,7 @@ async function execStep(step: Step, path: string, scope: Scope, ctx: Ctx): Promi
       store.setStatus(path, { state: "running", attempts: 1 });
       const results: Record<string, unknown>[] = [];
       for (const [i, item] of items.entries()) {
-        const child: Scope = { input: scope.input, outputs: new Map(scope.outputs), item };
+        const child: Scope = { input: scope.input, outputs: new Map(scope.outputs), item, owner_notes: scope.owner_notes };
         const outcome = await execSteps(step.steps, `${path}/${i}/`, child, ctx);
         if (outcome === "stop") return "stop";
         results.push(Object.fromEntries(step.steps.map((s) => [s.id, child.outputs.get(s.id)])));
@@ -314,7 +317,8 @@ export function decideGate(
   } else {
     store.setStatus(path, { state: "failed", attempts: 0, error: `rejected: ${decision.note}` });
     store.log(path, { event: "rejected", note: decision.note });
-    store.updateRun({ state: "failed", error: `${path} rejected: ${decision.note}` });
+    const notes = [...store.run().owner_notes, { gate: path, note: decision.note, at: new Date().toISOString() }];
+    store.updateRun({ state: "failed", error: `${path} rejected: ${decision.note}`, owner_notes: notes });
   }
 }
 

@@ -1,0 +1,43 @@
+{
+  "name": "list-dir",
+  "version": 2,
+  "purpose": "Lists files (recursively) under a directory with their sizes.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "path"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "exists": {
+        "type": "boolean"
+      },
+      "files": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "size": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  },
+  "created_by": "skill-architect",
+  "created_at": "2026-11-11T15:12:15.969Z",
+  "based_on": "skill-architect/list-dir@v1",
+  "why_not_existing": ""
+}

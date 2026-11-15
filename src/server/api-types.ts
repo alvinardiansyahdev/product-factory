@@ -53,7 +53,7 @@ export type StepDetail = {
   files: { name: string; bytes: number }[];
   output?: unknown;
   log: LogEvent[];
-  gate?: { prompt: string; show: unknown };
+  gate?: { prompt: string; show: unknown; view?: "topic-shortlist" };
   playbook_trace?: unknown;
   toolbox_calls: Record<string, unknown>[];
   attempts_activity: { attempt: number; events: Activity[] }[];
@@ -96,9 +96,10 @@ export type LabelRow = {
   op: string;
   value: unknown;
   why: string;
+  choices?: unknown[];
   labelled_by?: "owner";
   observed?: unknown[];
   failures?: string[];
 };
-export type CaseView = { id: string; task: string; inputs: string[]; expectations: LabelRow[]; last_pass?: boolean };
+export type CaseView = { id: string; task: string; brief?: string; inputs: string[]; expectations: LabelRow[]; last_pass?: boolean };
 export type AgentEvals = { agent: string; cases: CaseView[]; latest?: { file: string; model: string; started_at: string; pass_rate: number; runs: number } };

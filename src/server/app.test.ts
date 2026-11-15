@@ -235,4 +235,14 @@ describe("labelling", () => {
     expect((await post<{ error: string }>("/api/evals/label", { agent: "toy-summarizer", case_id: "scope", index: 1, value: 1, why: "x" })).body.error).toMatch(/named checks/);
     expect((await post<{ error: string }>("/api/evals/label", { agent: "../etc", case_id: "scope", index: 0, value: 1, why: "x" })).body.error).toMatch(/invalid agent/);
   });
+
+  it("shows the case brief and the choices, and accepts only a listed choice", async () => {
+    const c = { id: "pick", task: "t", brief: "A quote.", inputs: {}, expect: [{ path: "items[*].level", op: "some", value: "low", choices: ["low", "high"], why: "suggested" }] };
+    writeFileSync(join(root, "evals", "toy-summarizer", "cases.jsonl"), `${JSON.stringify(c)}\n`);
+    const view = await get<AgentEvals[]>("/api/evals");
+    expect(view.body[0]!.cases[0]).toMatchObject({ brief: "A quote.", expectations: [{ choices: ["low", "high"] }] });
+    expect((await post<{ error: string }>("/api/evals/label", { agent: "toy-summarizer", case_id: "pick", index: 0, value: "medium", why: "x" })).body.error).toMatch(/not one of the choices/);
+    expect((await post("/api/evals/label", { agent: "toy-summarizer", case_id: "pick", index: 0, value: "high", why: "owner" })).status).toBe(200);
+    expect(JSON.parse(cases(root)).expect[0]).toMatchObject({ value: "high", labelled_by: "owner", choices: ["low", "high"] });
+  });
 });

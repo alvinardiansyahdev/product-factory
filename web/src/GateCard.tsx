@@ -4,6 +4,62 @@ import { DocumentView, FieldEditor, Icon, Markdown } from "./ui.tsx";
 
 type Mode = "review" | "edit" | "reject";
 
+type Pair = { agent: string; case_id: string; brief: string; a: unknown[]; b: unknown[] };
+type Pick = "A" | "B" | "tie";
+const pairsOf = (v: unknown): Pair[] => {
+  const evals = v && typeof v === "object" ? (v as { evals?: { compare?: Pair[] } }).evals : undefined;
+  return evals?.compare ?? [];
+};
+const picksOf = (v: unknown) => ((v && typeof v === "object" ? (v as { compare_picks?: Record<string, Pick> }).compare_picks : undefined) ?? {});
+const withoutPicks = (v: unknown) => (v && typeof v === "object" ? { ...(v as object), compare_picks: undefined } : v);
+const show1 = (x: unknown) => (typeof x === "string" ? x : JSON.stringify(x));
+
+// Blind A/B: the same case run with the published Skill and with the draft, sides hidden.
+function ComparePanel({ pairs, picks, onPick }: { pairs: Pair[]; picks: Record<string, Pick>; onPick: (key: string, pick: Pick) => void }) {
+  const done = pairs.filter((p) => picks[`${p.agent}/${p.case_id}`]).length;
+  return (
+    <section className="compare" aria-label="Blind comparison">
+      <h3>
+        Which answer is better? <span className="muted small">{done} of {pairs.length} picked</span>
+      </h3>
+      <p className="muted small">Each pair is the same task done with the current Skill and with the new draft. You do not see which is which.</p>
+      {pairs.map((p, i) => {
+        const key = `${p.agent}/${p.case_id}`;
+        return (
+          <article key={key} className="compare-pair">
+            <p className="compare-brief">
+              <span className="muted small">
+                {i + 1}/{pairs.length} · {p.agent}
+              </span>
+              <br />
+              {p.brief}
+            </p>
+            <div className="compare-sides">
+              {(["A", "B"] as const).map((side) => (
+                <div key={side} className="compare-side">
+                  <b>{side}</b>
+                  <ul>
+                    {(side === "A" ? p.a : p.b).map((x, j) => (
+                      <li key={j}>{show1(x)}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <div className="chips" role="radiogroup" aria-label={`Pick for pair ${i + 1}`}>
+              {(["A", "tie", "B"] as const).map((pick) => (
+                <button key={pick} className="chip choice" role="radio" aria-checked={picks[key] === pick} onClick={() => onPick(key, pick)}>
+                  {pick === "tie" ? "Tie" : `${pick} is better`}
+                </button>
+              ))}
+            </div>
+          </article>
+        );
+      })}
+    </section>
+  );
+}
+
 export function GateCard({ runId, path, prompt, show }: { runId: string; path: string; prompt: string; show: unknown }) {
   const [mode, setMode] = useState<Mode>("review");
   const [draft, setDraft] = useState<unknown>(show);
@@ -22,6 +78,10 @@ export function GateCard({ runId, path, prompt, show }: { runId: string; path: s
   }
   const value = raw !== undefined && !rawError ? (typeof show === "string" ? raw : JSON.parse(raw)) : draft;
   const changed = JSON.stringify(value) !== JSON.stringify(show);
+  // Blind-comparison picks travel with the approval but are not content edits.
+  const pairs = pairsOf(show);
+  const edited = JSON.stringify(withoutPicks(value)) !== JSON.stringify(withoutPicks(show));
+  const pick = (key: string, p: Pick) => setDraft((d: unknown) => ({ ...(d as object), compare_picks: { ...picksOf(d), [key]: p } }));
 
   async function send(approve: boolean) {
     setBusy(true);
@@ -76,10 +136,18 @@ export function GateCard({ runId, path, prompt, show }: { runId: string; path: s
           )}
         </div>
       ) : (
-        <div className={`gate-doc${changed ? " is-edited" : ""}`}>
-          {changed && <p className="edited-note">Showing your edited version.</p>}
+        <div className={`gate-doc${edited ? " is-edited" : ""}`}>
+          {pairs.length > 0 && <ComparePanel pairs={pairs} picks={picksOf(value)} onPick={pick} />}
+          {edited && <p className="edited-note">Showing your edited version.</p>}
           {typeof value === "string" ? <Markdown text={value} /> : <DocumentView value={value} />}
         </div>
+      )}
+
+      {mode === "review" && (
+        <label className="field">
+          <span className="field-label">Note (optional; required to publish a draft the auditor rejected or that scores worse)</span>
+          <input value={note} onChange={(e) => setNote(e.target.value)} />
+        </label>
       )}
 
       {mode === "reject" && (
@@ -105,7 +173,7 @@ export function GateCard({ runId, path, prompt, show }: { runId: string; path: s
           <>
             <button className="accent" disabled={busy || rawError !== undefined} onClick={() => send(true)}>
               <Icon name="done" />
-              {busy ? "Sending…" : changed ? "Approve with my edits" : "Approve"}
+              {busy ? "Sending…" : edited ? "Approve with my edits" : "Approve"}
             </button>
             {mode === "review" ? (
               <button disabled={busy} onClick={() => setMode("edit")}>
@@ -116,7 +184,7 @@ export function GateCard({ runId, path, prompt, show }: { runId: string; path: s
                 Preview
               </button>
             )}
-            {changed && (
+            {edited && (
               <button className="quiet" disabled={busy} onClick={discard}>
                 Discard edits
               </button>

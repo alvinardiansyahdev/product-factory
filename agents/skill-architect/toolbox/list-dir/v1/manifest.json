@@ -1,0 +1,42 @@
+{
+  "name": "list-dir",
+  "version": 1,
+  "purpose": "List files recursively under a directory relative to /work, with sizes.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      },
+      "root": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "path"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "files": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "size": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    }
+  },
+  "created_by": "skill-architect",
+  "created_at": "2026-11-11T15:12:14.171Z",
+  "why_not_existing": ""
+}

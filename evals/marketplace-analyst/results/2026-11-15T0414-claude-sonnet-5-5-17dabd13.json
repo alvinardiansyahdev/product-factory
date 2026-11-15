@@ -1,0 +1,43 @@
+{
+  "agent": "marketplace-analyst",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-15T04:14:40.400Z",
+  "hashes": {
+    "agents/marketplace-analyst/agent.md": "24af03b47a84",
+    "agents/marketplace-analyst/playbook.md": "58d09708f87b",
+    "skills/marketplace-reading/SKILL.md": "8d8345a592b5",
+    "skills/buyer-language/SKILL.md": "52de2f4bf5de",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "screenshots-freelancers",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "gaps",
+        "topics"
+      ],
+      "observed": [
+        [],
+        []
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "screenshots-freelancers": true
+  },
+  "spread": {}
+}

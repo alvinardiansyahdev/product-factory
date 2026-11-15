@@ -1,0 +1,587 @@
+{
+  "agent": "community-analyst",
+  "model": "claude-haiku-5-5",
+  "started_at": "2026-11-15T04:06:52.645Z",
+  "hashes": {
+    "agents/community-analyst/agent.md": "5ee1e13dbbf2",
+    "agents/community-analyst/playbook.md": "9fc354b93931",
+    "skills/buyer-language/SKILL.md": "52de2f4bf5de",
+    "skills/pain-framework/SKILL.md": "566c7dfcceb2",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "dump-freelancers",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "result_keys": [
+        "themes"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            {
+              "audience_id": "A01",
+              "kind": "complaint",
+              "theme": "After the work is delivered, the client stops answering emails and calls, so the invoice sits unpaid.",
+              "quotes": [
+                {
+                  "source_id": "S001",
+                  "quote": "Despite having a clear written agreement and delivering everything as agreed, they're ignoring my emails and calls."
+                },
+                {
+                  "source_id": "S002",
+                  "quote": "The client does not respond to e-mails or phone calls."
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "I worked very hard doing work for my client and then to have them completely ignore me afterwards when it’s time to pay up"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "Client paid 50% advanced and communication was strong so I completed the work and submitted in time and then client stopped responding to emails."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "complaint",
+              "theme": "Clients keep promising a payment date and missing it, or give reasons such as an accounting department or a personal story.",
+              "quotes": [
+                {
+                  "source_id": "S015",
+                  "quote": "We reminded him and every time he promised to pay on certain day and he missed every time."
+                },
+                {
+                  "source_id": "S002",
+                  "quote": "he gave me a story about how his phone broke, his mother-in-law has been sick"
+                },
+                {
+                  "source_id": "S013",
+                  "quote": "I tried talking to them about the reason why the late payments, and they said it's on their accounting department."
+                },
+                {
+                  "source_id": "S013",
+                  "quote": "then proceeds to go over a month without paying me"
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "complaint",
+              "theme": "Chasing a late payment feels awkward and wears on the freelancer's confidence.",
+              "quotes": [
+                {
+                  "source_id": "S013",
+                  "quote": "Great tips here, I always find chasing late payments SUPER awkward!"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "It’s difficult to be friendly and ask nicely when some is blatantly taking you for a fool"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "I dont want to ask politely and i dont want to work with again with a company that delays payments how can i firlmy ask for payment , i dont want to be nice anymore"
+                },
+                {
+                  "source_id": "S003",
+                  "quote": "The problem I keep running into — both at work and in my family's business — is that chasing overdue invoices is manual, awkward, and nobody has a good system for it."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "question",
+              "theme": "Freelancers ask what to do next and how to get paid without begging.",
+              "quotes": [
+                {
+                  "source_id": "S001",
+                  "quote": "Any advice on legal actions, or ways to secure payment upfront in future projects?"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "Now in such case, can I still recover the money?"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "How can I send a complaint there in the US"
+                },
+                {
+                  "source_id": "S003",
+                  "quote": "Have you found a workflow that doesn't feel like you're begging for your own money?"
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "question",
+              "theme": "Freelancers ask whether the client can pay at all and how long to wait before escalating.",
+              "quotes": [
+                {
+                  "source_id": "S002",
+                  "quote": "How long should I keep trying to contact the client before taking him to court?"
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "Can your client actually pay? If not pursuing legal actions will just be a waste of money."
+                },
+                {
+                  "source_id": "S002",
+                  "quote": "Not responding at all is VERY bad, it is a very strong sign they aren't paying you soon"
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "I had this happen recently when a client went under and ended up just writing it off as a loss."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "complaint",
+              "theme": "Court and collection routes can cost more than the debt or recover little.",
+              "quotes": [
+                {
+                  "source_id": "S015",
+                  "quote": "Court is probably not an option for me as it will likely cost me more than the invoice itself."
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "Court decided that she pay me £5 a month and repay the debt in 11 years with £5 a month only."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "I faced this once in 25 years. I sued, won, and then the company declared bankruptcy."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "spend",
+              "theme": "Freelancers report money and time already lost to unpaid work and collection.",
+              "quotes": [
+                {
+                  "source_id": "S001",
+                  "quote": "Going to the legal system without a lawyer just made me waste 500£ and I didn't recoup anything."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "i was screwed out of over 6 months of pay north of $50k."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "It took me months of time wasted, and thousands of dollars of work stolen"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "I refused to work as he owned me $7000, he said he will get back to me once he has money."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "In the end I lost far more money than just what my client owed me."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "workaround",
+              "theme": "Freelancers who got burned now take 50% or full payment before starting, or route work through platforms that hold payment, even at a cost in lost prospects.",
+              "quotes": [
+                {
+                  "source_id": "S003",
+                  "quote": "Switched to requiring 50% upfront for any new client work. Lost a couple of prospects but completely eliminated late payment issues."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "In my case, I always work with 100% payment upfront, eliminates the problem completely."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "With new clients, they pay half up front"
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "The 2 times that I have had work via someone finding me on YouTube, I charged up-front for the voiceover."
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "This is why I mainly stick to working through sites that collect and hold the payment for you."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "workaround",
+              "theme": "Freelancers cut off access or code to stop a client reusing or keeping work without paying.",
+              "quotes": [
+                {
+                  "source_id": "S001",
+                  "quote": "I simply disabled the key, and the way it was set up I very much doubt they were able to fix it on their own."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "They paid up very quickly."
+                }
+              ]
+            },
+            {
+              "audience_id": "A01",
+              "kind": "complaint",
+              "theme": "Non-payment drains focus and mental energy for months, and the worry does not stop.",
+              "quotes": [
+                {
+                  "source_id": "S001",
+                  "quote": "and it was mentally exhausting."
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "At least for me, the worrying would never stop."
+                },
+                {
+                  "source_id": "S015",
+                  "quote": "such a horrible feeling to be exploited like that"
+                },
+                {
+                  "source_id": "S001",
+                  "quote": "it only hurts you emotionally and takes up valuable time to focus on more productive things."
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "complaint",
+              "theme": "Income that cannot be predicted from month to month makes budgeting hard.",
+              "quotes": [
+                {
+                  "source_id": "S006",
+                  "quote": "The unstable income is the main barrier that is stopping me at the moment."
+                },
+                {
+                  "source_id": "S024",
+                  "quote": "I am a real estate photographer and November - January is quite bare in terms of income."
+                },
+                {
+                  "source_id": "S023",
+                  "quote": "with online sales and market sales being generally on the lower and very irregular"
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "I make a good living and am fairly tight with my spending, and this is nearly impossible for me."
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "question",
+              "theme": "Self-employed households and base-plus-commission earners ask how to set a budget when there is no paycheck.",
+              "quotes": [
+                {
+                  "source_id": "S023",
+                  "quote": "Should we set our income to the total of all our monthly expenses and then adjust from there?"
+                },
+                {
+                  "source_id": "S024",
+                  "quote": "the same thing that most people call an emergency fund?"
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "workaround",
+              "theme": "Freelancers turn variable income into a fixed monthly pay cheque from a business account.",
+              "quotes": [
+                {
+                  "source_id": "S004",
+                  "quote": "put myself (and my family) on a flat, fixed budget"
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "you get paid the same amount"
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "This is exactly what I do. I used to not and it sucked. I would never ever go back."
+                },
+                {
+                  "source_id": "S023",
+                  "quote": "I like making mine to where I have budget markers each week to keep me on track."
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "spend",
+              "theme": "Freelancers paid for budgeting software that did not fit variable income.",
+              "quotes": [
+                {
+                  "source_id": "S004",
+                  "quote": "I had heard good things about YNAB, so I purchased it a few months ago."
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "reconciling it with my finances was a little too much ongoing work for me"
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "I would use it much differently if I had the variable income of a freelancer."
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "complaint",
+              "theme": "Taxes and self-employment costs eat into money meant for bills and savings.",
+              "quotes": [
+                {
+                  "source_id": "S006",
+                  "quote": "Taxes are a massive problem if you self-employed."
+                },
+                {
+                  "source_id": "S005",
+                  "quote": "Taxes can be a pain. Most freelancers neglect to factor in the 30% that will end up going towards paying the government."
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "Remember to put aside half for taxes too :-("
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "complaint",
+              "theme": "Feast-then-famine cycles leave long gaps followed by several offers at once.",
+              "quotes": [
+                {
+                  "source_id": "S005",
+                  "quote": "Aside from all that, one big challenge is balancing your pipeline."
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "living in two-month feast/famine cycles rather than one-month ones"
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "sets you up for a roller coaster of feast and famine that is little better than living paycheck to paycheck."
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "complaint",
+              "theme": "Family and health costs take priority over saving, so the cushion never grows.",
+              "quotes": [
+                {
+                  "source_id": "S023",
+                  "quote": "And with having kids (and being divorced) spending comes with unexpected expenses that take priority."
+                },
+                {
+                  "source_id": "S004",
+                  "quote": "having 3 kids changes the equation dramatically"
+                }
+              ]
+            },
+            {
+              "audience_id": "A02",
+              "kind": "request",
+              "theme": "Viewers ask for budgeting and business content that fits base-plus-commission and freelance income.",
+              "quotes": [
+                {
+                  "source_id": "S023",
+                  "quote": "I think more content should be made for people with a base salary + commission income."
+                },
+                {
+                  "source_id": "S023",
+                  "quote": "I see a lot of videos on just straight commission wages but nothing where there is a base and added commissions and quarterly bonuses."
+                },
+                {
+                  "source_id": "S024",
+                  "quote": "I would love more videos on freelance/ business owner!!"
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "complaint",
+              "theme": "Freelancers report burnout they cannot switch off from.",
+              "quotes": [
+                {
+                  "source_id": "S033",
+                  "quote": "its so horrible. i cant say no to clients, like bad psychology"
+                },
+                {
+                  "source_id": "S033",
+                  "quote": "running and/or working under these uncertain conditions wherever you are can seem like it"
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "Worked a few contracts then my own Saas thing, now pretty burned out."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "Seriously burned out, like to the max."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "having gone through group therapy for burnout"
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "complaint",
+              "theme": "Working alone leaves freelancers with almost no social contact and a sense of emptiness.",
+              "quotes": [
+                {
+                  "source_id": "S009",
+                  "quote": "besides work related zoom meetings and the occasional hello exchanged with the delivery guy, my social interactions have been forcibly reduced to zero."
+                },
+                {
+                  "source_id": "S039",
+                  "quote": "I felt terribly lonely as a freelancer"
+                },
+                {
+                  "source_id": "S039",
+                  "quote": "Being surrounded by people in example coffee shops does not take away loneliness"
+                },
+                {
+                  "source_id": "S009",
+                  "quote": "I never really established any long term relationship."
+                },
+                {
+                  "source_id": "S009",
+                  "quote": "Its so hard to focus on a project or working on my interests when my heart feels so empty."
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "request",
+              "theme": "Solo freelancers ask for a team, co-working space or community to fill the gap.",
+              "quotes": [
+                {
+                  "source_id": "S039",
+                  "quote": "I have looked for translators team online but had no luck."
+                },
+                {
+                  "source_id": "S039",
+                  "quote": "Could you give me some advise where to find one o how to build one?"
+                },
+                {
+                  "source_id": "S009",
+                  "quote": "Is there some kind of online co-working space yet?"
+                },
+                {
+                  "source_id": "S009",
+                  "quote": "I wonder if time has come where one could create a social network for similar interest seeking individuals who wants a deeper connection"
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "workaround",
+              "theme": "Freelancers keep people nearby while they work: shared calls, phone chats, walks and group activities.",
+              "quotes": [
+                {
+                  "source_id": "S009",
+                  "quote": "a few of us regularly call in, keep our cameras turned on and microphones on mute while we work."
+                },
+                {
+                  "source_id": "S009",
+                  "quote": "find the simple act of going for a walk to get a coffee really helps when feeling lonely."
+                },
+                {
+                  "source_id": "S009",
+                  "quote": "It helps me a bit to feel less lonely while working from home."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "dragged me out street drumming as a part of a rag-tag improv group"
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "workaround",
+              "theme": "Burned-out freelancers step away into a salaried job, manual work or a different life.",
+              "quotes": [
+                {
+                  "source_id": "S008",
+                  "quote": "I just took on a full time w2 salary position at a mid stage startup."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "Was thinking to just to dumb manual labour while I recover/finish my product."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "I quit software and started a t-shirt company."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "I am running a homestead now and the manual work and seeing things developing makes me happy."
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "Their 7am meetings helped me get up and get started."
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "complaint",
+              "theme": "Rest and a job change cost money and time the freelancer does not have.",
+              "quotes": [
+                {
+                  "source_id": "S008",
+                  "quote": "Can you risk it when you might go back, hole in your bank account, the burnout possibly not cured?"
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "I feel like taking tech contracts will also create a lot of mental overhead"
+                },
+                {
+                  "source_id": "S008",
+                  "quote": "How low can you get your expenses?"
+                }
+              ]
+            },
+            {
+              "audience_id": "A03",
+              "kind": "complaint",
+              "theme": "Freelance income instability and constant hustling wear down health and the financial cushion.",
+              "quotes": [
+                {
+                  "source_id": "S007",
+                  "quote": "But the reality of inconsistent income, lack of benefits, and the need to constantly hustle for clients."
+                },
+                {
+                  "source_id": "S007",
+                  "quote": "Long-term health issues that prevent you from working as much as you need to will drain your cushion."
+                },
+                {
+                  "source_id": "S007",
+                  "quote": "I left around 50 people because selling time for money just never got fun."
+                }
+              ]
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "dump-freelancers": true
+  },
+  "spread": {}
+}

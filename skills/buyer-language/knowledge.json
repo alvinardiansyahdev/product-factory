@@ -1,0 +1,668 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S183",
+    "locator": "p.28",
+    "quote": "When someone starts talking about what they \"always\" or \"usually\" or \"never\" or \"would\" do, they are giving you generic and hypothetical fluff.",
+    "point": "Fitzpatrick says generic and future-tense answers ('always', 'usually', 'would') are fluff and should be turned back into specifics about the past.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K002",
+    "source_id": "S183",
+    "locator": "p.28",
+    "quote": "Just follow The Mom Test and bring them back to specifics in the past. Ask when it last happened, for them to talk you through it, how they solved it, and what else they tried.",
+    "point": "Fitzpatrick recommends asking when something last happened and how it was handled, rather than accepting generic claims.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K003",
+    "source_id": "S183",
+    "locator": "p.28",
+    "quote": "The world's most deadly fluff is: \"I would definitely buy that.\" It just sounds so concrete.",
+    "point": "Fitzpatrick calls 'I would definitely buy that' the most dangerous fluff because it sounds concrete; it is a future promise, not commitment.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K004",
+    "source_id": "S183",
+    "locator": "p.28",
+    "quote": "But folks are wildly optimistic about what they would do in the future.",
+    "point": "Fitzpatrick says people are overly optimistic about what they would do in the future, so future-tense answers are not evidence.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K005",
+    "source_id": "S183",
+    "locator": "p.15",
+    "quote": "The answer to a question like this is almost always \"yes\", which makes it worthless.",
+    "point": "Fitzpatrick says the answer to a 'would you buy' question is almost always yes, so it carries no information.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K006",
+    "source_id": "S183",
+    "locator": "p.15",
+    "quote": "Ask how they currently solve X and how much it costs them to do so. And how much time it takes.",
+    "point": "Fitzpatrick's fix for a hypothetical question is to ask how the person solves the problem now, with its cost and time.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K007",
+    "source_id": "S183",
+    "locator": "p.16",
+    "quote": "How much does the problem cost them? How much do they currently pay to solve it? How big is the budget they've allocated?",
+    "point": "Fitzpatrick lists three money questions: what the problem costs the person, what they already pay to solve it, and the budget they have set aside.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K008",
+    "source_id": "S183",
+    "locator": "p.24",
+    "quote": "Even if they really do like it, that data is still worthless.",
+    "point": "Fitzpatrick says that even when a person really likes an idea, a compliment is not usable data.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K009",
+    "source_id": "S183",
+    "locator": "p.21",
+    "quote": "Take anything nice they say with an extra grain of salt.",
+    "point": "Fitzpatrick advises treating pleasant remarks made at the end of a meeting with caution.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K010",
+    "source_id": "S183",
+    "locator": "p.27",
+    "quote": "If you don't know, then you've got a compliment instead of real data.",
+    "point": "Fitzpatrick says that if you cannot name the specifics behind a positive reaction, what you have is a compliment, not data.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K011",
+    "source_id": "S183",
+    "locator": "p.44",
+    "quote": "There's more reliable information in a \"meh\" than a \"Wow!",
+    "point": "Fitzpatrick argues that a lukewarm reply carries more reliable information than an enthusiastic one.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K012",
+    "source_id": "S183",
+    "locator": "p.26",
+    "quote": "there's no way I'm going to express an interest in buying (notice the sneaky compliment at the end)",
+    "point": "In Fitzpatrick's example a reply gives useful facts and a compliment together; he treats the compliment separately from the facts.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K013",
+    "source_id": "S183",
+    "locator": "p.17",
+    "quote": "This distinguishes between I-will-pay-to-solve-that problems and thats-kind-of-annoying-but-I-can-deal-with-it \"problems\".",
+    "point": "Fitzpatrick says asking about implications separates problems that cost money from annoyances the person puts up with.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K014",
+    "source_id": "S183",
+    "locator": "p.46",
+    "quote": "If you ask me what my biggest problem with staying fit is, I'll probably tell you it's the time cost of going to the gym.",
+    "point": "Fitzpatrick says a person's named biggest problem may still be one they will not act on, so naming a problem is not proof of demand.",
+    "stance": "qualifies",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K015",
+    "source_id": "S183",
+    "locator": "p.50",
+    "quote": "Are they spending money or making money? Is it in their top 3? Are they actively looking for solutions?",
+    "point": "Fitzpatrick lists questions that show whether a problem is taken seriously: money spent or earned, whether it is a top-three priority, and whether the person is searching for solutions.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K016",
+    "source_id": "S183",
+    "locator": "p.18",
+    "quote": "How much would those fixes be worth and how big of a pain would it be for them to switch to a new solution?",
+    "point": "Fitzpatrick asks what it would cost to switch to a new solution, which treats switching cost as a thing to measure.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K017",
+    "source_id": "S183",
+    "locator": "p.18",
+    "quote": "What are they using now? How much does it cost and what do they love and hate about it?",
+    "point": "Fitzpatrick's follow-up asks what the person uses now, what it costs, and what they like and dislike about it.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K018",
+    "source_id": "S183",
+    "locator": "p.19",
+    "quote": "Once we got specific, he didn't even care enough to search for a solution (which do exist, incidentally).",
+    "point": "In Fitzpatrick's story a person who called the problem a definite pain had not searched for any solution once the questions became specific.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K019",
+    "source_id": "S183",
+    "locator": "p.20",
+    "quote": "Often, you'll find yourself talking to someone other than the budget owner.",
+    "point": "Fitzpatrick says the person speaking is often not the one who controls the budget, so their words may not show who will pay.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K020",
+    "source_id": "S183",
+    "locator": "p.23",
+    "quote": "Bad data gives us false negatives (thinking the idea is dead when it's not) and-more dangerously-false positives (convincing yourself you're right when you're not).",
+    "point": "Fitzpatrick says bad data can produce false positives, which he calls more dangerous than false negatives.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K021",
+    "source_id": "S183",
+    "locator": "p.63",
+    "quote": "Commitment - They are showing they're serious by giving up something they value such as time, reputation, or money.",
+    "point": "Fitzpatrick defines commitment as giving up something valued (time, reputation or money) to show seriousness.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K022",
+    "source_id": "S183",
+    "locator": "p.63",
+    "quote": "Advancement - They are moving to the next step of your real-world funnel and getting closer to a sale.",
+    "point": "Fitzpatrick defines advancement as moving a prospect to the next step of the sales funnel.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K023",
+    "source_id": "S183",
+    "locator": "p.63",
+    "quote": "As I use them in a customer learning context, commitment and advancement are separate concepts which overlap quite a lot and tend to appear together.",
+    "point": "Fitzpatrick says commitment and advancement are separate ideas that usually appear together, and he treats them as one for his purposes.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K024",
+    "source_id": "S183",
+    "locator": "p.65",
+    "quote": "Commitment can be cash, but doesn't have to be. Think of it in terms of currency-what are they giving up for you?",
+    "point": "Fitzpatrick treats commitment as a currency that can be time, reputation, or money, not only cash.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K025",
+    "source_id": "S183",
+    "locator": "p.65",
+    "quote": "A compliment costs them nothing, so it's worth nothing and carries no data. The major currencies are time, reputation risk, and cash.",
+    "point": "Fitzpatrick names time, reputation risk and cash as the main currencies and says a compliment costs the person nothing.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K026",
+    "source_id": "S183",
+    "locator": "p.65",
+    "quote": "Intro to a decision maker (boss, spouse, lawyer)",
+    "point": "Fitzpatrick lists introducing the person to a decision maker as a reputation-risk commitment.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K027",
+    "source_id": "S183",
+    "locator": "p.66",
+    "quote": "The more they're giving up, the more seriously you can take their kind words.",
+    "point": "Fitzpatrick's rule of thumb: the more a person gives up, the more weight their praise should carry.",
+    "stance": "supports",
+    "text_sha": "2dff11752d26eefb"
+  },
+  {
+    "id": "K028",
+    "source_id": "S166",
+    "locator": "08:16",
+    "quote": "tell me about the last time that you encountered this problem",
+    "point": "The speaker recommends asking the person to tell about the last time they met the problem, to get the circumstances of a past event. Same origin as S183 (the speaker credits The Mom Test), so not an independent voice.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K029",
+    "source_id": "S166",
+    "locator": "12:57",
+    "quote": "so what don't you love about the solutions that you've already tried",
+    "point": "The speaker asks what the person dislikes about solutions already tried, to find where existing options fall short. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K030",
+    "source_id": "S166",
+    "locator": "11:24",
+    "quote": "it's possible that the problem that you're trying to solve is not a burning enough problem for customers for them to be even interested in your better solution to this product",
+    "point": "The speaker says if people are not already looking for solutions, the problem may not be burning enough for them to pay for a better one. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K031",
+    "source_id": "S166",
+    "locator": "20:18",
+    "quote": "how much does this problem cost them today and I like to get a hard number",
+    "point": "The speaker asks for a hard number on what the problem costs the customer today. Auto-generated captions, quoted as they are. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K032",
+    "source_id": "S166",
+    "locator": "20:49",
+    "quote": "the best the best problems that startups can can target are ones that are encountered more frequently",
+    "point": "The speaker says frequently encountered problems are the better targets, since customers feel the pain more often. Auto-generated captions. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K033",
+    "source_id": "S166",
+    "locator": "18:13",
+    "quote": "because like I said before you don't you'll never know until later which key facts of these user interviews may be useful",
+    "point": "The speaker advises taking detailed notes because you cannot know in advance which facts will matter. Auto-generated captions. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K034",
+    "source_id": "S166",
+    "locator": "29:35",
+    "quote": "some of the some of the kind of worst bad data that you may encounter is compliments",
+    "point": "The speaker calls compliments among the worst bad data, because they are general statements rather than specific, tactical information. Auto-generated captions. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K035",
+    "source_id": "S166",
+    "locator": "04:08",
+    "quote": "that is wrong instead talk about specifics that have already occurred in the users life",
+    "point": "The speaker says asking about hypotheticals (would you use it, would you pay) is wrong, and asks about specifics already in the person's life. Auto-generated captions. Same origin as S183.",
+    "stance": "supports",
+    "text_sha": "ec4b75e5ef2041f3"
+  },
+  {
+    "id": "K036",
+    "source_id": "S002",
+    "locator": "p.1",
+    "quote": "Individuals are widely believed to overstate their economic valuation of a good by a factor of two or three.",
+    "point": "The abstract says individuals are widely believed to overstate valuations by two or three times. It is framed as a belief the paper tests, not a settled result.",
+    "stance": "qualifies",
+    "text_sha": "6624b677ae0f47bd"
+  },
+  {
+    "id": "K037",
+    "source_id": "S002",
+    "locator": "p.1",
+    "quote": "The papers generated 83 observations with a median value of the ratio of hypothetical to actual value of 1.35, and the distribution has severe positive skewness.",
+    "point": "Across 83 observations, the median ratio of hypothetical to actual value was 1.35, with severe positive skew. The studies are mostly environmental and public-good valuation experiments, not online posts, so the figure is indirect for buyer posts.",
+    "stance": "supports",
+    "text_sha": "6624b677ae0f47bd"
+  },
+  {
+    "id": "K038",
+    "source_id": "S002",
+    "locator": "p.1",
+    "quote": "Results are quite sensitive to model specification, which will remain a problem until a comprehensive theory of hypothetical bias is developed",
+    "point": "The authors say the bias estimates are very sensitive to model choice, so the size of stated overstatement is uncertain.",
+    "stance": "qualifies",
+    "text_sha": "6624b677ae0f47bd"
+  },
+  {
+    "id": "K039",
+    "source_id": "S002",
+    "locator": "p.20",
+    "quote": "hypothetical bias may not be as significant a problem in stated preference analyses as is often thought.",
+    "point": "The authors suggest hypothetical bias may be less serious than often thought, which qualifies the stronger overstatement claim.",
+    "stance": "qualifies",
+    "text_sha": "6624b677ae0f47bd"
+  },
+  {
+    "id": "K040",
+    "source_id": "S006",
+    "locator": "p.1",
+    "quote": "First, on average, the hypothetical bias is 21%, and this study provides a reference point for the expected magnitude of the hypothetical bias.",
+    "point": "Schmidt and Bijmolt report an average hypothetical bias of about 21% for consumer goods, using a meta-analysis that treats it as a reference point.",
+    "stance": "supports",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K041",
+    "source_id": "S006",
+    "locator": "p.1",
+    "quote": "In contrast with conventional wisdom, indirect methods actually overestimate RWTP significantly stronger than direct methods.",
+    "point": "This review finds indirect stated methods overstate real WTP more than direct methods, which contradicts the common assumption that indirect methods are more accurate.",
+    "stance": "contradicts",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K042",
+    "source_id": "S006",
+    "locator": "p.2",
+    "quote": "A method yielding an exemplary hypothetical bias of 1.5 shows that those participants overstate their RWTP for a product by 50% when asked hypothetically.",
+    "point": "The authors define hypothetical bias as the ratio of hypothetical to real WTP, so 1.5 means a 50% overstatement.",
+    "stance": "supports",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K043",
+    "source_id": "S006",
+    "locator": "p.5",
+    "quote": "Consumers in general overstate their WTP in hypothetical contexts, so providing a participation fee could decrease the hypothetical bias.",
+    "point": "The authors state that consumers in general overstate WTP in hypothetical settings.",
+    "stance": "supports",
+    "text_sha": "c090bcc1d657af2e"
+  },
+  {
+    "id": "K044",
+    "source_id": "S070",
+    "locator": "p.2",
+    "quote": "In the marketing context, Herd Behaviour is often associated with social proof, where consumers tend to judge the validity or quality of a product based on its popularity among other consumers",
+    "point": "The review says consumers often judge a product's quality by how popular it is with others (social proof). Popularity is treated as a quality cue, not as evidence of demand.",
+    "stance": "supports",
+    "text_sha": "cfbfcbd80c8f4bfa"
+  },
+  {
+    "id": "K045",
+    "source_id": "S070",
+    "locator": "p.1",
+    "quote": "In turn, Herd Behaviour significantly influences consumer outcomes, including purchase intentions, impulse buying, and brand engagement.",
+    "point": "The review's outcomes are purchase intentions, impulse buying and brand engagement. Intention is the outcome measured, not actual purchase.",
+    "stance": "qualifies",
+    "text_sha": "cfbfcbd80c8f4bfa"
+  },
+  {
+    "id": "K046",
+    "source_id": "S105",
+    "locator": "p.1",
+    "quote": "Dissatisfaction in the push effect, switching Cost in the mooring effect, and alternative attractiveness in the pull effect.",
+    "point": "In switching-intention studies the most used variables are dissatisfaction (push), switching cost (mooring) and alternative attractiveness (pull). These describe intention studies, not observed switching.",
+    "stance": "supports",
+    "text_sha": "56bf5d603713864d"
+  },
+  {
+    "id": "K047",
+    "source_id": "S105",
+    "locator": "p.1",
+    "quote": "PPM is used to explain how customers switch products.",
+    "point": "The Push-Pull-Mooring framework is used to explain how customers switch products.",
+    "stance": "supports",
+    "text_sha": "56bf5d603713864d"
+  },
+  {
+    "id": "K048",
+    "source_id": "S105",
+    "locator": "p.2",
+    "quote": "SCOPUS found 551 articles using \"Switching Intention\" AND \"Push Pull Mooring.",
+    "point": "The review's search terms returned 551 articles before screening, so the pool depends on the keywords used.",
+    "stance": "supports",
+    "text_sha": "56bf5d603713864d"
+  },
+  {
+    "id": "K049",
+    "source_id": "S091",
+    "locator": "¶1 (§Abstract)",
+    "quote": "Heavy disguise, for example, elides usernames and rewords quoted prose so that sources are difficult to locate via search engines.",
+    "point": "Rewording quoted prose makes online sources harder to find by search, which is one reason authors disguise them.",
+    "stance": "supports",
+    "text_sha": "ba2d296cbba6ff61"
+  },
+  {
+    "id": "K050",
+    "source_id": "S091",
+    "locator": "¶1 (§Abstract)",
+    "quote": "I was able to locate all of the verbatim sources (3/3) and many of the reworded sources (11/19).",
+    "point": "In a test of 22 Reddit research reports, all three using verbatim quotes could be located, against 11 of 19 that used reworded phrases. Verbatim wording is easier to trace back to the post.",
+    "stance": "supports",
+    "text_sha": "ba2d296cbba6ff61"
+  },
+  {
+    "id": "K051",
+    "source_id": "S091",
+    "locator": "¶1 (§Abstract)",
+    "quote": "Disguising sources is effective only if done and tested rigorously",
+    "point": "The author says disguise protects sources only when it is done and tested carefully; rewording alone does not guarantee it.",
+    "stance": "qualifies",
+    "text_sha": "ba2d296cbba6ff61"
+  },
+  {
+    "id": "K052",
+    "source_id": "S079",
+    "locator": "p.1",
+    "quote": "Conversations in social media often contain the use of irony or sarcasm, when the users say the opposite of what they really mean.",
+    "point": "Irony and sarcasm often occur on social media, where the writer says the opposite of what they mean.",
+    "stance": "supports",
+    "text_sha": "f1f3a566a0d0c422"
+  },
+  {
+    "id": "K053",
+    "source_id": "S079",
+    "locator": "p.1",
+    "quote": "Irony markers are the meta-communicative clues that inform the reader that an utterance is ironic.",
+    "point": "Irony markers are clues that tell the reader a statement is ironic, and they can be removed without the irony disappearing.",
+    "stance": "supports",
+    "text_sha": "f1f3a566a0d0c422"
+  },
+  {
+    "id": "K054",
+    "source_id": "S079",
+    "locator": "p.1",
+    "quote": "while for Reddit the morphological markers (e.g., interjections, tag questions) are the most discriminative",
+    "point": "In this classifier study the most discriminative irony markers on Reddit were interjections and tag questions, while Twitter relied on emoticons and emoji.",
+    "stance": "supports",
+    "text_sha": "f1f3a566a0d0c422"
+  },
+  {
+    "id": "K055",
+    "source_id": "S079",
+    "locator": "p.2",
+    "quote": "In Reddit, authors mark their sarcastic intent of their posts by adding \"/s\" at the end of a post/comment.",
+    "point": "On Reddit the author often marks sarcasm explicitly with the /s tag, which the dataset used as a label.",
+    "stance": "supports",
+    "text_sha": "f1f3a566a0d0c422"
+  },
+  {
+    "id": "K056",
+    "source_id": "S079",
+    "locator": "p.2",
+    "quote": "Capitalization - Users often capitalize words to represent their ironic use",
+    "point": "Capitalization is one typographic irony marker, used to signal that a word is meant ironically.",
+    "stance": "supports",
+    "text_sha": "f1f3a566a0d0c422"
+  },
+  {
+    "id": "K057",
+    "source_id": "S140",
+    "locator": "p.1",
+    "quote": "Our results show that the context and design of a platform has a strong but subtle effect on how users write and engage with content.",
+    "point": "The authors conclude that platform context and design shape how users write and engage. The evidence is book reviews on Amazon and Goodreads.",
+    "stance": "supports",
+    "text_sha": "c0bf633086b281c7"
+  },
+  {
+    "id": "K058",
+    "source_id": "S140",
+    "locator": "p.2",
+    "quote": "By default, Amazon sorts reviews by helpfulness; Goodreads uses a proprietary sorting algorithm which considers the number of likes and other undisclosed features.",
+    "point": "Default sort order differs by platform (helpfulness on Amazon, a like-based proprietary order on Goodreads), which changes which reviews a reader sees first.",
+    "stance": "supports",
+    "text_sha": "c0bf633086b281c7"
+  },
+  {
+    "id": "K059",
+    "source_id": "S140",
+    "locator": "p.1",
+    "quote": "However, the default sorting of reviews according to existing votes can lead to a \"winner circle\" bias (Liu et al. 2007).",
+    "point": "Sorting by existing votes can create a winner-circle bias. The paper cites Liu et al. (2007) for this, so it is a secondary citation.",
+    "stance": "supports",
+    "text_sha": "c0bf633086b281c7"
+  },
+  {
+    "id": "K060",
+    "source_id": "S159",
+    "locator": "00:00",
+    "quote": "private in particular or closed groups people are like more forthcoming and they'll say paragraphs",
+    "point": "A practitioner's view (a single opinion from auto-generated captions) is that private or closed groups produce longer, franker posts.",
+    "stance": "supports",
+    "text_sha": "01d4e3136f51b490"
+  },
+  {
+    "id": "K061",
+    "source_id": "S159",
+    "locator": "00:32",
+    "quote": "they're restricted by character account obviously",
+    "point": "The practitioner says Twitter's character limit restricts post length, so its posts are shorter.",
+    "stance": "supports",
+    "text_sha": "01d4e3136f51b490"
+  },
+  {
+    "id": "K062",
+    "source_id": "S158",
+    "locator": "00:00",
+    "quote": "Amazon review mining is a great reliable strangely reliable way to find the messages that are likely to communicate what you're trying to communicate",
+    "point": "The Copyhackers speaker presents review mining as a way to find the messages customers use. This is a practitioner view from auto-generated captions.",
+    "stance": "supports",
+    "text_sha": "0fba82ff65e6f102"
+  },
+  {
+    "id": "K063",
+    "source_id": "S058",
+    "locator": "p.2",
+    "quote": "(2) netnography provides clear need statements, which are rich and overrepresented compared to focus groups,",
+    "point": "Online community data gave clearer, richer need statements than focus groups, and such statements were overrepresented in the data.",
+    "stance": "supports",
+    "text_sha": "3481785b22d95431"
+  },
+  {
+    "id": "K064",
+    "source_id": "S058",
+    "locator": "p.2",
+    "quote": "(3) both netnography and focus groups are vulnerable to groupthink, where customers prioritize consensus; however, this effect is more evident in netnography,",
+    "point": "Both methods can show groupthink, where people favour consensus, and the authors find it more evident in netnography.",
+    "stance": "supports",
+    "text_sha": "3481785b22d95431"
+  },
+  {
+    "id": "K065",
+    "source_id": "S058",
+    "locator": "p.2",
+    "quote": "(4) netnography captures more need statements about current product and service usage, while focus groups focus more on past product and service usage.",
+    "point": "In the authors' comparison, online community data captured more statements about current use, and focus groups captured more about past use. Past-behaviour cues may therefore be more available in interviews.",
+    "stance": "qualifies",
+    "text_sha": "3481785b22d95431"
+  },
+  {
+    "id": "K066",
+    "source_id": "S015",
+    "locator": "p.1",
+    "quote": "and that the purchase intentions variable was a predictor of actual purchases.",
+    "point": "In a longitudinal web-survey study of soccer fans, stated purchase intention predicted actual purchases. This cuts against treating intentions as worthless, though the evidence is one sport-sponsorship study.",
+    "stance": "contradicts",
+    "text_sha": "b8c085427e955079"
+  },
+  {
+    "id": "K067",
+    "source_id": "S015",
+    "locator": "p.2",
+    "quote": "a more accurate assessment of consumer behavior would include measuring actual purchase data",
+    "point": "The authors argue that intent to purchase is common in sponsorship research, but actual purchase data would be more accurate.",
+    "stance": "supports",
+    "text_sha": "b8c085427e955079"
+  },
+  {
+    "id": "K068",
+    "source_id": "S043",
+    "locator": "p.1",
+    "quote": "We find that countermeasures that crack down on communication channels through which these services operate are effective in combating incentivized reviews.",
+    "point": "The authors find that countermeasures aimed at the communication channels these services use are effective against incentivized reviews.",
+    "stance": "supports",
+    "text_sha": "1e9696c789eaa89a"
+  },
+  {
+    "id": "K069",
+    "source_id": "S043",
+    "locator": "p.3",
+    "quote": "They are considered problematic if (a) the incentive to write the review is not disclosed or (b) the incentive depends on the sentiment of the review (i.e., the review has to be positive to earn the incentive).",
+    "point": "Incentivized reviews are problematic when the incentive is undisclosed or depends on the review being positive. Some incentivized reviews are legitimate.",
+    "stance": "qualifies",
+    "text_sha": "1e9696c789eaa89a"
+  },
+  {
+    "id": "K070",
+    "source_id": "S043",
+    "locator": "p.3",
+    "quote": "As a result, these incentivized reviews falsely appear to be organic and not driven by any incentives.",
+    "point": "Undisclosed five-star incentivized reviews look organic, which is why they are hard to tell apart from genuine reviews.",
+    "stance": "supports",
+    "text_sha": "1e9696c789eaa89a"
+  },
+  {
+    "id": "K071",
+    "source_id": "S043",
+    "locator": "p.4",
+    "quote": "Because this list of products was obtained directly through agents, we have high confidence that the reviews of these products have been manipulated through incentivized review services.",
+    "point": "The product list came from agents, which gives the authors high confidence the reviews were manipulated. The sample is drawn from fraud sources, not from all reviews.",
+    "stance": "supports",
+    "text_sha": "1e9696c789eaa89a"
+  },
+  {
+    "id": "K072",
+    "source_id": "S043",
+    "locator": "p.2",
+    "quote": "evidence from our qualitative study shows that much of what we uncover also exists on other e-commerce marketplaces such as Walmart, Target, and Wayfair.",
+    "point": "The authors say much of their Amazon findings also appears on Walmart, Target and Wayfair.",
+    "stance": "supports",
+    "text_sha": "1e9696c789eaa89a"
+  },
+  {
+    "id": "K073",
+    "source_id": "S039",
+    "locator": "p.1",
+    "quote": "The publication of fake reviews by parties with vested interests has become a severe problem for consumers who use online product reviews in their decision making.",
+    "point": "The paper states that fake reviews from parties with vested interests are a severe problem for consumers.",
+    "stance": "supports",
+    "text_sha": "1c040351fd456c7f"
+  },
+  {
+    "id": "K074",
+    "source_id": "S039",
+    "locator": "p.1",
+    "quote": "This method uses binomial regression to identify reviewers having an anomalous proportion of ratings that deviate from the majority opinion.",
+    "point": "The paper's computational method flags reviewers whose ratings often deviate from the majority, using ratings rather than text. It is a method-development study, not a field measure.",
+    "stance": "supports",
+    "text_sha": "1c040351fd456c7f"
+  }
+]

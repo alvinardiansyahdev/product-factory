@@ -1,7 +1,7 @@
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { loadSourceKeys, sourceHttp } from "./config.ts";
-import { addPdfUpload, addSavedHtml, addTranscript, addTrendsCsv, addWebPage, fetchFullText, gatherYoutube, searchScholarly, WEB_KINDS, type WebKind } from "./gather.ts";
+import { addPdfUpload, addSavedHtml, PDF_KINDS, type PdfKind, addTranscript, addTrendsCsv, addWebPage, fetchFullText, gatherYoutube, searchScholarly, WEB_KINDS, type WebKind } from "./gather.ts";
 import { SCHOLARLY, type ScholarlyDb } from "./scholarly.ts";
 import { skillRegistry } from "../forge/skillpack.ts";
 import { SourceRegistry } from "./store.ts";
@@ -11,7 +11,7 @@ export const SOURCES_USAGE = `pf sources <command> [--into <dir> | --skill <skil
   youtube <query> [--limit N] [--comments N]
   transcript <youtube url or id>
   fulltext <S###>
-  pdf <file.pdf> [--title <text>]
+  pdf <file.pdf> [--title <text>] [--kind pdf_upload|paper|book|guideline] [--doi <doi>] [--year N] [--authors "A, B"]
   web <url> [--kind web_page|guideline|paper|book]
   html <saved-page.html> --url <original url> [--kind ...]   (for sites that block scripts)
   trends <multiTimeline.csv | relatedQueries.csv>
@@ -21,7 +21,7 @@ export async function sourcesCli(argv: string[], workspace: string, root: string
   const { values, positionals } = parseArgs({
     args: argv,
     allowPositionals: true,
-    options: { skill: { type: "string" }, url: { type: "string" }, kind: { type: "string" }, into: { type: "string" }, db: { type: "string" }, limit: { type: "string" }, comments: { type: "string" }, title: { type: "string" } },
+    options: { skill: { type: "string" }, url: { type: "string" }, kind: { type: "string" }, into: { type: "string" }, db: { type: "string" }, limit: { type: "string" }, comments: { type: "string" }, title: { type: "string" }, doi: { type: "string" }, year: { type: "string" }, authors: { type: "string" } },
   });
   const [command, ...rest] = positionals;
   const arg = rest.join(" ");
@@ -67,7 +67,15 @@ export async function sourcesCli(argv: string[], workspace: string, root: string
       return;
     }
     case "pdf": {
-      const r = await addPdfUpload(reg, resolve(need("file")), values.title ? { title: values.title } : {});
+      const kind = (values.kind ?? "pdf_upload") as PdfKind;
+      if (!PDF_KINDS.includes(kind)) throw new Error(`--kind is one of ${PDF_KINDS.join(", ")}`);
+      const r = await addPdfUpload(reg, resolve(need("file")), {
+        kind,
+        ...(values.title ? { title: values.title } : {}),
+        ...(values.doi ? { doi: values.doi } : {}),
+        ...(values.year ? { year: Number(values.year) } : {}),
+        ...(values.authors ? { authors: values.authors.split(",").map((a) => a.trim()).filter(Boolean) } : {}),
+      });
       console.log(`${r.id}: ${r.pages} pages`);
       return;
     }

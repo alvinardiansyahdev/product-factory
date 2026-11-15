@@ -10,6 +10,8 @@ import { RunStore } from "../core/state.ts";
 import { OUTPUT_SCHEMAS } from "../schemas/registry.ts";
 import type { Http } from "../sources/http.ts";
 import type { EvalReport } from "../core/eval.ts";
+import { SourceRegistry } from "../sources/store.ts";
+import { compareTally } from "./flow-s.ts";
 import { forgeChecks, forgeScripts, type DraftEval } from "./flow-s.ts";
 import { forgeInputResolver } from "./evals.ts";
 import { checkSourcingBar, loadArtifact } from "./lint.ts";
@@ -86,14 +88,21 @@ const scope = {
   source_directions: { research: ["contract studies"], practitioner_written: ["freelancer guides"], practitioner_video: ["freelancer channels"] },
 };
 
+const OWNER_SAYS = "Sell the fix for a worsening problem, never a pleasure.";
+
 describe("Flow S", () => {
   it("forges a Skill end to end and publishes it only after the owner approves", async () => {
     const d = deps();
-    const runId = startRun(join(root, "flows", "flow-s.yaml"), { skill: SKILL, purpose: "test" }, d);
+    mkdirSync(join(root, "docs", "sources"), { recursive: true });
+    writeFileSync(join(root, "docs", "sources", "owner.md"), `# Notes\n\n## U4 Other\n\n> not this section\n\n## U5 Terms\n\n> ${OWNER_SAYS}\n> on two lines\n\n> A second paragraph.\n\n## U6 Later\n\n> nor this\n`);
+    const runId = startRun(join(root, "flows", "flow-s.yaml"), { skill: SKILL, purpose: "test", owner_material: ["docs/sources/owner.md#U5"] }, d);
     const store = RunStore.open(workspace, runId);
 
     script = [ok("skill-architect", scope)];
     expect(await resumeRun(runId, d)).toBe("waiting_for_gate");
+    const shown = readFileSync(join(store.stepDir("scope"), "owner-material", "owner-1.md"), "utf8");
+    expect(shown).toContain(`[¶1] ${OWNER_SAYS} on two lines`);
+    expect(shown).not.toMatch(/not this|nor this/);
     decideGate(d, runId, "approve-scope", { approve: true });
 
     const candidates = {
@@ -109,19 +118,23 @@ describe("Flow S", () => {
     script = [ok("source-scout", candidates)];
     const ids = Array.from({ length: 10 }, (_, i) => `S${String(i + 1).padStart(3, "0")}`);
     const vetted = { decisions: ids.map((source_id, i) => ({ source_id, decision: "include", tier: i < 4 ? "T3" : "T4", who: "author", lateral_check: "ok", conflicts: null, recency: null, reason: "credible on this topic" })), gaps: [] };
+    // The vetter does not get to exclude or re-tier the owner's own framework.
+    vetted.decisions.push({ ...vetted.decisions[0]!, source_id: "S011", decision: "exclude", tier: "T5" });
     script.push(ok("source-vetter", vetted));
     expect(await resumeRun(runId, d)).toBe("waiting_for_gate");
     const gather = store.output("gather") as { pack: unknown[]; texts: Record<string, string>; errors: string[] };
-    expect(gather.pack).toHaveLength(10);
+    expect(gather.pack).toHaveLength(11);
     expect(gather.texts["S008.md"]).toMatch(/\[00:00\] so in my practice/);
     expect(gather.errors.join()).toMatch(/missing.*404/);
     expect(store.output("apply-vetting")).toMatchObject({ summary: { meets_bar: true, coverage: { research: 4, practitioner_written: 3, practitioner_video: 3 } } });
+    expect((store.output("apply-vetting") as { pack: { id: string; tier: { tier: string; by: string } }[] }).pack.find((x) => x.id === "S011")!.tier).toMatchObject({ tier: "T4", by: "owner" });
     decideGate(d, runId, "approve-pack", { approve: true });
 
     const claims = [...pages.map((p) => p.claims), ...videos.map((v) => v.claims)];
     const extracted = {
       items: [
         ...claims.flatMap((pair, i) => pair.map((quote) => ({ source_id: ids[i], locator: "?", quote, point: "p", stance: "supports", question_ids: ["Q1"] }))),
+        { source_id: "S011", locator: "?", quote: OWNER_SAYS, point: "p", stance: "supports", question_ids: ["Q1"] },
         { source_id: "S001", locator: "p.1", quote: "A sentence that no Source ever contained, invented by the model.", point: "p", stance: "supports", question_ids: ["Q1"] },
       ],
       unanswered_questions: ["Q4"],
@@ -130,7 +143,10 @@ describe("Flow S", () => {
     const draft = {
       summary: "Protecting freelance projects with scope documents and deposits",
       intro: "How freelancers set terms before work starts.",
-      rules: Array.from({ length: 5 }, (_, i) => ({ id: `R${i + 1}`, title: `Rule ${i + 1}`, text: "Do the thing.", evidence: [k(4 * i + 1), k(4 * i + 3)], tags: [] })),
+      rules: [
+        ...Array.from({ length: 5 }, (_, i) => ({ id: `R${i + 1}`, title: `Rule ${i + 1}`, text: "Do the thing.", evidence: [k(4 * i + 1), k(4 * i + 3)], tags: [] as string[] })),
+        { id: "R6", title: "The owner's rule", text: "Do it the owner's way.", evidence: [k(21)], tags: ["USER"] },
+      ],
       worked_examples: ["A deposit before starting (R2)."],
       counter_examples: ["Starting on a handshake (R1)."],
       disagreements: [],
@@ -144,13 +160,15 @@ describe("Flow S", () => {
     expect(store.run().error ?? state).toBe("waiting_for_gate");
 
     const verified = store.output("verify-quotes") as { items: { id: string; locator: string }[]; dropped: { reason: string }[] };
-    expect(verified.items).toHaveLength(20);
+    expect(verified.items).toHaveLength(21);
     expect(verified.items[0]!.locator).toMatch(/^¶/);
     expect(verified.dropped).toEqual([expect.objectContaining({ reason: "quote not found verbatim" })]);
-    const bundle = store.output("review-bundle") as { auditor_verdict: string; eval_verdict: string; markdown: string; bar: { problems: string[] } };
+    const bundle = store.output("review-bundle") as { auditor_verdict: string; eval_verdict: string; markdown: string; bar: { problems: string[]; cited_sources: number } };
     expect(bundle.bar.problems).toEqual([]);
+    expect(bundle.bar.cited_sources).toBe(10);
+    expect(bundle.markdown).toContain("Evidence: K021, [USER]");
     expect(bundle.eval_verdict).toMatch(/^NOT RUN/);
-    expect(bundle.auditor_verdict).toBe("PASS: 0 critical flaws, 0 of 5 rules not fully backed (first draft: reject, 1 critical)");
+    expect(bundle.auditor_verdict).toBe("PASS: 0 critical flaws, 0 of 6 rules not fully backed (first draft: reject, 1 critical)");
     expect(bundle.markdown).toContain("### R1. Rule 1\nUsually do the thing.\nEvidence: K001, K003");
     expect(readFileSync(join(store.stepDir("revise"), "skill-audit.json"), "utf8")).toContain("say usually");
     expect(existsSync(join(root, "skills", SKILL))).toBe(false);
@@ -247,5 +265,77 @@ describe("forgeGather carry_sources_from", () => {
     expect(second.pack.find((s) => s.title.includes("Source 1"))!.found_via.join()).toMatch(/carried from forge run/);
     expect(Object.keys(second.texts)).toHaveLength(2);
     expect(second.errors.join()).toMatch(/carry missing-run: no forge run/);
+  });
+
+  it("carries a pack the owner built with pf sources --into, adding its text to the matching Source", async () => {
+    const env = { root, workspace, http: () => http, keys: () => ({ contactEmail: "test@example.org" }), transcript, now: () => new Date(Date.UTC(2026, 10, 10)) };
+    const staged = new SourceRegistry(join(workspace, "forge-runs", scope.skill, "owner-additions"));
+    const { id } = staged.add({ kind: "paper", title: "Long tail paper", ids: { doi: "10.1/lt" }, authors: [], signals: {}, found_via: "upload:lt.pdf" });
+    staged.saveText({ source_id: id, origin: "uploaded file lt.pdf", segments: [{ locator: "p.1", text: "Niche products gain share as search costs fall." }] });
+    staged.save();
+    const out = (await forgeScripts(env).forgeGather!({ "skill-request.json": { carry_sources_from: ["owner-additions"] }, "skill-scope.json": scope, "source-candidates.json": { queries: [], candidates: [], owner_requests: [], gaps: [] } })) as { carried: number; texts: Record<string, string>; errors: string[] };
+    expect(out.carried).toBe(1);
+    expect(Object.values(out.texts).join()).toContain("search costs fall");
+  });
+});
+
+describe("owner material", () => {
+  it("re-reads the owner's text at apply-vetting, keeping the Source id", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "pf-owner-"));
+    try {
+      mkdirSync(join(dir, "docs"), { recursive: true });
+      const file = join(dir, "docs", "owner.md");
+      writeFileSync(file, "## U5 Terms\n\nOld wording.\n");
+      const work = join(dir, "work");
+      mkdirSync(work);
+      writeFileSync(join(work, "source-pack.json"), "[]\n");
+      const scripts = forgeScripts({ root: dir, workspace: dir });
+      const request = { owner_material: ["docs/owner.md#U5"] };
+      const vetted = { decisions: [], gaps: [] };
+      const first = (await scripts.forgeApplyVetting!({ "skill-request.json": request, "work.json": work, "vetted-source-pack.json": vetted })) as { texts: Record<string, string> };
+      expect(Object.values(first.texts).join()).toContain("Old wording.");
+
+      writeFileSync(file, "## U5 Terms\n\nOld wording.\n\nClarified: worsening means it gets worse if left alone.\n");
+      const second = (await scripts.forgeApplyVetting!({ "skill-request.json": request, "work.json": work, "vetted-source-pack.json": vetted })) as { texts: Record<string, string>; pack: { id: string }[] };
+      expect(Object.keys(second.texts)).toEqual(Object.keys(first.texts));
+      expect(Object.values(second.texts).join()).toContain("gets worse if left alone");
+      expect(second.pack).toHaveLength(1);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  it("stops at verify-quotes when no item came from the owner's material", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "pf-owner-"));
+    try {
+      mkdirSync(join(dir, "docs"), { recursive: true });
+      writeFileSync(join(dir, "docs", "owner.md"), "## U5 Terms\n\nA struggle in the person's day is pain.\n");
+      const work = join(dir, "work");
+      mkdirSync(work);
+      writeFileSync(join(work, "source-pack.json"), "[]\n");
+      const scripts = forgeScripts({ root: dir, workspace: dir });
+      await scripts.forgeApplyVetting!({ "skill-request.json": { owner_material: ["docs/owner.md#U5"] }, "work.json": work, "vetted-source-pack.json": { decisions: [], gaps: [] } });
+      const verify = (items: unknown[]) => scripts.forgeVerifyKnowledge!({ "work.json": work, "knowledge-items.json": { items, unanswered_questions: [] } });
+      expect(() => verify([])).toThrow(/owner's material \(S001\)/);
+      const owner = { source_id: "S001", locator: "?", quote: "A struggle in the person's day is pain.", point: "p", stance: "supports", question_ids: ["Q1"] };
+      expect(verify([owner])).toMatchObject({ items: [{ id: "K001", source_id: "S001" }] });
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("blind comparison", () => {
+  const pairs = [1, 2, 3, 4].map((n) => ({ agent: "g", case_id: `c${n}`, brief: "b", a: [], b: [] }));
+  it("needs a pick for every pair", () => {
+    expect(compareTally("/w", pairs, { "g/c1": "A" }).missing).toEqual(["g/c2", "g/c3", "g/c4"]);
+  });
+  it("counts the draft's wins against the hidden key, whatever side it sat on", () => {
+    const all = (pick: "A" | "B") => Object.fromEntries(pairs.map((p) => [`g/${p.case_id}`, pick]));
+    const a = compareTally("/w", pairs, all("A"));
+    const b = compareTally("/w", pairs, all("B"));
+    expect(a.wins + a.losses).toBe(4);
+    expect(a.wins).toBe(b.losses);
+    expect(compareTally("/w", pairs, Object.fromEntries(pairs.map((p) => [`g/${p.case_id}`, "tie"])))).toMatchObject({ ties: 4, wins: 0, losses: 0 });
   });
 });
