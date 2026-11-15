@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Activity, RunView, StepDetail, StepNode } from "../../src/server/api-types.ts";
 import { ago, api, go, post, useSnapshot } from "./api.ts";
 import { FlowCanvas } from "./FlowCanvas.tsx";
+import { BlueprintGate } from "./BlueprintGate.tsx";
 import { GateCard } from "./GateCard.tsx";
 import { TopicGate } from "./TopicGate.tsx";
 import type { Shortlist } from "../../src/scoring/topic.ts";
@@ -43,6 +44,7 @@ function OpenGate({ runId, node }: { runId: string; node: StepNode }) {
   }, [runId, node.path, node.updated_at]);
   if (!detail?.gate) return <div className="gate loading">Loading the decision…</div>;
   if (detail.gate.view === "topic-shortlist") return <TopicGate key={node.updated_at} runId={runId} path={node.path} prompt={detail.gate.prompt} shortlist={detail.gate.show as Shortlist} />;
+  if (detail.gate.view === "blueprint") return <BlueprintGate key={node.updated_at} runId={runId} path={node.path} prompt={detail.gate.prompt} show={detail.gate.show as never} />;
   return <GateCard key={node.updated_at} runId={runId} path={node.path} prompt={detail.gate.prompt} show={detail.gate.show} />;
 }
 

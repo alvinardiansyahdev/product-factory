@@ -10,6 +10,7 @@ import { forgeChecks, forgeScripts } from "./src/forge/flow-s.ts";
 import { OUTPUT_SCHEMAS } from "./src/schemas/registry.ts";
 import { researchScripts } from "./src/research/flow-a.ts";
 import { scoringScripts } from "./src/scoring/topic.ts";
+import { blueprintChecks, flowBScripts } from "./src/product/flow-b.ts";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 const workspace = process.env.PF_WORKSPACE ?? join(root, "workspace");
@@ -25,6 +26,7 @@ export const registry: Registry = {
     }),
     ...researchScripts({ workspace }),
     ...scoringScripts,
+    ...flowBScripts({ workspace }),
   },
-  checks: { ...forgeChecks },
+  checks: { ...forgeChecks, ...blueprintChecks },
 };

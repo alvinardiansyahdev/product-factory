@@ -53,7 +53,7 @@ export type StepDetail = {
   files: { name: string; bytes: number }[];
   output?: unknown;
   log: LogEvent[];
-  gate?: { prompt: string; show: unknown; view?: "topic-shortlist" };
+  gate?: { prompt: string; show: unknown; view?: "topic-shortlist" | "blueprint" };
   playbook_trace?: unknown;
   toolbox_calls: Record<string, unknown>[];
   attempts_activity: { attempt: number; events: Activity[] }[];
