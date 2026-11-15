@@ -205,6 +205,7 @@ describe("Flow A", () => {
     expect(ct01.dimensions.research_backing!.score).toBeGreaterThan(ct02.dimensions.research_backing!.score);
     expect(ranked.recommended).toBe("CT01");
     expect(ct01.dimensions.buying_intent!.source_ids).toEqual(["S001", "S006"]);
+    expect(ct01.dimensions.pain_intensity!.source_ids).toEqual(["S001", "S003"]);
     expect(ranked.shortlist.length).toBeGreaterThanOrEqual(5);
     expect(ranked.shortlist.length).toBeLessThanOrEqual(10);
 

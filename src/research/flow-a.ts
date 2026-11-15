@@ -354,7 +354,15 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
     flowAMergeScores: (inputs) => {
       const first = TopicScores.parse(inputs["first.json"]).scores;
       const again = TopicScores.parse(inputs["rescore.json"]).scores;
-      return { scores: first.map((s) => again.find((a) => a.topic_id === s.topic_id) ?? s) };
+      // Screenshots only bear on these; taking the other rescored dimensions would add rescoring noise.
+      const fromMarket = ["buying_intent", "market_demand", "competition_gap"] as const;
+      return {
+        scores: first.map((s) => {
+          const a = again.find((x) => x.topic_id === s.topic_id);
+          if (!a) return s;
+          return { ...s, dimensions: { ...s.dimensions, ...Object.fromEntries(fromMarket.map((k) => [k, a.dimensions[k]])) } };
+        }),
+      };
     },
   };
 }
