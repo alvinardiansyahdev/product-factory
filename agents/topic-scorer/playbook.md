@@ -1,6 +1,6 @@
 ---
 agent: topic-scorer
-status: draft
+status: approved
 mandatory_steps: [S1, S2, S9]
 ---
 

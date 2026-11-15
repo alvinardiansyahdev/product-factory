@@ -1,6 +1,6 @@
 ---
 agent: market-scout
-status: draft
+status: approved
 mandatory_steps: [S1, S2, S7]
 ---
 
