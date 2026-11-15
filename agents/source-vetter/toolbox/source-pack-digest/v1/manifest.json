@@ -1,0 +1,46 @@
+{
+  "name": "source-pack-digest",
+  "version": 1,
+  "purpose": "Return a compact per-Source digest of a source-pack JSON (id, kind, title, authors, year, venue, url, channel, citations, type signals, script tier, abstract excerpt, and whether a stored text file exists) for vetting.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      },
+      "texts_dir": {
+        "type": "string"
+      },
+      "abstract_chars": {
+        "type": "integer"
+      },
+      "ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "path"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "type": "integer"
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "created_by": "source-vetter",
+  "created_at": "2026-11-15T10:55:36.246Z",
+  "why_not_existing": "source-pack-tiers only returns id, tier, kind and title; vetting needs authors, venue, year, url, citations, abstract excerpt and stored-text presence. Not my tool to modify (skill-smith's shared draft)."
+}

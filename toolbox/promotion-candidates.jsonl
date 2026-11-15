@@ -11,3 +11,4 @@
 {"at":"2026-11-11T15:12:08.350Z","tool":"skill-smith/source-pack-tiers@v1","wanted_by":"skill-architect","need":"list files in a directory","score":0.61}
 {"at":"2026-11-11T15:12:10.204Z","tool":"skill-auditor/grep-context@v1","wanted_by":"skill-architect","need":"list files in a directory recursively","score":0.53}
 {"at":"2026-11-11T15:12:10.204Z","tool":"source-vetter/list-dir-files@v1","wanted_by":"skill-architect","need":"list files in a directory recursively","score":0.53}
+{"at":"2026-11-15T14:11:45.286Z","tool":"source-vetter/source-pack-digest@v1","wanted_by":"knowledge-extractor","need":"list files in a directory and read text of source files by id","score":0.52}

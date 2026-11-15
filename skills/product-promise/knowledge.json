@@ -1,0 +1,974 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S231",
+    "locator": "¶16",
+    "quote": "Specificity is super important, you don't need applied a product to a millions persons, just create to very specific niche: Broad: Parents Narrower: Dads Specific: Divorced Dads with Teenage Sons",
+    "point": "Owner rule (USER): specificity matters, and the owner's example narrows Parents, then Dads, then Divorced Dads with Teenage Sons.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K002",
+    "source_id": "S231",
+    "locator": "¶17",
+    "quote": "make it specific but reasonably specific, maybe 1 in 1000 not 1 in 1.000.000 so at least we still had volumes to sell.",
+    "point": "Owner rule (USER): the segment should be narrow but still large enough to sell; the owner gives 1 in 1000 as the example and rejects 1 in 1,000,000.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K003",
+    "source_id": "S231",
+    "locator": "¶18",
+    "quote": "Busy Moms: Not Specific, busy is broad and has many definition",
+    "point": "Owner rule (USER): 'busy' is too broad to qualify a buyer, as the owner's Busy Moms example shows.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K004",
+    "source_id": "S231",
+    "locator": "¶22",
+    "quote": "Product Promise: Who The Problem The Result The Time I help [who], with [a problem that's getting worse], get to [Point B], in [how long].",
+    "point": "Owner rule (USER): the Product Promise has four slots (Who, Problem, Result, Time) in that order.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K005",
+    "source_id": "S231",
+    "locator": "¶23",
+    "quote": "example: I help first-time parents of 4 to 6-month-olds, whose nights get harder every week, get their baby sleeping through the night in 7 nights.",
+    "point": "Owner rule (USER): the owner's worked example fills all four slots, with a worsening problem and a 7-night time.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K006",
+    "source_id": "S231",
+    "locator": "¶7",
+    "quote": "Worsening Pain, everytime the pain comes it worsening, it become more painful than before and it giving the urge to fix it, the more pain in it the more they willing to pay",
+    "point": "Owner rule (USER): worsening pain is pain that grows each time it recurs and creates an urge to fix it.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K007",
+    "source_id": "S231",
+    "locator": "¶28",
+    "quote": "Worsening means the pain or its cost gets worse if nothing is done: money held up longer, pain spreading, burnout getting deeper. It does not need the buyer to say it hurts more each time.",
+    "point": "Owner clarification (USER, 2026-11-12): worsening is measured by the cost of doing nothing, not by the buyer saying it hurts more each time.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K008",
+    "source_id": "S231",
+    "locator": "¶9",
+    "quote": "map out the pain (point A): How someone feels What they fear What they avoid How they see themself",
+    "point": "Owner rule (USER): Point A is mapped through four elements: feels, fears, avoids, and self-view.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K009",
+    "source_id": "S231",
+    "locator": "¶8",
+    "quote": "Transformation, they buy not because it looks valuable, they buy because it transforms them, it's to move them from A (with problem) to B (without the problem), use their perspective not us.",
+    "point": "Owner rule (USER): Point B is written from the buyer's perspective, not the seller's.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K010",
+    "source_id": "S231",
+    "locator": "¶13",
+    "quote": "It's not about who we are but how they see themself, their identities, their values about themself.",
+    "point": "Owner rule (USER): Point B is framed around the buyer's identity and self-view.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K011",
+    "source_id": "S231",
+    "locator": "¶20",
+    "quote": "you need to ask: How quickly could someone realistically start seeing a result? then identify a smaller first win they can reach sooner, A quicker first win builds trust, and trust makes your product more valuable.",
+    "point": "Owner rule (USER): ask how fast a result can realistically come, then name a smaller first win reachable sooner.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K012",
+    "source_id": "S231",
+    "locator": "¶20",
+    "quote": "if a problem can be solved in 5 minutes people generally won't pay for it if a product promises an unrealistic timeline for a result people don't trust the product.",
+    "point": "Owner rule (USER): an unrealistic timeline lowers trust, and faster is not always better.",
+    "stance": "qualifies",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K013",
+    "source_id": "S231",
+    "locator": "¶19",
+    "quote": "Realistically Speed, 20 pages is better than 100, 5 pages is better than 20 pages, the shorter the better. the matter is the pain is fixed, if 5 pages can fix it then that is enough.",
+    "point": "Owner rule (USER): shorter is better when the pain is fixed; length is judged by whether the pain is solved.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K014",
+    "source_id": "S231",
+    "locator": "¶4",
+    "quote": "20 pages with dense high quality information is more valuable than generic 200 pages",
+    "point": "Owner rule (USER): value comes from density and fit to the problem, not page count.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K015",
+    "source_id": "S231",
+    "locator": "¶6",
+    "quote": "choose a painful, really painful problem that causes so much pain that they cannot deal with it. The more often a problem reminds someone, the more painful it is.",
+    "point": "Owner rule (USER): choose a recurring, painful problem; frequency of reminders adds to the pain.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K016",
+    "source_id": "S231",
+    "locator": "¶5",
+    "quote": "Painful problems generally show up in 3 pillars: Wealth, Health, Relationship.",
+    "point": "Owner rule (USER): painful problems fall into three pillars, Wealth, Health and Relationship.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K017",
+    "source_id": "S231",
+    "locator": "¶29",
+    "quote": "A pleasure is dropped at once: the pain analysis records only pains. A wish or dream with nothing hurting is not a Pain Point.",
+    "point": "Owner clarification (USER, 2026-11-12): pleasure-only wishes are not pain points and are excluded.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K018",
+    "source_id": "S231",
+    "locator": "¶30",
+    "quote": "There is no \"both\". A struggle that shows up in the person's day is pain, even without a stated cost and even when it comes with a wish for help.",
+    "point": "Owner clarification (USER, 2026-11-12): a daily struggle counts as pain even with a stated wish for help.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K019",
+    "source_id": "S231",
+    "locator": "¶3",
+    "quote": "create a product that has a value that is related to the user NOT TO YOU, people don't care who creates it but they create how relate it to their problem.",
+    "point": "Owner rule (USER): the value must relate to the buyer's problem, not to the creator.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K020",
+    "source_id": "S231",
+    "locator": "¶25",
+    "quote": "let AI decide because AI: don't have preferences no Passions and no attachment",
+    "point": "Owner rule (USER): the owner suggests AI decide between options, because AI has no preferences.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K021",
+    "source_id": "S210",
+    "locator": "¶4 (§The Reasonable Basis Requirement)",
+    "quote": "Objective claims for products or services represent explicitly or by implication that the advertiser has a reasonable basis supporting these claims.",
+    "point": "FTC policy statement: an objective claim, express or implied, carries an implied assertion of a reasonable basis.",
+    "stance": "supports",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K022",
+    "source_id": "S210",
+    "locator": "¶6 (§Standards for Prior Substantiation)",
+    "quote": "Absent an express or implied reference to a certain level of support, and absent other evidence indicating what consumer expectations would be, the Commission assumes that consumers expect a \"reasonable basis\" for claims.",
+    "point": "FTC policy statement: where no level of support is stated, consumers are assumed to expect a reasonable basis.",
+    "stance": "supports",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K023",
+    "source_id": "S210",
+    "locator": "¶6 (§Standards for Prior Substantiation)",
+    "quote": "These factors include: the type of claim, the product, the consequences of a false claim, the benefits of a truthful claim, the cost of developing substantiation for the claim, and the amount of substantiation experts in the field believe is reasonable.",
+    "point": "FTC policy statement lists the factors that set how much reasonable basis a claim needs.",
+    "stance": "supports",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K024",
+    "source_id": "S210",
+    "locator": "¶7 (§Standards for Prior Substantiation)",
+    "quote": "Although firms are unlikely to possess substantiation for implied claims they do not believe the ad makes, they should generally be aware of reasonable interpretations and will be expected to have prior substantiation for such claims.",
+    "point": "FTC policy statement: implied claims that reasonable readers draw also need prior substantiation.",
+    "stance": "supports",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K025",
+    "source_id": "S210",
+    "locator": "¶12 (§Relevance of Post-Claim Evidence in Substantiation Cases)",
+    "quote": "The Commission emphasizes that as a matter of law, firms lacking a reasonable basis before an ad is disseminated violate Section 5 of the FTC Act and are subject to prosecution.",
+    "point": "FTC policy statement: the reasonable basis must exist before the claim is published.",
+    "stance": "supports",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K026",
+    "source_id": "S210",
+    "locator": "¶16 (§Relevance of Post-Claim Evidence in Substantiation Cases)",
+    "quote": "This does not mean that the Commission will postpone action while firms create post-claim substantiation to prove the truthfulness of claims, nor does it mean that subsequent evidence of truthfulness absolves a firm of liability for failing to possess prior substantiation for a claim.",
+    "point": "FTC policy statement: later-found evidence does not absolve a claim that lacked prior substantiation.",
+    "stance": "qualifies",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K027",
+    "source_id": "S210",
+    "locator": "¶17 (§Relevance of Post-Claim Evidence in Substantiation Cases)",
+    "quote": "Thus, advertisers will not be allowed to create entirely new substantiation simply because their prior substantiation was inadequate.",
+    "point": "FTC policy statement: an inadequate claim cannot be rescued by creating new evidence after the fact.",
+    "stance": "supports",
+    "text_sha": "743cc2ce172addb8"
+  },
+  {
+    "id": "K028",
+    "source_id": "S211",
+    "locator": "¶5",
+    "quote": "If the advertiser doesn't have proof that the endorser's experience represents what people will generally achieve using the product as described in the ad (for example, by just taking a pill daily for two months), an ad featuring that endorser must make clear to the audience what the generally expected results of following that same regimen are.",
+    "point": "FTC Endorsement Guides: an endorser's exceptional result needs the generally expected result stated, unless the advertiser has proof that it is representative.",
+    "stance": "supports",
+    "text_sha": "c5c62943e4619667"
+  },
+  {
+    "id": "K029",
+    "source_id": "S211",
+    "locator": "¶2",
+    "quote": "An endorsement must reflect the honest opinion of the endorser and can't be used to make a claim the marketer of the product couldn't legally make.",
+    "point": "FTC Endorsement Guides: a testimonial cannot carry a claim the marketer could not make directly.",
+    "stance": "supports",
+    "text_sha": "c5c62943e4619667"
+  },
+  {
+    "id": "K030",
+    "source_id": "S211",
+    "locator": "¶138 (§Besides disclosing my relationship with the company whose product I’m endorsing,)",
+    "quote": "Also, you shouldn't make claims about a product that would require proof the advertiser doesn't have.",
+    "point": "FTC Endorsement Guides: endorsers should not make claims that need proof the advertiser lacks.",
+    "stance": "supports",
+    "text_sha": "c5c62943e4619667"
+  },
+  {
+    "id": "K031",
+    "source_id": "S211",
+    "locator": "¶6",
+    "quote": "This guidance doesn't provide a safe harbor from potential liability; whether a particular advertising claim is deceptive or otherwise violates the FTC Act will depend on the facts of the specific case.",
+    "point": "FTC staff guidance says it is not a safe harbor; the outcome depends on the facts.",
+    "stance": "qualifies",
+    "text_sha": "c5c62943e4619667"
+  },
+  {
+    "id": "K032",
+    "source_id": "S211",
+    "locator": "¶33 (§What is the legal basis for the Guides?)",
+    "quote": "The Guides themselves don't have the force of law. However, practices inconsistent with the Guides may result in law enforcement actions alleging Section 5 violations.",
+    "point": "FTC Endorsement Guides are not law themselves, but inconsistent practices can lead to Section 5 enforcement.",
+    "stance": "qualifies",
+    "text_sha": "c5c62943e4619667"
+  },
+  {
+    "id": "K033",
+    "source_id": "S213",
+    "locator": "¶5 (§A. FTC Authority over Advertising of Health-Related Products)",
+    "quote": "Before disseminating an ad, advertisers must have adequate substantiation for all objective product claims conveyed, expressly or by implication, to consumers acting reasonably.",
+    "point": "FTC health guidance: adequate substantiation is required before disseminating objective claims, express or implied.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K034",
+    "source_id": "S213",
+    "locator": "¶6 (§A. FTC Authority over Advertising of Health-Related Products)",
+    "quote": "As a general rule, however, claims about the health benefits or safety of foods, dietary supplements, drugs, and other health-related products require substantiation in the form of competent and reliable scientific evidence.",
+    "point": "FTC health guidance: health-benefit claims need competent and reliable scientific evidence (applies to Health-pillar promises).",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K035",
+    "source_id": "S213",
+    "locator": "¶58 (§B. Substantiating Claims)",
+    "quote": "Randomized, controlled human clinical trials (RCTs) are the most reliable form of evidence and are generally the type of substantiation that experts would require for health benefit claims.",
+    "point": "FTC health guidance: randomised controlled trials are the most reliable evidence for health-benefit claims.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K036",
+    "source_id": "S213",
+    "locator": "¶61 (§B. Substantiating Claims)",
+    "quote": "Anecdotal evidence about the individual experiences of consumers, including surveys of consumer experiences, are never sufficient to substantiate claims about the effects of a health product.",
+    "point": "FTC health guidance: anecdotes and consumer-experience surveys alone do not substantiate health-effect claims.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K037",
+    "source_id": "S213",
+    "locator": "¶64 (§B. Substantiating Claims)",
+    "quote": "Because the evidence is based on long-term consumption, the claim shouldn't suggest to consumers that they can expect immediate vision benefits.",
+    "point": "FTC health guidance example: a time claim must match the time the evidence supports.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K038",
+    "source_id": "S213",
+    "locator": "¶83 (§B. Substantiating Claims)",
+    "quote": "A study should be of sufficient duration, including any appropriate follow-up period, to demonstrate any express or implied claim that the treatment effect will persist.",
+    "point": "FTC health guidance: study duration must support any claim that an effect lasts.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K039",
+    "source_id": "S213",
+    "locator": "¶39 (§A. Identifying Claims and Interpreting Ad Meaning)",
+    "quote": "Vague qualifying terms are inadequate. For example, it's not enough to say that the product \"may\" have the claimed benefit or \"helps\" achieve the claimed benefit.",
+    "point": "FTC health guidance: vague qualifiers such as 'may' or 'helps' do not sufficiently limit a claim.",
+    "stance": "qualifies",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K040",
+    "source_id": "S213",
+    "locator": "¶42 (§A. Identifying Claims and Interpreting Ad Meaning)",
+    "quote": "Given the express claim that the app improves acne, the disclaimer that it doesn't treat medical conditions is directly contradictory and ineffective to negate the acne treatment claim.",
+    "point": "FTC health guidance example: a disclaimer that contradicts the claim does not cure it.",
+    "stance": "contradicts",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K041",
+    "source_id": "S213",
+    "locator": "¶41 (§A. Identifying Claims and Interpreting Ad Meaning)",
+    "quote": "Although a clear and conspicuous disclosure might be effective to clarify an ambiguous claim that might otherwise be deceptive, it can't directly contradict a claim.",
+    "point": "FTC health guidance: a clear disclosure can clarify an ambiguous claim but cannot directly contradict it.",
+    "stance": "qualifies",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K042",
+    "source_id": "S213",
+    "locator": "¶103 (§B. Substantiating Claims)",
+    "quote": "Claims that don't match the research results, no matter how sound that research is, are likely to be deceptive.",
+    "point": "FTC health guidance: a claim that exceeds its study's results is likely deceptive even when the study is sound.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K043",
+    "source_id": "S213",
+    "locator": "¶102 (§B. Substantiating Claims)",
+    "quote": "If there are significant discrepancies between research conditions and the real-life use being promoted, advertisers must evaluate whether it is appropriate to extrapolate from the research to the claimed effect.",
+    "point": "FTC health guidance: a study that differs from real use needs a check before its result is claimed. Applies by analogy to a digital asset whose result depends on use; no digital-asset source was read.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K044",
+    "source_id": "S213",
+    "locator": "¶36 (§A. Identifying Claims and Interpreting Ad Meaning)",
+    "quote": "The ultimate test of whether a disclosure is effective is the net impression that consumers take from an ad with the disclosure. If a significant minority of consumers take a misleading claim from an ad despite a disclosure, the disclosure isn't sufficient.",
+    "point": "FTC health guidance: a disclosure is judged by the net impression consumers take away, not by its presence.",
+    "stance": "qualifies",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K045",
+    "source_id": "S213",
+    "locator": "¶18 (§A. Identifying Claims and Interpreting Ad Meaning)",
+    "quote": "marketers shouldn't focus narrowly on individual phrases or statements, but rather should consider each ad as a whole, assessing the \"net impression\" conveyed by all elements of the ad, including the text, product name, and any charts, graphs, and other images.",
+    "point": "FTC health guidance: claims are read as a whole ad, the net impression, not phrase by phrase.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K046",
+    "source_id": "S213",
+    "locator": "¶17 (§A. Identifying Claims and Interpreting Ad Meaning)",
+    "quote": "Marketers can't suggest benefits, safety, or other characteristics about their product indirectly that they couldn't claim directly.",
+    "point": "FTC health guidance: implied benefits count as claims and need the same support.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K047",
+    "source_id": "S213",
+    "locator": "¶112 (§C. Other Advertising Issues)",
+    "quote": "It's not enough that a testimonial represents the honest opinion or experience of an endorser. Under FTC law, advertisers also must have appropriate scientific evidence to back up the underlying implied claim that the product is effective and will work for buyers as it did for the endorser.",
+    "point": "FTC health guidance: an honest testimonial does not by itself support the product claim behind it.",
+    "stance": "supports",
+    "text_sha": "9347f569e46713f4"
+  },
+  {
+    "id": "K048",
+    "source_id": "S214",
+    "locator": "¶3 (§1. Always hold your evidence BEFORE making the claim)",
+    "quote": "The CAP Code requires that advertisers must have documentary evidence to prove claims before distributing or submitting a marketing communication for publication (Rule 3.7).",
+    "point": "UK ASA guidance: documentary evidence must be held before a claim is published (Rule 3.7).",
+    "stance": "supports",
+    "text_sha": "24e48d0fd41e8cb2"
+  },
+  {
+    "id": "K049",
+    "source_id": "S214",
+    "locator": "¶4 (§2. Customer first - evidence claims as your audience will understand them)",
+    "quote": "The ASA always considers how the average consumer will likely understand claims made in marketing communications.",
+    "point": "UK ASA guidance: claims are judged by how the average consumer will understand them, so evidence must match that reading.",
+    "stance": "supports",
+    "text_sha": "24e48d0fd41e8cb2"
+  },
+  {
+    "id": "K050",
+    "source_id": "S214",
+    "locator": "¶6 (§3. The bolder the claim, the higher the level of evidence needed)",
+    "quote": "Some claims must be supported by a particularly high level of substantiation, such as absolute environmental claims (e.g. in this ruling for 4AIR LLC) and breakthrough health and beauty claims (e.g. Helen Taylor Aesthetics Ltd).",
+    "point": "UK ASA guidance: bolder claims need more evidence; the examples given are absolute environmental and breakthrough health claims.",
+    "stance": "supports",
+    "text_sha": "24e48d0fd41e8cb2"
+  },
+  {
+    "id": "K051",
+    "source_id": "S214",
+    "locator": "¶7 (§4. It’s all in the relevance of the evidence…)",
+    "quote": "The ASA requires that evidence, such as product testing or clinical trials, is directly relevant to the advertised product and it's intended use. It should reflect the target audience for an ad too.",
+    "point": "UK ASA guidance: evidence must be relevant to the product and to the audience the ad targets.",
+    "stance": "supports",
+    "text_sha": "24e48d0fd41e8cb2"
+  },
+  {
+    "id": "K052",
+    "source_id": "S214",
+    "locator": "¶13 (§5. Robust methodologies will avoid apologies)",
+    "quote": "In another case relating to efficacy claims that a product could stimulate hair growth, the ASA considered that self-reported, subjective responses to a questionnaire was not sufficient evidence for such claims.",
+    "point": "UK ASA ruling: subjective questionnaire responses were not enough to support an efficacy claim.",
+    "stance": "supports",
+    "text_sha": "24e48d0fd41e8cb2"
+  },
+  {
+    "id": "K053",
+    "source_id": "S214",
+    "locator": "¶17 (§6. Clinical results: the conclusion shouldn’t be an illusion)",
+    "quote": "In short - to avoid tribulations from trials - marketers should carefully build claims around the findings of research or testing, and genuinely reflect the results.",
+    "point": "UK ASA guidance: claims should be built around what the research actually found.",
+    "stance": "supports",
+    "text_sha": "24e48d0fd41e8cb2"
+  },
+  {
+    "id": "K054",
+    "source_id": "S215",
+    "locator": "¶4 (§Background)",
+    "quote": "The ASA will take into account the impression created by marketing communications as well as specific claims.",
+    "point": "UK CAP Code: the overall impression of an ad counts alongside its specific claims.",
+    "stance": "supports",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K055",
+    "source_id": "S215",
+    "locator": "¶8 (§3.2)",
+    "quote": "Obvious exaggerations (\"puffery\") and claims that the average consumer who sees the marketing communication is unlikely to take literally are allowed provided they do not materially mislead.",
+    "point": "UK CAP Code: obvious puffery is allowed if it does not materially mislead.",
+    "stance": "qualifies",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K056",
+    "source_id": "S215",
+    "locator": "¶22 (§3.6)",
+    "quote": "Subjective claims must not mislead the consumer; marketing communications must not mislead by implying that expressions of opinion are objective claims.",
+    "point": "UK CAP Code: an opinion must not be presented as an objective claim.",
+    "stance": "supports",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K057",
+    "source_id": "S215",
+    "locator": "¶23 (§3.7)",
+    "quote": "Before distributing or submitting a marketing communication for publication, marketers must hold documentary evidence to prove claims that consumers are likely to regard as objective and that are capable of objective substantiation.",
+    "point": "UK CAP Code rule 3.7: documentary evidence must be held before publication for objective claims.",
+    "stance": "supports",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K058",
+    "source_id": "S215",
+    "locator": "¶24 (§3.8)",
+    "quote": "Claims for the content of non-fiction publications must not mislead by exaggerating the value, accuracy, scientific validity or practical usefulness of the product.",
+    "point": "UK CAP Code rule 3.8 applies directly to eBook promises: content claims must not exaggerate usefulness.",
+    "stance": "supports",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K059",
+    "source_id": "S215",
+    "locator": "¶25 (§3.9)",
+    "quote": "Marketing communications must not mislead by omitting significant limitations and qualifications. Qualifications may clarify but must not mislead by contradicting the claims that they qualify.",
+    "point": "UK CAP Code rule 3.9: qualifiers may clarify a claim but cannot contradict it.",
+    "stance": "qualifies",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K060",
+    "source_id": "S215",
+    "locator": "¶26 (§3.11)",
+    "quote": "Marketing communications must not mislead consumers by exaggerating the capability or performance of a product.",
+    "point": "UK CAP Code rule 3.11: exaggerating a product's performance is misleading.",
+    "stance": "supports",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K061",
+    "source_id": "S215",
+    "locator": "¶54 (§Principle)",
+    "quote": "The ASA will consider unqualified superlative claims as comparative claims against all competing products. Superiority claims must be supported by evidence unless they are obvious puffery (that is, claims that consumers are unlikely to take literally).",
+    "point": "UK CAP Code: an unqualified superlative is treated as a comparison against all competitors and needs evidence.",
+    "stance": "supports",
+    "text_sha": "f692fe51375e9b19"
+  },
+  {
+    "id": "K062",
+    "source_id": "S228",
+    "locator": "¶7 (§Failing to Possess Pre-Dissemination Substantiation)",
+    "quote": "In fact, advertisers must possess a reasonable basis for all express and implied claims, before such claims are disseminated.",
+    "point": "Attorney commentary on FTC requirements: a reasonable basis is needed before dissemination (attributed view).",
+    "stance": "supports",
+    "text_sha": "36f2313593ad2a45"
+  },
+  {
+    "id": "K063",
+    "source_id": "S228",
+    "locator": "¶5 (§Making False or Unfounded Earnings Claims)",
+    "quote": "Often, the FTC uncovers that the vast majority of enrollees do not make any money, and many lose money on top of the money they pay the program providers.",
+    "point": "Attorney commentary describes enforcement against coaching programs where most buyers earned nothing (attributed view).",
+    "stance": "supports",
+    "text_sha": "36f2313593ad2a45"
+  },
+  {
+    "id": "K064",
+    "source_id": "S228",
+    "locator": "¶6 (§Making False or Unfounded Earnings Claims)",
+    "quote": "Claims that a program can be used to generate substantial income are also almost certain to draw the ire of the FTC. As are photos depicting a lavish lifestyle and representations that earnings can be achieved quickly, by anyone, regardless of education and/or regardless of experience.",
+    "point": "Attorney commentary lists income, lifestyle, speed and 'anyone' wording as enforcement favourites (attributed view).",
+    "stance": "supports",
+    "text_sha": "36f2313593ad2a45"
+  },
+  {
+    "id": "K065",
+    "source_id": "S228",
+    "locator": "¶17 (§Making Deceptive Money-Back Guarantees and Refund Claims)",
+    "quote": "The FTC will hold advertisers to promises such as \"100% risk free\" and \"Money Back Guarantee.",
+    "point": "Attorney commentary names absolute phrases such as '100% risk free' as promises the FTC holds advertisers to (attributed view; refund terms are out of scope).",
+    "stance": "supports",
+    "text_sha": "36f2313593ad2a45"
+  },
+  {
+    "id": "K066",
+    "source_id": "S229",
+    "locator": "¶8 (§Get in touch)",
+    "quote": "The FTC's position is straightforward: if you are telling consumers they can make a specific amount of money using your product or service, you need a reasonable basis for that claim, and it needs to accurately reflect what a typical purchaser can expect.",
+    "point": "Attorney report of the FTC's position on earnings claims: a reasonable basis and typical-purchaser accuracy (attributed; the case is a settled complaint, not an adjudication).",
+    "stance": "supports",
+    "text_sha": "984e76e0db0c12bb"
+  },
+  {
+    "id": "K067",
+    "source_id": "S229",
+    "locator": "¶8 (§Get in touch)",
+    "quote": "Highlighting the rare success story while burying or omitting typical results is exactly the kind of gap that draws FTC attention.",
+    "point": "Attorney report of the FTC's position: featuring rare successes while omitting typical results draws attention (attributed).",
+    "stance": "supports",
+    "text_sha": "984e76e0db0c12bb"
+  },
+  {
+    "id": "K068",
+    "source_id": "S229",
+    "locator": "¶5 (§Get in touch)",
+    "quote": "The pitch was familiar: a foolproof passive income system through e-books and audiobooks, promoted via free online videos and personal success stories from the company's own founders.",
+    "point": "Attorney report of an FTC complaint about an e-book self-publishing programme. The FTC 'alleged' the earnings claims; they are not established findings.",
+    "stance": "supports",
+    "text_sha": "984e76e0db0c12bb"
+  },
+  {
+    "id": "K069",
+    "source_id": "S229",
+    "locator": "¶14 (§Get in touch)",
+    "quote": "Do our earnings claims reflect what a typical consumer actually experiences?",
+    "point": "Attorney checklist, one of three questions for advertisers: whether earnings claims match what a typical consumer experiences (attributed).",
+    "stance": "supports",
+    "text_sha": "984e76e0db0c12bb"
+  },
+  {
+    "id": "K070",
+    "source_id": "S226",
+    "locator": "¶5 (§What is a value proposition?)",
+    "quote": "A value proposition is a single statement that highlights what is unique and highly desirable about your offer.",
+    "point": "Copyhackers article defines a value proposition as a single statement of what is unique and desirable about the offer.",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K071",
+    "source_id": "S226",
+    "locator": "¶9 (§Writing value propositions: the rule of one)",
+    "quote": "Your value prop is written for the one offer you're trying to sell to one specific reader.",
+    "point": "Copyhackers article: the value proposition is written for one offer and one reader (the 'rule of one').",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K072",
+    "source_id": "S226",
+    "locator": "¶13 (§Writing value propositions: the rule of one)",
+    "quote": "Is there anything the competition can't or won't say that you can capitalize on?",
+    "point": "Copyhackers article: ask what competitors cannot say, to find a difference to use.",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K073",
+    "source_id": "S226",
+    "locator": "¶19 (§The value-specific value proposition formula)",
+    "quote": "It tells your prospect the specific benefit they will get when they buy your product or service.",
+    "point": "Copyhackers article: the value-specific formula names the specific benefit the buyer gets.",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K074",
+    "source_id": "S226",
+    "locator": "¶4",
+    "quote": "The value-specific value proposition formula has been tested and proven an effective way to write a value prop.",
+    "point": "Copyhackers article asserts the formula is tested and proven, but gives no test data or source for that claim.",
+    "stance": "qualifies",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K075",
+    "source_id": "S226",
+    "locator": "¶38 (§Ari Hale: Clear and specific with a bold promise)",
+    "quote": "I help freelancers & consultants like you hit consistent $10k+ months without the burnout or overwhelm.",
+    "point": "Article cites this as a clear value-specific promise. It contains an income figure ($10k+ months), which is an earnings claim that would need substantiation.",
+    "stance": "qualifies",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K076",
+    "source_id": "S226",
+    "locator": "¶27 (§Reclaim: Clear and specific benefit with actual stats)",
+    "quote": "The use of actual numbers is genius. Saving time is a clear benefit that resonates with Reclaim's target audience.",
+    "point": "Copyhackers article praises a specific figure in a promise for making the benefit clear to the target audience.",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K077",
+    "source_id": "S226",
+    "locator": "¶48 (§Wave: Specificity and differentiation)",
+    "quote": "With many invoicing solutions on the market, Wave distinguishes itself from the competition by focusing exclusively on small business owners.",
+    "point": "Copyhackers article: narrowing to one buyer type is used as the point of difference against competitors.",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K078",
+    "source_id": "S226",
+    "locator": "¶51 (§Where to find data to inspire your value proposition)",
+    "quote": "The best place to find data for your value proposition is from your customers.",
+    "point": "Copyhackers article: customers are the best source of wording for a value proposition.",
+    "stance": "supports",
+    "text_sha": "a80e4844dd60a85e"
+  },
+  {
+    "id": "K079",
+    "source_id": "S230",
+    "locator": "¶7 (§Final steps with your value proposition)",
+    "quote": "The first thing to look at is whether you can strengthen your value proposition by making it a bit more specific.",
+    "point": "Ian Brodie: the first refinement is to make the value proposition more specific.",
+    "stance": "supports",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K080",
+    "source_id": "S230",
+    "locator": "¶14 (§Final steps with your value proposition)",
+    "quote": "The more specific your value proposition, the stronger it feels to the people looking for that value.",
+    "point": "Ian Brodie (attributed view): a more specific value proposition feels stronger to the people it targets.",
+    "stance": "supports",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K081",
+    "source_id": "S230",
+    "locator": "¶13 (§Final steps with your value proposition)",
+    "quote": "Double your corporate sales in 30 days (assuming you can do it!)",
+    "point": "Ian Brodie lists this as one strengthened wording, with the bracketed 'assuming you can do it!' attached. He presents it as something to test, not as a verified result.",
+    "stance": "qualifies",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K082",
+    "source_id": "S230",
+    "locator": "¶27 (§Final steps with your value proposition)",
+    "quote": "On your home page, I recommend using wording with the focus on your clients rather than on you.",
+    "point": "Ian Brodie (attributed view): home-page wording should centre the client, not the seller.",
+    "stance": "supports",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K083",
+    "source_id": "S230",
+    "locator": "¶28 (§Final steps with your value proposition)",
+    "quote": "Whereas on your About page or in a personal introduction you'd word it more to be about you: \"I help software startups get more corporate clients without pushy, aggressive sales techniques\". The focus is on you doing the helping.",
+    "point": "Ian Brodie gives a first-person 'I help' form for About pages and introductions, with the seller as the helper.",
+    "stance": "supports",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K084",
+    "source_id": "S230",
+    "locator": "¶29 (§Final steps with your value proposition)",
+    "quote": "Once you've got something you can use, test it.",
+    "point": "Ian Brodie (attributed view): test the wording before relying on it.",
+    "stance": "supports",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K085",
+    "source_id": "S230",
+    "locator": "¶31 (§Final steps with your value proposition)",
+    "quote": "Or it might be testing two different versions on your home page to see which results in more enquiries (if you get enough traffic for it to be statistically significant of course).",
+    "point": "Ian Brodie: a split test on the home page is valid only if there is enough traffic for significance.",
+    "stance": "qualifies",
+    "text_sha": "4128ff5f7a1e55c0"
+  },
+  {
+    "id": "K086",
+    "source_id": "S180",
+    "locator": "02:39",
+    "quote": "what I usually do is just get on the phone and interview them those that's where great messages come from",
+    "point": "Unbounce/Copyhackers talk (auto-captions): customer interviews are a source of buyer's wording. Practitioner view, not evidence of effect.",
+    "stance": "supports",
+    "text_sha": "831ff5d5d7a8f2e9"
+  },
+  {
+    "id": "K087",
+    "source_id": "S180",
+    "locator": "04:13",
+    "quote": "but there's nothing stopping you from going up today and mining places like this that are showing on the screen now to find those really high converting messages",
+    "point": "Unbounce/Copyhackers talk (auto-captions): a seller without customers can still mine public reviews for buyer wording. Practitioner view.",
+    "stance": "supports",
+    "text_sha": "831ff5d5d7a8f2e9"
+  },
+  {
+    "id": "K088",
+    "source_id": "S192",
+    "locator": "00:00",
+    "quote": "and any ways that I can do it faster, make it easier for them, and reverse risk.",
+    "point": "Hormozi (auto-captions): an offer includes speed, ease and reduced risk alongside the outcome. Practitioner view.",
+    "stance": "supports",
+    "text_sha": "3f54e9fe6c4465ac"
+  },
+  {
+    "id": "K089",
+    "source_id": "S024",
+    "locator": "¶2 (§Abstract)",
+    "quote": "The findings of the study contribute to the discussion on expectation-disconfirmation and cognitive dissonance, by illustrating the interrelationship between emotional, cognitive and behavioural factors following the evaluation of technology performance and confirming that negative disconfirmation may result in satisfaction.",
+    "point": "Cross-sectional SEM study of 387 smart-home users who had a negative experience: negative disconfirmation was associated with satisfaction. Self-report, association only, indirect for eBooks.",
+    "stance": "qualifies",
+    "text_sha": "ba81960e2693f205"
+  },
+  {
+    "id": "K090",
+    "source_id": "S024",
+    "locator": "¶14 (§Smart Homes)",
+    "quote": "In addition, the literature provides evidence indicating that expectations about the energy efficiency of smart home devices are sometimes not fulfilled",
+    "point": "Review in the paper: expectations about smart-home energy savings are sometimes not met. Used as background only.",
+    "stance": "supports",
+    "text_sha": "ba81960e2693f205"
+  },
+  {
+    "id": "K091",
+    "source_id": "S006",
+    "locator": "p.1",
+    "quote": "Specific claims generally strengthen credibility, green trust and ecological brand image, which subsequently improve brand evaluations and purchase intentions.",
+    "point": "Systematic review (60 articles, green advertising): specific claims generally strengthen credibility. Mostly experiments and surveys on green ads, so indirect for eBooks; the review itself says the evidence is uncertain.",
+    "stance": "supports",
+    "text_sha": "3999d888b7705765"
+  },
+  {
+    "id": "K092",
+    "source_id": "S006",
+    "locator": "p.1",
+    "quote": "The findings indicate that specificity is not inherently persuasive; rather, its effectiveness depends on whether the claim is perceived as diagnostic, verifiable and consistent with the advertiser's actual environmental performance.",
+    "point": "Systematic review: specificity works only when the claim is diagnostic, verifiable and consistent with real performance.",
+    "stance": "qualifies",
+    "text_sha": "3999d888b7705765"
+  },
+  {
+    "id": "K093",
+    "source_id": "S006",
+    "locator": "p.1",
+    "quote": "Specificity may also backfire when supporting evidence is inaccessible, technical detail creates cognitive overload, the claim exceeds the firm's perceived competence, or environmental messaging conflicts with corporate conduct.",
+    "point": "Systematic review lists conditions under which specific claims backfire (inaccessible evidence, technical overload, competence gap, conflict with conduct).",
+    "stance": "qualifies",
+    "text_sha": "3999d888b7705765"
+  },
+  {
+    "id": "K094",
+    "source_id": "S006",
+    "locator": "p.2",
+    "quote": "A vague claim conveys environmental favourability without providing enough information to evaluate its scope or basis.",
+    "point": "Systematic review defines a vague claim as one that gives too little to evaluate its scope or basis.",
+    "stance": "supports",
+    "text_sha": "3999d888b7705765"
+  },
+  {
+    "id": "K095",
+    "source_id": "S006",
+    "locator": "p.2",
+    "quote": "Specific claims can invite scrutiny and draw attention to inconsistencies between a message and the brand's past behaviour.",
+    "point": "Systematic review: a specific claim can invite scrutiny of the brand's past behaviour.",
+    "stance": "qualifies",
+    "text_sha": "3999d888b7705765"
+  },
+  {
+    "id": "K096",
+    "source_id": "S006",
+    "locator": "p.8",
+    "quote": "Accordingly, the review provides stronger conclusions about recurring mechanisms and boundary conditions than about the magnitude of any single effect.",
+    "point": "Systematic review says its conclusions are about mechanisms, not effect size; the evidence is mostly cross-sectional and one-shot experiments.",
+    "stance": "qualifies",
+    "text_sha": "3999d888b7705765"
+  },
+  {
+    "id": "K097",
+    "source_id": "S008",
+    "locator": "p.9",
+    "quote": "The results underline the need of specificity in environmental communication. Specific claims appear to reduce uncertainty and encourage more thoughtful evaluation.",
+    "point": "Single experiment (India, T2): specific claims reduce uncertainty. Its header names a different journal from the pack, and the study is on green ads with purchase intention as the outcome.",
+    "stance": "supports",
+    "text_sha": "b69b61042306e316"
+  },
+  {
+    "id": "K098",
+    "source_id": "S008",
+    "locator": "p.8",
+    "quote": "Information that is difficult to interpret may do little to counter symbolic appeals, regardless of its accuracy.",
+    "point": "Same experiment: hard-to-read information may do little, whatever its accuracy, so clarity matters as well as detail.",
+    "stance": "qualifies",
+    "text_sha": "b69b61042306e316"
+  },
+  {
+    "id": "K099",
+    "source_id": "S009",
+    "locator": "p.3",
+    "quote": "In addition, I demonstrate that individuals infer more believability from precise numbers than from comparable round numbers.",
+    "point": "Unreviewed thesis (T2): precise numbers were read as more believable in randomised experiments on prices and statistics. Not ad claims, so indirect.",
+    "stance": "supports",
+    "text_sha": "76a18c682f6e6331"
+  },
+  {
+    "id": "K100",
+    "source_id": "S009",
+    "locator": "p.38",
+    "quote": "Taken together, these results suggest that decision makers infer greater believability about the source of the information from the precision of provided numbers when the source is ambiguous, but the effect attenuates when a source is made explicit and is believable or non-believable.",
+    "point": "Same thesis: the precision effect appears when the source is ambiguous and disappears when the source is explicit and credible or not credible.",
+    "stance": "qualifies",
+    "text_sha": "76a18c682f6e6331"
+  },
+  {
+    "id": "K101",
+    "source_id": "S013",
+    "locator": "p.2",
+    "quote": "Six experiments found that people are more likely to engage in preventive behaviors when they are exposed to preventive messages, which present health-related numerical cues as round numbers (e.g., 15.00%) versus precise numbers (e.g., 15.29%).",
+    "point": "Peer-reviewed experiments (T2, health messages, not product claims): round numbers led to more preventive intention and behaviour than precise numbers. This runs against the precise-number reading in S009 and S216.",
+    "stance": "contradicts",
+    "text_sha": "4bafbd6a3878616d"
+  },
+  {
+    "id": "K102",
+    "source_id": "S013",
+    "locator": "p.22",
+    "quote": "We should note that while we found a difference in reported consumption between the two conditions, which was our primary measure of interest in experiments 2 and 3, we did not find a significant difference in intention measures in these two experiments.",
+    "point": "Same paper: the intention measure showed no significant difference in two of the experiments, so the effect rests on behaviour measures there.",
+    "stance": "qualifies",
+    "text_sha": "4bafbd6a3878616d"
+  },
+  {
+    "id": "K103",
+    "source_id": "S216",
+    "locator": "¶1",
+    "quote": "The results suggest that consumers who are low in advertising skepticism tend to perceive the advertised company as more competent when presented with precise numbers, which are considered more informative and scientific. Highly skeptical consumers are less likely to be affected by numerical precision.",
+    "point": "Journal of Advertising (2012) abstract only: precise numbers help low-skeptic readers and matter less for highly sceptical ones. Green ads; full text not stored.",
+    "stance": "qualifies",
+    "text_sha": "b124c944d72487f3"
+  },
+  {
+    "id": "K104",
+    "source_id": "S041",
+    "locator": "p.2",
+    "quote": "All claims have to comply with the general principles that they are not false, ambiguous or misleading",
+    "point": "Review of EU nutrition and health claim rules: claims must not be false, ambiguous or misleading. Industry-sponsored (ILSI task force); narrative, not a systematic review.",
+    "stance": "supports",
+    "text_sha": "d41b2861f0072381"
+  },
+  {
+    "id": "K105",
+    "source_id": "S041",
+    "locator": "p.4",
+    "quote": "Specifically, adequate understanding implies that this consumer makes inferences that are justified by the objective content of the claim without significant embellishment or exaggeration.",
+    "point": "Review (industry-sponsored): adequate understanding means readers' inferences must match the claim's content and not exceed it.",
+    "stance": "supports",
+    "text_sha": "d41b2861f0072381"
+  },
+  {
+    "id": "K106",
+    "source_id": "S041",
+    "locator": "p.4",
+    "quote": "Because we frequently reason about intended meanings on the basis of conversational maxims, consumers will often make inferences beyond the literal meaning of claims.",
+    "point": "Review: readers infer beyond the literal wording, so implied meaning has to be checked.",
+    "stance": "supports",
+    "text_sha": "d41b2861f0072381"
+  },
+  {
+    "id": "K107",
+    "source_id": "S136",
+    "locator": "¶31 (§Results)",
+    "quote": "Three advertisers falsely stated that ketamine was nonaddictive. One advertiser falsely stated that ketamine was FDA approved to treat depression.",
+    "point": "Cross-sectional count of Maryland ketamine ads (T3, regulated drug, indirect for eBooks): examples of false safety and approval wording.",
+    "stance": "supports",
+    "text_sha": "4f77860ffc280cdd"
+  },
+  {
+    "id": "K108",
+    "source_id": "S136",
+    "locator": "¶31 (§Results)",
+    "quote": "Seven of the 17 advertisers failed to disclose any potential adverse effects, including risk of abuse associated with use of ketamine.",
+    "point": "Same study: most advertisers gave no risk disclosure. Indirect for eBooks, used only as a wording example.",
+    "stance": "supports",
+    "text_sha": "4f77860ffc280cdd"
+  }
+]
