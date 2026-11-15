@@ -1,8 +1,15 @@
 {
   "skill": "dense-product",
   "purpose": "M7: forge generation 1 for the Flow B product-strategist.",
-  "used_by": ["product-strategist"],
+  "used_by": [
+    "product-strategist"
+  ],
   "request": "How to choose the shortest product that fixes the buyer's problem: pick between an eBook and a Digital Asset (template, checklist, worksheet, prompt set), cut every Section that does not move the buyer toward Point B, and outline a dense product (the owner's view that 20 dense pages beat 200 generic ones). Covers the owner's framework, research on information overload, choice overload, worked examples and job aids, checklist effectiveness, and minimal manuals, and practitioner material on small focused digital products.",
   "existing_material": [],
-  "owner_material": ["docs/sources/user-framework.md#U5"]
+  "owner_material": [
+    "docs/sources/user-framework.md#U5"
+  ],
+  "carry_sources_from": [
+    "owner-additions"
+  ]
 }

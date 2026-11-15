@@ -1,8 +1,15 @@
 {
   "skill": "product-promise",
   "purpose": "M7: forge generation 1 for the Flow B product-strategist.",
-  "used_by": ["product-strategist"],
+  "used_by": [
+    "product-strategist"
+  ],
   "request": "How to write a Product Promise and USP for a digital product that a specific buyer believes and the product can keep: the owner's template 'I help [who], with [a problem that is getting worse], get to [Point B], in [how long]', what makes a promise specific and credible, how outcome and time claims must match the evidence and the product, and which claims are deceptive. Covers the owner's framework, research on claim specificity, credibility and overpromising, consumer-protection guidance on earnings and outcome claims (FTC), and practitioner direct-response and positioning material.",
   "existing_material": [],
-  "owner_material": ["docs/sources/user-framework.md#U5"]
+  "owner_material": [
+    "docs/sources/user-framework.md#U5"
+  ],
+  "carry_sources_from": [
+    "owner-additions"
+  ]
 }
