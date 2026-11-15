@@ -11,6 +11,7 @@ import type { Source, SourceKind } from "../sources/model.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { isMarketplaceUrl } from "../sources/marketplaces.ts";
 import { fetchWebPage, webCandidate } from "../sources/web.ts";
+import { fromVideo, searchVideoItems, youtubeChannels, type ChannelStats } from "../sources/youtube.ts";
 
 // Flow A scripts. Agents find, judge, and cluster; these fetch every page an agent cites, keep
 // only quotes found word for word, assign ids, and run the research probe. One registry per
@@ -23,6 +24,14 @@ const YOUTUBE = { videos: 3, comments: 40 } as const;
 // Owner decision 2026-11-14: screenshots only for the top shortlisted Topics, Gumroad and Whop only.
 export const MARKET = { topics: 5, platforms: ["gumroad", "whop"] as const, open: { gumroad: "https://gumroad.com/discover", whop: "https://whop.com/discover" } } as const;
 const IMAGE = /\.(png|jpe?g|webp)$/i;
+// Owner decision 2026-11-15: Reachability rests on creators who already reach the audience,
+// measured with the YouTube Data API for the top 10 Topics (two searches each, ~2,000 units).
+export const CHANNELS = { topics: 10, videos: 10 } as const;
+
+// The shortlist first, then the highest totals, so a run where every Topic is skipped still
+// sends its best Topics to the evidence steps.
+const topIds = (ranked: Shortlist, n: number) =>
+  [...new Set([...ranked.shortlist, ...ranked.topics.filter((t) => !t.skipped_by_filter && t.total !== null).sort((a, b) => b.total! - a.total!).map((t) => t.topic.id)])].slice(0, n);
 
 export type Cited = { source_id: string; locator: string; quote: string };
 export type Dropped = { what: string; reason: string };
@@ -278,8 +287,7 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
       const ranked = inputs["shortlist.json"] as Shortlist;
       const open = inputs["open.json"] as { id: string }[];
       const comp = inputs["competitors.json"] as { topics: { topic_id: string; searches: string[] }[] };
-      const byTotal = ranked.topics.filter((t) => !t.skipped_by_filter && t.total !== null).sort((a, b) => b.total! - a.total!);
-      const ids = [...new Set([...ranked.shortlist, ...byTotal.map((t) => t.topic.id)])].slice(0, MARKET.topics);
+      const ids = topIds(ranked, MARKET.topics);
       const checklist = ids.map((id) => {
         const t = ranked.topics.find((x) => x.topic.id === id)!.topic;
         const search = comp.topics.find((c) => c.topic_id === id)?.searches[0] ?? t.title;
@@ -299,6 +307,57 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
           "Do not log in to see more, and do not check Etsy.",
         ],
         open: open.filter((t) => ids.includes(t.id)),
+      };
+    },
+
+    // Creators who already reach each top Topic's audience: YouTube videos on the problem and
+    // the channels behind them. Every video becomes a Source the scorer can cite.
+    flowAChannels: async (inputs) => {
+      const work = String(inputs["work.json"]);
+      const ranked = inputs["shortlist.json"] as Shortlist;
+      const open = inputs["open.json"] as { id: string }[];
+      const comp = inputs["competitors.json"] as { topics: { topic_id: string; searches: string[] }[] };
+      const ids = topIds(ranked, CHANNELS.topics);
+      const key = keys().youtubeKey ?? "";
+      const gaps: string[] = [];
+      const topics: unknown[] = [];
+      if (!key) gaps.push("no YOUTUBE_API_KEY: channels not checked");
+      const reg = registryAt(work);
+      for (const id of key ? ids : []) {
+        const t = ranked.topics.find((x) => x.topic.id === id)!.topic;
+        const queries = [...new Set([t.title, comp.topics.find((c) => c.topic_id === id)?.searches[0]].filter((q): q is string => !!q))];
+        const videos = new Map<string, { source_id: string; title: string; channel_id: string; views: number | null; year: number }>();
+        for (const q of queries) {
+          try {
+            for (const v of await searchVideoItems(http(), q, { key, limit: CHANNELS.videos })) {
+              if (videos.has(v.id) || !v.snippet.channelId) continue;
+              const { id: source_id } = reg.add(fromVideo(v, `youtube:${q}`));
+              videos.set(v.id, { source_id, title: v.snippet.title, channel_id: v.snippet.channelId, views: v.statistics?.viewCount ? Number(v.statistics.viewCount) : null, year: Number(v.snippet.publishedAt.slice(0, 4)) });
+            }
+          } catch (e) {
+            gaps.push(`${id} youtube "${q}": ${err(e)}`);
+          }
+        }
+        const vids = [...videos.values()];
+        let stats: ChannelStats[] = [];
+        try {
+          stats = await youtubeChannels(http(), [...new Set(vids.map((v) => v.channel_id))], key);
+        } catch (e) {
+          gaps.push(`${id} channel stats: ${err(e)}`);
+        }
+        const channels = stats
+          .map((c) => {
+            const mine = vids.filter((v) => v.channel_id === c.id);
+            return { channel_id: c.id, title: c.title, subscribers: c.subscribers, channel_videos: c.videos, topic_videos: mine.map((v) => ({ source_id: v.source_id, title: v.title, views: v.views, year: v.year })) };
+          })
+          .sort((a, b) => (b.subscribers ?? -1) - (a.subscribers ?? -1));
+        topics.push({ topic_id: id, queries, videos_found: vids.length, channels });
+      }
+      reg.save();
+      return {
+        channels: { topics, gaps, note: "YouTube Data API counts on the run date. Subscribers null = hidden by the channel. A channel is reach only if its videos are about this Topic's problem." },
+        open: open.filter((t) => ids.includes(t.id)),
+        sources: [...reg.list()],
       };
     },
 
@@ -354,8 +413,8 @@ export function researchScripts(env: ResearchEnv): Record<string, ScriptFn> {
     flowAMergeScores: (inputs) => {
       const first = TopicScores.parse(inputs["first.json"]).scores;
       const again = TopicScores.parse(inputs["rescore.json"]).scores;
-      // Screenshots only bear on these; taking the other rescored dimensions would add rescoring noise.
-      const fromMarket = ["buying_intent", "market_demand", "competition_gap"] as const;
+      // The rescore adds marketplace screenshots and YouTube channels; only these dimensions use them.
+      const fromMarket = ["buying_intent", "market_demand", "competition_gap", "reachability"] as const;
       return {
         scores: first.map((s) => {
           const a = again.find((x) => x.topic_id === s.topic_id);

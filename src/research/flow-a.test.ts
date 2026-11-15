@@ -106,6 +106,48 @@ describe("Flow A", () => {
     expect(plan.checklist.map((c) => c.topic_id)).toEqual(["CT02", "CT04", "CT06", "CT07", "CT01"]);
   });
 
+  it("records the YouTube channels behind each top Topic's videos, with hidden subscriber counts as unknown", async () => {
+    const yt: Http = {
+      get: async (url) => {
+        const u = new URL(url);
+        const json = (b: unknown) => ({ status: 200, contentType: "application/json", body: Buffer.from(JSON.stringify(b)) });
+        if (u.pathname.endsWith("/search")) return json({ items: [{ id: { videoId: "v1" } }, { id: { videoId: "v2" } }] });
+        if (u.pathname.endsWith("/videos"))
+          return json({
+            items: [
+              { id: "v1", snippet: { title: "Client won&#39;t pay?", channelTitle: "Big", channelId: "UCbig", publishedAt: "2025-01-01T00:00:00Z" }, statistics: { viewCount: "50000" } },
+              { id: "v2", snippet: { title: "Chasing invoices", channelTitle: "Hidden", channelId: "UChid", publishedAt: "2024-01-01T00:00:00Z" }, statistics: { viewCount: "900" } },
+            ],
+          });
+        if (u.pathname.endsWith("/channels"))
+          return json({
+            items: [
+              { id: "UChid", snippet: { title: "Hidden" }, statistics: { hiddenSubscriberCount: true, videoCount: "40" } },
+              { id: "UCbig", snippet: { title: "Big" }, statistics: { subscriberCount: "120000", videoCount: "300" } },
+            ],
+          });
+        return { status: 404, contentType: "text/plain", body: Buffer.from("") };
+      },
+    };
+    const t = (id: string, total: number) => ({ topic: { id, title: `title ${id}`, audience: "a" }, skipped_by_filter: null, dimensions: {}, total, verdict: "skip" });
+    const ranked = { shortlist: [], topics: Array.from({ length: 12 }, (_, i) => t(`CT${String(i + 1).padStart(2, "0")}`, 3 - i / 10)) };
+    const run = (youtubeKey?: string) =>
+      researchScripts({ workspace, http: () => yt, keys: () => ({ contactEmail: "x@example.org", ...(youtubeKey ? { youtubeKey } : {}) }) }).flowAChannels!({
+        "work.json": workspace,
+        "shortlist.json": ranked,
+        "open.json": ranked.topics.map((x) => ({ id: x.topic.id })),
+        "competitors.json": { topics: [{ topic_id: "CT01", searches: ["unpaid invoice"] }] },
+      }) as Promise<{ channels: { topics: { topic_id: string; queries: string[]; channels: { title: string; subscribers: number | null; topic_videos: { source_id: string; title: string }[] }[] }[]; gaps: string[] }; open: { id: string }[] }>;
+
+    const out = await run("k");
+    expect(out.open.map((x) => x.id)).toEqual(ranked.topics.slice(0, 10).map((x) => x.topic.id));
+    const ct01 = out.channels.topics[0]!;
+    expect(ct01.queries).toEqual(["title CT01", "unpaid invoice"]);
+    expect(ct01.channels.map((c) => [c.title, c.subscribers])).toEqual([["Big", 120000], ["Hidden", null]]);
+    expect(ct01.channels[0]!.topic_videos[0]!.source_id).toMatch(/^S\d+$/);
+    expect((await run()).channels.gaps).toEqual(["no YOUTUBE_API_KEY: channels not checked"]);
+  });
+
   it("keeps only verbatim evidence, builds 30+ Candidate Topics, probes research, and reaches the Topic gate", async () => {
     unstub(root);
     const d = deps();

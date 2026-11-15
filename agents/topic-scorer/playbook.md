@@ -53,7 +53,13 @@ Output: `buying_intent`.
 ### S5. Market Demand and Reachability
 Market Demand asks whether buyers exist; Reachability counts only named channels cited by id.
 Marketplace discovery alone is weak reach for a new product.
-Uses: scoring-rubric R8, R9
+When channels.json is present, a channel counts as reach only if its topic_videos are about
+this Topic's problem for this audience; cite those video ids. Subscriber and view counts come
+from the YouTube Data API, so they are platform measurements, not claims: the T5 limit in
+scoring-rubric R12 does not stop them from lifting Reachability or Market Demand [HOUSE].
+Several on-topic channels with large audiences support a high score; none supports a low one.
+Hidden subscriber counts are unknown, not zero.
+Uses: scoring-rubric R8, R9; [HOUSE]
 Output: `market_demand`, `reachability`.
 
 ### S6. Competition Gap

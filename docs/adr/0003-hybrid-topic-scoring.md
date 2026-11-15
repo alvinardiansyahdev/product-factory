@@ -6,3 +6,7 @@ A single LLM ranking Topics would be unverifiable. Research Backing and Evidence
 
 Owner decision. Marketplace listings rarely sell on their own; buyers mostly come from an audience someone already has. Market Demand says buyers exist; Reachability says we can get the product in front of them: named creators, communities, newsletters, or search channels that reach this audience, cited by source id. It takes 15 points: 5 each from Market Demand, Competition Gap, and Specificity (Specificity is also shaped when Topics are generated).
 
+
+## Amendment 2026-11-15: Reachability measured from YouTube creators
+
+Owner decision after the first "freelancers" run, where no Topic reached the build bar. Whop and Gumroad shelves proved weak evidence: most shops showed 0–11 members, so a sparse shelf proves neither a gap nor a lack of buyers. Reachability now takes 20 points and Competition Gap 5. A script step reads YouTube videos on each of the top 10 Topics' problems and the subscriber counts of the channels behind them (YouTube Data API), and the rescore pass may lift Reachability and Market Demand from these platform measurements. The build bar (3.5) stays until a rerun shows whether measured reach moves the totals.

@@ -65,9 +65,9 @@ export const DEFAULT_WEIGHTS: Weights = {
   pain_intensity: 25,
   buying_intent: 20,
   market_demand: 10,
-  competition_gap: 10,
+  competition_gap: 5,
   specificity: 5,
-  reachability: 15,
+  reachability: 20,
   research_backing: 10,
   evidence_quality: 5,
 };

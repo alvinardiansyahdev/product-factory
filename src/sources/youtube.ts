@@ -3,8 +3,8 @@ import type { SourceCandidate, TextSegment } from "./model.ts";
 
 const API = "https://www.googleapis.com/youtube/v3";
 
-type Snippet = { title: string; channelTitle: string; publishedAt: string; description?: string };
-type VideoItem = {
+type Snippet = { title: string; channelTitle: string; channelId?: string; publishedAt: string; description?: string };
+export type VideoItem = {
   id: string;
   snippet: Snippet;
   statistics?: { viewCount?: string; likeCount?: string; commentCount?: string };
@@ -33,13 +33,38 @@ export function fromVideo(v: VideoItem, via: string): SourceCandidate {
 }
 
 // search.list costs 100 quota units of the 10,000 daily; videos.list costs 1.
-export async function searchYoutube(http: Http, query: string, o: { key: string; limit?: number }): Promise<SourceCandidate[]> {
+export async function searchVideoItems(http: Http, query: string, o: { key: string; limit?: number }): Promise<VideoItem[]> {
   const search = await getJson<{ items: { id: { videoId?: string } }[] }>(
     http,
     `${API}/search?${qs({ part: "snippet", type: "video", q: query, maxResults: o.limit ?? 25, relevanceLanguage: "en", key: o.key })}`,
   );
-  const ids = search.items.flatMap((i) => i.id.videoId ?? []);
-  return (await youtubeVideos(http, ids, o.key)).map((v) => fromVideo(v, `youtube:${query}`));
+  return youtubeVideos(http, search.items.flatMap((i) => i.id.videoId ?? []), o.key);
+}
+
+export async function searchYoutube(http: Http, query: string, o: { key: string; limit?: number }): Promise<SourceCandidate[]> {
+  return (await searchVideoItems(http, query, o)).map((v) => fromVideo(v, `youtube:${query}`));
+}
+
+export type ChannelStats = { id: string; title: string; subscribers: number | null; videos: number | null; views: number | null };
+
+// channels.list costs 1 unit. A channel may hide its subscriber count: that is null, not 0.
+export async function youtubeChannels(http: Http, ids: readonly string[], key: string): Promise<ChannelStats[]> {
+  const out: ChannelStats[] = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const r = await getJson<{ items?: { id: string; snippet: { title: string }; statistics?: { subscriberCount?: string; hiddenSubscriberCount?: boolean; videoCount?: string; viewCount?: string } }[] }>(
+      http,
+      `${API}/channels?${qs({ part: "snippet,statistics", id: ids.slice(i, i + 50).join(","), key })}`,
+    );
+    for (const c of r.items ?? [])
+      out.push({
+        id: c.id,
+        title: unescape(c.snippet.title),
+        subscribers: c.statistics?.hiddenSubscriberCount ? null : (num(c.statistics?.subscriberCount) ?? null),
+        videos: num(c.statistics?.videoCount) ?? null,
+        views: num(c.statistics?.viewCount) ?? null,
+      });
+  }
+  return out;
 }
 
 export async function youtubeVideos(http: Http, ids: readonly string[], key: string): Promise<VideoItem[]> {

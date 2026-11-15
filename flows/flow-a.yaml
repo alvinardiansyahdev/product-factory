@@ -93,6 +93,17 @@ steps:
       topic-scores.json: steps.score.output
       sources.json: steps.check-competitors.output.sources
 
+  # Reachability evidence (owner decision 2026-11-15): YouTube creators who already reach the
+  # top 10 Topics' audiences, from the YouTube Data API.
+  - id: channels
+    kind: script
+    script: flowAChannels
+    inputs:
+      work.json: steps.gather-web.output.work_dir
+      shortlist.json: steps.rank.output
+      open.json: steps.candidates.output.open
+      competitors.json: steps.check-competitors.output.competitors
+
   # Marketplace evidence (owner decision 2026-11-14): Whop, Gumroad and Etsy forbid automated
   # access, so the owner screenshots Gumroad and Whop results for the top shortlisted Topics and
   # marketplace-analyst reads the screenshots. Those Topics are then scored again.
@@ -136,13 +147,14 @@ steps:
   - id: rescore
     kind: agent
     agent: topic-scorer
-    task: Score each Topic in topics.json again on the five agent dimensions, now also using the marketplace observations in marketplace.json, and pick the probe papers that study its problem.
+    task: Score each Topic in topics.json again on the six agent dimensions, now also using the marketplace observations in marketplace.json and the YouTube channels in channels.json, and pick the probe papers that study its problem.
     inputs:
-      topics.json: steps.market-plan.output.open
+      topics.json: steps.channels.output.open
       pain-points.json: steps.check-pain.output
       competitors.json: steps.check-competitors.output.competitors
       sources.json: steps.check-marketplace.output.sources
       marketplace.json: steps.check-marketplace.output.marketplace
+      channels.json: steps.channels.output.channels
 
   - id: merge-scores
     kind: script

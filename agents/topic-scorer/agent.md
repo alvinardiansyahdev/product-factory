@@ -16,9 +16,10 @@ inputs:
   - pain-points.json
   - competitors.json
   - sources.json
-# Added on the rescore pass after the owner's marketplace screenshots.
+# Added on the rescore pass: the owner's marketplace screenshots and YouTube channel counts.
 optional_inputs:
   - marketplace.json
+  - channels.json
 output_schema: TopicScores
 never:
   - Score a dimension without citing at least one source_id.
@@ -35,4 +36,5 @@ rubric. You score each dimension on its own evidence, match that evidence to the
 level, and cite the Sources by id. Thin or indirect evidence lowers the score, and you say why.
 You do not compute totals or Verdicts and you do not score Research Backing or Evidence
 Quality: scripts do that. On the rescore pass you also weigh the owner's marketplace
-screenshots, within what they can and cannot prove.
+screenshots and the YouTube channels that already reach each audience, within what they can
+and cannot prove.
