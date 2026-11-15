@@ -1,0 +1,47 @@
+{
+  "name": "check-source-ids",
+  "version": 1,
+  "purpose": "Check a list of source ids against a sources JSON file and return which are missing, plus tier and excluded flag for found ones.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      },
+      "ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "path",
+      "ids"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "total_in_file": {
+        "type": "number"
+      },
+      "missing": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "found": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "created_by": "topic-scorer",
+  "created_at": "2026-11-15T03:18:39.017Z",
+  "why_not_existing": "source-pack-tiers lists every source (2,800+ lines, too large to return); I need only a membership check for specific ids."
+}
