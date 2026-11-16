@@ -21,7 +21,7 @@ budget. Vocabulary: [GLOSSARY.md](GLOSSARY.md). Decisions: [docs/adr/](docs/adr/
 | M5 | Skill Forge (Flow S) | M2, M3, M4 | done |
 | M6 | Flow A — Opportunity Research | M5 | todo |
 | M7 | Flow B — Product Strategist | M6 | todo |
-| M8 | Flow C — Product Build | M7 | todo |
+| M8 | Flow C — Product Build | M7 | done |
 | M9 | Flow P1 — Creator Outreach | M8 | todo |
 | M10 | Flow P2 — Partnership + Publish | M9 | todo |
 
@@ -157,13 +157,13 @@ Findings:
 - [x] **Acceptance** (2026-11-16, run `20261115T235644-flow-b-118d`): the first Blueprint for CT05 was honest but flagged a broad [who] and a free near-substitute (S395); the owner rejected it with a direction (cross-border [who]) and approved the revision. The owner declined a subjective 1-5 score, so the charter was scored against an objective checklist (Point A cited or gapped, [who] ladder and verdict, promise slots, no high-risk wording, evidenced objective claims, earnings claim cut, First Win in SEC01-02, Sections end in an action, legal routes cut, status quo first plus a breaking test, gaps disclosed): 11/11. Finding: cross-border evidence is one thread (S015); time-zone, currency and platform features follow the owner's direction and are recorded as gaps
 
 ## M8 — Flow C: Product Build
-- [ ] Forge skills/playbooks for C's agents; evals pass
-- [ ] Fact-checker refuses a claim backed by a Source whose tier is still heuristic (ADR 0002 amendment)
-- [ ] Section foreach: brief → search → synthesis → writer → fact check → editor
-- [ ] Asset designer: worksheets, checklists, templates
-- [ ] References list; Markdown → HTML/CSS → PDF (puppeteer-core + installed Chrome)
-- [ ] Per-Section rerun leaves other Sections untouched
-- [ ] **Acceptance**: PDF opens; every Section has brief, sources, draft, and fact-check report; references resolve
+- [x] Forge skills/playbooks for C's agents; evals pass. Forged gen-1 via Flow S, owner-approved: `dense-writing` (20 rules), `asset-design` (17 rules), `fact-check-protocol` (18 rules, 26 Sources, auditor pass). Gen-0 playbooks for section-writer, editor, asset-designer and fact-checker. Evals 2026-11-17: fact-checker 4/4 cases on 30 trap pairs over invented Sources (>= 90% per case, no miss on a misquoted number or a T5-backed fact), section-writer 1/1, editor 1/1 (`evals/fact-checker-build.ts`, `evals/flow-c-writing-build.ts`)
+- [x] Fact-checker refuses a claim backed by a Source whose tier is still heuristic (ADR 0002 amendment). Each Section now runs source-vetter on its pack (`vet` → `apply-vetting`); `flowCCheckClaims` drops a claim whose Source tier is still `heuristic`. The fact-check report must pair each verdict with an allowed fix and quote its passage (`factCheckConsistent`)
+- [x] Section foreach: brief → search → web → pack → vet → synthesis → claim check → writer → fact check → editor → finish
+- [x] Asset designer: worksheets, checklists, templates (CT05: 5 assets, 2 with CSV)
+- [x] References list; Markdown → HTML/CSS → PDF (puppeteer-core + installed Chrome)
+- [x] Per-Section rerun leaves other Sections untouched (CT05: rerun of `sections/2/write`; finish outputs of Sections 1, 2, 4, 5 byte-identical, Section 3 changed)
+- [x] **Acceptance** (2026-11-17, run `20261116T175007-flow-c-bf17`, owner approved): 17-page PDF opens; all 5 Sections have brief, vetted Sources, draft, fact-check report and edit; 26 cited Sources = 26 references; no leftover claim markers; 11 T5-backed and 3 non-verbatim claims dropped by script. Open: the PDF styling is plain (owner, 2026-11-17); most CT05 evidence is T4, and T5 vendor blogs back how-to claims only
 
 ## M9 — Flow P1: Creator Outreach
 - [ ] Instagram manual intake (P29): add creator by username + followers, views of recent posts, bio email; creator-supplied posts/captions/brand kit after the Partnership starts. Optional: `npm run spike:instagram` if the Meta hold lifts
