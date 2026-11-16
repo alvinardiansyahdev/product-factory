@@ -89,6 +89,8 @@ steps:
         inputs:
           section-draft.md: steps.write.output.markdown
           fact-check-report.json: steps.factcheck.output
+          section.json: item
+          charter.json: steps.load.output.charter
 
       - id: finish
         kind: script
