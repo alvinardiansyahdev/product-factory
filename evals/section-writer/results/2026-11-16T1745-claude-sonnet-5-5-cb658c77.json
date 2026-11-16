@@ -1,0 +1,59 @@
+{
+  "agent": "section-writer",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-16T17:45:14.049Z",
+  "hashes": {
+    "agents/section-writer/agent.md": "a606fcc9813d",
+    "agents/section-writer/playbook.md": "7ff481f20032",
+    "skills/dense-writing/SKILL.md": "cacec706b218",
+    "skills/buyer-language/SKILL.md": "52de2f4bf5de",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "writer-reminder-1",
+      "repeat": 1,
+      "pass": false,
+      "failures": [
+        "draft_markers: unmarked factual sentence: \"One UK survey of 1,200 freelancers found 62% had at least one invoice paid more than 30 da\"",
+        "draft_markers: unmarked factual sentence: \"One trial with small UK businesses found that an automated reminder three days before the \"",
+        "draft_markers: unmarked factual sentence: \"In the same trial, a second reminder seven days after the due date made no clear differenc\""
+      ],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "claims_used",
+        "markdown",
+        "section_id",
+        "title"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            "C01",
+            "C02",
+            "C03",
+            "C05"
+          ]
+        ],
+        [
+          "SEC02"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 0,
+  "stable": {
+    "writer-reminder-1": true
+  },
+  "spread": {}
+}

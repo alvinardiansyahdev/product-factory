@@ -1,0 +1,73 @@
+{
+  "agent": "editor",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-16T17:45:30.797Z",
+  "hashes": {
+    "agents/editor/agent.md": "b553a5e5bcd4",
+    "agents/editor/playbook.md": "074a035d49d3",
+    "skills/dense-writing/SKILL.md": "cacec706b218",
+    "skills/buyer-language/SKILL.md": "52de2f4bf5de"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "editor-reminder-1",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "result_keys": [
+        "cuts",
+        "fact_check_applied",
+        "markdown",
+        "section_id",
+        "title"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            {
+              "sentence": "One survey of 1,200 UK freelancers found 62% had an invoice paid more than 30 days late in the past year [C05].",
+              "action": "removed"
+            },
+            {
+              "sentence": "In one trial, a reminder three days before the due date raised on-time payment from 47% to 58% [C01].",
+              "action": "kept"
+            },
+            {
+              "sentence": "Sending a second reminder a week after the due date gets you paid twice as fast [C02].",
+              "action": "rewritten"
+            },
+            {
+              "sentence": "Invoicing on the day you deliver makes clients pay faster [C03].",
+              "action": "removed"
+            },
+            {
+              "sentence": "Most clients abroad pay within a week once reminded.",
+              "action": "removed"
+            }
+          ]
+        ],
+        [
+          "removed",
+          "kept",
+          "rewritten",
+          "removed",
+          "removed"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "editor-reminder-1": true
+  },
+  "spread": {}
+}

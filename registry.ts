@@ -5,7 +5,8 @@ import { fileURLToPath } from "node:url";
 import type { Registry } from "./src/core/registry.ts";
 import { claudeInvoker } from "./src/core/agent-call.ts";
 import { runEval } from "./src/core/eval.ts";
-import { forgeEvalChecks, forgeInputResolver } from "./src/forge/evals.ts";
+import { EVAL_CHECKS } from "./src/product/evals.ts";
+import { forgeInputResolver } from "./src/forge/evals.ts";
 import { forgeChecks, forgeScripts } from "./src/forge/flow-s.ts";
 import { OUTPUT_SCHEMAS } from "./src/schemas/registry.ts";
 import { researchScripts } from "./src/research/flow-a.ts";
@@ -23,7 +24,7 @@ export const registry: Registry = {
       root,
       workspace,
       evalAgent: (agent, skills) =>
-        runEval(agent, { root, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(root, workspace), checks: forgeEvalChecks }, { skills }),
+        runEval(agent, { root, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(root, workspace), checks: EVAL_CHECKS }, { skills }),
     }),
     ...researchScripts({ workspace }),
     ...scoringScripts,

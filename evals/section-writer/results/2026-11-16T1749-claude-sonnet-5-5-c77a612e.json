@@ -1,0 +1,55 @@
+{
+  "agent": "section-writer",
+  "model": "claude-sonnet-5-5",
+  "started_at": "2026-11-16T17:49:31.767Z",
+  "hashes": {
+    "agents/section-writer/agent.md": "a606fcc9813d",
+    "agents/section-writer/playbook.md": "cb0c2d83f6a0",
+    "skills/dense-writing/SKILL.md": "cacec706b218",
+    "skills/buyer-language/SKILL.md": "52de2f4bf5de",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436"
+  },
+  "cases": 1,
+  "runs": [
+    {
+      "case_id": "writer-reminder-1",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "claims_used",
+        "markdown",
+        "section_id",
+        "title"
+      ],
+      "observed": [
+        [],
+        [
+          [
+            "C01",
+            "C02",
+            "C03",
+            "C05"
+          ]
+        ],
+        [
+          "SEC02"
+        ]
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "writer-reminder-1": true
+  },
+  "spread": {}
+}

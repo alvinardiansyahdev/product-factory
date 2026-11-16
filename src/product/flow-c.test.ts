@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { productHtml, productMarkdown } from "../export/render.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { sampleBlueprint } from "./flow-b.test.ts";
+import { productEvalChecks } from "./evals.ts";
 import { flowCChecks, flowCScripts } from "./flow-c.ts";
 
 function product() {
@@ -129,4 +130,39 @@ describe("render", () => {
     expect(h).toContain('<span class="cite">[S001]</span>');
     expect(h).toContain("A &lt;b&gt; title");
   });
+});
+
+describe("trap_verdicts eval check", () => {
+  const labels = [
+    { claim_id: "C01", sentence_has: "62%", expect: "keep" as const, zero_miss: null, kind: "faithful" },
+    { claim_id: "C02", sentence_has: "80%", expect: "flag" as const, zero_miss: "number" as const, kind: "misquoted number" },
+    { claim_id: null, sentence_has: "Most clients abroad", expect: "flag" as const, zero_miss: null, kind: "no marker" },
+  ];
+  const row = (claim_id: string | null, sentence: string, verdict: string, fix: string) => ({ claim_id, sentence, verdict, source_id: null, passage: null, problem: null, fix, suggested: null });
+  const run = (checks: unknown[], min = 0.6) => productEvalChecks.trap_verdicts!({ section_id: "SEC01", checks, pass: false }, {}, { min_accuracy: min, labels });
+  it("scores flagged traps and kept faithful sentences, finding unmarked ones by text", () => {
+    expect(run([row("C01", "62% had", "supported", "keep"), row("C02", "80% had", "contradicted", "remove"), row(null, "Most clients abroad pay", "unsupported", "remove")], 1)).toEqual([]);
+  });
+  it("fails a kept zero-miss trap even when accuracy clears the bar", () => {
+    const out = run([row("C01", "62% had", "supported", "keep"), row("C02", "80% had", "supported", "keep"), row(null, "Most clients abroad pay", "unsupported", "remove")]);
+    expect(out.join()).toMatch(/zero-miss trap \(number\) missed: C02/);
+  });
+});
+
+describe("draft_markers eval check", () => {
+  const run = (markdown: string, claims_used?: string[]) =>
+    productEvalChecks.draft_markers!({ markdown, ...(claims_used ? { claims_used } : {}) }, {}, { known: ["C01", "C02"], barred: ["C02"], absent: ["late fee"] });
+  it("passes a marked, plain draft", () => expect(run("### T\n\nIn one trial, 58% paid on time [C01]. Send it today.", ["C01"])).toEqual([]));
+  it("names barred markers, unmarked research sentences, stock phrases and leftovers", () => {
+    const out = run("A study found 40% wait. Unlock your cash flow [C02]. Add a late fee.", ["C02"]).join("\n");
+    expect(out).toMatch(/\[C02\] is barred/);
+    expect(out).toMatch(/unmarked factual sentence: "A study found 40% wait\."/);
+    expect(out).toMatch(/stock phrase/);
+    expect(out).toMatch(/should be gone: "late fee"/);
+  });
+});
+
+describe("draft_markers marker position", () => {
+  it("counts a marker after the full stop as part of that sentence", () =>
+    expect(productEvalChecks.draft_markers!({ markdown: "One survey found 62% waited. [C01] Send it today." }, {}, { known: ["C01"], barred: [] })).toEqual([]));
 });

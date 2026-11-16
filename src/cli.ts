@@ -18,7 +18,8 @@ import { parseArgs } from "node:util";
 import { depsFor as loadDeps, spawnDriver } from "./core/driver.ts";
 import { claudeInvoker } from "./core/agent-call.ts";
 import { runEval, saveReport } from "./core/eval.ts";
-import { forgeEvalChecks, forgeInputResolver } from "./forge/evals.ts";
+import { EVAL_CHECKS } from "./product/evals.ts";
+import { forgeInputResolver } from "./forge/evals.ts";
 import { OUTPUT_SCHEMAS } from "./schemas/registry.ts";
 import { decideGate, rerunFrom, resumeRun, startRun, type RunnerDeps } from "./core/runner.ts";
 import { RunStore } from "./core/state.ts";
@@ -112,7 +113,7 @@ async function main(): Promise<void> {
       if (!a) throw new Error("usage: pf eval <agent> [--case <id>] [--repeat <n>]");
       const report = await runEval(
         a,
-        { root: repo, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(repo, workspace), checks: forgeEvalChecks },
+        { root: repo, workspace, invokeAgent: claudeInvoker, schemas: OUTPUT_SCHEMAS, resolveInput: forgeInputResolver(repo, workspace), checks: EVAL_CHECKS },
         { ...(values.case ? { caseId: values.case } : {}), ...(values.repeat ? { repeat: Number(values.repeat) } : {}) },
       );
       for (const r of report.runs) console.log(`${r.pass ? "PASS" : "FAIL"} ${r.case_id}#${r.repeat}${r.failures.map((f) => `\n  - ${f}`).join("")}`);

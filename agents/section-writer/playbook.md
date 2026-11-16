@@ -59,7 +59,7 @@ Output: the Section outline.
 ### S5. Draft with markers
 Write the Section in Markdown. Put the First Win early when this Section carries it, and do not
 promise it lasts. Give one complete worked example before asking the buyer to act alone. Put
-the claim marker, e.g. `[C03]`, on every sentence that uses a claim. Where Sources are thin or
+the claim marker, e.g. `[C03]`, on every sentence that uses a claim, before its full stop. Where Sources are thin or
 disagree, say so once and give the safe action.
 Uses: dense-writing R8, R9, R15; source-citation R1, R11
 Output: `markdown`.
