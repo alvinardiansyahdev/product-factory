@@ -1,0 +1,8 @@
+{
+  "skill": "dense-writing",
+  "purpose": "M8: forge generation 1 for the Flow C section-writer and editor.",
+  "used_by": ["section-writer", "editor"],
+  "request": "How to write and edit one Section of a short instructional eBook or Digital Asset guide so it is dense, plain and actionable: every paragraph moves the buyer toward the next action, no padding, no generic AI phrasing, in the buyer's own words, with claims tied to their sources. Covers plain-language standards (ISO 24495-1, US Federal Plain Language Guidelines), readability and comprehension research, instructional writing (procedures, worked examples, minimal manuals), editing for concision, and practitioner guidance on recognisable AI-writing patterns.",
+  "existing_material": [],
+  "owner_material": ["docs/sources/user-framework.md#U3", "docs/sources/user-framework.md#U5"]
+}

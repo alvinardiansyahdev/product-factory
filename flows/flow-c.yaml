@@ -1,0 +1,127 @@
+name: flow-c
+description: Product Build. Researches, writes, fact-checks and edits each Section of an approved Blueprint one at a time, designs the assets, and renders Markdown, HTML and PDF; the owner reviews the package.
+steps:
+  - id: load
+    kind: script
+    script: flowCLoad
+    inputs:
+      run-input.json: run.input
+
+  - id: sections
+    kind: foreach
+    over: steps.load.output.sections
+    steps:
+      - id: plan
+        kind: agent
+        agent: research-planner
+        task: Write the research brief for the Section in section.json, within the Product Charter in charter.json.
+        inputs:
+          section.json: item
+          charter.json: steps.load.output.charter
+
+      - id: search
+        kind: script
+        script: flowCSearch
+        inputs:
+          work.json: steps.load.output.work
+          research-brief.json: steps.plan.output
+
+      - id: web
+        kind: agent
+        agent: web-researcher
+        task: Find and open the web pages the research brief in research-brief.json asks for that scholarly databases do not cover, and copy the passages that answer its questions word for word.
+        inputs:
+          research-brief.json: steps.plan.output
+
+      - id: gather-web
+        kind: script
+        script: flowCGatherWeb
+        inputs:
+          work.json: steps.load.output.work
+          web-sources.json: steps.web.output
+
+      - id: pack
+        kind: script
+        script: flowCPack
+        inputs:
+          work.json: steps.load.output.work
+          search.json: steps.search.output
+          web.json: steps.gather-web.output
+
+      - id: synthesize
+        kind: agent
+        agent: evidence-synthesizer
+        task: Build the claims table for the Section from the Sources in sources.json and their texts in source-texts/, answering the questions in research-brief.json.
+        inputs:
+          research-brief.json: steps.plan.output
+          sources.json: steps.pack.output.sources
+          source-texts/: steps.pack.output.texts
+
+      - id: claims
+        kind: script
+        script: flowCCheckClaims
+        inputs:
+          work.json: steps.load.output.work
+          claims-table.json: steps.synthesize.output
+
+      - id: write
+        kind: agent
+        agent: section-writer
+        task: Write the Section in section.json from the claims in claims-table.json only, for the buyer in charter.json.
+        inputs:
+          claims-table.json: steps.claims.output.claims_table
+          section.json: item
+          charter.json: steps.load.output.charter
+
+      - id: factcheck
+        kind: agent
+        agent: fact-checker
+        task: Check every claim in section-draft.md against the passage of its cited Source in source-texts/, using claims-table.json for the claim ids.
+        inputs:
+          section-draft.md: steps.write.output.markdown
+          claims-table.json: steps.claims.output.claims_table
+          source-texts/: steps.pack.output.texts
+
+      - id: edit
+        kind: agent
+        agent: editor
+        task: Apply the fact-check report in fact-check-report.json to section-draft.md, then cut the Section to the shortest version that still moves the buyer toward Point B.
+        inputs:
+          section-draft.md: steps.write.output.markdown
+          fact-check-report.json: steps.factcheck.output
+
+      - id: finish
+        kind: script
+        script: flowCFinishSection
+        inputs:
+          edited-section.json: steps.edit.output
+          claims.json: steps.claims.output
+
+  - id: section-files
+    kind: script
+    script: flowCSectionFiles
+    inputs:
+      sections.json: steps.sections.output
+
+  - id: assets
+    kind: agent
+    agent: asset-designer
+    task: Design the worksheets, checklists, trackers and templates the Product Charter in charter.json needs, fitted to the finished Sections in sections/.
+    inputs:
+      charter.json: steps.load.output.charter
+      sections/: steps.section-files.output
+
+  - id: assemble
+    kind: script
+    script: flowCAssemble
+    inputs:
+      work.json: steps.load.output.work
+      charter.json: steps.load.output.charter
+      sections.json: steps.sections.output
+      assets.json: steps.assets.output
+      title.json: steps.load.output.title
+
+  - id: review
+    kind: gate
+    prompt: Open the PDF and the assets in the build folder. Approve the package, or reject with a note naming the Section to redo.
+    show: steps.assemble.output
