@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { productHtml, productMarkdown } from "../export/render.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { sampleBlueprint } from "./flow-b.test.ts";
-import { flowCScripts } from "./flow-c.ts";
+import { flowCChecks, flowCScripts } from "./flow-c.ts";
 
 function product() {
   const ws = mkdtempSync(join(tmpdir(), "pf-c-"));
@@ -92,6 +92,21 @@ describe("Flow C scripts", () => {
     expect(done.markdown).toBe(`Send it within a week [${paper}].`);
     expect(done.source_ids).toEqual([paper]);
     await expect(async () => s.flowCFinishSection!({ "edited-section.json": edited("Made up [C09]."), "claims.json": claims })).rejects.toThrow(/C09/);
+  });
+});
+
+describe("factCheckConsistent", () => {
+  const check = (verdict: string, fix: string, passage: string | null, suggested: string | null = null) =>
+    flowCChecks.factCheckConsistent!({ section_id: "SEC01", checks: [{ claim_id: "C01", sentence: "s", verdict, source_id: "S001", passage, problem: null, fix, suggested }], pass: true });
+  it("accepts actions that follow the verdict", () => {
+    expect(check("supported", "keep", "p")).toEqual([]);
+    expect(check("partly_supported", "soften", "p", "narrower")).toEqual([]);
+    expect(check("unsupported", "remove", null)).toEqual([]);
+  });
+  it("refuses a kept claim that is not supported, a verdict without its passage, and a rewrite without wording", () => {
+    expect(check("unsupported", "keep", null)[0]).toMatch(/cannot take fix keep/);
+    expect(check("supported", "keep", null)[0]).toMatch(/passage/);
+    expect(check("contradicted", "rewrite", "p")[0]).toMatch(/suggested sentence/);
   });
 });
 

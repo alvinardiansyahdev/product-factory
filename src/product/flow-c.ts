@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
-import type { ScriptFn } from "../core/registry.ts";
+import type { CheckFn, ScriptFn } from "../core/registry.ts";
 import { renderSourceText } from "../forge/flow-s.ts";
 import { findQuote } from "../forge/skillpack.ts";
 import { loadSourceKeys, sourceHttp, type SourceKeys } from "../sources/config.ts";
@@ -13,7 +13,7 @@ import type { ScholarlyDb } from "../sources/scholarly.ts";
 import { SourceRegistry } from "../sources/store.ts";
 import { fetchWebPage, webCandidate } from "../sources/web.ts";
 import { Blueprint } from "../schemas/flow-b.ts";
-import { ClaimsTable, EditedSection, ResearchBrief, WebSources } from "../schemas/flow-c.ts";
+import { ClaimsTable, EditedSection, FactCheckReport, ResearchBrief, WebSources } from "../schemas/flow-c.ts";
 import { VettedSourcePack } from "../schemas/forge.ts";
 import { renderProduct } from "../export/render.ts";
 
@@ -215,3 +215,29 @@ export function flowCScripts(env: BuildEnv): Record<string, ScriptFn> {
     },
   };
 }
+
+// fact-check-protocol R4 and R10: the action follows the verdict, and no verdict but
+// "unsupported" stands without the passage that decides it.
+const FIXES: Record<string, string[]> = {
+  supported: ["keep"],
+  partly_supported: ["rewrite", "soften", "remove"],
+  contradicted: ["rewrite", "remove"],
+  unsupported: ["remove"],
+};
+
+export const flowCChecks: Record<string, CheckFn> = {
+  factCheckConsistent: (out) => {
+    const r = FactCheckReport.safeParse(out);
+    if (!r.success) return ["not a FactCheckReport"];
+    return r.data.checks.flatMap((c, i) => {
+      const at = `check ${i + 1} (${c.claim_id ?? "no marker"})`;
+      const rewrites = c.fix === "rewrite" || c.fix === "soften";
+      return [
+        ...(FIXES[c.verdict]!.includes(c.fix) ? [] : [`${at}: ${c.verdict} cannot take fix ${c.fix}; use ${FIXES[c.verdict]!.join(" or ")}`]),
+        ...(c.verdict !== "unsupported" && !c.passage ? [`${at}: ${c.verdict} needs the deciding passage copied word for word`] : []),
+        ...(rewrites && !c.suggested ? [`${at}: ${c.fix} needs the suggested sentence`] : []),
+        ...(!rewrites && c.suggested ? [`${at}: suggested wording only goes with rewrite or soften`] : []),
+      ];
+    });
+  },
+};

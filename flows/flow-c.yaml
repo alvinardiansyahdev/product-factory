@@ -97,7 +97,8 @@ steps:
         inputs:
           section-draft.md: steps.write.output.markdown
           claims-table.json: steps.claims.output.claims_table
-          source-texts/: steps.pack.output.texts
+          source-texts/: steps.apply-vetting.output.texts
+        checks: [factCheckConsistent]
 
       - id: edit
         kind: agent
