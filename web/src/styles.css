@@ -1536,3 +1536,25 @@ details > summary {
     max-height: 70vh;
   }
 }
+
+/* Blueprint gate: the charter read as a document above the approve/edit card. */
+.bp {
+  display: grid;
+  gap: 16px;
+}
+.bp-promise {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.35;
+  margin: 4px 0 8px;
+}
+.bp-cites abbr {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-left: 4px;
+  text-decoration: none;
+}
+.bp-sections li {
+  margin-bottom: 8px;
+}

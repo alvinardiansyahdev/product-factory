@@ -1,0 +1,8 @@
+{
+  "skill": "transformation-map",
+  "purpose": "M7: forge generation 1 for the Flow B product-strategist.",
+  "used_by": ["product-strategist"],
+  "request": "How to map a buyer's Transformation for a digital product: describe Point A (what the buyer feels, fears, avoids, and believes about themself), Point B (the concrete state after the fix), the steps between them, a realistic time to reach Point B, and the First Win the buyer gets early. Covers the owner's framework, research on goal setting, implementation intentions, early small wins and motivation, Jobs-to-be-Done progress and switch interviews, and practitioner material on designing course or product outcomes.",
+  "existing_material": [],
+  "owner_material": ["docs/sources/user-framework.md#U5"]
+}

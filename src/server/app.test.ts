@@ -203,6 +203,8 @@ describe("web api", () => {
     expect(detail.body.code).toContain("export default");
 
     expect((await post("/api/toolbox/promote", { root: "toy", ref: "toy-analyst/top-words@v1" })).status).toBe(200);
+    const again = await post<{ message: string }>("/api/toolbox/promote", { root: "toy", ref: "toy-analyst/top-words@v1" });
+    expect(again.body.message).toBe("toy-analyst/top-words@v1 is already shared as shared/top-words@v1");
     expect((await post("/api/toolbox/reject", { root: "toy", ref: "toy-analyst/top-words@v1", note: "wrong counts" })).status).toBe(200);
     const after = (await get<ToolboxView>("/api/toolbox")).body.tools.map((t) => [t.ref, t.status]);
     expect(after).toEqual([

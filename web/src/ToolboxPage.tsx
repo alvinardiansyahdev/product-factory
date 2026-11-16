@@ -14,15 +14,21 @@ export function ToolboxPage() {
   const load = useCallback(() => api<ToolboxView>("/api/toolbox").then(setView, (e: Error) => setError(e.message)), []);
   useEffect(() => void load(), [load]);
 
-  const act = (p: Promise<{ message: string }>) =>
-    p.then(
-      (r) => {
-        setMessage(r.message);
-        setError(undefined);
-        void load();
-      },
-      (e: Error) => setError(e.message),
-    );
+  // One action at a time: buttons stay disabled until the server answers.
+  const [busy, setBusy] = useState(false);
+  const act = (p: Promise<{ message: string }>) => {
+    setBusy(true);
+    return p
+      .then(
+        (r) => {
+          setMessage(r.message);
+          setError(undefined);
+          void load();
+        },
+        (e: Error) => setError(e.message),
+      )
+      .finally(() => setBusy(false));
+  };
 
   return (
     <div className="toolbox">
@@ -41,7 +47,7 @@ export function ToolboxPage() {
                 <span>
                   <b className="mono">{c.tool}</b> is also wanted by {c.wanted_by.join(", ")} for {c.needs.map((n) => `“${n}”`).join(", ")}
                 </span>
-                <button onClick={() => act(post("/api/toolbox/promote", { root: c.root, ref: c.tool }))}>Share with all agents</button>
+                <button disabled={busy} onClick={() => act(post("/api/toolbox/promote", { root: c.root, ref: c.tool }))}>Share with all agents</button>
               </li>
             ))}
           </ul>
@@ -71,14 +77,14 @@ export function ToolboxPage() {
               </li>
             ))}
           </ul>
-          {selected && <ToolPanel key={`${selected.root}:${selected.ref}`} row={selected} onAct={act} />}
+          {selected && <ToolPanel key={`${selected.root}:${selected.ref}`} row={selected} onAct={act} busy={busy} />}
         </div>
       )}
     </div>
   );
 }
 
-function ToolPanel({ row, onAct }: { row: ToolRow; onAct: (p: Promise<{ message: string }>) => void }) {
+function ToolPanel({ row, onAct, busy }: { row: ToolRow; onAct: (p: Promise<{ message: string }>) => void; busy: boolean }) {
   const [d, setD] = useState<ToolDetail>();
   const [error, setError] = useState<string>();
   const [note, setNote] = useState("");
@@ -110,10 +116,10 @@ function ToolPanel({ row, onAct }: { row: ToolRow; onAct: (p: Promise<{ message:
             <span className="field-label">Reject this version</span>
             <input placeholder="What is wrong with it?" value={note} onChange={(e) => setNote(e.target.value)} />
           </label>
-          <button className="danger-solid" disabled={!note.trim()} onClick={() => onAct(post("/api/toolbox/reject", { root: d.root, ref: d.ref, note }))}>
+          <button className="danger-solid" disabled={busy || !note.trim()} onClick={() => onAct(post("/api/toolbox/reject", { root: d.root, ref: d.ref, note }))}>
             Reject
           </button>
-          {d.owner !== "shared" && <button onClick={() => onAct(post("/api/toolbox/promote", { root: d.root, ref: d.ref }))}>Share with all agents</button>}
+          {d.owner !== "shared" && <button disabled={busy} onClick={() => onAct(post("/api/toolbox/promote", { root: d.root, ref: d.ref }))}>Share with all agents</button>}
         </div>
       )}
       <details open>

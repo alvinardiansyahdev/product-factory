@@ -2,7 +2,7 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { pdfToSegments, parseVtt, youtubeId } from "./fulltext.ts";
+import { captionChoice, pdfToSegments, parseVtt, youtubeId } from "./fulltext.ts";
 import { addPdfUpload, addTranscript, addTrendsCsv, enrichPubmedTypes, gatherYoutube, searchScholarly } from "./gather.ts";
 import { createHttp, redact, type Http } from "./http.ts";
 import type { SourceCandidate } from "./model.ts";
@@ -333,6 +333,13 @@ describe("full text", () => {
     const reg = new SourceRegistry(dir);
     await addPdfUpload(reg, join(FIX, "two-pages.pdf"), { kind: "paper", title: "Long tail", doi: "10.1287/mnsc.1110.1371", year: 2011, authors: ["Brynjolfsson"] });
     expect(reg.get("S001")).toMatchObject({ kind: "paper", year: 2011, authors: ["Brynjolfsson"], ids: { doi: "10.1287/mnsc.1110.1371" } });
+  });
+
+  it("asks for one caption track: the uploader's English, else the spoken-language automatic track", () => {
+    expect(captionChoice({ subtitles: { "en-GB": [] }, automatic_captions: { "en-orig": [], en: [] } })).toEqual({ lang: "en-GB", automatic: false });
+    expect(captionChoice({ automatic_captions: { "en-orig": [], en: [], de: [] } })).toEqual({ lang: "en-orig", automatic: true });
+    expect(captionChoice({ automatic_captions: { en: [] } })).toEqual({ lang: "en", automatic: true });
+    expect(captionChoice({ automatic_captions: { de: [] } })).toBeNull();
   });
 
   it("automatic captions: rolling repeats removed, timestamps kept", () => {

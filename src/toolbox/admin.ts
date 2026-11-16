@@ -32,11 +32,17 @@ export function rejectTool(root: string, toolRef: string, note: string): string 
   return `rejected ${ref(v)}; agents now get the previous usable version, if any`;
 }
 
+// The shared version made from this private version, if it was promoted before.
+const sharedCopy = (root: string, v: ToolVersion) => listVersions(sharedShelf(root)).find((s) => s.manifest.based_on === ref(v));
+
 // Copies a private Tool version to the shared shelf as that shared Tool's next version.
+// Promoting the same version again changes nothing.
 export function promoteTool(root: string, toolRef: string): string {
   const v = findTool(root, toolRef);
   if (v.shelf.kind === "shared") throw new Error(`${ref(v)} is already shared`);
   if (v.status === "rejected") throw new Error(`${ref(v)} is rejected`);
+  const done = sharedCopy(root, v);
+  if (done) return `${ref(v)} is already shared as ${ref(done)}`;
   const shared = sharedShelf(root);
   const manifest = { ...v.manifest, based_on: ref(v), created_at: new Date().toISOString() };
   const staged = stage(shared, { manifest, ...readSource(v) });
@@ -56,7 +62,15 @@ export function candidateGroups(root: string): CandidateGroup[] {
     e.needs.add(c.need);
     seen.set(c.tool, e);
   }
-  return [...seen].map(([tool, e]) => ({ tool, wanted_by: [...e.wanted_by], needs: [...e.needs] }));
+  // A candidate whose latest version is already shared is no longer waiting.
+  const waiting = (tool: string) => {
+    try {
+      return !sharedCopy(root, findTool(root, tool));
+    } catch {
+      return true;
+    }
+  };
+  return [...seen].filter(([tool]) => waiting(tool)).map(([tool, e]) => ({ tool, wanted_by: [...e.wanted_by], needs: [...e.needs] }));
 }
 
 export function promotionCandidates(root: string): string[] {

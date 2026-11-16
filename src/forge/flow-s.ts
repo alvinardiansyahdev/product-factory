@@ -257,6 +257,11 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
         if (!s || isOwnerMaterial(s)) continue;
         reg.setTier(d.source_id, { tier: d.tier, reason: d.reason, by: "vetter" });
         if (d.decision === "exclude") reg.exclude(d.source_id, d.reason);
+        else reg.include(d.source_id);
+      }
+      const vettedIds = new Set(vetted.decisions.map((d) => d.source_id));
+      for (const s of reg.list()) {
+        if (!s.excluded_reason && !vettedIds.has(s.id) && !isOwnerMaterial(s)) reg.exclude(s.id, "the vetter gave no decision on this Source");
       }
       registerOwnerMaterial(env.root, reg, inputs["skill-request.json"]);
       reg.save();

@@ -31,7 +31,7 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 
 | Agent | Job | Tools | Skills | Model | Output | Playbook |
 |---|---|---|---|---|---|---|
-| product-strategist | Defines the Product for the Selected Topic: Point A, Point B, Transformation, First Win, Product Promise, positioning, Product Format, and outline. | Read | transformation-map, product-promise, positioning, specificity, dense-product | claude-opus-5-5 | Blueprint | stub |
+| product-strategist | Defines the Product for the Selected Topic: Point A, Point B, Transformation, First Win, Product Promise, positioning, Product Format, and outline. | Read | transformation-map, product-promise, positioning, specificity, dense-product | claude-opus-5-5 | Blueprint | draft |
 
 ## Flow C — Product Build
 

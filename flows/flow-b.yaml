@@ -1,0 +1,40 @@
+name: flow-b
+description: Product Strategist. Turns the Topic picked in a Flow A run into a Blueprint (Product Charter plus outline of Sections); the owner approves or edits it.
+steps:
+  - id: load
+    kind: script
+    script: flowBLoad
+    inputs:
+      run-input.json: run.input
+
+  - id: strategize
+    kind: agent
+    agent: product-strategist
+    task: Write the Blueprint for the Selected Topic in selected-topic.json, using only the buyers' evidence in pain-points.json, competitors.json and sources.json. If owner-notes.json holds notes from a rejected Blueprint, follow them.
+    inputs:
+      selected-topic.json: steps.load.output.selected_topic
+      pain-points.json: steps.load.output.pain_points
+      competitors.json: steps.load.output.competitors
+      sources.json: steps.load.output.sources
+      owner-notes.json: run.owner_notes
+    checks: [blueprintConsistent]
+
+  - id: check
+    kind: script
+    script: flowBCheck
+    inputs:
+      loaded.json: steps.load.output
+      blueprint.json: steps.strategize.output
+
+  - id: blueprint-gate
+    kind: gate
+    prompt: Review the Blueprint. Edit any field (who, Point A, Point B, First Win, promise, format, Sections) and approve, or reject with a note.
+    show: steps.check.output
+    view: blueprint
+
+  - id: save
+    kind: script
+    script: flowBSave
+    inputs:
+      checked.json: steps.check.output
+      decision.json: steps.blueprint-gate.output

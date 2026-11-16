@@ -146,6 +146,11 @@ export class SourceRegistry {
     this.replace(Source.parse({ ...this.require(id), excluded_reason: reason }));
   }
 
+  include(id: string) {
+    const { excluded_reason: _, ...s } = this.require(id);
+    this.replace(Source.parse(s));
+  }
+
   // Adds database signals (e.g. PubMed types looked up later) and recomputes the tier.
   addSignals(id: string, signals: TierSignals) {
     const s = this.require(id);
