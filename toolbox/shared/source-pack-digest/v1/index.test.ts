@@ -1,0 +1,20 @@
+import { test } from "node:test";
+import assert from "node:assert";
+import { writeFileSync, mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import run from "./index.ts";
+test("digest", async () => {
+  const d = mkdtempSync(join(tmpdir(), "spd-"));
+  const p = join(d, "sp.json");
+  writeFileSync(p, JSON.stringify([{ id: "S001", kind: "paper", title: "A", authors: ["X"], year: 2020, abstract: "abcdef", tier: { tier: "T3", by: "h", reason: "r" }, channel: "C" }, { id: "S002", title: "B" }]));
+  writeFileSync(join(d, "S001.md"), "hello");
+  const r = await run({ path: p, texts_dir: d, abstract_chars: 3 }, { workDir: d, outDir: d });
+  assert.equal(r.count, 2);
+  assert.equal(r.sources[0].abstract, "abc");
+  assert.equal(r.sources[0].text_size, 5);
+  assert.equal(r.sources[1].text_size, null);
+  assert.equal((r.sources[0].extra as any).channel, "C");
+  const r2 = await run({ path: p, ids: ["S002"] }, { workDir: d, outDir: d });
+  assert.equal(r2.count, 1);
+});

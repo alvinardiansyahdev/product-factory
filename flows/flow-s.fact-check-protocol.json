@@ -1,0 +1,8 @@
+{
+  "skill": "fact-check-protocol",
+  "purpose": "M8: forge generation 1 for the Flow C fact-checker.",
+  "used_by": ["fact-checker"],
+  "request": "How a fact-checker checks every claim in a draft Section of a research-backed eBook against the text of its cited source: extracting checkable claims, matching each to the exact passage, judging whether the passage supports, partly supports or contradicts it, catching misquoted numbers, overgeneralised findings and causal claims from correlational evidence, and deciding rewrite, soften or remove. Covers IFCN principles and signatories' published methodologies, lateral reading research, citation-accuracy and quotation-error studies in science writing, and fact-checking practice manuals.",
+  "existing_material": [],
+  "owner_material": ["docs/sources/user-framework.md#U3", "docs/sources/user-framework.md#U4"]
+}

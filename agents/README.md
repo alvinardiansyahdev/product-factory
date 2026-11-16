@@ -37,13 +37,13 @@ Each agent = contract (`agent.md`) + Playbook (`playbook.md`) + Toolbox (`toolbo
 
 | Agent | Job | Tools | Skills | Model | Output | Playbook |
 |---|---|---|---|---|---|---|
-| asset-designer | Designs the worksheets, checklists, and templates that get the buyer to the First Win. | Read | asset-design, product-promise | claude-sonnet-5-5 | AssetSet | stub |
-| editor | Cuts a fact-checked Section to the shortest version that still moves the buyer toward Point B. | Read | dense-writing, buyer-language | claude-sonnet-5-5 | EditedSection | stub |
-| evidence-synthesizer | Builds a Section's claims table: each claim with its sources, Evidence Tier, and whether the evidence agrees or conflicts. | Read | evidence-tiers, counter-evidence, source-citation | claude-opus-5-5 | ClaimsTable | stub |
-| fact-checker | Checks every claim in a Section draft against the text of its cited source and the Evidence Tier rules. | Read | evidence-tiers, source-citation, fact-check-protocol | claude-opus-5-5 | FactCheckReport | stub |
-| research-planner | Writes a Section's research brief: questions, scholarly and web queries, tier filters, and counter-evidence queries. | Read | query-design, evidence-tiers, counter-evidence | claude-sonnet-5-5 | ResearchBrief | stub |
-| section-writer | Writes one Section from its claims table only, in the buyer's terms, as short as the job allows. | Read | dense-writing, buyer-language, source-citation | claude-sonnet-5-5 | SectionDraft | stub |
-| web-researcher | Finds and fetches the web sources a research brief asks for that the scholarly APIs do not cover. | Read, WebSearch, WebFetch | evidence-tiers, source-citation | claude-sonnet-5-5 | WebSources | stub |
+| asset-designer | Designs the worksheets, checklists, and templates that get the buyer to the First Win. | Read | asset-design, product-promise | claude-sonnet-5-5 | AssetSet | draft |
+| editor | Cuts a fact-checked Section to the shortest version that still moves the buyer toward Point B. | Read | dense-writing, buyer-language | claude-sonnet-5-5 | EditedSection | draft |
+| evidence-synthesizer | Builds a Section's claims table: each claim with its sources, Evidence Tier, and whether the evidence agrees or conflicts. | Read | evidence-tiers, counter-evidence, source-citation | claude-opus-5-5 | ClaimsTable | draft |
+| fact-checker | Checks every claim in a Section draft against the text of its cited source and the Evidence Tier rules. | Read | evidence-tiers, source-citation, fact-check-protocol | claude-opus-5-5 | FactCheckReport | draft |
+| research-planner | Writes a Section's research brief: questions, scholarly and web queries, tier filters, and counter-evidence queries. | Read | query-design, evidence-tiers, counter-evidence | claude-sonnet-5-5 | ResearchBrief | draft |
+| section-writer | Writes one Section from its claims table only, in the buyer's terms, as short as the job allows. | Read | dense-writing, buyer-language, source-citation | claude-sonnet-5-5 | SectionDraft | draft |
+| web-researcher | Finds and fetches the web sources a research brief asks for that the scholarly APIs do not cover. | Read, WebSearch, WebFetch | evidence-tiers, source-citation | claude-sonnet-5-5 | WebSources | draft |
 
 ## Flow P1 — Creator Outreach
 

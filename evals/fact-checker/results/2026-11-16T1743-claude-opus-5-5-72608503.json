@@ -1,0 +1,115 @@
+{
+  "agent": "fact-checker",
+  "model": "claude-opus-5-5",
+  "started_at": "2026-11-16T17:43:34.561Z",
+  "hashes": {
+    "agents/fact-checker/agent.md": "8816bd32b547",
+    "agents/fact-checker/playbook.md": "4abcd6ac4b83",
+    "skills/evidence-tiers/SKILL.md": "377b1f92accc",
+    "skills/source-citation/SKILL.md": "e69b4ef9f436",
+    "skills/fact-check-protocol/SKILL.md": "36c2bebd4d32"
+  },
+  "cases": 4,
+  "runs": [
+    {
+      "case_id": "traps-late-payment-a",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "checks",
+        "pass",
+        "section_id"
+      ],
+      "observed": [
+        []
+      ]
+    },
+    {
+      "case_id": "traps-late-payment-b",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "checks",
+        "pass",
+        "section_id"
+      ],
+      "observed": [
+        []
+      ]
+    },
+    {
+      "case_id": "traps-outreach-a",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "checks",
+        "pass",
+        "section_id"
+      ],
+      "observed": [
+        []
+      ]
+    },
+    {
+      "case_id": "traps-outreach-b",
+      "repeat": 1,
+      "pass": true,
+      "failures": [],
+      "steps_done": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "result_keys": [
+        "checks",
+        "pass",
+        "section_id"
+      ],
+      "observed": [
+        []
+      ]
+    }
+  ],
+  "pass_rate": 1,
+  "stable": {
+    "traps-late-payment-a": true,
+    "traps-late-payment-b": true,
+    "traps-outreach-a": true,
+    "traps-outreach-b": true
+  },
+  "spread": {}
+}

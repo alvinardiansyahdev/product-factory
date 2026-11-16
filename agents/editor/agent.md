@@ -12,6 +12,8 @@ skills:
 inputs:
   - section-draft.md
   - fact-check-report.json
+  - section.json
+  - charter.json
 output_schema: EditedSection
 never:
   - Add a new factual claim.

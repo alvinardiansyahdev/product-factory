@@ -1,0 +1,8 @@
+{
+  "skill": "asset-design",
+  "purpose": "M8: forge generation 1 for the Flow C asset-designer.",
+  "used_by": ["asset-designer"],
+  "request": "How to design the worksheets, checklists, trackers and fill-in templates that get a buyer of a small digital product to the First Win and then Point B: what goes on the page, item wording, order, length, filled-in examples, and how the asset fits the moment of use. Covers checklist research (aviation and surgical checklists, job aids, performance support), implementation intentions and habit formation, form and spreadsheet design guidance, and practitioner material on templates people actually use.",
+  "existing_material": [],
+  "owner_material": ["docs/sources/user-framework.md#U2", "docs/sources/user-framework.md#U5"]
+}

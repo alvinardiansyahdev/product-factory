@@ -2,6 +2,7 @@ import type { z } from "zod";
 import { TopicScores } from "../scoring/topic.ts";
 import { CandidateTopicList, CommunitySignals, CompetitorMap, MarketplaceObservations, PainPointList, WebSignals } from "./flow-a.ts";
 import { Blueprint } from "./flow-b.ts";
+import { AssetSet, ClaimsTable, EditedSection, FactCheckReport, ResearchBrief, SectionDraft, WebSources } from "./flow-c.ts";
 import { KnowledgeItems, SkillAudit, SkillDraft, SkillScope, SourceCandidates, VettedSourcePack } from "./forge.ts";
 
 // Output schemas named by agent contracts. `null` means the schema is not designed yet; the
@@ -19,13 +20,13 @@ export const OUTPUT_SCHEMAS: Record<string, z.ZodType | null> = {
   // Flow B — M7
   Blueprint,
   // Flow C — M8
-  ResearchBrief: null,
-  WebSources: null,
-  ClaimsTable: null,
-  SectionDraft: null,
-  FactCheckReport: null,
-  EditedSection: null,
-  AssetSet: null,
+  ResearchBrief,
+  WebSources,
+  ClaimsTable,
+  SectionDraft,
+  FactCheckReport,
+  EditedSection,
+  AssetSet,
   // Flow P1 — M9
   CreatorFitList: null,
   OutreachDrafts: null,
