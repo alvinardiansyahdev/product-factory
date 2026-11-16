@@ -19,7 +19,8 @@ listed.
 ## Input checklist
 
 - `skill-scope.json`, `source-pack.json` (registry with ids, metadata, script tiers), and
-  `source-texts/` (stored texts). Missing: return `blocked`.
+  `source-texts/` (stored texts). Missing: return `blocked`. In Flow C, `skill-scope.json` is
+  the Section's research brief: judge relevance against its questions.
 - A Source without stored text can still be judged, but say so in `reason`; it cannot back a
   rule until text exists.
 

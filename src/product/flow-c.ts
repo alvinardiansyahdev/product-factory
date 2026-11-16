@@ -14,6 +14,7 @@ import { SourceRegistry } from "../sources/store.ts";
 import { fetchWebPage, webCandidate } from "../sources/web.ts";
 import { Blueprint } from "../schemas/flow-b.ts";
 import { ClaimsTable, EditedSection, ResearchBrief, WebSources } from "../schemas/flow-c.ts";
+import { VettedSourcePack } from "../schemas/forge.ts";
 import { renderProduct } from "../export/render.ts";
 
 // Flow C scripts. One Source registry per Product (workspace/products/<id>/research) so a
@@ -130,7 +131,27 @@ export function flowCScripts(env: BuildEnv): Record<string, ScriptFn> {
       const rank = (s: Source) => (reg.text(s.id)!.segments.length > 1 ? 0 : 1) * 10 + Number(s.tier.tier.slice(1));
       withText.sort((a, b) => rank(a) - rank(b) || (b.year ?? 0) - (a.year ?? 0));
       const pack = withText.slice(0, BUILD.texts_per_section);
-      return { sources: pack.map(brief), texts: Object.fromEntries(pack.map((s) => [`${s.id}.md`, renderSourceText(s, reg.text(s.id)!)])) };
+      return { pack, sources: pack.map(brief), texts: Object.fromEntries(pack.map((s) => [`${s.id}.md`, renderSourceText(s, reg.text(s.id)!)])) };
+    },
+
+    // ADR 0002 amendment: the source-vetter's tier replaces a script tier. An exclusion applies
+    // to this Section only, so the Product registry keeps the Source for other Sections.
+    flowCApplyVetting: (inputs) => {
+      const work = inputs["work.json"] as Work;
+      const vetted = VettedSourcePack.parse(inputs["vetted-source-pack.json"]);
+      const reg = registryAt(work.work_dir);
+      const packed = (inputs["pack.json"] as { pack: { id: string }[] }).pack.map((s) => s.id);
+      const decided = new Map(vetted.decisions.filter((d) => packed.includes(d.source_id)).map((d) => [d.source_id, d]));
+      for (const d of decided.values()) reg.setTier(d.source_id, { tier: d.tier, reason: d.reason, by: "vetter" });
+      reg.save();
+      const kept = packed.filter((id) => decided.get(id)?.decision !== "exclude").map((id) => reg.get(id)!);
+      return {
+        sources: kept.map(brief),
+        texts: Object.fromEntries(kept.map((s) => [`${s.id}.md`, renderSourceText(s, reg.text(s.id)!)])),
+        excluded: [...decided.values()].filter((d) => d.decision === "exclude").map((d) => ({ source_id: d.source_id, reason: d.reason })),
+        unvetted: kept.filter((s) => s.tier.by === "heuristic").map((s) => s.id),
+        gaps: vetted.gaps,
+      };
     },
 
     // Keeps support quotes found word for word; a T5 Source never backs a fact, number or causal
@@ -144,7 +165,7 @@ export function flowCScripts(env: BuildEnv): Record<string, ScriptFn> {
         const support = c.support.filter((s) => {
           const src = reg.get(s.source_id);
           const t = reg.text(s.source_id);
-          const why = !src ? "not a Source" : !t ? "no stored text" : !findQuote(t.segments, s.quote) ? "quote not found word for word" : T5_CANNOT_BACK.has(c.kind) && src.tier.tier === "T5" ? "T5 Sources never back a factual claim" : null;
+          const why = !src ? "not a Source" : !t ? "no stored text" : !findQuote(t.segments, s.quote) ? "quote not found word for word" : T5_CANNOT_BACK.has(c.kind) && src.tier.tier === "T5" ? "T5 Sources never back a factual claim" : src.tier.by === "heuristic" ? "tier is still a heuristic guess; the source-vetter or owner must confirm it (ADR 0002)" : null;
           if (why) dropped.push({ claim_id: c.id, what: s.source_id, reason: why });
           return !why;
         });

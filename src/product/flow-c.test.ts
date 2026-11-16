@@ -33,9 +33,40 @@ describe("Flow C scripts", () => {
     expect(loaded.title).toBe("Get Paid From Abroad");
   });
 
+  const claim = (id: string, kind: string, source_id: string, quote: string) => ({ id, claim: "x", kind, support: [{ source_id, quote }], best_tier: "T3", agreement: "single_source", counter: null, use: "state", wording_limit: "one study" });
+  const vet = (s: ReturnType<typeof product>["s"], work: unknown, ids: string[], decisions: { source_id: string; decision: "include" | "exclude"; tier: string }[]) =>
+    s.flowCApplyVetting!({
+      "work.json": work,
+      "pack.json": { pack: ids.map((id) => ({ id })) },
+      "vetted-source-pack.json": { decisions: decisions.map((d) => ({ ...d, who: "w", lateral_check: "l", conflicts: null, recency: null, reason: "r" })), gaps: [] },
+    }) as { sources: { id: string; tier: string }[]; excluded: { source_id: string }[]; unvetted: string[] };
+
+  it("refuses a claim whose Source tier is still a heuristic guess (ADR 0002)", () => {
+    const { s, loaded, paper } = product();
+    const out = s.flowCCheckClaims!({
+      "work.json": loaded.work,
+      "claims-table.json": { section_id: "SEC01", claims: [claim("C01", "causal", paper, "sent a reminder within seven days of the due date were paid sooner")], unanswered: [] },
+    }) as { claims_table: { claims: unknown[] }; dropped: { reason: string }[] };
+    expect(out.claims_table.claims).toEqual([]);
+    expect(out.dropped[0]!.reason).toMatch(/heuristic/);
+  });
+
+  it("applies the vetter's tiers and drops its exclusions for this Section only", () => {
+    const { s, loaded, paper, forum } = product();
+    const out = vet(s, loaded.work, [paper, forum], [
+      { source_id: paper, decision: "include", tier: "T3" },
+      { source_id: forum, decision: "exclude", tier: "T5" },
+    ]);
+    expect(out.sources.map((x) => x.id)).toEqual([paper]);
+    expect(out.excluded.map((x) => x.source_id)).toEqual([forum]);
+    expect(out.unvetted).toEqual([]);
+    const reg = new SourceRegistry(loaded.work.work_dir, { file: "sources.json", textDir: join(loaded.work.work_dir, "text") });
+    expect(reg.get(forum)!.excluded_reason).toBeUndefined();
+  });
+
   it("keeps verbatim support, bars T5 from facts, and drops claims left with nothing", () => {
     const { s, loaded, paper, forum } = product();
-    const claim = (id: string, kind: string, source_id: string, quote: string) => ({ id, claim: "x", kind, support: [{ source_id, quote }], best_tier: "T3", agreement: "single_source", counter: null, use: "state", wording_limit: "one study" });
+    vet(s, loaded.work, [paper], [{ source_id: paper, decision: "include", tier: "T3" }]);
     const out = s.flowCCheckClaims!({
       "work.json": loaded.work,
       "claims-table.json": {

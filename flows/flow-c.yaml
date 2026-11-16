@@ -48,14 +48,31 @@ steps:
           search.json: steps.search.output
           web.json: steps.gather-web.output
 
+      - id: vet
+        kind: agent
+        agent: source-vetter
+        task: Vet every Source in source-pack.json for this Section. Here skill-scope.json is the Section's research brief; judge each Source for the questions it lists. Texts are in source-texts/.
+        inputs:
+          skill-scope.json: steps.plan.output
+          source-pack.json: steps.pack.output.pack
+          source-texts/: steps.pack.output.texts
+
+      - id: apply-vetting
+        kind: script
+        script: flowCApplyVetting
+        inputs:
+          work.json: steps.load.output.work
+          pack.json: steps.pack.output
+          vetted-source-pack.json: steps.vet.output
+
       - id: synthesize
         kind: agent
         agent: evidence-synthesizer
         task: Build the claims table for the Section from the Sources in sources.json and their texts in source-texts/, answering the questions in research-brief.json.
         inputs:
           research-brief.json: steps.plan.output
-          sources.json: steps.pack.output.sources
-          source-texts/: steps.pack.output.texts
+          sources.json: steps.apply-vetting.output.sources
+          source-texts/: steps.apply-vetting.output.texts
 
       - id: claims
         kind: script
