@@ -1,0 +1,53 @@
+{
+  "name": "source-pack-digest",
+  "version": 2,
+  "purpose": "Return a compact per-Source digest of a source-pack JSON (id, kind, title, authors, year, venue, url, channel, citations, type signals, script tier, abstract excerpt, stored-text presence), optionally as one line per Source for vetting.",
+  "tags": [],
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "path": {
+        "type": "string"
+      },
+      "texts_dir": {
+        "type": "string"
+      },
+      "abstract_chars": {
+        "type": "integer"
+      },
+      "ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "compact": {
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "path"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "type": "integer"
+      },
+      "sources": {
+        "type": "array"
+      },
+      "lines": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "created_by": "source-vetter",
+  "created_at": "2026-11-16T00:46:47.154Z",
+  "based_on": "source-vetter/source-pack-digest@v1",
+  "why_not_existing": "Modifying my own v1: adds a compact mode (one line per Source) because v1 output for 90 Sources exceeds the response limit."
+}

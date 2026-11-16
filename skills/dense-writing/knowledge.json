@@ -1,0 +1,1595 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S127",
+    "locator": "¶1",
+    "quote": "Masing-masing bab harus mempunyai research brief, sumber referensi sendiri, draft, lalu hasil pemeriksaan fakta.",
+    "point": "Owner rule: each chapter runs its own loop, with its own research brief, its own sources, a draft and a fact-check result.",
+    "stance": "supports",
+    "text_sha": "ad2fde75f3655f7a"
+  },
+  {
+    "id": "K002",
+    "source_id": "S127",
+    "locator": "¶4",
+    "quote": "Karena prompt seperti itu cenderung menghasilkan konten repetitif, terlalu umum, dan sulit diverifikasi.",
+    "point": "Owner's stated reason: one-shot prompts for a whole book tend to give repetitive, generic and hard-to-verify content.",
+    "stance": "supports",
+    "text_sha": "ad2fde75f3655f7a"
+  },
+  {
+    "id": "K003",
+    "source_id": "S127",
+    "locator": "¶7",
+    "quote": "Markdown menjadi source yang mudah direvisi.",
+    "point": "Owner's view: Markdown is the easy-to-revise source, exported later to HTML and PDF.",
+    "stance": "supports",
+    "text_sha": "ad2fde75f3655f7a"
+  },
+  {
+    "id": "K004",
+    "source_id": "S128",
+    "locator": "¶4",
+    "quote": "20 pages with dense high quality information is more valuable than generic 200 pages",
+    "point": "Owner rule: a short, dense Section beats a long generic one. This is the owner's stated view, not a study finding.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K005",
+    "source_id": "S128",
+    "locator": "¶19",
+    "quote": "the matter is the pain is fixed, if 5 pages can fix it then that is enough.",
+    "point": "Owner rule: length is set by whether the pain is fixed; the shortest text that fixes it is enough.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K006",
+    "source_id": "S128",
+    "locator": "¶3",
+    "quote": "create a product that has a value that is related to the user NOT TO YOU",
+    "point": "Owner rule: value is framed for the user, not for the author.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K007",
+    "source_id": "S128",
+    "locator": "¶8",
+    "quote": "use their perspective not us",
+    "point": "Owner rule: write from the buyer's perspective, not the author's.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K008",
+    "source_id": "S128",
+    "locator": "¶9",
+    "quote": "map out the pain (point A): How someone feels What they fear What they avoid How they see themself",
+    "point": "Owner's Point A frame: how the buyer feels, fears, avoids and sees themself. These are the source of the buyer's own words.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K009",
+    "source_id": "S128",
+    "locator": "¶13",
+    "quote": "their identities, their values about themself",
+    "point": "Owner: the buyer's identity and values about themself matter more than the author's.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K010",
+    "source_id": "S128",
+    "locator": "¶10",
+    "quote": "position B answering the solution for Point A.",
+    "point": "Owner rule: Point B is the solution to Point A, and the Section must lead the reader there.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K011",
+    "source_id": "S128",
+    "locator": "¶15",
+    "quote": "make it simple: What is Point A What is Point B What is the transformation?",
+    "point": "Owner's test before writing: name Point A, Point B and the transformation.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K012",
+    "source_id": "S128",
+    "locator": "¶16",
+    "quote": "just create to very specific niche",
+    "point": "Owner rule: narrow the reader to a specific niche rather than a broad one.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K013",
+    "source_id": "S128",
+    "locator": "¶17",
+    "quote": "make it specific but reasonably specific, maybe 1 in 1000",
+    "point": "Owner rule: specific enough to be recognised, but not so narrow that few buyers exist.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K014",
+    "source_id": "S128",
+    "locator": "¶20",
+    "quote": "A quicker first win builds trust, and trust makes your product more valuable.",
+    "point": "Owner rule: a quick, realistic first win earns trust.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K015",
+    "source_id": "S128",
+    "locator": "¶20",
+    "quote": "How quickly could someone realistically start seeing a result",
+    "point": "Owner's test for the timeline: ask how fast a result is realistic, then pick a smaller first win the reader can reach.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K016",
+    "source_id": "S128",
+    "locator": "¶22",
+    "quote": "get to [Point B], in [how long]",
+    "point": "Owner's Product Promise template: the Section must stay within the Point B and time frame it promises.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K017",
+    "source_id": "S128",
+    "locator": "¶26",
+    "quote": "collect all references that are scattered from the internet, even gathering 100-200 sources",
+    "point": "Owner's method: gather many scattered sources, then reduce them to simple solutions.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K018",
+    "source_id": "S128",
+    "locator": "¶28",
+    "quote": "Worsening means the pain or its cost gets worse if nothing is done",
+    "point": "Owner clarification (2026-11-12): worsening refers to the pain or its cost rising, not to the buyer saying it hurts more.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K019",
+    "source_id": "S128",
+    "locator": "¶29",
+    "quote": "A pleasure is dropped at once: the pain analysis records only pains.",
+    "point": "Owner clarification: only pains go into the pain analysis, so wishes and dreams do not belong in the Section's claims.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K020",
+    "source_id": "S115",
+    "locator": "¶7 (§How-to guides addressed to problems¶)",
+    "quote": "It should show what the human needs to do, with the tools at hand, to obtain the result they need",
+    "point": "A how-to guide shows what the reader must do to reach one result, and that result sets its scope.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K021",
+    "source_id": "S115",
+    "locator": "¶21 (§Key principles¶)",
+    "quote": "A how to-guide is concerned with work - a task or problem, with a practical goal. Maintain focus on that goal.",
+    "point": "A how-to guide centres on one practical goal and should keep focus on it.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K022",
+    "source_id": "S116",
+    "locator": "¶15 (§How-to considerations)",
+    "quote": "Always include the intended outcome of the how-to (generally this will be the title).",
+    "point": "GitHub's style guide: state the outcome the reader gets, usually in the title.",
+    "stance": "supports",
+    "text_sha": "a95511f849ef6924"
+  },
+  {
+    "id": "K023",
+    "source_id": "S079",
+    "locator": "24:58",
+    "quote": "you want to drill down what's the most important thing for the person to know",
+    "point": "A practitioner (IES webinar) says to pick the single most important thing the reader must know.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K024",
+    "source_id": "S079",
+    "locator": "23:24",
+    "quote": "back away from the idea once again that the document is for you",
+    "point": "The writer should write for the reader, not for themselves.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K025",
+    "source_id": "S111",
+    "locator": "¶3",
+    "quote": "content for the public is written for its specific audience",
+    "point": "Digital.gov restates the Plain Writing Act: public content must be written for its specific audience.",
+    "stance": "supports",
+    "text_sha": "078e3097483a29e5"
+  },
+  {
+    "id": "K026",
+    "source_id": "S044",
+    "locator": "¶58 (§4.4. Regulatory and Practice Perspective)",
+    "quote": "regulators should define a small set of core messages and rank them by consequence if misunderstood",
+    "point": "The review's cycle starts by ranking a few core messages by their consequence if misunderstood. This gives a basis for the goal and for cutting.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K027",
+    "source_id": "S113",
+    "locator": "¶1",
+    "quote": "A procedure is a sequence of numbered steps for accomplishing a task.",
+    "point": "Google's style guide defines a procedure as numbered steps for one task.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K028",
+    "source_id": "S112",
+    "locator": "¶15 (§Single-step procedures)",
+    "quote": "A single step might not require list formatting.",
+    "point": "Microsoft's guide says a single step may be written without list format.",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K029",
+    "source_id": "S115",
+    "locator": "¶20 (§What how-to guides are not¶)",
+    "quote": "solving a problem or accomplishing a task cannot always be reduced to a procedure",
+    "point": "Some tasks need judgement rather than a fixed list of steps, so a procedure does not always fit.",
+    "stance": "qualifies",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K030",
+    "source_id": "S116",
+    "locator": "¶4",
+    "quote": "If more explanation beyond a couple of sentences is needed, consider adding the information instead as a conceptual article.",
+    "point": "Long explanation belongs in a separate article, not in the steps, per GitHub's guide.",
+    "stance": "supports",
+    "text_sha": "a95511f849ef6924"
+  },
+  {
+    "id": "K031",
+    "source_id": "S079",
+    "locator": "1:14:20",
+    "quote": "if you have a paragraph that looks like that with that many commas and that many things squished together you might want to think about putting it in a list",
+    "point": "Webinar advice: a crowded paragraph with many items should become a list.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K032",
+    "source_id": "S079",
+    "locator": "1:15:59",
+    "quote": "you could use numbers for things that have to happen in order or you could just use bullets",
+    "point": "Webinar advice: numbers for ordered steps, bullets otherwise.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K033",
+    "source_id": "S079",
+    "locator": "1:18:10",
+    "quote": "so why would you use a table instead of a list it can save words it makes it easier to",
+    "point": "Webinar advice: a table saves words and eases skimming, and can add logic.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K034",
+    "source_id": "S079",
+    "locator": "1:18:10",
+    "quote": "sometimes it is difficult for people on cell phones to read tables",
+    "point": "Webinar caution: tables are hard to read on phones, so a list may be the better choice there.",
+    "stance": "qualifies",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K035",
+    "source_id": "S058",
+    "locator": "¶9 (§INTRODUCTION)",
+    "quote": "a worked example immediately provides the solution to the learning problem and the steps to understand it",
+    "point": "A worked example gives the solution and steps directly, unlike exploratory activity. This is a CLT framing from the study's introduction.",
+    "stance": "supports",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K036",
+    "source_id": "S119",
+    "locator": "¶31 (§Developing effective worked examples)",
+    "quote": "they can only be used in skill domains where algorithms can be applied",
+    "point": "Wikipedia states that worked-out examples fit algorithmic skill domains, not creative or open-ended ones. Wikipedia is T5, so this is illustration only.",
+    "stance": "qualifies",
+    "text_sha": "df4e7e2d545fcc00"
+  },
+  {
+    "id": "K037",
+    "source_id": "S113",
+    "locator": "¶24 (§Order of multiple components in a step)",
+    "quote": "To document a complex procedural step, use the following order",
+    "point": "Google's guide gives a fixed component order for complex steps: action, command, placeholders, detail, output, result.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K038",
+    "source_id": "S079",
+    "locator": "24:26",
+    "quote": "your document is not a brain dump",
+    "point": "Presenter: a document that tries to convey everything is hard to read; choose what matters most.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K039",
+    "source_id": "S044",
+    "locator": "¶45 (§3.5. Medication Guides, Consumer Medication Information, and Proposed PMI)",
+    "quote": "More information is therefore not necessarily more informative; prioritization and architecture matter",
+    "point": "In a randomised study, simpler one-page prototypes beat a four-page guide. Adding information does not automatically help, so priority matters.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K040",
+    "source_id": "S044",
+    "locator": "¶40 (§3.4. Performance-Based User Testing and Nonprescription Labels)",
+    "quote": "These residual gaps matter because a high average score can conceal failure on a small number of high-risk messages",
+    "point": "A high overall score can hide failure on a few critical messages, so the critical ones should be weighted.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K041",
+    "source_id": "S105",
+    "locator": "00:00 to 00:32",
+    "quote": "solve that one problem in as few words as possible",
+    "point": "Creator's advice: solve one problem in as few words as possible. T5 illustration only.",
+    "stance": "supports",
+    "text_sha": "5e18b38b101a1767"
+  },
+  {
+    "id": "K042",
+    "source_id": "S115",
+    "locator": "¶22 (§Key principles¶)",
+    "quote": "Anything else that's added distracts both you and the user and dilutes the useful power of the guide",
+    "point": "Diátaxis: anything beyond the task distracts from the guide's power, so related material should be linked instead.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K043",
+    "source_id": "S115",
+    "locator": "¶25 (§Omit the unnecessary¶)",
+    "quote": "In how-to guides, practical usability is more helpful than completeness",
+    "point": "A how-to guide should favour usefulness over completeness, unlike a tutorial.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K044",
+    "source_id": "S114",
+    "locator": "¶46 (§Keep paragraphs and sentences short)",
+    "quote": "Paragraphs should have no more than 5 sentences each.",
+    "point": "GOV.UK standard: no more than five sentences per paragraph.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K045",
+    "source_id": "S114",
+    "locator": "¶21 (§Know about words to avoid)",
+    "quote": "Do not use formal or long words when easy or short ones will do.",
+    "point": "GOV.UK: choose the short, plain word when it does the same job.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K046",
+    "source_id": "S114",
+    "locator": "¶24 (§Know about words to avoid)",
+    "quote": "tend to make sentences longer and more complicated than they need to be",
+    "point": "GOV.UK: nouns ending in -ion and -ment tend to lengthen sentences.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K047",
+    "source_id": "S124",
+    "locator": "¶33 (§Avoid hidden verbs)",
+    "quote": "Too often, we hide verbs by turning them into nouns, making them less effective and using more words than we need",
+    "point": "Digital.gov: hidden verbs weaken writing and add words.",
+    "stance": "supports",
+    "text_sha": "7a70700c0ff08cf7"
+  },
+  {
+    "id": "K048",
+    "source_id": "S124",
+    "locator": "¶41 (§What are hidden verbs?)",
+    "quote": "A hidden verb (or nominalization) is a verb converted into a noun. It often needs an extra verb to make sense.",
+    "point": "Digital.gov defines a hidden verb and notes it usually needs an extra verb.",
+    "stance": "supports",
+    "text_sha": "7a70700c0ff08cf7"
+  },
+  {
+    "id": "K049",
+    "source_id": "S126",
+    "locator": "¶1",
+    "quote": "Combining these three changes into a single site that was concise, scannable, and objective at the same time resulted in 124% higher measured usability.",
+    "point": "A 1997 five-version experiment (51 users) found the combined version scored 124% higher. The study is old and weakly controlled (T3), so the figure is low-certainty.",
+    "stance": "qualifies",
+    "text_sha": "4ab8674bb8a9077c"
+  },
+  {
+    "id": "K050",
+    "source_id": "S126",
+    "locator": "¶64 (§Text Should be Scannable)",
+    "quote": "Elements that enhance scanning include headings, large type, bold text, highlighted text, bulleted lists, graphics, captions, topic sentences, and tables of contents",
+    "point": "Nielsen Norman's list of elements that help scanning.",
+    "stance": "supports",
+    "text_sha": "4ab8674bb8a9077c"
+  },
+  {
+    "id": "K051",
+    "source_id": "S114",
+    "locator": "¶14 (§Write clearly for specialists too)",
+    "quote": "Research shows that people with higher levels of literacy prefer plain English because it allows them to understand the information as quickly as possible",
+    "point": "GOV.UK says research shows this. The underlying study is not stored, so the claim is untraced.",
+    "stance": "qualifies",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K052",
+    "source_id": "S114",
+    "locator": "¶16 (§Write clearly for specialists too)",
+    "quote": "80% of people preferred sentences written in clear English",
+    "point": "GOV.UK cites a legal-documents study: 80% preferred clear English. The original study is not stored, so this is untraced.",
+    "stance": "qualifies",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K053",
+    "source_id": "S079",
+    "locator": "05:50",
+    "quote": "plain language is writing that communicates your intention to the reader",
+    "point": "IES presenter's working definition: plain language communicates the writer's intention to the reader.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K054",
+    "source_id": "S044",
+    "locator": "¶34 (§3.3. Plain Language, Numerical Risk Communication, and Framing)",
+    "quote": "verbal descriptions produced substantial overestimation compared with quantitative information",
+    "point": "Across four experiments (750+ people), verbal risk labels inflated estimates compared with numbers.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K055",
+    "source_id": "S044",
+    "locator": "¶35 (§3.3. Plain Language, Numerical Risk Communication, and Framing)",
+    "quote": "produced a mean estimate of 34.2% compared with 8.1% for the numerical equivalent",
+    "point": "In 120 statin patients, the verbal label 'common' gave a mean estimate of 34.2%, against 8.1% for the numerical equivalent.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K056",
+    "source_id": "S081",
+    "locator": "18:45",
+    "quote": "Phrases like there is and there are",
+    "point": "Webinar: 'there is' and 'there are' are empty lead-ins to cut. Justia's presenter calls them a classic empty phrase.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K057",
+    "source_id": "S081",
+    "locator": "19:18",
+    "quote": "instead of despite the fact that just say although",
+    "point": "Webinar: replace wordy phrases with short ones, e.g. 'despite the fact that' becomes 'although'.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K058",
+    "source_id": "S081",
+    "locator": "19:52",
+    "quote": "it should be noted that omit that leave that out",
+    "point": "Webinar: 'it should be noted that' is a throat-clearing phrase to delete.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K059",
+    "source_id": "S081",
+    "locator": "24:37",
+    "quote": "These verbs or adjectives turned into nouns slow the reader",
+    "point": "Webinar: nominalisations slow reading and lengthen sentences.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K060",
+    "source_id": "S081",
+    "locator": "28:23",
+    "quote": "Came to a conclusion to say concluded",
+    "point": "Webinar: 'came to a conclusion' can be 'concluded'. This is a standard nominalisation fix.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K061",
+    "source_id": "S081",
+    "locator": "31:02",
+    "quote": "abstract words tend to be vague",
+    "point": "Webinar: abstract words are vague and hide meaning. Favour concrete words.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K062",
+    "source_id": "S081",
+    "locator": "31:32",
+    "quote": "Watch out for the attractive but vague words like basis, situation or consideration",
+    "point": "Webinar: vague filler words such as 'basis' and 'situation' are a warning sign.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K063",
+    "source_id": "S081",
+    "locator": "36:59",
+    "quote": "nonlawyers may not understand them and they add length to your writing",
+    "point": "Webinar: legalese adds length and is not understood by non-lawyers, so replace it.",
+    "stance": "supports",
+    "text_sha": "71482fa45c28277a"
+  },
+  {
+    "id": "K064",
+    "source_id": "S079",
+    "locator": "1:00:28",
+    "quote": "you should check to see whether or not you can cut words get rid of cliches",
+    "point": "Webinar: when a sentence is long, check for cuts and cliches.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K065",
+    "source_id": "S126",
+    "locator": "¶16 (§Introduction)",
+    "quote": "users detest anything that seems like marketing fluff or overly hyped language",
+    "point": "Nielsen Norman's 1997 qualitative study: users dislike marketing fluff. This comes from interviews, not a measured test.",
+    "stance": "supports",
+    "text_sha": "4ab8674bb8a9077c"
+  },
+  {
+    "id": "K066",
+    "source_id": "S124",
+    "locator": "¶6 (§Use the active voice)",
+    "quote": "Passive voice obscures who handles what and is one of the biggest problems with government writing",
+    "point": "Digital.gov: passive voice hides the actor and is a common problem in government writing.",
+    "stance": "supports",
+    "text_sha": "7a70700c0ff08cf7"
+  },
+  {
+    "id": "K067",
+    "source_id": "S110",
+    "locator": "¶16 (§Content)",
+    "quote": "It thus tends to regress to the mean; that is, the result tends toward the most statistically likely result that applies to the widest variety of cases",
+    "point": "Wikipedia's explanation: LLM output tends toward the most common phrasing. This is an explanation, not a tested finding (T5).",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K068",
+    "source_id": "S110",
+    "locator": "¶17 (§Content)",
+    "quote": "the LLM tends to omit specific, unusual, nuanced facts (which are statistically rare) and replace them with more generic, positive descriptions",
+    "point": "Wikipedia: LLMs tend to swap specific facts for generic, positive wording. A marker of generic text, T5 only.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K069",
+    "source_id": "S110",
+    "locator": "¶18 (§Content)",
+    "quote": "This statistical regression to the mean, a smoothing over of specific facts into generic statements, that could equally apply to many topics, makes AI-generated content easier to detect",
+    "point": "Wikipedia's claim that generic smoothing makes AI text easier to detect. This is a claim by a T5 field guide.",
+    "stance": "qualifies",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K070",
+    "source_id": "S110",
+    "locator": "¶21 (§Undue emphasis on significance, legacy, and broader trends)",
+    "quote": "Words to watch: stands/serves as, is a testament/reminder",
+    "point": "Wikipedia's word-watch list for inflated significance (e.g. 'stands as', 'is a testament').",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K071",
+    "source_id": "S110",
+    "locator": "¶175 (§High density of \"AI vocabulary\" words)",
+    "quote": "One or two of these words appearing in an edit may be coincidental, but an edit (post-2022) introducing lots of them, lots of times, is one of the strongest tells for AI use",
+    "point": "A single AI-style word is weak evidence. Clusters of them are a stronger signal. Wikipedia's view, T5.",
+    "stance": "qualifies",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K072",
+    "source_id": "S110",
+    "locator": "¶176 (§High density of \"AI vocabulary\" words)",
+    "quote": "The words that LLMs overuse have changed over time",
+    "point": "AI-style word lists go out of date, so a fixed list will fail over time.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K073",
+    "source_id": "S110",
+    "locator": "¶182 (§High density of \"AI vocabulary\" words)",
+    "quote": "a word being overused by AI does not imply that its synonyms are also overused",
+    "point": "Wikipedia: an overused word does not make its synonyms overused. Judge the word in context.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K074",
+    "source_id": "S110",
+    "locator": "¶206 (§Avoidance of basic copulatives (\"is\"/\"are\" phrases))",
+    "quote": "LLM-generated text often replaces simple constructions that use copulas such as is or are with constructions such as serves as a or mark the",
+    "point": "Wikipedia: LLM text swaps plain 'is' and 'are' for ornate verb phrases. The replacement is to use a plain copula.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K075",
+    "source_id": "S110",
+    "locator": "¶220 (§Not just X, but also Y)",
+    "quote": "It is common for LLMs to use parallel constructions involving",
+    "point": "Wikipedia: LLMs often use 'not only ... but' and 'it's not X, it's Y' constructions.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K076",
+    "source_id": "S110",
+    "locator": "¶10 (§Your detection ability)",
+    "quote": "Humans are notoriously bad at distinguishing human and LLM-generated text",
+    "point": "Wikipedia says humans are poor at spotting AI text, in general (T5). S122 reports the opposite for frequent LLM users.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K077",
+    "source_id": "S122",
+    "locator": "¶2",
+    "quote": "annotators who frequently use LLMs for writing tasks excel at detecting AI-generated text, even without any specialized training or feedback",
+    "point": "Frequent LLM users spotted AI text well, which contradicts the general claim that humans are poor detectors. Abstract only; arXiv preprint (T3).",
+    "stance": "contradicts",
+    "text_sha": "e6234bf53fe6910c"
+  },
+  {
+    "id": "K078",
+    "source_id": "S122",
+    "locator": "¶2",
+    "quote": "they also pick up on more complex phenomena within the text (e.g., formality, originality, clarity)",
+    "point": "Expert annotators used more than vocabulary: formality, originality and clarity cues too.",
+    "stance": "supports",
+    "text_sha": "e6234bf53fe6910c"
+  },
+  {
+    "id": "K079",
+    "source_id": "S122",
+    "locator": "¶2",
+    "quote": "misclassifies only 1 of 300 articles",
+    "point": "The majority vote of five expert annotators misclassified 1 of 300 articles. This is annotator accuracy in one study, not a rule.",
+    "stance": "supports",
+    "text_sha": "e6234bf53fe6910c"
+  },
+  {
+    "id": "K080",
+    "source_id": "S120",
+    "locator": "¶2",
+    "quote": "Application of our method yields 21 focal words whose increased occurrence in scientific abstracts is likely the result of LLM usage",
+    "point": "A corpus method identified 21 focal words whose rise in scientific abstracts is likely LLM-driven. Abstract only (arXiv preprint, T3).",
+    "stance": "supports",
+    "text_sha": "a84ce23f49c8b1d8"
+  },
+  {
+    "id": "K081",
+    "source_id": "S121",
+    "locator": "¶2",
+    "quote": "show how the appearance of LLMs led to an abrupt increase in the frequency of certain style words",
+    "point": "Across 15 million PubMed abstracts, LLMs raised the frequency of certain style words. Abstract only (T3).",
+    "stance": "supports",
+    "text_sha": "68566dcca1618832"
+  },
+  {
+    "id": "K082",
+    "source_id": "S064",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Lexical diversity, sentence complexity, function-word frequency, and readability were identified as the most influential features in authorship prediction",
+    "point": "In a 60-text German corpus, these features were most influential for telling AI from student text. Small and non-English (T3, low certainty).",
+    "stance": "qualifies",
+    "text_sha": "f9242632b22198b6"
+  },
+  {
+    "id": "K083",
+    "source_id": "S064",
+    "locator": "¶195 (§Results and comparative analysis)",
+    "quote": "the texts created using ChatGPT tended to be longer, feature a wider vocabulary, and exhibit higher lexical richness",
+    "point": "In 30 vs 30 German short-story adaptations, ChatGPT texts were longer, with a wider vocabulary and higher lexical richness. Small and off-domain (T3).",
+    "stance": "qualifies",
+    "text_sha": "f9242632b22198b6"
+  },
+  {
+    "id": "K084",
+    "source_id": "S094",
+    "locator": "00:00",
+    "quote": "Some telltale signs are an M dash in every sentence",
+    "point": "A creator names em dashes as a sign of AI text. T5 illustration, not evidence.",
+    "stance": "supports",
+    "text_sha": "f1054a825e8d4240"
+  },
+  {
+    "id": "K085",
+    "source_id": "S029",
+    "locator": "¶31 (§Results)",
+    "quote": "misclassifies 5% of student submissions as AI-generated",
+    "point": "One classifier wrongly flagged 5% of student (human) submissions as AI. GPTZero's false positive rate was 18%.",
+    "stance": "supports",
+    "text_sha": "c47d20e4f36e00e7"
+  },
+  {
+    "id": "K086",
+    "source_id": "S029",
+    "locator": "¶33 (§Results)",
+    "quote": "the false-negative rate increased from 49% to 98%",
+    "point": "A paraphrasing tool pushed one classifier's miss rate from 49% to 98%, so light editing evades detection.",
+    "stance": "supports",
+    "text_sha": "c47d20e4f36e00e7"
+  },
+  {
+    "id": "K087",
+    "source_id": "S099",
+    "locator": "00:31",
+    "quote": "these detectors have a ton of false positives and are currently not reliable",
+    "point": "One researcher reports that detectors flagged his own human-written text as AI. Anecdote from a T4 academic, illustration only.",
+    "stance": "supports",
+    "text_sha": "c05b52b2740807c4"
+  },
+  {
+    "id": "K088",
+    "source_id": "S110",
+    "locator": "¶2",
+    "quote": "Not all text featuring these indicators is AI-generated",
+    "point": "Wikipedia: a sign of AI writing is not proof, since human writing can contain these features (T5).",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K089",
+    "source_id": "S110",
+    "locator": "¶3",
+    "quote": "Please do not merely treat these signs as the problems to be fixed; that could just make detection harder",
+    "point": "Wikipedia: fixing surface signs without addressing the underlying problem can just make detection harder.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K090",
+    "source_id": "S110",
+    "locator": "¶8 (§AI detection tools)",
+    "quote": "Do not solely rely on artificial intelligence content detection tools (such as GPTZero and Pangram)",
+    "point": "Wikipedia: detectors have non-trivial error rates and should not be the only test.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K091",
+    "source_id": "S110",
+    "locator": "¶219 (§Negative parallelisms)",
+    "quote": "While it is common among human writers",
+    "point": "Wikipedia: the 'not X, but Y' contrast is also common in human writing, so it is not proof of AI by itself (T5).",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K092",
+    "source_id": "S094",
+    "locator": "01:01",
+    "quote": "AI is great at writing a first draft, but I urge you to",
+    "point": "A creator says AI should write the first draft but a human must edit it. T5 illustration.",
+    "stance": "supports",
+    "text_sha": "f1054a825e8d4240"
+  },
+  {
+    "id": "K093",
+    "source_id": "S113",
+    "locator": "¶15 (§Sub-steps in numbered procedures)",
+    "quote": "In a numbered procedure, sub-steps are labeled with lowercase letters, and sub-sub-steps get lowercase Roman numerals.",
+    "point": "Google's guide: sub-steps use lowercase letters and sub-sub-steps lowercase Roman numerals.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K094",
+    "source_id": "S112",
+    "locator": "¶25 (§Tips for writing steps)",
+    "quote": "Screen readers might skip over brackets and read instructions such as Menu > Go To > Folders as Menu Go To Folders",
+    "point": "Microsoft's guide: bracket shorthand can confuse screen readers. Check with accessibility before using it.",
+    "stance": "qualifies",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K095",
+    "source_id": "S112",
+    "locator": "¶23 (§Tips for writing steps)",
+    "quote": "Include a space before and after each bracket",
+    "point": "Microsoft's guide: when using '>' shorthand, add a space before and after each bracket.",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K096",
+    "source_id": "S113",
+    "locator": "¶120 (§Summary of guidelines for writing procedures)",
+    "quote": "If a UI element is hard to find, provide a screenshot.",
+    "point": "Google's guide: for a hard-to-find UI element, add a screenshot rather than directional text.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K097",
+    "source_id": "S079",
+    "locator": "23:55",
+    "quote": "if you can assume that anyone that reads document X knows these three things",
+    "point": "Presenter: what the reader already knows decides what the document must explain, so write the assumption down.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K098",
+    "source_id": "S105",
+    "locator": "00:00",
+    "quote": "if you want to write and start making money off of an ebook in 24 hours this is your video",
+    "point": "Creator's pitch promises income in 24 hours. The Sources do not support that timeline, so it should not be copied. T5 illustration only.",
+    "stance": "qualifies",
+    "text_sha": "5e18b38b101a1767"
+  },
+  {
+    "id": "K099",
+    "source_id": "S115",
+    "locator": "¶4",
+    "quote": "how to build a web application is not",
+    "point": "Diátaxis: a goal that is open-ended is not a how-to guide. A how-to must address a specific problem.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K100",
+    "source_id": "S113",
+    "locator": "¶75 (§Steps with goals)",
+    "quote": "When a step includes a goal, state the goal before the action.",
+    "point": "Google's guide: put the goal before the action so the reader knows why.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K101",
+    "source_id": "S112",
+    "locator": "¶9 (§Multiple-step procedures)",
+    "quote": "Use a separate step for each instruction",
+    "point": "Microsoft's guide: one instruction per step.",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K102",
+    "source_id": "S112",
+    "locator": "¶11 (§Multiple-step procedures)",
+    "quote": "Try to fit all the steps on the same screen",
+    "point": "Microsoft's guide: keep a procedure to one screen where possible.",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K103",
+    "source_id": "S112",
+    "locator": "¶19 (§Tips for writing steps)",
+    "quote": "The rest of the time, start each sentence with an imperative verb",
+    "point": "Microsoft's guide: open each step with an imperative verb (unless a brief location phrase is needed first).",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K104",
+    "source_id": "S112",
+    "locator": "¶21 (§Tips for writing steps)",
+    "quote": "Make sure that customers know where the action should take place before you describe the action.",
+    "point": "Microsoft's guide: give the location before the action.",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K105",
+    "source_id": "S113",
+    "locator": "¶85 (§Steps with results or justifications)",
+    "quote": "State the action first and the result second.",
+    "point": "Google's guide: state the action, then its result, in one paragraph.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K106",
+    "source_id": "S113",
+    "locator": "¶146 (§Summary of guidelines for writing procedures)",
+    "quote": "Ensure that the reader has the information that they need in order to prepare for the task ahead of time.",
+    "point": "Google's guide: list required tools and information before the steps start.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K107",
+    "source_id": "S116",
+    "locator": "¶16 (§How-to considerations)",
+    "quote": "Include troubleshooting tips in known pain points.",
+    "point": "GitHub's guide: add troubleshooting tips for known pain points, which covers error recovery.",
+    "stance": "supports",
+    "text_sha": "a95511f849ef6924"
+  },
+  {
+    "id": "K108",
+    "source_id": "S113",
+    "locator": "¶112 (§Summary of guidelines for writing procedures)",
+    "quote": "Write in the order that the reader needs to follow.",
+    "point": "Google's guide: follow the reader's order and state the location before the action.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K109",
+    "source_id": "S115",
+    "locator": "¶30 (§Describe a logical sequence¶)",
+    "quote": "it might be possible to perform two operations in either order",
+    "point": "Where order is free, put first the step that sets up the reader's working environment or thinking.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K110",
+    "source_id": "S058",
+    "locator": "¶86 (§Implications of the study for anatomy education)",
+    "quote": "who had to invest time in observing and listening to an anatomical demonstration before using the website by themselves, gained more knowledge",
+    "point": "In two small experiments (T2), a demonstration before self-practice led to more knowledge gain. The effect is low-certainty.",
+    "stance": "qualifies",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K111",
+    "source_id": "S058",
+    "locator": "¶98 (§CONCLUSION)",
+    "quote": "Nevertheless, this teaching strategy may not be as effective if (1) the students are more knowledgeable beforehand, or if (2) the learning contents are intrinsically less difficult for students",
+    "point": "The study's own limit: demonstration-first may help less if learners already know more or the content is easy.",
+    "stance": "qualifies",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K112",
+    "source_id": "S060",
+    "locator": "¶3 (§Abstract)",
+    "quote": "No differences emerged at day 40",
+    "point": "Medical pilot (n=27): the early gain in clinical reasoning did not hold at day 40. This matters for the first win.",
+    "stance": "qualifies",
+    "text_sha": "1aaaa08a623f9de7"
+  },
+  {
+    "id": "K113",
+    "source_id": "S058",
+    "locator": "¶87 (§Implications of the study for anatomy education)",
+    "quote": "participants of Group B were explicitly shown how to identify those structures in an organized fashion",
+    "point": "Group B saw the solution and its steps before exploring, so the worked example was complete (T2).",
+    "stance": "supports",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K114",
+    "source_id": "S058",
+    "locator": "¶87 (§Implications of the study for anatomy education)",
+    "quote": "the signaling principle (i.e., using the mouse cursor to guide the attention of the learner)",
+    "point": "The demonstration used signalling, narration and segmenting, as design principles (T2 study).",
+    "stance": "supports",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K115",
+    "source_id": "S058",
+    "locator": "¶86 (§Implications of the study for anatomy education)",
+    "quote": "Anatomy teachers must carefully gauge, and not under/overestimate, the level of their students when providing a demonstration",
+    "point": "The study warns that demonstrations must match the learner's level.",
+    "stance": "supports",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K116",
+    "source_id": "S060",
+    "locator": "¶28 (§Example-Based Teaching (EBT) Session)",
+    "quote": "The tutor verbalised the sequence of diagnostic steps, elucidated key features for differentiating look-alike diseases",
+    "point": "The worked example in the pilot modelled the diagnostic sequence and the distinguishing features.",
+    "stance": "supports",
+    "text_sha": "1aaaa08a623f9de7"
+  },
+  {
+    "id": "K117",
+    "source_id": "S060",
+    "locator": "¶64 (§Discussion)",
+    "quote": "the fact that sample size calculation was not performed",
+    "point": "The pilot's own limit: no sample size calculation, so null results are weak.",
+    "stance": "qualifies",
+    "text_sha": "1aaaa08a623f9de7"
+  },
+  {
+    "id": "K118",
+    "source_id": "S057",
+    "locator": "¶6 (§Abstract)",
+    "quote": "with fading demonstrating the largest effect sizes from pre to posttest",
+    "point": "In a randomised homework trial (N=114), fading had the largest pre-to-post effect. Low-certainty.",
+    "stance": "qualifies",
+    "text_sha": "f177a6e14e4642f5"
+  },
+  {
+    "id": "K119",
+    "source_id": "S057",
+    "locator": "¶60 (§RQ1: Are there differences in learning when comparing example‐based conditions t)",
+    "quote": "We did not find a significant interaction between working memory and any of the instructional conditions",
+    "point": "Working memory did not moderate the worked-example or fading effects in this trial. Underpowered.",
+    "stance": "qualifies",
+    "text_sha": "f177a6e14e4642f5"
+  },
+  {
+    "id": "K120",
+    "source_id": "S057",
+    "locator": "¶16 (§The role of working memory in learning from instruction)",
+    "quote": "studying examples may be more effective for learners with poor working memory capacity",
+    "point": "Hypothesis from the literature that the trial did not confirm.",
+    "stance": "qualifies",
+    "text_sha": "f177a6e14e4642f5"
+  },
+  {
+    "id": "K121",
+    "source_id": "S055",
+    "locator": "¶4 (§Abstract)",
+    "quote": "with stronger indirect effects at lower aptitude levels",
+    "point": "In a replication (N=115), worked examples helped learners with lower aptitudes more.",
+    "stance": "qualifies",
+    "text_sha": "76367db94cf6ef51"
+  },
+  {
+    "id": "K122",
+    "source_id": "S119",
+    "locator": "¶9 (§Faded worked examples)",
+    "quote": "it is effective to successively fade out worked solution steps",
+    "point": "Wikipedia's summary of fading. T5 overview, so the original sources need checking.",
+    "stance": "supports",
+    "text_sha": "df4e7e2d545fcc00"
+  },
+  {
+    "id": "K123",
+    "source_id": "S119",
+    "locator": "¶33 (§Developing effective worked examples)",
+    "quote": "one example may be insufficient for helping a student induce a usable idea",
+    "point": "Wikipedia cites Reed and Bolstad: a second, more complex example helps transfer. T5 summary.",
+    "stance": "supports",
+    "text_sha": "df4e7e2d545fcc00"
+  },
+  {
+    "id": "K124",
+    "source_id": "S119",
+    "locator": "¶30 (§Developing effective worked examples)",
+    "quote": "Learners with prior knowledge of the subject find this form of instruction redundant",
+    "point": "Worked examples can be redundant for learners who already know the subject, so fading is advised. T5.",
+    "stance": "supports",
+    "text_sha": "df4e7e2d545fcc00"
+  },
+  {
+    "id": "K125",
+    "source_id": "S126",
+    "locator": "¶58 (§Outbound Links Can Increase Credibility)",
+    "quote": "Users rely on hypertext links to help assess credibility of the information contained in websites",
+    "point": "Users read outbound links as a credibility signal. Qualitative, 4 participants (T3).",
+    "stance": "qualifies",
+    "text_sha": "4ab8674bb8a9077c"
+  },
+  {
+    "id": "K126",
+    "source_id": "S110",
+    "locator": "¶62 (§Undue emphasis on notability, attribution, and media coverage)",
+    "quote": "They often inaccurately attribute their own superficial analyses to the source",
+    "point": "Wikipedia: LLM text credits sources with analysis the sources do not contain. Check every attribution (T5).",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K127",
+    "source_id": "S110",
+    "locator": "¶126 (§Vague attributions and overgeneralization of opinions)",
+    "quote": "They also commonly exaggerate the quantity of sources that these opinions are attributed to",
+    "point": "Wikipedia: LLM text overstates how many sources back a claim. Check the count.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K128",
+    "source_id": "S110",
+    "locator": "¶78 (§Superficial analyses)",
+    "quote": "regardless of whether those sources say anything close",
+    "point": "Wikipedia: AI tools can attach claims to named sources that say no such thing, so each link must be checked.",
+    "stance": "supports",
+    "text_sha": "c110b327e8056b51"
+  },
+  {
+    "id": "K129",
+    "source_id": "S044",
+    "locator": "¶22 (§2.4. Study Selection, Extraction, and Independent Verification)",
+    "quote": "Reviewers independently verified citation details, companion-publication links, report-versus-study counts, sample sizes, and every numerical result used in the text, figures, and tables",
+    "point": "The systematic review had two reviewers check every citation and every number independently.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K130",
+    "source_id": "S044",
+    "locator": "¶26 (§3.1. Evidence Landscape)",
+    "quote": "One pair of companion reports used the same national survey sample and was counted as two reports but one study",
+    "point": "A duplicate-report case: one study can appear as two reports, so count it once.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K131",
+    "source_id": "S079",
+    "locator": "1:21:22",
+    "quote": "you also want to just fact check your work check the spelling check your titles and your references",
+    "point": "Presenter: fact-check the work, including spelling, titles and references, as a final step.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K132",
+    "source_id": "S079",
+    "locator": "1:20:19",
+    "quote": "reading it out loud will help you check the flow as you start reading things",
+    "point": "Presenter: reading aloud is a check for flow and clarity. It is an editing pass.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K133",
+    "source_id": "S079",
+    "locator": "1:20:51",
+    "quote": "you should think about letting somebody else particularly somebody who is not an expert in what",
+    "point": "Presenter: a non-expert reader should check the draft as a later pass.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K134",
+    "source_id": "S079",
+    "locator": "1:24:31",
+    "quote": "that have come back that have been crossed have whole passages crossed out with the notes that this is too complex",
+    "point": "Presenter: an editor's returned draft marks whole passages as too complex. The note says what is wrong, which is what the writer can act on.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K135",
+    "source_id": "S079",
+    "locator": "58:49",
+    "quote": "sometimes you just need to break up the text a little bit",
+    "point": "Presenter: a small change such as breaking up text can fix a passage without a rewrite.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K136",
+    "source_id": "S079",
+    "locator": "59:20",
+    "quote": "that tiny change would have made things clearer without having to reinvent the entire wheel",
+    "point": "Presenter: a small edit can be enough, so a full rewrite is not always needed.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K137",
+    "source_id": "S094",
+    "locator": "12:59",
+    "quote": "this is the level that makes the rest better over time",
+    "point": "A creator: the writer should teach the tool from edits. T5 illustration.",
+    "stance": "supports",
+    "text_sha": "f1054a825e8d4240"
+  },
+  {
+    "id": "K138",
+    "source_id": "S044",
+    "locator": "¶53 (§4.1. Outcome Measurement and Harmonization)",
+    "quote": "Readability formulas describe surface features such as sentence and word length; they do not establish that a warning can be found, understood, or applied",
+    "point": "The review: readability formulas measure surface features only. They do not show that text can be found or understood.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K139",
+    "source_id": "S044",
+    "locator": "¶14 (§1. Introduction)",
+    "quote": "Readability scores, user preferences, comprehension, and safety should therefore not be treated as interchangeable outcomes",
+    "point": "The review separates readability, preference, comprehension and safety as different outcomes.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K140",
+    "source_id": "S044",
+    "locator": "¶53 (§4.1. Outcome Measurement and Harmonization)",
+    "quote": "Applied tasks should ask participants to select a dose, identify a contraindication, sequence emergency actions, or decide when professional advice is required",
+    "point": "The review's alternative to formulas: applied tasks that test whether readers can act on the text.",
+    "stance": "supports",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K141",
+    "source_id": "S084",
+    "locator": "02:09",
+    "quote": "you take five versions of your document same document and in the first one you delete the first word and every fifth word after",
+    "point": "A PLAIN practitioner describes cloze testing (blank out every fifth word and ask readers to fill it in) as a comprehension test.",
+    "stance": "supports",
+    "text_sha": "c72325bd3c0d211f"
+  },
+  {
+    "id": "K142",
+    "source_id": "S084",
+    "locator": "02:40",
+    "quote": "that is a very very good indicator of comprehension",
+    "point": "The same practitioner calls cloze accuracy a strong indicator of comprehension. Practitioner view (T4).",
+    "stance": "supports",
+    "text_sha": "c72325bd3c0d211f"
+  },
+  {
+    "id": "K143",
+    "source_id": "S084",
+    "locator": "03:10 to 03:43",
+    "quote": "out of 60 three people were able to do it successfully",
+    "point": "A practitioner case: only 3 of 60 people completed a form correctly, even though they were experienced investors. Shows that a test can reveal failure that a reader hides.",
+    "stance": "supports",
+    "text_sha": "c72325bd3c0d211f"
+  },
+  {
+    "id": "K144",
+    "source_id": "S044",
+    "locator": "¶55 (§4.3. Certainty of Evidence and Research Gaps)",
+    "quote": "Certainty is Low for comprehension and knowledge because instruments, thresholds, and critical-item performance varied",
+    "point": "The review rates comprehension evidence low-certainty because the instruments varied, and it says so openly.",
+    "stance": "qualifies",
+    "text_sha": "1d94ae7a8b69c1fd"
+  },
+  {
+    "id": "K145",
+    "source_id": "S060",
+    "locator": "¶67 (§Discussion)",
+    "quote": "While this limits the statistical power and generalizability of the findings, it successfully informs a future definitive trial",
+    "point": "The pilot states its limit (small sample) and says what it is for, rather than overclaiming.",
+    "stance": "qualifies",
+    "text_sha": "1aaaa08a623f9de7"
+  },
+  {
+    "id": "K146",
+    "source_id": "S055",
+    "locator": "¶5 (§Abstract)",
+    "quote": "However, this mechanism is not universal",
+    "point": "The replication found mediation in some learners but not all, and said so. The original study disagreed, so the evidence conflicts.",
+    "stance": "qualifies",
+    "text_sha": "76367db94cf6ef51"
+  },
+  {
+    "id": "K147",
+    "source_id": "S115",
+    "locator": "¶19 (§What how-to guides are not¶)",
+    "quote": "How-to guides are wholly distinct from tutorials.",
+    "point": "Diátaxis: a how-to guide is a different content type from a tutorial, so the two should not be mixed.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K148",
+    "source_id": "S115",
+    "locator": "¶44 (§Applied to food and cooking¶)",
+    "quote": "A recipe clearly defines what will be achieved by following it, and addresses a specific question",
+    "point": "Diátaxis uses a recipe as the model for a how-to: a clear outcome and one specific question.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K149",
+    "source_id": "S116",
+    "locator": "¶13 (§How-to considerations)",
+    "quote": "If disabling a setting or undoing a task requires the same steps and has no special implications, do not write a separate how-to",
+    "point": "GitHub: group related reverse steps under one entry when they match, which reduces repetition in reference-style content.",
+    "stance": "supports",
+    "text_sha": "a95511f849ef6924"
+  },
+  {
+    "id": "K150",
+    "source_id": "S114",
+    "locator": "¶25 (§Use specialist language if needed)",
+    "quote": "You just need to explain what they mean the first time you use them",
+    "point": "GOV.UK: a specialist term is fine if it is explained at first use.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K151",
+    "source_id": "S114",
+    "locator": "¶26 (§Use specialist language if needed)",
+    "quote": "Explain the term in plain English when you first use it",
+    "point": "GOV.UK: give a plain-English explanation of a legal term at first use.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K152",
+    "source_id": "S114",
+    "locator": "¶19 (§Write clearly for specialists too)",
+    "quote": "Even when writing for a specialist audience, you still need to make sure everyone can understand what the content is about",
+    "point": "GOV.UK: even specialist text must make its subject clear to everyone.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  },
+  {
+    "id": "K153",
+    "source_id": "S079",
+    "locator": "41:16",
+    "quote": "there are going to be times where using the technical term is appropriate is absolutely necessary",
+    "point": "Presenter: some technical terms must stay because they are the most precise, but they need definitions for general readers.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K154",
+    "source_id": "S079",
+    "locator": "43:52",
+    "quote": "overly technical does not mean no technical",
+    "point": "Presenter: a practice guide should avoid overly technical wording but still use the technical terms it needs.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K155",
+    "source_id": "S079",
+    "locator": "49:47",
+    "quote": "study using experimental design to learn whether the intervention improved outcomes",
+    "point": "Presenter: swap a jargon term (causal inference) for what it means in plain words.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K156",
+    "source_id": "S084",
+    "locator": "01:06",
+    "quote": "it just means an individual as opposed to an organization",
+    "point": "Practitioner test: asking readers to explain a legal term showed a wrong reading (a natural person is one without makeup). Test terms with real readers.",
+    "stance": "supports",
+    "text_sha": "c72325bd3c0d211f"
+  },
+  {
+    "id": "K157",
+    "source_id": "S084",
+    "locator": "01:38",
+    "quote": "you have to rethink using that term",
+    "point": "Practitioner: if one reader misreads a term, rethink using it. Do not discard the finding.",
+    "stance": "supports",
+    "text_sha": "c72325bd3c0d211f"
+  },
+  {
+    "id": "K158",
+    "source_id": "S113",
+    "locator": "¶55 (§Repetitive procedures)",
+    "quote": "Avoid repeating procedures. Instead, reference those procedures and link to them.",
+    "point": "Google's guide: link to a procedure instead of repeating it.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K159",
+    "source_id": "S113",
+    "locator": "¶109 (§Summary of guidelines for writing procedures)",
+    "quote": "If there are multiple headings associated with a set of procedures, restate the context of the procedure in the first step, even if the context is the same as in the previous procedure",
+    "point": "Google's guide: where a procedure sits under several headings, restate its context in its first step.",
+    "stance": "supports",
+    "text_sha": "a3fd75e43ec9d301"
+  },
+  {
+    "id": "K160",
+    "source_id": "S112",
+    "locator": "¶4 (§Scannability)",
+    "quote": "Use parallel structure in headings. That is, use a consistent phrasing style.",
+    "point": "Microsoft's guide: keep heading phrasing consistent across the set.",
+    "stance": "supports",
+    "text_sha": "8e80169e0494b837"
+  },
+  {
+    "id": "K161",
+    "source_id": "S116",
+    "locator": "¶3",
+    "quote": "They may link to other content types as prerequisites",
+    "point": "GitHub: link to other content as prerequisites or next steps, but only when it is useful.",
+    "stance": "supports",
+    "text_sha": "a95511f849ef6924"
+  },
+  {
+    "id": "K162",
+    "source_id": "S115",
+    "locator": "¶25 (§Omit the unnecessary¶)",
+    "quote": "It should start and end in some reasonable, meaningful place, and require the reader to join it up to their own work",
+    "point": "Diátaxis: a how-to need not be complete. It should start and end at a sensible point and link to the reader's own work.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K163",
+    "source_id": "S115",
+    "locator": "¶22 (§Key principles¶)",
+    "quote": "Typically, the temptations are to explain or to provide reference for completeness.",
+    "point": "Diátaxis: explanation and reference are the usual temptations in a how-to. They slow the action, so link to them instead.",
+    "stance": "supports",
+    "text_sha": "1f6c941fe63e9eef"
+  },
+  {
+    "id": "K164",
+    "source_id": "S079",
+    "locator": "10:06",
+    "quote": "they may give up before they get there if the terms are needlessly complex or you write in a circular manner",
+    "point": "Presenter: a buried point and needless complexity make readers give up before the action.",
+    "stance": "supports",
+    "text_sha": "1ab4d31daba13551"
+  },
+  {
+    "id": "K165",
+    "source_id": "S105",
+    "locator": "00:00",
+    "quote": "most people think that an ebook has to be the equivalent of some new york times bestseller 200 pages plus",
+    "point": "Creator's view: first-time writers assume a book must be long. T5 illustration only.",
+    "stance": "supports",
+    "text_sha": "5e18b38b101a1767"
+  },
+  {
+    "id": "K166",
+    "source_id": "S108",
+    "locator": "07:49",
+    "quote": "learning is a change in long-term memory",
+    "point": "Sweller (video, T4): learning means a change in long-term memory, which is the CLT basis for the rule against overloading.",
+    "stance": "supports",
+    "text_sha": "d423114f50ae4862"
+  },
+  {
+    "id": "K167",
+    "source_id": "S108",
+    "locator": "02:03",
+    "quote": "working memory has extreme limitations",
+    "point": "Sweller (video, T4): working memory is very limited for novel information. This is the CLT basis for worked examples.",
+    "stance": "supports",
+    "text_sha": "d423114f50ae4862"
+  },
+  {
+    "id": "K168",
+    "source_id": "S058",
+    "locator": "¶8 (§INTRODUCTION)",
+    "quote": "Cognitive load is a multidimensional construct composed of three elements",
+    "point": "The study's introduction defines cognitive load as having intrinsic, extraneous and germane parts.",
+    "stance": "supports",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K169",
+    "source_id": "S058",
+    "locator": "¶9 (§INTRODUCTION)",
+    "quote": "a worked example is a form of explicit instruction, often used in mathematics, that has been extensively studied within the fields of CLT and CTML",
+    "point": "The study describes a worked example as explicit instruction that CLT research has studied at length.",
+    "stance": "supports",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K170",
+    "source_id": "S058",
+    "locator": "¶86 (§Implications of the study for anatomy education)",
+    "quote": "novice learners, namely the participants of this study, may initially require more direct and explicit forms of instruction, namely a worked example",
+    "point": "The study argues novices need explicit demonstration before exploration, per CLT (T2).",
+    "stance": "qualifies",
+    "text_sha": "c7314a46670d5948"
+  },
+  {
+    "id": "K171",
+    "source_id": "S055",
+    "locator": "¶12 (§Scaffolding for learning: Worked examples)",
+    "quote": "a worked example does this by reducing element interactivity",
+    "point": "The replication cites CLT: worked examples reduce element interactivity and so reduce intrinsic load.",
+    "stance": "supports",
+    "text_sha": "76367db94cf6ef51"
+  },
+  {
+    "id": "K172",
+    "source_id": "S055",
+    "locator": "¶18 (§Prior knowledge and general reasoning ability)",
+    "quote": "learners with lower domain knowledge benefit more from worked examples than from",
+    "point": "The expertise reversal effect: learners with more prior knowledge benefit less from worked examples.",
+    "stance": "supports",
+    "text_sha": "76367db94cf6ef51"
+  },
+  {
+    "id": "K173",
+    "source_id": "S057",
+    "locator": "¶13 (§Instructional strategies that support learning)",
+    "quote": "novice learners can focus on building a schema for learning to solve a problem rather than using cognitive resources",
+    "point": "The fading study describes CLT as: novices build schemas when they do not need resources for step-finding.",
+    "stance": "supports",
+    "text_sha": "f177a6e14e4642f5"
+  },
+  {
+    "id": "K174",
+    "source_id": "S119",
+    "locator": "¶1",
+    "quote": "a learning effect predicted by cognitive load theory",
+    "point": "Wikipedia: the worked-example effect is a learning effect that CLT predicts. T5 overview.",
+    "stance": "supports",
+    "text_sha": "df4e7e2d545fcc00"
+  },
+  {
+    "id": "K175",
+    "source_id": "S119",
+    "locator": "¶4",
+    "quote": "Studying [worked examples] loses its effectiveness with increasing expertise",
+    "point": "Wikipedia: worked examples lose value as expertise grows (the expertise reversal effect). T5 overview.",
+    "stance": "supports",
+    "text_sha": "df4e7e2d545fcc00"
+  },
+  {
+    "id": "K176",
+    "source_id": "S123",
+    "locator": "¶4 (§It’s essential to understand the frequency and messaging surrounding these custo)",
+    "quote": "Review mining allows you to discover how people express their challenges, the language they use, and the solutions they associate with their problems",
+    "point": "A copywriting method: mining customer reviews shows the language buyers use. T5 illustration, not evidence.",
+    "stance": "supports",
+    "text_sha": "e6ac48ea6252ff87"
+  },
+  {
+    "id": "K177",
+    "source_id": "S114",
+    "locator": "¶30 (§Think about your users’ choice of words)",
+    "quote": "You might want to look at common search terms to find what words are more commonly used",
+    "point": "GOV.UK: check search terms to find the words users actually use, not the words the writer prefers.",
+    "stance": "supports",
+    "text_sha": "0785603885896de4"
+  }
+]
