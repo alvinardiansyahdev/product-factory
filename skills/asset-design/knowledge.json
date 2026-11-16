@@ -1,0 +1,1667 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S190",
+    "locator": "¶19",
+    "quote": "5 pages is better than 20 pages, the shorter the better.",
+    "point": "[USER] The owner says the shorter the better: if 5 pages can fix the pain, that is enough.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K002",
+    "source_id": "S190",
+    "locator": "¶4",
+    "quote": "20 pages with dense high quality information is more valuable than generic 200 pages",
+    "point": "[USER] The owner judges asset value by dense, targeted content rather than page count.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K003",
+    "source_id": "S190",
+    "locator": "¶3",
+    "quote": "create a product that has a value that is related to the user NOT TO YOU",
+    "point": "[USER] The owner says value must be framed around the buyer's problem, not the creator.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K004",
+    "source_id": "S190",
+    "locator": "¶5",
+    "quote": "Humans will always have a greater drive to run away from pain than what they have to run towards pleasure.",
+    "point": "[USER] The owner says pain-driven problems move buyers more than pleasure-driven ones.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K005",
+    "source_id": "S190",
+    "locator": "¶8",
+    "quote": "it's to move them from A (with problem) to B (without the problem), use their perspective not us.",
+    "point": "[USER] The owner defines Point A and Point B from the buyer's perspective, with the transformation between them.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K006",
+    "source_id": "S190",
+    "locator": "¶9",
+    "quote": "map out the pain (point A): How someone feels What they fear What they avoid How they see themself",
+    "point": "[USER] The owner says Point A is mapped as feeling, fear, avoidance and self-view.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K007",
+    "source_id": "S190",
+    "locator": "¶12",
+    "quote": "then we move them to point B: They play a full batch without pain",
+    "point": "[USER] The owner describes Point B as concrete behaviour and self-image after the change.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K008",
+    "source_id": "S190",
+    "locator": "¶15",
+    "quote": "make it simple: What is Point A What is Point B What is the transformation?",
+    "point": "[USER] The owner gives three questions that define the transformation.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K009",
+    "source_id": "S190",
+    "locator": "¶20",
+    "quote": "then identify a smaller first win they can reach sooner",
+    "point": "[USER] The owner defines the First Win as a smaller result the buyer can reach sooner.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K010",
+    "source_id": "S190",
+    "locator": "¶20",
+    "quote": "A quicker first win builds trust, and trust makes your product more valuable.",
+    "point": "[USER] The owner says a quicker First Win builds trust in the product.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K011",
+    "source_id": "S190",
+    "locator": "¶20",
+    "quote": "How quickly could someone realistically start seeing a result?",
+    "point": "[USER] The owner asks how quickly a buyer could realistically see a result, which sets the First Win timing.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K012",
+    "source_id": "S190",
+    "locator": "¶22",
+    "quote": "Product Promise: Who The Problem The Result The Time",
+    "point": "[USER] The owner's Product Promise has four parts: who, the problem, the result and the time.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K013",
+    "source_id": "S190",
+    "locator": "¶23",
+    "quote": "3 step to create digital assets: Identify Develop Package",
+    "point": "[USER] The owner gives three steps for creating digital assets: identify, develop, package.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K014",
+    "source_id": "S190",
+    "locator": "¶1",
+    "quote": "Ready-made files people use in their own life or work, like templates, planners or design packs",
+    "point": "[USER] The owner defines digital assets as ready-made files such as templates, planners or design packs.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K015",
+    "source_id": "S190",
+    "locator": "¶29",
+    "quote": "A pleasure is dropped at once: the pain analysis records only pains.",
+    "point": "[USER] The owner's clarification of 2026-11-12: only pain counts as Point A; wishes with no pain are not Pain Points.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K016",
+    "source_id": "S190",
+    "locator": "¶28",
+    "quote": "Worsening means the pain or its cost gets worse if nothing is done",
+    "point": "[USER] The owner defines worsening pain as a cost that grows if nothing is done.",
+    "stance": "supports",
+    "text_sha": "3167c9935cefea60"
+  },
+  {
+    "id": "K017",
+    "source_id": "S189",
+    "locator": "¶1",
+    "quote": "Worksheet, checklist, atau template praktis.",
+    "point": "[USER] The owner's U2 package includes a worksheet, checklist or practical template.",
+    "stance": "supports",
+    "text_sha": "0256a39d95964ac0"
+  },
+  {
+    "id": "K018",
+    "source_id": "S189",
+    "locator": "¶1",
+    "quote": "eBook dalam format PDF, dengan Markdown atau HTML sebagai source yang bisa diedit.",
+    "point": "[USER] The owner specifies PDF output with an editable Markdown or HTML source.",
+    "stance": "supports",
+    "text_sha": "0256a39d95964ac0"
+  },
+  {
+    "id": "K019",
+    "source_id": "S189",
+    "locator": "¶1",
+    "quote": "Kita bisa menjalankan tiga workflow ini secara terpisah sehingga hasil riset tidak harus diulang setiap kali pengguna ingin merevisi satu bab eBook.",
+    "point": "[USER] The owner says the asset and eBook can be revised without repeating the research.",
+    "stance": "supports",
+    "text_sha": "0256a39d95964ac0"
+  },
+  {
+    "id": "K020",
+    "source_id": "S187",
+    "locator": "p.5",
+    "quote": "The procedure must be designed so that a flight crewmember will not need to rely upon his memory for items to be checked.",
+    "point": "Degani and Wiener quote the FAA rule that a checklist must not depend on memory for the items it checks.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K021",
+    "source_id": "S187",
+    "locator": "p.11",
+    "quote": "The paper checklist is a very simple device; it consists of a list of items written on a paper card",
+    "point": "Degani and Wiener describe the paper checklist as a list of items on a card.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K022",
+    "source_id": "S187",
+    "locator": "p.11",
+    "quote": "The main one is the lack of a pointer to distinguish between accomplished and non-accomplished items.",
+    "point": "Degani and Wiener say the main disadvantage of the paper checklist is that it does not show which items are done.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K023",
+    "source_id": "S187",
+    "locator": "p.13",
+    "quote": "The main advantage of the scroll checklist is that it has a pointer system.",
+    "point": "Degani and Wiener say the scroll checklist's advantage is a pointer that shows the next item.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K024",
+    "source_id": "S187",
+    "locator": "p.18",
+    "quote": "The computer retrieved the procedures from its database and provided a pointer by dimming the accomplished items on the screen.",
+    "point": "Degani and Wiener describe a computer checklist that dims completed items as a pointer, citing Rouse and Rouse (1980).",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K025",
+    "source_id": "S187",
+    "locator": "p.18",
+    "quote": "The computer-aided checklist was significantly lower in error-rate, while the paper checklist was significantly faster in execution time.",
+    "point": "Degani and Wiener report that a computer-aided checklist had fewer errors than paper but was slower (Rouse, Rouse and Hammer, 1982).",
+    "stance": "qualifies",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K026",
+    "source_id": "S187",
+    "locator": "p.22",
+    "quote": "Most do-list checklists of transport aircraft are generally very detailed and time-consuming.",
+    "point": "Degani and Wiener say do-list checklists, which lead the pilot step by step, tend to be long and slow.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K027",
+    "source_id": "S187",
+    "locator": "p.22",
+    "quote": "Therefore, the configuration redundancy employed in the challenge-response method is eliminated here.",
+    "point": "Degani and Wiener say the do-list method drops the configuration check that challenge-response keeps.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K028",
+    "source_id": "S187",
+    "locator": "p.22",
+    "quote": "Hence, both the configuration and mutual redundancies are employed in this method.",
+    "point": "Degani and Wiener say challenge-response keeps both the configuration check and the mutual check between pilots.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K029",
+    "source_id": "S187",
+    "locator": "p.23",
+    "quote": "Others will argue that since the checklist is a redundant task, only the critical and most important items should be presented on the checklist.",
+    "point": "Degani and Wiener set out the contested view that only critical items belong on a checklist, next to the view that all configuration items should be listed.",
+    "stance": "qualifies",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K030",
+    "source_id": "S187",
+    "locator": "p.23",
+    "quote": "Therefore, the philosophy of any checklist must detail what type of items should be presented as well as what kind of items should not be presented.",
+    "point": "Degani and Wiener argue that a checklist's design must say what goes on it and what stays off.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K031",
+    "source_id": "S187",
+    "locator": "p.23",
+    "quote": "Indeed, it carries the risk that some pilots might choose not to use the checklist or conduct it poorly because of its length.",
+    "point": "Degani and Wiener say a long checklist risks being skipped or done badly.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K032",
+    "source_id": "S187",
+    "locator": "p.23",
+    "quote": "For example, one company's DC-9-50 checklist (a short/medium range type aircraft) contained 81 check items for the ENGINE START, TAXI and TAKEOFF task-checklists.",
+    "point": "Degani and Wiener give an example of a short-haul checklist with 81 items across three task-checklists, where pilots raised concern about checklist discipline.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K033",
+    "source_id": "S187",
+    "locator": "p.32",
+    "quote": "the BEFORE START checklist can be cued with closing of passenger doors",
+    "point": "Degani and Wiener say pilots use external cues, such as closing passenger doors, to start a checklist.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K034",
+    "source_id": "S187",
+    "locator": "p.32",
+    "quote": "There are some problems with these techniques: they are not always present or applicable, and if pilots are occupied with other tasks, cues can pass unnoticed.",
+    "point": "Degani and Wiener say checklist cues are unreliable when present, applicable, or noticed.",
+    "stance": "qualifies",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K035",
+    "source_id": "S187",
+    "locator": "p.34",
+    "quote": "The lack of indication that a task-checklist is fully completed is one of the handicaps of the paper checklist.",
+    "point": "Degani and Wiener say the paper checklist gives no sign that a checklist is complete.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K036",
+    "source_id": "S187",
+    "locator": "p.38",
+    "quote": "Nevertheless, most pilots interviewed said that in practice only very rarely would they use this callout.",
+    "point": "Degani and Wiener report that pilots rarely used the hold callout that their company required when a checklist was interrupted.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K037",
+    "source_id": "S187",
+    "locator": "p.44",
+    "quote": "Instead, we believe that whenever possible, the response should always portray the actual status or the value of the item",
+    "point": "Degani and Wiener recommend checklist responses that state the actual value rather than only checked or set.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K038",
+    "source_id": "S187",
+    "locator": "p.69",
+    "quote": "The completion call of a task-checklist should be written as the last item on the checklist",
+    "point": "Degani and Wiener's guideline 6 says the completion call should be the last item on the checklist.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K039",
+    "source_id": "S187",
+    "locator": "p.69",
+    "quote": "A long checklist should be subdivided to smaller task-checklists or chunks that can be associated with systems and functions within the cockpit.",
+    "point": "Degani and Wiener's guideline 7 says a long checklist should be split into chunks tied to systems or functions.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K040",
+    "source_id": "S187",
+    "locator": "p.69",
+    "quote": "The most critical items on the task-checklist should be listed as close as possible to the beginning of the task-checklist",
+    "point": "Degani and Wiener's guideline 10 puts the most critical items early, to be done before interruptions.",
+    "stance": "supports",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K041",
+    "source_id": "S187",
+    "locator": "p.69",
+    "quote": "We note that this guideline could be in conflict with Nos. (8) and (9) above.",
+    "point": "Degani and Wiener note that putting critical items first can conflict with their logical-flow guidelines.",
+    "stance": "qualifies",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K042",
+    "source_id": "S187",
+    "locator": "p.69",
+    "quote": "These considerations are not specifications, and some when applied individually may conflict.",
+    "point": "Degani and Wiener say their design guidelines are not specifications and must be checked against each operation's constraints.",
+    "stance": "qualifies",
+    "text_sha": "7fc87e75fa5420d7"
+  },
+  {
+    "id": "K043",
+    "source_id": "S184",
+    "locator": "p.8",
+    "quote": "The Checklist divides the operation into three phases, each corresponding to a specific time period in the normal flow of a procedure",
+    "point": "The WHO manual divides the operation into three phases, each with a pause point.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K044",
+    "source_id": "S184",
+    "locator": "p.8",
+    "quote": "Each safety check has been included based on clinical evidence or expert opinion",
+    "point": "The WHO manual says each check was included on clinical evidence or expert opinion.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K045",
+    "source_id": "S184",
+    "locator": "p.8",
+    "quote": "The Checklist was also designed for simplicity and brevity.",
+    "point": "The WHO manual says the checklist was designed for simplicity and brevity.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K046",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "Five to nine items in each Checklist section are ideal.",
+    "point": "The WHO manual gives five to nine items per section as ideal.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K047",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "The Checklist should take no more than a minute for each section to be completed.",
+    "point": "The WHO manual says each section should take no more than a minute.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K048",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "The Checklist should strive to be concise, addressing those issues that are most critical and not adequately checked by other safety mechanisms.",
+    "point": "The WHO manual says the checklist should cover only the most critical items that other checks do not cover.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K049",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "Every item on the Checklist must be linked to a specific, unambiguous action.",
+    "point": "The WHO manual's standard: every item must link to one specific, unambiguous action.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K050",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "Items without a directly associated action will result in confusion among team members regarding what they are expected to do.",
+    "point": "The WHO manual says items without a directly linked action confuse team members about what to do.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K051",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "However, removing safety steps because they cannot be accomplished in the existing environment or circumstances is strongly discouraged.",
+    "point": "The WHO manual strongly discourages removing safety steps because they cannot be done in the local setting.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K052",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "The Checklist should be modified to account for differences among facilities with respect to their processes, the culture of their operating rooms and the degree of familiarity each team member has with each other.",
+    "point": "The WHO manual says the checklist should be adapted to each facility's processes and team culture.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K053",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "Tested Prior to any rollout of a modified Checklist, it should be tested in a limited setting.",
+    "point": "The WHO manual says a modified checklist should be tested in a limited setting before rollout.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K054",
+    "source_id": "S184",
+    "locator": "p.15",
+    "quote": "Performing this team Checklist is critical to its success",
+    "point": "The WHO manual says the checklist works through verbal team interaction and is much less effective used only as a written form.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K055",
+    "source_id": "S184",
+    "locator": "p.9",
+    "quote": "Designating a single person to confirm completion of each step of the Checklist can ensure that safety steps are not omitted",
+    "point": "The WHO manual says one designated person should confirm each step so none are skipped.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K056",
+    "source_id": "S184",
+    "locator": "p.16",
+    "quote": "These items are of critical importance and should not be removed from the Checklist.",
+    "point": "The WHO manual says team communication, briefing and debriefing items must not be removed.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K057",
+    "source_id": "S184",
+    "locator": "p.16",
+    "quote": "Each phase should be used as an opportunity to verify that critical safety steps are consistently completed.",
+    "point": "The WHO manual says each phase is a point to verify critical steps are completed.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K058",
+    "source_id": "S184",
+    "locator": "p.17",
+    "quote": "Customize the Checklist for each setting as necessary, but do not remove safety steps just because they cannot be accomplished.",
+    "point": "The WHO manual allows customising the checklist per setting but not removing safety steps for convenience.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K059",
+    "source_id": "S184",
+    "locator": "p.17",
+    "quote": "Ideally hospitals and facilities should track process and outcome measures, for example the percent of operations having antibiotics administered at the correct time",
+    "point": "The WHO manual recommends tracking process and outcome measures, such as timing of a process step.",
+    "stance": "supports",
+    "text_sha": "9a056f1f038a56f0"
+  },
+  {
+    "id": "K060",
+    "source_id": "S181",
+    "locator": "¶6 (§Modifying the Checklist for implementation)",
+    "quote": "Adaptation after local consultation is encouraged.",
+    "point": "WHO guidance on the checklist page says adaptation after local consultation is encouraged (same checklist as S184).",
+    "stance": "supports",
+    "text_sha": "b0414629f6695ca4"
+  },
+  {
+    "id": "K061",
+    "source_id": "S181",
+    "locator": "¶11 (§How do I know whether the Checklist we already use meets the goals of the WHO Su)",
+    "quote": "Conduct a small test. Print out the WHO Checklist, use it for a case, and note the following:",
+    "point": "WHO guidance suggests a small test: print the checklist, use it for one case and check the team's behaviour.",
+    "stance": "supports",
+    "text_sha": "b0414629f6695ca4"
+  },
+  {
+    "id": "K062",
+    "source_id": "S181",
+    "locator": "¶14 (§How do I know whether the Checklist we already use meets the goals of the WHO Su)",
+    "quote": "The goal is to use a tool for reference to ensure every item is covered, e.g., a form, poster, or computer screen.",
+    "point": "WHO guidance says items should be verified against a reference tool, not from memory.",
+    "stance": "supports",
+    "text_sha": "b0414629f6695ca4"
+  },
+  {
+    "id": "K063",
+    "source_id": "S181",
+    "locator": "¶16 (§How do I know whether the Checklist we already use meets the goals of the WHO Su)",
+    "quote": "Many hospitals are already doing most of the items on the list but not reviewing them as a team.",
+    "point": "WHO guidance notes that items are often done but not reviewed together as a team.",
+    "stance": "supports",
+    "text_sha": "b0414629f6695ca4"
+  },
+  {
+    "id": "K064",
+    "source_id": "S117",
+    "locator": "¶1 (§Abstract)",
+    "quote": "Cognitive aids were associated with a reduction in the incidence of missed care steps from 43.3% to 11%",
+    "point": "The systematic review of 13 RCTs reports missed care steps falling from 43.3% to 11% with cognitive aids (abstract; the abstract and results CIs differ, see the next item).",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K065",
+    "source_id": "S117",
+    "locator": "¶122 (§Results)",
+    "quote": "with p < 0.001 and I2 = 96%",
+    "point": "Heterogeneity in the missed-steps meta-analysis was very high (I2 = 96%), so the pooled effect is uncertain.",
+    "stance": "qualifies",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K066",
+    "source_id": "S117",
+    "locator": "¶122 (§Results)",
+    "quote": "The quality of evidence was rated as moderate in view of the presence of serious inconsistency.",
+    "point": "The review rates the evidence only as moderate because of serious inconsistency.",
+    "stance": "qualifies",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K067",
+    "source_id": "S117",
+    "locator": "¶4 (§Introduction)",
+    "quote": "some evidence suggests that they result in minimal advantage",
+    "point": "The review notes that some evidence shows cognitive aids give minimal advantage, so benefit is not universal.",
+    "stance": "contradicts",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K068",
+    "source_id": "S117",
+    "locator": "¶3 (§Introduction)",
+    "quote": "It is likely that cognitive aids, such as checklists, could increase clinician confidence in unfamiliar situations and facilitate access to relevant information",
+    "point": "The review says cognitive aids could raise clinician confidence in unfamiliar situations (a likelihood, not a measured effect).",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K069",
+    "source_id": "S117",
+    "locator": "¶144 (§Discussion)",
+    "quote": "Clinicians and teams took a longer time to complete definitive airway management with the use of a cognitive aid in two airway crisis simulations",
+    "point": "In two airway simulations the cognitive aid lengthened time to definitive airway management, which contradicts a simple speed benefit.",
+    "stance": "contradicts",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K070",
+    "source_id": "S117",
+    "locator": "¶144 (§Discussion)",
+    "quote": "The increase in workload with cognitive aids can increase the occurrence of perceptual errors",
+    "point": "The review warns that extra workload from a cognitive aid can increase perceptual errors under stress.",
+    "stance": "qualifies",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K071",
+    "source_id": "S117",
+    "locator": "¶144 (§Discussion)",
+    "quote": "We speculate that the utility of cognitive aids may be greatest in unfamiliar or rare scenarios.",
+    "point": "The review authors speculate that aids help most in rare or unfamiliar emergencies (a speculation, not a finding).",
+    "stance": "qualifies",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K072",
+    "source_id": "S117",
+    "locator": "¶141 (§Discussion)",
+    "quote": "Cognitive aids designed for use in crises must, for example, contain only essential safety items which are likely to be missed",
+    "point": "The review says crisis aids should hold only essential items that are likely to be missed.",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K073",
+    "source_id": "S117",
+    "locator": "¶141 (§Discussion)",
+    "quote": "Further, there is also the expectation that teams will rely on memory for some items and, therefore, not every single step should be detailed on the cognitive aid.",
+    "point": "The review says aids need not detail every step because teams rely on memory for some items.",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K074",
+    "source_id": "S117",
+    "locator": "¶143 (§Discussion)",
+    "quote": "as actions may need to be completed in a particular order and there may not be time to recover from a missed step",
+    "point": "The review says the read-do approach suits emergencies, where actions must follow an order and a missed step cannot be recovered.",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K075",
+    "source_id": "S117",
+    "locator": "¶143 (§Discussion)",
+    "quote": "This is more suitable for less urgent situations.",
+    "point": "The review says the do-confirm model, which checks completed actions against the aid afterwards, suits less urgent situations.",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K076",
+    "source_id": "S117",
+    "locator": "¶143 (§Discussion)",
+    "quote": "Correct use of a cognitive aid was not always obvious to teams.",
+    "point": "The review says teams did not always use a cognitive aid correctly without familiarisation.",
+    "stance": "supports",
+    "text_sha": "04980e6a9ea94b8a"
+  },
+  {
+    "id": "K077",
+    "source_id": "S122",
+    "locator": "p.4",
+    "quote": "correlating tightly with checklist utilization (R = 0.86, p < 0.001)",
+    "point": "In a simulation-based cohort of 40 teams, nursing adherence scores tracked checklist use within the checklist arm (non-randomised, T3).",
+    "stance": "qualifies",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K078",
+    "source_id": "S122",
+    "locator": "p.4",
+    "quote": "decreasing median administration time by 51 seconds",
+    "point": "In the simulation, the checklist arm cut median time to epinephrine by 51 seconds (143.5 s vs 194.5 s).",
+    "stance": "supports",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K079",
+    "source_id": "S122",
+    "locator": "p.7",
+    "quote": "This research utilized a prospective, comparative cohort design conducted within a high-fidelity simulation laboratory",
+    "point": "Study characteristics: a prospective comparative cohort in a high-fidelity simulation lab, not a randomised trial.",
+    "stance": "qualifies",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K080",
+    "source_id": "S122",
+    "locator": "p.8",
+    "quote": "The MC Group utilized a specialized, single-page cognitive aid designed to streamline nursing responsibilities during IOCA",
+    "point": "The checklist arm used a single-page cognitive aid for nursing tasks during intraoperative cardiac arrest.",
+    "stance": "supports",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K081",
+    "source_id": "S122",
+    "locator": "p.9",
+    "quote": "focusing on ten critical nursing-led tasks aligned with international resuscitation standards",
+    "point": "The adherence score was built from ten nursing-led tasks chosen by consensus.",
+    "stance": "supports",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K082",
+    "source_id": "S122",
+    "locator": "p.9",
+    "quote": "The primary outcome, the NPAS, was developed specifically for this study to quantify nursing-specific contributions to IOCA management.",
+    "point": "The primary outcome score was developed for this study, so its validity is untested elsewhere.",
+    "stance": "qualifies",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K083",
+    "source_id": "S122",
+    "locator": "p.18",
+    "quote": "the significant reduction in provider subjective stress underscores the psychological benefit of cognitive aids",
+    "point": "The authors say the checklist arm reported lower stress in simulation (3.65 vs 7.6 on a 10-point scale).",
+    "stance": "supports",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K084",
+    "source_id": "S122",
+    "locator": "p.18",
+    "quote": "improved performance in simulated scenarios may not necessarily translate directly into identical patient outcomes or clinical effectiveness in active operating theaters",
+    "point": "The authors caution that simulation gains may not carry over to real operating theatres.",
+    "stance": "qualifies",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K085",
+    "source_id": "S122",
+    "locator": "p.18",
+    "quote": "the long-term retention of these performance improvements was not evaluated past the immediate study period",
+    "point": "The authors did not measure how long the gains last after the study.",
+    "stance": "qualifies",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K086",
+    "source_id": "S122",
+    "locator": "p.18",
+    "quote": "the utility of this specific checklist framework across alternative IOCA etiologies (such as massive hemorrhage or anaphylaxis) remains unverified",
+    "point": "The authors say the checklist was tested in one scenario only, so its use in other crises is unverified.",
+    "stance": "qualifies",
+    "text_sha": "bb9ec3a6affdf461"
+  },
+  {
+    "id": "K087",
+    "source_id": "S093",
+    "locator": "¶4 (§Abstract)",
+    "quote": "Mean scores, adjusted for education, age, gender and experience, were 57% of 16 RDT steps correctly completed for group 1, 80% for group 2, and 92% for group 3.",
+    "point": "Community health workers using the manufacturer's instructions completed 57% of steps; job aid 80%; job aid plus training 92% (abstract figures).",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K088",
+    "source_id": "S093",
+    "locator": "¶30 (§Accuracy of test procedure)",
+    "quote": "Job aid-plus-training CHWs scored highest at 90% correct.",
+    "point": "The Results section gives 90% for the training group, while the abstract gives 92%; this is recorded as a discrepancy in the source.",
+    "stance": "qualifies",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K089",
+    "source_id": "S093",
+    "locator": "¶9 (§Background)",
+    "quote": "Recent studies have shown that job aids can improve accuracy of RDT preparation among health personnel with minimal training",
+    "point": "The authors cite earlier studies in which job aids improved accuracy among health workers with little training.",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K090",
+    "source_id": "S093",
+    "locator": "¶9 (§Background)",
+    "quote": "Job aids are verbal or pictorial instructions that - when combined with training or supervision - enhance a health worker's ability to correctly perform specific tasks",
+    "point": "The authors define a job aid as verbal or pictorial instructions that, with training or supervision, improve performance on specific tasks.",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K091",
+    "source_id": "S093",
+    "locator": "¶30 (§Accuracy of test procedure)",
+    "quote": "In multivariate analyses, none of the CHW characteristics significantly affected overall performance.",
+    "point": "After adjustment, the authors found no characteristic that significantly changed overall job-aid performance.",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K092",
+    "source_id": "S093",
+    "locator": "¶44 (§Discussion)",
+    "quote": "However, only 67% of job aid-only participants checked the test expiry date compared to 96% in the job aid-plus-training group.",
+    "point": "A job aid alone left a gap on one step (expiry check), which training closed.",
+    "stance": "qualifies",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K093",
+    "source_id": "S093",
+    "locator": "¶14 (§Formative research)",
+    "quote": "A second round of focus groups was conducted to get feedback on the draft, which was then modified to incorporate CHW recommendations.",
+    "point": "The authors tested a draft job aid with focus groups and revised it before use.",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K094",
+    "source_id": "S093",
+    "locator": "¶48 (§Discussion)",
+    "quote": "Once professional health workers discovered this technique through trial and error, it was incorporated into the job aid and training for CHWs.",
+    "point": "A blood-collection technique found by trial and error was added to the job aid and training.",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K095",
+    "source_id": "S093",
+    "locator": "¶51 (§Discussion)",
+    "quote": "the combination of words used in steps 12 and 13 of the job aid, plus the image of a minute hand moving through a 15-minute interval on a clock face (Figure 2), communicate the concept more effectively",
+    "point": "Focus-group results suggest that wording plus a clock image conveyed the 15-minute wait better than the manufacturer's wording.",
+    "stance": "supports",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K096",
+    "source_id": "S093",
+    "locator": "¶56 (§Limitations)",
+    "quote": "participants were not randomly selected",
+    "point": "Participants were not randomly selected, so the job aid results may not generalise.",
+    "stance": "qualifies",
+    "text_sha": "d69512058e112908"
+  },
+  {
+    "id": "K097",
+    "source_id": "S146",
+    "locator": "49:44",
+    "quote": "the stuff that could be solved with information can be improved with better information not delivery not a click-through course",
+    "point": "In the session, Cathy Moore says problems that information can fix are solved with better job aids, not a click-through course (auto-captions, T4 attributed).",
+    "stance": "supports",
+    "text_sha": "08ea9a9846d18c9c"
+  },
+  {
+    "id": "K098",
+    "source_id": "S146",
+    "locator": "32:38",
+    "quote": "we want to list the actions that people need to take on the job to achieve the goal",
+    "point": "In action mapping, the first step after the goal is to list the on-the-job actions that lead to it (auto-captions, T4 attributed).",
+    "stance": "supports",
+    "text_sha": "08ea9a9846d18c9c"
+  },
+  {
+    "id": "K099",
+    "source_id": "S146",
+    "locator": "53:22",
+    "quote": "because a lot of clients think that they are not allowed to request changes in a computer system",
+    "point": "The presenters say clients often assume they cannot ask for a change to the tool, and that asking can help (auto-captions, T4 attributed).",
+    "stance": "supports",
+    "text_sha": "08ea9a9846d18c9c"
+  },
+  {
+    "id": "K100",
+    "source_id": "S146",
+    "locator": "55:26",
+    "quote": "is there a social cost to using a job made like if we're doing an interview we have a clipboard",
+    "point": "The presenters ask whether using a job aid carries a social cost in the moment, such as a clipboard in an interview (auto-captions, T4 attributed).",
+    "stance": "supports",
+    "text_sha": "08ea9a9846d18c9c"
+  },
+  {
+    "id": "K101",
+    "source_id": "S147",
+    "locator": "01:00",
+    "quote": "So a job aid is a tool that's designed to assist somebody in performing tasks.",
+    "point": "The presenter defines a job aid as a tool that helps someone perform a task, kept nearby during the task (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K102",
+    "source_id": "S147",
+    "locator": "01:32",
+    "quote": "does not need to be memorized. That's why it's in a job aid. It's meant to be referenced.",
+    "point": "The presenter says job-aid content does not need to be memorised; it is meant to be referenced (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K103",
+    "source_id": "S147",
+    "locator": "03:06",
+    "quote": "So a checklist is usually a list, well, always a list of items that you want to complete.",
+    "point": "The presenter describes a checklist as a list of items to complete (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K104",
+    "source_id": "S147",
+    "locator": "03:39",
+    "quote": "And this is a body of required data.",
+    "point": "The presenter describes a data array as a body of required data (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K105",
+    "source_id": "S147",
+    "locator": "05:47",
+    "quote": "The most important part is that obviously they're in order, whereas a checklist might not necessarily be in order.",
+    "point": "The presenter says steps must be in order, which a checklist need not be (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K106",
+    "source_id": "S147",
+    "locator": "06:18",
+    "quote": "A job aid isn't a replacement for instruction.",
+    "point": "The presenter says a job aid does not replace training when there is a real knowledge or skill gap (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K107",
+    "source_id": "S147",
+    "locator": "06:18",
+    "quote": "if there's a true knowledge or skill gap, oftentimes a job aid that's meant to just be referenced on the job isn't going to solve that true problem there.",
+    "point": "The presenter says a reference aid will not fix a true skill gap (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K108",
+    "source_id": "S147",
+    "locator": "07:55",
+    "quote": "So you really want to think about when and where the audience will use this job aid.",
+    "point": "The presenter says a job aid should be designed around when and where the user will need it (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K109",
+    "source_id": "S147",
+    "locator": "09:29",
+    "quote": "Be clear and concise. Include only the information that's necessary to complete the task, and really only that information.",
+    "point": "The presenter says to include only what the task needs (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K110",
+    "source_id": "S147",
+    "locator": "10:01",
+    "quote": "exclude anything like history, facts, extra details that might be nice to know",
+    "point": "The presenter says to leave out history, facts and nice-to-know detail that distracts from the task (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K111",
+    "source_id": "S147",
+    "locator": "08:26",
+    "quote": "we might want to make it on their computer where they can bookmark it for easy access",
+    "point": "The presenter suggests putting a job aid where the user can reach it quickly, such as a bookmark (T4).",
+    "stance": "supports",
+    "text_sha": "99da81d453408e49"
+  },
+  {
+    "id": "K112",
+    "source_id": "S164",
+    "locator": "09:54",
+    "quote": "if we use one webpage per question and then use user research to combine them then we've discovered that that's an efficient and speedy way of getting a good structure to the form",
+    "point": "Jarrett says that putting one question per page and combining them after user research gives an efficient form structure (T4, auto-captions).",
+    "stance": "supports",
+    "text_sha": "34ef48020ace9b68"
+  },
+  {
+    "id": "K113",
+    "source_id": "S164",
+    "locator": "12:32",
+    "quote": "same name same thing different name different things",
+    "point": "Jarrett's mantra: the same thing should carry the same name everywhere, and different things should not share one (T4).",
+    "stance": "supports",
+    "text_sha": "34ef48020ace9b68"
+  },
+  {
+    "id": "K114",
+    "source_id": "S164",
+    "locator": "13:03",
+    "quote": "don't ask two questions in one question good advice for any question",
+    "point": "Jarrett quotes the survey-method rule against double-barrelled questions (T4, auto-captions).",
+    "stance": "supports",
+    "text_sha": "34ef48020ace9b68"
+  },
+  {
+    "id": "K115",
+    "source_id": "S164",
+    "locator": "14:38",
+    "quote": "if you have a badly designed paper form and you just digitize it you end up with a badly designed digital form",
+    "point": "Jarrett says moving a badly designed paper form to digital keeps its faults, so the paper design should be fixed first (T4).",
+    "stance": "supports",
+    "text_sha": "34ef48020ace9b68"
+  },
+  {
+    "id": "K116",
+    "source_id": "S164",
+    "locator": "34:10 to 34:42",
+    "quote": "sometimes adding extra questions can actually make it feel smoother for users even though it's a longer process",
+    "point": "Jarrett says extra questions can make a flow feel smoother, so the shortest form is not always the best (T4).",
+    "stance": "qualifies",
+    "text_sha": "34ef48020ace9b68"
+  },
+  {
+    "id": "K117",
+    "source_id": "S160",
+    "locator": "01:01",
+    "quote": "a lot of times it's low contrast and that low contrast can actually make it really difficult for users to see and to read easily",
+    "point": "NNgroup says placeholder text is often low contrast and hard to read (T4).",
+    "stance": "supports",
+    "text_sha": "6a2d56b5bc04333a"
+  },
+  {
+    "id": "K118",
+    "source_id": "S160",
+    "locator": "01:34",
+    "quote": "Take that placeholder text out of the box and put it outside so that it is visible by default at all times.",
+    "point": "NNgroup says to move placeholder text outside the field so the label stays visible (T4).",
+    "stance": "supports",
+    "text_sha": "6a2d56b5bc04333a"
+  },
+  {
+    "id": "K119",
+    "source_id": "S177",
+    "locator": "¶8",
+    "quote": "78% one-try submissions in forms compliant with usability guidelines versus only 42% one-try submissions in forms violating them",
+    "point": "NNgroup reports, citing Seckler et al. (CHI 2014), that compliant forms had far more error-free first submissions (secondary report, T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K120",
+    "source_id": "S177",
+    "locator": "¶12 (§Best Practices for Web Form Design)",
+    "quote": "The best design solution for any given form depends on many factors: the length of the form, the context of use, and the data being collected.",
+    "point": "NNgroup says the best design depends on form length, context and data, so its guidelines are starting points.",
+    "stance": "qualifies",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K121",
+    "source_id": "S177",
+    "locator": "¶13 (§Best Practices for Web Form Design)",
+    "quote": "Remove fields which collect information that can be (a) derived in some other way, (b) collected more conveniently at a later date, or (c) simply omitted.",
+    "point": "NNgroup advises removing fields that can be derived, collected later or dropped (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K122",
+    "source_id": "S177",
+    "locator": "¶14 (§Best Practices for Web Form Design)",
+    "quote": "Labels should be close to the fields they describe (immediately above the field for mobile and shorter desktop forms, or next to the field for extremely long desktop forms).",
+    "point": "NNgroup says labels should sit close to their fields, above on mobile and beside on very long forms (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K123",
+    "source_id": "S177",
+    "locator": "¶15 (§Best Practices for Web Form Design)",
+    "quote": "Multiple columns interrupt the vertical momentum of moving down the form.",
+    "point": "NNgroup says multiple columns break the downward flow, so a single column is advised (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K124",
+    "source_id": "S177",
+    "locator": "¶16 (§Best Practices for Web Form Design)",
+    "quote": "But for field values, also consider usage frequency, and list the most common values first when possible.",
+    "point": "NNgroup says to list the most common values first when possible (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K125",
+    "source_id": "S177",
+    "locator": "¶18 (§Best Practices for Web Form Design)",
+    "quote": "But placeholder text causes many usability problems, and is best avoided.",
+    "point": "NNgroup says placeholder text causes usability problems and should be avoided (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K126",
+    "source_id": "S177",
+    "locator": "¶19 (§Best Practices for Web Form Design)",
+    "quote": "Avoid drop-downs when there are only 2 or 3 options that could be displayed as radio buttons",
+    "point": "NNgroup says use radio buttons rather than a drop-down for two or three options (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K127",
+    "source_id": "S177",
+    "locator": "¶20 (§Best Practices for Web Form Design)",
+    "quote": "Limit the form to only 1 or 2 optional fields, and clearly label them as optional.",
+    "point": "NNgroup says limit optional fields and label them clearly (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K128",
+    "source_id": "S177",
+    "locator": "¶21 (§Best Practices for Web Form Design)",
+    "quote": "If a field requires a specific format or type of input, state the exact instructions.",
+    "point": "NNgroup says state exact input or format instructions up front (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K129",
+    "source_id": "S177",
+    "locator": "¶23 (§Best Practices for Web Form Design)",
+    "quote": "Avoid Reset and Clear buttons.",
+    "point": "NNgroup advises against Reset and Clear buttons because of accidental deletion (T4).",
+    "stance": "supports",
+    "text_sha": "be2b13a2dd041baa"
+  },
+  {
+    "id": "K130",
+    "source_id": "S186",
+    "locator": "¶3",
+    "quote": "Using a single-column layout makes it easier to both complete and then review inputted form details",
+    "point": "Baymard reports that single-column forms are easier to complete and review (T4, usability testing without stated methods).",
+    "stance": "supports",
+    "text_sha": "57f76c286982be3b"
+  },
+  {
+    "id": "K131",
+    "source_id": "S186",
+    "locator": "¶6 (§Video Summary)",
+    "quote": "multicolumn fields are more prone to errors, both from skipping overlooked required fields or spending unnecessary effort on inappropriate ones.",
+    "point": "Baymard says multicolumn layouts cause more errors than single columns (T4).",
+    "stance": "supports",
+    "text_sha": "57f76c286982be3b"
+  },
+  {
+    "id": "K132",
+    "source_id": "S176",
+    "locator": "¶12 (§When to use this pattern)",
+    "quote": "Never mark mandatory fields with asterisks.",
+    "point": "GOV.UK guidance says not to mark mandatory fields with asterisks (T1 guideline; no evidence review stated).",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K133",
+    "source_id": "S176",
+    "locator": "¶45 (§Start by asking one question per page)",
+    "quote": "The page heading should relate specifically to the information being asked for on the current page, not any higher-level section the page is part of.",
+    "point": "GOV.UK guidance says each page heading should name the information asked for on that page.",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K134",
+    "source_id": "S176",
+    "locator": "¶50 (§Hint text)",
+    "quote": "Use hint text to show information that helps the majority of users answer the question",
+    "point": "GOV.UK guidance says hint text should hold information that helps most users answer.",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K135",
+    "source_id": "S176",
+    "locator": "¶51 (§Hint text)",
+    "quote": "Keep each hint to a single short sentence, without any full stops.",
+    "point": "GOV.UK guidance says hints should be one short sentence.",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K136",
+    "source_id": "S176",
+    "locator": "¶22 (§How it works)",
+    "quote": "Make sure to only ask for a piece of information once within a single journey.",
+    "point": "GOV.UK guidance says ask for each piece of information once in a journey.",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K137",
+    "source_id": "S176",
+    "locator": "¶79 (§Using progress indicators)",
+    "quote": "Only include the total number of questions if you can do so reliably.",
+    "point": "GOV.UK guidance says show a question total on a progress indicator only if it is reliable.",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K138",
+    "source_id": "S176",
+    "locator": "¶92 (§Using progress indicators)",
+    "quote": "A number of GOV.UK services have removed this style of progress indicator without any negative effects.",
+    "point": "GOV.UK guidance reports that some services removed a step-count progress indicator without a negative effect (no effect size given).",
+    "stance": "supports",
+    "text_sha": "7d847a381ab7c834"
+  },
+  {
+    "id": "K139",
+    "source_id": "S182",
+    "locator": "¶7 (§Strategy and Plan)",
+    "quote": "Determine which spreadsheets relate to key organisational processes and will attract a higher level of risk.",
+    "point": "ICAEW says to identify spreadsheets with high risk and apply more care to them (T1 guideline; practitioner consensus).",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K140",
+    "source_id": "S182",
+    "locator": "¶11 (§Strategy and Plan)",
+    "quote": "use a word processor if it is a table containing text",
+    "point": "ICAEW says a word processor suits a text table, and a database suits large similar data sets.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K141",
+    "source_id": "S182",
+    "locator": "¶13 (§Strategy and Plan)",
+    "quote": "Remove worksheets and data that are no longer required to ensure focus is given to the relevant parts of the spreadsheet.",
+    "point": "ICAEW says to remove content no longer needed so the spreadsheet stays focused.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K142",
+    "source_id": "S182",
+    "locator": "¶14 (§Strategy and Plan)",
+    "quote": "Make the spreadsheet as self-explanatory as possible, using documentation to supplement the understanding",
+    "point": "ICAEW says spreadsheets should explain themselves, with documentation supporting the reader's understanding.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K143",
+    "source_id": "S182",
+    "locator": "¶17 (§Design and Build)",
+    "quote": "Design spreadsheets to adapt to foreseeable future changes and requirements.",
+    "point": "ICAEW says design spreadsheets so that new rows and values do not break formulas.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K144",
+    "source_id": "S182",
+    "locator": "¶18 (§Design and Build)",
+    "quote": "Good design ensures that any input is entered only once, and as far as possible all inputs are entered in the same section of the spreadsheet.",
+    "point": "ICAEW says each input should be entered once and in one section.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K145",
+    "source_id": "S182",
+    "locator": "¶28 (§Design and Build)",
+    "quote": "Advanced features and techniques should only be used where capabilities of simpler options have been exhausted.",
+    "point": "ICAEW says use advanced features only after simpler options are exhausted.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K146",
+    "source_id": "S182",
+    "locator": "¶28 (§Design and Build)",
+    "quote": "Likewise, macros should be a last resort because of the specialist knowledge required to maintain them and the security challenges they can pose.",
+    "point": "ICAEW says macros are a last resort because they need specialist knowledge and raise security risks.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K147",
+    "source_id": "S182",
+    "locator": "¶45 (§Control and management)",
+    "quote": "Protecting all formulas helps to avoid introducing errors.",
+    "point": "ICAEW says protecting formulas reduces errors.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K148",
+    "source_id": "S182",
+    "locator": "¶35 (§Control and management)",
+    "quote": "It is important for the spreadsheet owner to monitor changes.",
+    "point": "ICAEW says the spreadsheet owner should monitor changes.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K149",
+    "source_id": "S182",
+    "locator": "¶38 (§Control and management)",
+    "quote": "To truly improve the chances of catching mistakes in a spreadsheet, a system of peer review is recommended.",
+    "point": "ICAEW recommends peer review over self-review for catching spreadsheet mistakes.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K150",
+    "source_id": "S182",
+    "locator": "¶43 (§Control and management)",
+    "quote": "Workbooks saved in SharePoint/OneDrive or Google Drive automatically benefit from features such as AutoSave and Version History.",
+    "point": "ICAEW says cloud-saved workbooks gain AutoSave and Version History.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K151",
+    "source_id": "S182",
+    "locator": "¶8 (§Strategy and Plan)",
+    "quote": "For example, use Cell Styles and Themes to easily apply an organisational standard formatting and colour scheme to your workbook.",
+    "point": "ICAEW suggests cell styles and themes to apply one consistent format.",
+    "stance": "supports",
+    "text_sha": "98254911ed533afb"
+  },
+  {
+    "id": "K152",
+    "source_id": "S179",
+    "locator": "¶1",
+    "quote": "Habits are those behaviours that have become automatic, triggered by a cue in the environment rather than by conscious will.",
+    "point": "The BPS digest describes habits as automatic behaviours triggered by an environmental cue (design T3; news write-up).",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K153",
+    "source_id": "S179",
+    "locator": "¶2",
+    "quote": "The new behaviour had to be linked to a daily cue.",
+    "point": "In Lally et al. (2010), participants tied the new behaviour to a daily cue.",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K154",
+    "source_id": "S179",
+    "locator": "¶2",
+    "quote": "Phillippa Lally and her team recruited 96 undergrads (mean age 27) and asked them to adopt a new health-related behaviour, to be repeated once a day for the next 84 days.",
+    "point": "Study characteristics: 96 undergraduates, a daily behaviour, 84 days (observational longitudinal, no allocation).",
+    "stance": "qualifies",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K155",
+    "source_id": "S179",
+    "locator": "¶3",
+    "quote": "early repetitions of the chosen behaviour to produce the largest increases in its automaticity",
+    "point": "Lally et al. found the largest gains in automaticity came from the early repetitions.",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K156",
+    "source_id": "S179",
+    "locator": "¶4",
+    "quote": "The average time to reach maximum automaticity was 66 days, although this varied greatly between participants from 18 days to a predicted 254 days",
+    "point": "Lally et al. report an average of 66 days to peak automaticity, with wide individual variation.",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K157",
+    "source_id": "S179",
+    "locator": "¶4",
+    "quote": "In fact, even after 84 days, about half of the current study participants had failed to achieve a high enough automaticity score",
+    "point": "About half of participants had not reached a habit-level score after 84 days.",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K158",
+    "source_id": "S179",
+    "locator": "¶6",
+    "quote": "The new results found that a single missed day had little impact on later automaticity gains, either early in the study or later on",
+    "point": "Lally et al. found one missed day had little effect on later automaticity gains.",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K159",
+    "source_id": "S179",
+    "locator": "¶6",
+    "quote": "there was some evidence that too many missed repeats of the behaviour, even if spread out over time, had a cumulative effect",
+    "point": "Lally et al. found some evidence that many missed repeats reduced the final automaticity level.",
+    "stance": "qualifies",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K160",
+    "source_id": "S179",
+    "locator": "¶7",
+    "quote": "repeat the behaviour every day if you can, but don't worry excessively if you miss a day or two.",
+    "point": "The digest's practical advice: repeat daily when possible and do not panic over a missed day or two.",
+    "stance": "supports",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K161",
+    "source_id": "S179",
+    "locator": "¶8",
+    "quote": "it depended entirely on participants' ability to report the automaticity of their own behaviour.",
+    "point": "The researchers acknowledged that automaticity was self-reported, a limit on the findings.",
+    "stance": "qualifies",
+    "text_sha": "b9fb3ad1740ab9c9"
+  },
+  {
+    "id": "K162",
+    "source_id": "S010",
+    "locator": "¶4 (§Abstract)",
+    "quote": "The mean compliance rate was 90.2% (0, 100). The mean completion rate was 61% (0, 84).",
+    "point": "In 18 French cancer centres, mean compliance was 90.2% but mean completion was 61%, so use and completeness differ (T3, observational).",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K163",
+    "source_id": "S010",
+    "locator": "¶25 (§Barrier typology)",
+    "quote": "Five centres reported that items could be ticked off even when items were not checked because of time constraints.",
+    "point": "Five centres said items were ticked without being checked when time was short, so a tick is not proof of a check.",
+    "stance": "qualifies",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K164",
+    "source_id": "S010",
+    "locator": "¶26 (§Barrier typology)",
+    "quote": "there were no instances of items being ticked off without actually checking the item",
+    "point": "In 20 hours of observation in two centres, the authors found no ticks without checks, which contradicts the wider self-report.",
+    "stance": "contradicts",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K165",
+    "source_id": "S010",
+    "locator": "¶22 (§Barrier typology)",
+    "quote": "The most common barrier (16 centres) was duplication with existing processes that already covered several of the items in the surgical checklist.",
+    "point": "The most common barrier was duplication: existing processes already covered several checklist items (16 of 18 centres).",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K166",
+    "source_id": "S010",
+    "locator": "¶24 (§Barrier typology)",
+    "quote": "Staff in nine centres found that the checklist took too long to complete as they already had a heavy workload, and did not perceive the added benefit.",
+    "point": "Staff in nine centres said the checklist took too long for the benefit they saw.",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K167",
+    "source_id": "S010",
+    "locator": "¶25 (§Barrier typology)",
+    "quote": "The binary (yes/no) response system was ambiguous and confusing according to eight centres",
+    "point": "Eight centres found the yes/no response format ambiguous (the authors' typology).",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K168",
+    "source_id": "S010",
+    "locator": "¶32 (§Discussion)",
+    "quote": "Clarity is also essential.",
+    "point": "The authors say checklist design must be clear, not only fit the work.",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K169",
+    "source_id": "S010",
+    "locator": "¶30 (§Discussion)",
+    "quote": "A checklist is often put across as a tool to enhance communication and as a reminder in stressful circumstances",
+    "point": "The authors say a checklist is often presented as a reminder in stressful circumstances, but it also changes how work is organised.",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K170",
+    "source_id": "S010",
+    "locator": "¶34 (§Discussion)",
+    "quote": "Consideration should be given to tailoring checklists to services and areas with different needs",
+    "point": "The authors recommend tailoring checklists to services and areas with different needs.",
+    "stance": "supports",
+    "text_sha": "961344f6f5932f02"
+  },
+  {
+    "id": "K171",
+    "source_id": "S027",
+    "locator": "¶3 (§Abstract)",
+    "quote": "Factors that improve compliance rate include prior Surgical Safety Checklist exposure, training, a positive work environment, management support, and regular monitoring with feedback.",
+    "point": "The meta-analysis (13 observational studies) lists training, support and monitoring with feedback as factors linked to better compliance.",
+    "stance": "supports",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K172",
+    "source_id": "S027",
+    "locator": "¶3 (§Abstract)",
+    "quote": "The overall compliance rate with the World Health Organization Surgical Safety Checklist was 73%",
+    "point": "The review pooled compliance at 73% across 13 observational studies (T1 review, high heterogeneity).",
+    "stance": "supports",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K173",
+    "source_id": "S027",
+    "locator": "¶3 (§Abstract)",
+    "quote": "The overall completeness of checklist implementation was 51%.",
+    "point": "The review pooled completeness at 51%, lower than compliance.",
+    "stance": "supports",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K174",
+    "source_id": "S027",
+    "locator": "¶51 (§Pooled proportion of global WHO SSC completeness)",
+    "quote": "This finding indicates that fewer than half of surgical procedures worldwide fully adhere to the checklist",
+    "point": "The review reads the 51% pooled completeness as fewer than half of procedures fully adhering.",
+    "stance": "supports",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K175",
+    "source_id": "S027",
+    "locator": "¶59 (§Discussion)",
+    "quote": "Although some of the included studies do not directly evaluate the overall completeness of the World Health Organization Surgical Safety Checklist (WHO SSC), the pooled completeness rate is approximately 51%",
+    "point": "The authors note that some included studies do not directly measure completeness, so the 51% is less direct.",
+    "stance": "qualifies",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K176",
+    "source_id": "S027",
+    "locator": "¶30 (§Assessment of publication bias and heterogeneity)",
+    "quote": "The funnel plot showed an asymmetrical distribution of the included studies, suggesting potential publication bias",
+    "point": "The authors report an asymmetric funnel plot and Egger's test suggesting publication bias.",
+    "stance": "qualifies",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K177",
+    "source_id": "S027",
+    "locator": "¶62 (§Recommendation for the concerned bodies)",
+    "quote": "a study on SSC compliance and effectiveness reported an increase in compliance rates from 20.4% in year 1 to 89.9% in year 4 under close monitoring and support",
+    "point": "The review cites a single study in which compliance rose from 20.4% to 89.9% over four years under monitoring (secondary report).",
+    "stance": "supports",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K178",
+    "source_id": "S027",
+    "locator": "¶57 (§Discussion)",
+    "quote": "The overall compliance rates for the individual components of the WHO Surgical Safety Checklist (SSC) reveal variations in adherence: 76% for Sign In, 61% for Time Out, and 62% for Sign Out.",
+    "point": "Pooled compliance was 76% at Sign In, 61% at Time Out and 62% at Sign Out.",
+    "stance": "supports",
+    "text_sha": "db44663910d24743"
+  },
+  {
+    "id": "K179",
+    "source_id": "S079",
+    "locator": "p.1",
+    "quote": "With regard to conceptual understanding, the results indicate an expertise reversal effect: low prior knowledge students learn most from studying worked-out examples, whereas high prior knowledge students profit most from formulating arguments.",
+    "point": "In a statistics experiment (n=130 students) worked examples helped low-prior-knowledge students most, and argument-building helped high-prior-knowledge students most (conceptual understanding only).",
+    "stance": "supports",
+    "text_sha": "e5af38a2b4087afc"
+  },
+  {
+    "id": "K180",
+    "source_id": "S079",
+    "locator": "p.1",
+    "quote": "Thus, novice students should be guided into the subject matter by means of worked-out examples.",
+    "point": "The authors conclude that novices should first be guided with worked-out examples.",
+    "stance": "supports",
+    "text_sha": "e5af38a2b4087afc"
+  },
+  {
+    "id": "K181",
+    "source_id": "S079",
+    "locator": "p.13",
+    "quote": "Confronting students with worked-out examples of arguments (see Box 3 for an example) appears to be a good initiative for teachers introducing the subject matter to be learned",
+    "point": "The authors suggest worked examples are a good starting point when introducing new material.",
+    "stance": "supports",
+    "text_sha": "e5af38a2b4087afc"
+  },
+  {
+    "id": "K182",
+    "source_id": "S079",
+    "locator": "p.13",
+    "quote": "once students have sufficient (prior) knowledge, knowledge elaboration by means of argumentation (see Box 2 for an example) imposes germane load on students",
+    "point": "The authors suggest that once learners know more, they should self-explain and argue rather than follow examples.",
+    "stance": "supports",
+    "text_sha": "e5af38a2b4087afc"
+  },
+  {
+    "id": "K183",
+    "source_id": "S079",
+    "locator": "p.12",
+    "quote": "there is no clear indication for an expertise reversal effect for this type of knowledge",
+    "point": "For propositional knowledge the study found no clear expertise reversal effect.",
+    "stance": "qualifies",
+    "text_sha": "e5af38a2b4087afc"
+  },
+  {
+    "id": "K184",
+    "source_id": "S079",
+    "locator": "p.12",
+    "quote": "might have been larger, if the exam had comprised more items",
+    "point": "The authors say effects may have been larger with a longer exam; the test was short (a limitation).",
+    "stance": "qualifies",
+    "text_sha": "e5af38a2b4087afc"
+  },
+  {
+    "id": "K185",
+    "source_id": "S079",
+    "locator": "p.5",
+    "quote": "A total of 130 first-year bachelor students in psychology and health sciences",
+    "point": "Study characteristics: 130 first-year psychology and health-science students with no prior statistics course (T2, indirect for adult buyers).",
+    "stance": "qualifies",
+    "text_sha": "e5af38a2b4087afc"
+  }
+]
