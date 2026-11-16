@@ -10,12 +10,13 @@ steps:
   - id: strategize
     kind: agent
     agent: product-strategist
-    task: Write the Blueprint for the Selected Topic in selected-topic.json, using only the buyers' evidence in pain-points.json, competitors.json and sources.json.
+    task: Write the Blueprint for the Selected Topic in selected-topic.json, using only the buyers' evidence in pain-points.json, competitors.json and sources.json. If owner-notes.json holds notes from a rejected Blueprint, follow them.
     inputs:
       selected-topic.json: steps.load.output.selected_topic
       pain-points.json: steps.load.output.pain_points
       competitors.json: steps.load.output.competitors
       sources.json: steps.load.output.sources
+      owner-notes.json: run.owner_notes
     checks: [blueprintConsistent]
 
   - id: check

@@ -27,6 +27,7 @@ buyer toward the First Win or Point B.
   `linked_to_topic` marks the Topic's own Pain Points.
 - `competitors.json`: the competitor map for this Topic (searches, products, gap thesis).
 - `sources.json`: every Source the other inputs cite.
+- `owner-notes.json` (optional): the owner's notes from a rejected Blueprint, oldest first.
 
 Missing or empty `selected-topic.json`, `pain-points.json` or `sources.json`: return `blocked`.
 An empty competitor map is allowed; say so in positioning.
@@ -34,8 +35,10 @@ An empty competitor map is allowed; say so in positioning.
 ## Procedure
 
 ### S1. Read the evidence and map the buyer's progress first
-Read the Topic, its linked Pain Points and their quotes, then the other Pain Points of the same
-audience. Think about the buyer's progress before the product. Cite only Sources in
+Read the owner's notes first, if any: they set direction (for example a narrower [who]) and
+override your own choices, but not the evidence rules; when a note asks for something the
+evidence does not show, follow it and record the gap. Then read the Topic, its linked Pain
+Points and their quotes, then the other Pain Points of the same audience. Think about the buyer's progress before the product. Cite only Sources in
 `sources.json`.
 Uses: transformation-map R1; dense-product R1
 Output: the evidence set for the Topic.

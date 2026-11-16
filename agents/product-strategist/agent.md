@@ -18,6 +18,8 @@ inputs:
   - pain-points.json
   - competitors.json
   - sources.json
+optional_inputs:
+  - owner-notes.json
 output_schema: Blueprint
 never:
   - Describe value from the creator's perspective.
