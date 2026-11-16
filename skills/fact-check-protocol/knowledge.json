@@ -1,0 +1,1478 @@
+[
+  {
+    "id": "K001",
+    "source_id": "S149",
+    "locator": "¶1",
+    "quote": "Contohnya, untuk satu eBook 6 bab, kita menjalankan loop penelitian dan penulisan setiap bab. Masing-masing bab harus mempunyai research brief, sumber referensi sendiri, draft, lalu hasil pemeriksaan fakta.",
+    "point": "Owner requires each chapter to run its own loop: a research brief, the chapter's own reference sources, a draft, then a fact-check result.",
+    "stance": "supports",
+    "text_sha": "ad2fde75f3655f7a"
+  },
+  {
+    "id": "K002",
+    "source_id": "S149",
+    "locator": "¶4",
+    "quote": "Karena prompt seperti itu cenderung menghasilkan konten repetitif, terlalu umum, dan sulit diverifikasi.",
+    "point": "Owner says a single one-shot prompt tends to produce repetitive, generic, hard-to-verify content, which is the reason for the per-chapter loop.",
+    "stance": "supports",
+    "text_sha": "ad2fde75f3655f7a"
+  },
+  {
+    "id": "K003",
+    "source_id": "S150",
+    "locator": "¶1",
+    "quote": "aku ingin bikin yg gak butuh expertise aku, semuanya biar AI yg ngatur expertisenya untuk menutup gap itu",
+    "point": "Owner has no subject expertise and wants the AI to supply it, so the checker cannot rely on the creator's judgement and must rely on sources.",
+    "stance": "supports",
+    "text_sha": "452ef30811972668"
+  },
+  {
+    "id": "K004",
+    "source_id": "S150",
+    "locator": "¶1",
+    "quote": "maka harus gunakan sumber terbaik yg banyak bisa jadi study paper, research paper, youtube, dll",
+    "point": "Owner requires the best and varied sources, such as study papers, research papers and YouTube.",
+    "stance": "supports",
+    "text_sha": "452ef30811972668"
+  },
+  {
+    "id": "K005",
+    "source_id": "S150",
+    "locator": "¶1",
+    "quote": "semua isi ebooknya didukung berdasarkan riset dan studi yang jelas dan terpercaya (bukan cherry-picking)",
+    "point": "Owner requires every claim in the eBook to rest on clear, trustworthy research and rejects cherry-picking.",
+    "stance": "supports",
+    "text_sha": "452ef30811972668"
+  },
+  {
+    "id": "K006",
+    "source_id": "S146",
+    "locator": "¶3 (§1. Ask the person making the claim for evidence.)",
+    "quote": "When PolitiFact fact-checks a politician or advocate making a claim, we start by directly asking them for their evidence.",
+    "point": "PolitiFact starts by asking the claimant for the evidence behind the claim.",
+    "stance": "supports",
+    "text_sha": "0266183669beed11"
+  },
+  {
+    "id": "K007",
+    "source_id": "S146",
+    "locator": "¶1",
+    "quote": "We find that using a checklist - a simple yet consistent list of search strategies - reduces errors and increases the comprehensiveness of our fact-checks.",
+    "point": "PolitiFact reports that a consistent checklist reduces errors and improves comprehensiveness (its own finding, not measured here).",
+    "stance": "supports",
+    "text_sha": "0266183669beed11"
+  },
+  {
+    "id": "K008",
+    "source_id": "S144",
+    "locator": "¶9 (§How we check)",
+    "quote": "We don't only fact check the evidence used in a claim, but also the underlying assumption.",
+    "point": "Full Fact tests the underlying assumption as well as the cited evidence, because a correct fact can still mislead.",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K009",
+    "source_id": "S144",
+    "locator": "¶3 (§How we choose what to check)",
+    "quote": "We prioritise claims that have the most potential to cause harm to people's lives.",
+    "point": "Full Fact prioritises claims that have the greatest potential for harm.",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K010",
+    "source_id": "S144",
+    "locator": "¶21 (§What kind of sources we use)",
+    "quote": "We provide links to primary sources for all factual assertions wherever possible and aim to provide at least two sources to verify the central claim of a check unless there is only one relevant source.",
+    "point": "Full Fact links primary sources and aims for two sources for the central claim, unless only one source is relevant.",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K011",
+    "source_id": "S144",
+    "locator": "¶21 (§What kind of sources we use)",
+    "quote": "We prefer to link to data tables, legal documents, or other primary sources rather than press releases or executive summaries of statistical releases.",
+    "point": "Full Fact prefers primary documents to press releases and summaries.",
+    "stance": "supports",
+    "text_sha": "f579a65f7bc78a90"
+  },
+  {
+    "id": "K012",
+    "source_id": "S145",
+    "locator": "¶36 (§How we choose claims to fact-check)",
+    "quote": "Because we can't feasibly check all claims, we select the most newsworthy and significant ones.",
+    "point": "PolitiFact says it cannot check every claim, so it selects by newsworthiness and significance.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K013",
+    "source_id": "S145",
+    "locator": "¶38 (§How we choose claims to fact-check)",
+    "quote": "We don't check opinions, and we recognize that in the world of speechmaking and political rhetoric, there is license for hyperbole.",
+    "point": "Opinions are excluded from checking, and hyperbole in political speech is allowed.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K014",
+    "source_id": "S145",
+    "locator": "¶47 (§Our on-the-record sourcing)",
+    "quote": "We emphasize primary sources and original documentation.",
+    "point": "PolitiFact emphasises primary sources and original documents over second-hand accounts.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K015",
+    "source_id": "S145",
+    "locator": "¶44 (§Our on-the-record sourcing)",
+    "quote": "PolitiFact uses on-the-record interviews and publishes a list of sources with every fact-check.",
+    "point": "A list of sources is published with every fact-check so readers can judge for themselves.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K016",
+    "source_id": "S145",
+    "locator": "¶50 (§How we determine Truth-O-Meter ratings)",
+    "quote": "The statement is accurate and there's nothing significant missing.",
+    "point": "The TRUE rating is for a statement that is accurate with nothing significant missing.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K017",
+    "source_id": "S145",
+    "locator": "¶51 (§How we determine Truth-O-Meter ratings)",
+    "quote": "The statement is accurate but needs clarification or additional information.",
+    "point": "MOSTLY TRUE is for an accurate statement that needs clarification, which points to a rewrite or softening rather than removal.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K018",
+    "source_id": "S145",
+    "locator": "¶52 (§How we determine Truth-O-Meter ratings)",
+    "quote": "The statement is partially accurate but leaves out important details or takes things out of context.",
+    "point": "HALF TRUE is for a partly accurate statement that omits details or context.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K019",
+    "source_id": "S145",
+    "locator": "¶53 (§How we determine Truth-O-Meter ratings)",
+    "quote": "The statement contains an element of truth but ignores critical facts that would give a different impression.",
+    "point": "MOSTLY FALSE is for a statement with some truth that ignores critical facts.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K020",
+    "source_id": "S145",
+    "locator": "¶57 (§How we determine Truth-O-Meter ratings)",
+    "quote": "The reporter who researches and writes the fact-check suggests a rating when they turn in the report to an assigning editor.",
+    "point": "The reporter proposes the rating, and editors decide it.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K021",
+    "source_id": "S145",
+    "locator": "¶63 (§How we determine Truth-O-Meter ratings)",
+    "quote": "The three editors then vote on the rating (two votes carry the decision)",
+    "point": "Three editors vote on the rating, and two votes decide it.",
+    "stance": "supports",
+    "text_sha": "c26d637bb1510bc2"
+  },
+  {
+    "id": "K022",
+    "source_id": "S147",
+    "locator": "¶14 (§Research)",
+    "quote": "We systematically go through transcripts and videos looking for statements based on facts.",
+    "point": "FactCheck.org scans transcripts and videos for fact-based statements to check.",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K023",
+    "source_id": "S147",
+    "locator": "¶25 (§Editing)",
+    "quote": "A fact-checker goes through the story line by line, word by word, to make sure that every fact is correct and every statement we make and conclusion we draw is accurate and based on the evidence.",
+    "point": "A fact-checker checks line by line, including the conclusions drawn, against the evidence.",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K024",
+    "source_id": "S147",
+    "locator": "¶26 (§Editing)",
+    "quote": "By the time we publish, the story will have been reviewed in most cases by four people who were not involved in the writing and the reporting of that story",
+    "point": "Stories are reviewed by four people not involved in writing or reporting before publication.",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K025",
+    "source_id": "S147",
+    "locator": "¶25 (§Editing)",
+    "quote": "All of our stories contain hyperlinks to source material, so that readers can check our facts.",
+    "point": "Hyperlinks to source material let readers check the facts.",
+    "stance": "supports",
+    "text_sha": "65039b1fc8905cc6"
+  },
+  {
+    "id": "K026",
+    "source_id": "S136",
+    "locator": "¶2 (§Our Workflow at a glance:)",
+    "quote": "Investigate selected item, with a focus on assessing (claimed) fact-based assertions and scientific reasoning",
+    "point": "Science Feedback investigates claims with a focus on fact-based assertions and the scientific reasoning.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K027",
+    "source_id": "S136",
+    "locator": "¶10 (§Suggest an item to review)",
+    "quote": "Editors evaluate claims based on trustworthy sources and provide citations for supporting evidence that they use in a review, including sufficient context and avoiding cherry-picking.",
+    "point": "Editors cite supporting evidence with enough context and avoid cherry-picking.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K028",
+    "source_id": "S136",
+    "locator": "¶82 (§Verdicts)",
+    "quote": "The final ruling regarding the verdict attributed to the claim is made by a Science Feedback editor based on suggestions by the scientists contributing to the review.",
+    "point": "An editor makes the final verdict after scientists give their suggestions.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K029",
+    "source_id": "S136",
+    "locator": "¶35 (§Suggested guidelines for the overall scientific credibility rating)",
+    "quote": "No significant errors, but not enough insight either to inform the reader.",
+    "point": "A Neutral rating applies when there are no significant errors but too little insight to inform the reader.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K030",
+    "source_id": "S136",
+    "locator": "¶74 (§Verdicts)",
+    "quote": "if it needs some clarification or additional information to be fully accurate",
+    "point": "A statement of fact that needs clarification to be fully accurate is rated Mostly Accurate, which points to a rewrite rather than removal.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K031",
+    "source_id": "S136",
+    "locator": "¶85 (§Details)",
+    "quote": "Factually inaccurate: A statement of fact in direct contradiction with available observations/data.",
+    "point": "A statement of fact that contradicts available data is rated factually inaccurate.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K032",
+    "source_id": "S136",
+    "locator": "¶48 (§Credibility criteria, definition of the keywords)",
+    "quote": "Cherry-picking: highlights only a subset of all the available relevant evidence that seem to confirm a particular conclusion, ignoring a significant portion of evidence that would contradict it.",
+    "point": "Definition of cherry-picking used by Science Feedback.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K033",
+    "source_id": "S136",
+    "locator": "¶78 (§Verdicts)",
+    "quote": "or if the available evidence does not support the statement",
+    "point": "A claim made without adequate backing, or that the available evidence does not support, is rated Low credibility.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K034",
+    "source_id": "S136",
+    "locator": "¶101 (§Details)",
+    "quote": "Inadequate support: Reference used to support the claim is non-existent, of low scientific credibility or insufficient",
+    "point": "A cited reference that does not exist, is not credible, or is insufficient is flagged as inadequate support.",
+    "stance": "supports",
+    "text_sha": "fddd4b84351a9eb2"
+  },
+  {
+    "id": "K035",
+    "source_id": "S133",
+    "locator": "¶33 (§Principle #4A commitment to Standards and Transparency of Methodology)",
+    "quote": "The applicant sets out in its fact checks relevant evidence that appears to support the claim as well as relevant evidence that appears to undermine it.",
+    "point": "The IFCN code requires fact-checks to set out evidence that supports and evidence that undermines the claim.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K036",
+    "source_id": "S133",
+    "locator": "¶18 (§Principle #2A commitment to Standards and Transparency of Sources)",
+    "quote": "The applicant checks all key elements of claims against more than one named source of evidence save where the one source is the only source relevant on the topic.",
+    "point": "The IFCN code requires key elements of a claim to be checked against more than one named source, unless only one source is relevant.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K037",
+    "source_id": "S133",
+    "locator": "¶16 (§Principle #2A commitment to Standards and Transparency of Sources)",
+    "quote": "The applicant identifies the source of all significant evidence used in their fact checks, providing relevant links where the source is available online",
+    "point": "The IFCN code requires every significant source to be named, with links where available.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K038",
+    "source_id": "S133",
+    "locator": "¶17 (§Principle #2A commitment to Standards and Transparency of Sources)",
+    "quote": "The applicant uses the best available primary, not secondary, sources of evidence wherever suitable primary sources are available.",
+    "point": "The IFCN code requires the best available primary sources, with secondary use explained.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K039",
+    "source_id": "S133",
+    "locator": "¶35 (§Principle #4A commitment to Standards and Transparency of Methodology)",
+    "quote": "if the person who makes the claim fails to reply in a timely way this should not impede the fact check",
+    "point": "A claimant who does not reply should not stop the fact-check.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K040",
+    "source_id": "S133",
+    "locator": "¶32 (§Principle #4A commitment to Standards and Transparency of Methodology)",
+    "quote": "The applicant selects claims to check based primarily on the reach and importance of the claims",
+    "point": "Claims are selected for checking mainly by reach and importance.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K041",
+    "source_id": "S133",
+    "locator": "¶39 (§Principle #5A commitment to an Open & Honest Corrections Policy)",
+    "quote": "Signatories publish their corrections policy and follow it scrupulously.",
+    "point": "Signatories must publish a corrections policy and follow it.",
+    "stance": "supports",
+    "text_sha": "13d8758c7951b210"
+  },
+  {
+    "id": "K042",
+    "source_id": "S083",
+    "locator": "¶3 (§Results)",
+    "quote": "16.9% (95% CI: 14.1%-20.0%) of quotations were incorrect, with approximately half classified as major errors (8.0% [95% CI: 6.4%-10.0%]).",
+    "point": "In one meta-analysis, 16.9% of quotations were incorrect, and 8.0% were major errors.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K043",
+    "source_id": "S083",
+    "locator": "¶12 (§Methods)",
+    "quote": "major errors usually mean that a quotation seriously misrepresents the source",
+    "point": "Major error: the quotation seriously misrepresents the source.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K044",
+    "source_id": "S083",
+    "locator": "¶12 (§Methods)",
+    "quote": "Minor errors are usually defined as inconsistencies and factual errors not severe enough to contradict the claim by the authors",
+    "point": "Minor error: an inconsistency or factual slip that does not contradict the claim.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K045",
+    "source_id": "S083",
+    "locator": "¶12 (§Methods)",
+    "quote": "Secondary quotations are quotations of a source that contained a quotation to the source of interest",
+    "point": "A secondary quotation is one taken from a source that itself quotes the original.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K046",
+    "source_id": "S083",
+    "locator": "¶12 (§Methods)",
+    "quote": "readers do not find the claim in its original form in the referenced source",
+    "point": "Authors give as one reason against secondary quotation that readers cannot find the claim in the original source.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K047",
+    "source_id": "S083",
+    "locator": "¶66 (§Discussion)",
+    "quote": "approximately every sixth quotation is incorrect to some degree, and every twelfth to thirteenth quotation is entirely unsupported by the cited source",
+    "point": "The authors translate the rates into about one in six incorrect and about one in twelve to thirteen entirely unsupported.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K048",
+    "source_id": "S083",
+    "locator": "¶67 (§Validity of results and study limitations)",
+    "quote": "However, in our experience, double-checking quotations is often straightforward.",
+    "point": "The authors say double-checking a quotation is usually straightforward.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K049",
+    "source_id": "S083",
+    "locator": "¶81 (§Table 2.)",
+    "quote": "Do not quote from abstracts of original articles",
+    "point": "The authors advise against quoting from abstracts of original articles.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K050",
+    "source_id": "S083",
+    "locator": "¶98 (§Table 2.)",
+    "quote": "Researchers should check all quotations to a reference in a paper",
+    "point": "The authors call for all quotations to a reference to be checked.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K051",
+    "source_id": "S083",
+    "locator": "¶98 (§Table 2.)",
+    "quote": "Finally, two raters should independently look into quotations.",
+    "point": "The authors call for two independent raters to check quotations.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K052",
+    "source_id": "S083",
+    "locator": "¶76 (§Interpretation)",
+    "quote": "quotation errors, especially secondary quotations and minor errors, can happen easily, particularly if authors feel under time pressure",
+    "point": "Quotation errors often arise from time pressure, not only from poor scholarship.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K053",
+    "source_id": "S083",
+    "locator": "¶74 (§Validity of results and study limitations)",
+    "quote": "Of note, a quotation can be correct but if the referenced work itself is not valid, the quoted fact is compromised.",
+    "point": "A correct quotation can still be compromised if the referenced work is invalid.",
+    "stance": "supports",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K054",
+    "source_id": "S083",
+    "locator": "¶77 (§Interpretation)",
+    "quote": "Relying uncritically on AI in literature search and writing may increase quotation errors but, at the same time, AI may help in detecting errors.",
+    "point": "Uncritical AI use may add quotation errors, though AI may also help detect them.",
+    "stance": "qualifies",
+    "text_sha": "d0c71c5cbed7cc9a"
+  },
+  {
+    "id": "K055",
+    "source_id": "S021",
+    "locator": "¶35 (§Spin in abstracts)",
+    "quote": "Among the included systematic reviews, 31.9% (59/185) contained at least one form of spin in the abstract.",
+    "point": "One study found spin in about a third of systematic-review abstracts in one field (antiplatelet therapy).",
+    "stance": "supports",
+    "text_sha": "cbce6567608ae25d"
+  },
+  {
+    "id": "K056",
+    "source_id": "S021",
+    "locator": "¶18 (§Introduction)",
+    "quote": "A 2013 study, for example, found that nearly 75% of physicians read the abstract alone, rather than the full text of the article.",
+    "point": "A cited 2013 study reports that most physicians read only the abstract.",
+    "stance": "supports",
+    "text_sha": "cbce6567608ae25d"
+  },
+  {
+    "id": "K057",
+    "source_id": "S021",
+    "locator": "¶18 (§Introduction)",
+    "quote": "Importantly, abstracts have been found to not always accurately represent the findings reported in articles.",
+    "point": "Abstracts do not always accurately reflect the article's findings.",
+    "stance": "supports",
+    "text_sha": "cbce6567608ae25d"
+  },
+  {
+    "id": "K058",
+    "source_id": "S021",
+    "locator": "¶44 (§Discussion)",
+    "quote": "if efficacy outcomes are specified within the full text and are not reported in the abstract, spin is committed.",
+    "point": "The authors count leaving out full-text efficacy outcomes from the abstract as spin.",
+    "stance": "supports",
+    "text_sha": "cbce6567608ae25d"
+  },
+  {
+    "id": "K059",
+    "source_id": "S021",
+    "locator": "¶45 (§Discussion)",
+    "quote": "The most severe type of spin (conclusion contains recommendations for clinical practice not supported by the findings) was identified in our sample.",
+    "point": "Recommendations for practice in conclusions that the results do not support were the most severe spin type in this sample.",
+    "stance": "supports",
+    "text_sha": "cbce6567608ae25d"
+  },
+  {
+    "id": "K060",
+    "source_id": "S021",
+    "locator": "¶17 (§Introduction)",
+    "quote": "As the gold standard in evidence-based medicine, regulating bodies often use systematic reviews to develop clinical practice guidelines",
+    "point": "Systematic reviews are called the gold standard in evidence-based medicine.",
+    "stance": "supports",
+    "text_sha": "cbce6567608ae25d"
+  },
+  {
+    "id": "K061",
+    "source_id": "S040",
+    "locator": "¶23 (§Inappropriate interpretation given study design)",
+    "quote": "The use of causal language was identified as a specific and the most prevalent spin practice in nonrandomised or observational studies, as study designs do not permit this type of inference",
+    "point": "Causal language is the most common spin practice in observational or nonrandomised studies, where designs do not allow causal inference.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K062",
+    "source_id": "S040",
+    "locator": "¶12 (§Defining spin)",
+    "quote": "Spin was defined as the inappropriate use of causal language exclusively in the context of observational or nonrandomised studies.",
+    "point": "Spin is defined here as inappropriate causal language in observational or nonrandomised studies.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K063",
+    "source_id": "S040",
+    "locator": "¶35 (§Discussion)",
+    "quote": "In observational studies, study designs do not allow investigators to establish a causal relationship.",
+    "point": "Observational designs cannot establish cause and effect.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K064",
+    "source_id": "S040",
+    "locator": "¶25 (§Selective reporting)",
+    "quote": "Researchers can spin their results through selectively and strategically reporting outcomes in various places in the report.",
+    "point": "Selective reporting of outcomes across sections can produce spin.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K065",
+    "source_id": "S040",
+    "locator": "¶40 (§Discussion)",
+    "quote": "peer reviewers and journal editors check that abstract and manuscript conclusions are consistent with the study results",
+    "point": "Peer reviewers and editors are expected to check that conclusions match the results, including causal language and overgeneralisation.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K066",
+    "source_id": "S040",
+    "locator": "¶32 (§Effects of spin on readers’ interpretation)",
+    "quote": "When abstracts contained spin, readers judged the experimental treatment as more beneficial",
+    "point": "In one RCT, abstracts with spin made readers rate the treatment as more beneficial.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K067",
+    "source_id": "S040",
+    "locator": "¶27 (§More robust or favourable data presentation)",
+    "quote": "whereas the abstract concluded, 'Detection of antigen in BAL fluid complements antigen detection in serum and urine as an objective test for histoplasmosis",
+    "point": "Example of an abstract conclusion stated more strongly than the full-text conclusion.",
+    "stance": "supports",
+    "text_sha": "c5dc4d4bf8926385"
+  },
+  {
+    "id": "K068",
+    "source_id": "S052",
+    "locator": "¶8 (§Putting medical risk into perspective)",
+    "quote": "The paper only provided relative risks for serious harm, including a 0.5% increased risk at one drink per day, and gave no estimates of the absolute risks from light drinking.",
+    "point": "A paper reported only relative risks, with no absolute baseline for light drinking.",
+    "stance": "supports",
+    "text_sha": "afaf4d1349d55730"
+  },
+  {
+    "id": "K069",
+    "source_id": "S052",
+    "locator": "¶16 (§Preventing misinterpretation)",
+    "quote": "yet the absolute risks had changed from only 1 in 7000 to 2 in 7000",
+    "point": "A doubling of risk corresponded to a change from 1 in 7000 to 2 in 7000.",
+    "stance": "supports",
+    "text_sha": "afaf4d1349d55730"
+  },
+  {
+    "id": "K070",
+    "source_id": "S052",
+    "locator": "¶10 (§Putting medical risk into perspective)",
+    "quote": "Thus, a risk that was neither statistically nor practically significant became a major headline story",
+    "point": "A risk that was neither statistically nor practically significant became a major headline.",
+    "stance": "supports",
+    "text_sha": "afaf4d1349d55730"
+  },
+  {
+    "id": "K071",
+    "source_id": "S052",
+    "locator": "¶18 (§Conclusions)",
+    "quote": "putting their magnitude into perspective, without exaggerating their importance, and communicating their uncertainty",
+    "point": "Risks should be placed in perspective, not exaggerated, and their uncertainty communicated.",
+    "stance": "supports",
+    "text_sha": "afaf4d1349d55730"
+  },
+  {
+    "id": "K072",
+    "source_id": "S082",
+    "locator": "p.1",
+    "quote": "Of the 398 quotations assessed, 310(77.9%) were fully supported, while 88(22.1%) had errors.",
+    "point": "One study found 22.1% of 398 quotations in two journals had errors.",
+    "stance": "supports",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K073",
+    "source_id": "S082",
+    "locator": "p.3",
+    "quote": "ChatPDF also seemed to struggle when numbers were derived from data in the PDF, but were not directly copypasted.",
+    "point": "The AI tool struggled with numbers that had to be derived from the PDF, so a checker must verify numbers directly.",
+    "stance": "supports",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K074",
+    "source_id": "S082",
+    "locator": "p.3",
+    "quote": "Moreover, ChatPDF also struggled to read the data from tables and graphs.",
+    "point": "The AI tool struggled to read data in tables and graphs, so a checker must read those directly.",
+    "stance": "supports",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K075",
+    "source_id": "S082",
+    "locator": "p.3",
+    "quote": "The current study observed cases in which the responses contradicted themselves or quoted non-existent phrases.",
+    "point": "AI answers contradicted themselves or quoted phrases that do not exist, so they must be verified.",
+    "stance": "supports",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K076",
+    "source_id": "S082",
+    "locator": "p.2",
+    "quote": "quotations with string citations were considered fully supported if each cited reference supported at least a part of the quotation",
+    "point": "A rule for string citations: each cited reference must support at least part of the quotation.",
+    "stance": "qualifies",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K077",
+    "source_id": "S082",
+    "locator": "p.2",
+    "quote": "If these were insufficient, the reviewer read the entire PDF.",
+    "point": "When highlights and answers were not enough, the reviewer read the whole PDF.",
+    "stance": "supports",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K078",
+    "source_id": "S082",
+    "locator": "p.3",
+    "quote": "First, it only checked accuracy of the referenced article, not the article cited by that article.",
+    "point": "The study checked only the directly cited article, not second-hand citations.",
+    "stance": "qualifies",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K079",
+    "source_id": "S082",
+    "locator": "p.3",
+    "quote": "It also struggled with vague quotations, like \"our results were similar to the literature\", without mentioning any specific results.",
+    "point": "Vague quotations that name no specific result were hard for the AI tool to check.",
+    "stance": "supports",
+    "text_sha": "87495d90c6470578"
+  },
+  {
+    "id": "K080",
+    "source_id": "S085",
+    "locator": "¶22 (§Results)",
+    "quote": "Overall, 7.13% of references were hallucinated or fabricated (n = 195).",
+    "point": "One study found 7.13% of 2,736 ChatGPT-5 references were fabricated.",
+    "stance": "supports",
+    "text_sha": "fce9d25a115696c3"
+  },
+  {
+    "id": "K081",
+    "source_id": "S085",
+    "locator": "¶32 (§Discussion)",
+    "quote": "A citation may contain entirely correct bibliographic metadata while referring to a study that is irrelevant to the query or does not support the associated clinical claim.",
+    "point": "Correct metadata does not show that a cited study supports the claim.",
+    "stance": "supports",
+    "text_sha": "fce9d25a115696c3"
+  },
+  {
+    "id": "K082",
+    "source_id": "S085",
+    "locator": "¶18 (§Materials and methods)",
+    "quote": "Each generated reference was compared with its corresponding PubMed record, and any discrepancy in an evaluated citation element was recorded as incorrect.",
+    "point": "Method: each reference was compared element by element with its PubMed record.",
+    "stance": "supports",
+    "text_sha": "fce9d25a115696c3"
+  },
+  {
+    "id": "K083",
+    "source_id": "S085",
+    "locator": "¶38 (§Conclusions)",
+    "quote": "References generated by ChatGPT should be independently verified against authoritative bibliographic sources before academic or clinical use.",
+    "point": "The authors advise independent verification of AI-generated references before use.",
+    "stance": "supports",
+    "text_sha": "fce9d25a115696c3"
+  },
+  {
+    "id": "K084",
+    "source_id": "S096",
+    "locator": "¶74 (§Conclusion)",
+    "quote": "none of the interventions demonstrated a significant overall improvement in students' ability to discern scientifically valid information from invalid information",
+    "point": "In this classroom RCT, none of three video lessons, including a lateral-reading one, significantly improved overall accuracy. This contradicts the idea that such lessons reliably improve accuracy.",
+    "stance": "contradicts",
+    "text_sha": "9e926ae6ae50c5bd"
+  },
+  {
+    "id": "K085",
+    "source_id": "S096",
+    "locator": "¶76 (§Conclusion)",
+    "quote": "The COR intervention indirectly improved accuracy through increased adoption of lateral reading and click restraint strategies, albeit in a small subset of students.",
+    "point": "The lateral-reading lesson improved accuracy indirectly, and only in a small subset of students.",
+    "stance": "qualifies",
+    "text_sha": "9e926ae6ae50c5bd"
+  },
+  {
+    "id": "K086",
+    "source_id": "S096",
+    "locator": "¶53 (§Adoption of COR strategies)",
+    "quote": "Adopting the two techniques indeed increases accuracy (lateral reading: β = 0.215, t(1217) = 3.502, p < .001; click restraint: β = 0.177, t(1217) = 2.396, p = .017)",
+    "point": "Students who self-reported using the techniques had higher accuracy. This is an association from self-report, though the authors write 'increases'.",
+    "stance": "qualifies",
+    "text_sha": "9e926ae6ae50c5bd"
+  },
+  {
+    "id": "K087",
+    "source_id": "S096",
+    "locator": "¶73 (§Limitations and future work)",
+    "quote": "Lastly, our study was conducted in a limited geographical area, the Northern Italian provinces of Milan and Turin, and broader-reaching experiments would be welcome.",
+    "point": "Results come from one limited region, so they may not generalise.",
+    "stance": "qualifies",
+    "text_sha": "9e926ae6ae50c5bd"
+  },
+  {
+    "id": "K088",
+    "source_id": "S098",
+    "locator": "¶8 (§Introduction)",
+    "quote": "The first strategy is lateral reading, namely leaving a website and opening new tabs along a horizontal axis to use the resources of the Internet to learn more about a site and its claims.",
+    "point": "Lateral reading means leaving a site to open other tabs and learn about it, as fact-checkers do.",
+    "stance": "supports",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K089",
+    "source_id": "S098",
+    "locator": "¶8 (§Introduction)",
+    "quote": "Appearance of websites can sometimes mislead about their reliability, hence reading laterally helps to identify potential issues such as undisclosed interests or false credentials.",
+    "point": "Lateral reading helps reveal undisclosed interests or false credentials that a site's appearance may hide.",
+    "stance": "supports",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K090",
+    "source_id": "S098",
+    "locator": "¶2 (§Abstract)",
+    "quote": "Monetary incentives were overall effective in increasing accuracy, whereas the pop-up worked when the source of information was unknown.",
+    "point": "In two online experiments, incentives raised accuracy, and the lateral-reading pop-up helped when the source was unknown.",
+    "stance": "supports",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K091",
+    "source_id": "S098",
+    "locator": "¶81 (§General discussion)",
+    "quote": "our study finds correlational and causal evidence supporting the importance of lateral reading and click restraint as predictors of accurate information",
+    "point": "The authors claim correlational and causal evidence for lateral reading as a predictor of accuracy. The causal part rests on a self-reported link.",
+    "stance": "qualifies",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K092",
+    "source_id": "S098",
+    "locator": "¶81 (§General discussion)",
+    "quote": "We note however that the connection between our intervention (the pop-up) and technique use is only indirect, as participants were free to ignore recommendations.",
+    "point": "The effect of the pop-up on technique use is only indirect.",
+    "stance": "qualifies",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K093",
+    "source_id": "S098",
+    "locator": "¶83 (§General discussion)",
+    "quote": "Possibly the most critical issue is the limited number of stimuli that were used across experiments (15), which did not allow us to properly control for many features that could impact the evaluation of the posts.",
+    "point": "Only 15 stimuli were used, so features of the posts could not be controlled.",
+    "stance": "qualifies",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K094",
+    "source_id": "S098",
+    "locator": "¶17 (§Participants)",
+    "quote": "We recruited 2700 U.K. residents through the online platform prolific.co on 11 March 2021",
+    "point": "Participants were UK residents recruited from an online panel, which limits generalisation.",
+    "stance": "qualifies",
+    "text_sha": "15f4034781fc8f7c"
+  },
+  {
+    "id": "K095",
+    "source_id": "S065",
+    "locator": "¶3 (§Abstract)",
+    "quote": "In 44 primary health care journals, 13 articles were retracted over the study period",
+    "point": "Only 13 retractions across 44 journals were studied, so the sample is small.",
+    "stance": "qualifies",
+    "text_sha": "827a4be5ff973e8a"
+  },
+  {
+    "id": "K096",
+    "source_id": "S065",
+    "locator": "¶3 (§Abstract)",
+    "quote": "After retraction, the articles continued to exert considerable influence, averaging 25 citations per article with a 78.1% postretraction citation prevalence.",
+    "point": "Retracted papers kept being cited after retraction, in one small study.",
+    "stance": "supports",
+    "text_sha": "827a4be5ff973e8a"
+  },
+  {
+    "id": "K097",
+    "source_id": "S065",
+    "locator": "¶29 (§4. DISCUSSION)",
+    "quote": "First, we only enrolled journals with some exclusion in PubMed, so we might have omitted some retractions.",
+    "point": "The authors note their search may have missed some retractions.",
+    "stance": "qualifies",
+    "text_sha": "827a4be5ff973e8a"
+  },
+  {
+    "id": "K098",
+    "source_id": "S059",
+    "locator": "¶47 (§Background)",
+    "quote": "References should be checked using an electronic bibliographic source, or an original print source",
+    "point": "Guidance: check references against an electronic or original source.",
+    "stance": "supports",
+    "text_sha": "83a080d8892de69a"
+  },
+  {
+    "id": "K099",
+    "source_id": "S059",
+    "locator": "¶48 (§Background)",
+    "quote": "Authors should be sure not to cite retracted papers without acknowledging the retraction",
+    "point": "Authors should not cite retracted papers without noting the retraction.",
+    "stance": "supports",
+    "text_sha": "83a080d8892de69a"
+  },
+  {
+    "id": "K100",
+    "source_id": "S059",
+    "locator": "¶49 (§Background)",
+    "quote": "PubMed is an authoritative source for retraction information",
+    "point": "The RISRS report names PubMed as an authoritative source for retraction information.",
+    "stance": "supports",
+    "text_sha": "83a080d8892de69a"
+  },
+  {
+    "id": "K101",
+    "source_id": "S059",
+    "locator": "¶55 (§Background)",
+    "quote": "A study of citations to retracted papers in PubMed found that only 5.4% of post-retraction citations acknowledged that the paper they were citing was retracted",
+    "point": "One study found 5.4% of post-retraction citations acknowledged the retraction.",
+    "stance": "supports",
+    "text_sha": "83a080d8892de69a"
+  },
+  {
+    "id": "K102",
+    "source_id": "S059",
+    "locator": "¶54 (§Background)",
+    "quote": "Many retracted papers are not marked as retracted on publisher and aggregator sites",
+    "point": "Many retracted papers are not marked as retracted on publisher or aggregator sites.",
+    "stance": "supports",
+    "text_sha": "83a080d8892de69a"
+  },
+  {
+    "id": "K103",
+    "source_id": "S059",
+    "locator": "¶56 (§Background)",
+    "quote": "While some databases have indexing terms for retracted publications, in practice, indexed data is incomplete.",
+    "point": "Database indexing of retractions is incomplete, so a database check alone may miss a retraction.",
+    "stance": "qualifies",
+    "text_sha": "83a080d8892de69a"
+  },
+  {
+    "id": "K104",
+    "source_id": "S056",
+    "locator": "p.4",
+    "quote": "it can also mislead if findings are reported too early, without validation from the research community",
+    "point": "Reporting findings early, before validation, can mislead.",
+    "stance": "supports",
+    "text_sha": "0f81e24439c258ea"
+  },
+  {
+    "id": "K105",
+    "source_id": "S056",
+    "locator": "p.5",
+    "quote": "a widely circulated COVID-19 preprint linking the SARS-CoV-2 spike protein to HIV-1 glycoproteins was later withdrawn by the authors because of criticism from other scientists about methodological flaws and faulty interpretation of results",
+    "point": "A widely circulated preprint was withdrawn after criticism of its methods and interpretation.",
+    "stance": "supports",
+    "text_sha": "0f81e24439c258ea"
+  },
+  {
+    "id": "K106",
+    "source_id": "S056",
+    "locator": "p.16",
+    "quote": "Nearly 20% of stories hyperlinked to a preprint without any indication of what the hyperlink pointed to (n = 88).",
+    "point": "Many stories linked to a preprint without saying what the link was, so the reader cannot tell the status of the claim.",
+    "stance": "supports",
+    "text_sha": "0f81e24439c258ea"
+  },
+  {
+    "id": "K107",
+    "source_id": "S056",
+    "locator": "p.27",
+    "quote": "Evaluating the certainty of scientific findings can be challenging for readers without a science background",
+    "point": "Non-specialist readers find it hard to judge how certain a finding is.",
+    "stance": "supports",
+    "text_sha": "0f81e24439c258ea"
+  },
+  {
+    "id": "K108",
+    "source_id": "S117",
+    "locator": "00:32",
+    "quote": "it's impossible to interpret this doubling and know its importance without knowing or double what",
+    "point": "A doubling of risk cannot be interpreted without its baseline.",
+    "stance": "supports",
+    "text_sha": "fad96e64764f26cc"
+  },
+  {
+    "id": "K109",
+    "source_id": "S117",
+    "locator": "00:32",
+    "quote": "this was estimated to be about one in seven thousand so the doubling takes that up to two in seven thousand",
+    "point": "Doubling a baseline of about 1 in 7,000 gives 2 in 7,000.",
+    "stance": "supports",
+    "text_sha": "fad96e64764f26cc"
+  },
+  {
+    "id": "K110",
+    "source_id": "S117",
+    "locator": "02:06",
+    "quote": "without knowing 18 of what and for that we need to know the baseline absolute risk of getting bowel cancer",
+    "point": "An 18% relative increase needs the baseline risk to be read correctly.",
+    "stance": "supports",
+    "text_sha": "fad96e64764f26cc"
+  },
+  {
+    "id": "K111",
+    "source_id": "S117",
+    "locator": "03:08",
+    "quote": "that's the six percent rising to seven percent",
+    "point": "Expected frequencies: about 6 in 100 rising to 7 in 100.",
+    "stance": "supports",
+    "text_sha": "fad96e64764f26cc"
+  },
+  {
+    "id": "K112",
+    "source_id": "S118",
+    "locator": "00:31",
+    "quote": "now that's two out of a thousand. That's still only a 0.2% chance.",
+    "point": "Doubling a 1-in-1,000 risk gives 0.2%, which is small in absolute terms.",
+    "stance": "supports",
+    "text_sha": "2ba7cc7669946037"
+  },
+  {
+    "id": "K113",
+    "source_id": "S118",
+    "locator": "00:31",
+    "quote": "Relative risk still matters, especially if lots of people are exposed to the same risk or if the baseline risk is already high.",
+    "point": "Relative risk still matters when many people are exposed or the baseline is high.",
+    "stance": "qualifies",
+    "text_sha": "2ba7cc7669946037"
+  },
+  {
+    "id": "K114",
+    "source_id": "S118",
+    "locator": "01:02",
+    "quote": "before you freak out, pause and ask, 50% of what?",
+    "point": "Practitioner advice: ask what the percentage is a percentage of.",
+    "stance": "supports",
+    "text_sha": "2ba7cc7669946037"
+  },
+  {
+    "id": "K115",
+    "source_id": "S121",
+    "locator": "01:43",
+    "quote": "fadogia was shown to increase testosterone in a study from Nigeria where they gave it to rats for 5 days",
+    "point": "The supplement claim rests on a rat study, not human data.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K116",
+    "source_id": "S121",
+    "locator": "01:43",
+    "quote": "the problem with anecdotes is always the same. There's no control group.",
+    "point": "Anecdotes lack a control group, so they cannot show what caused an effect.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K117",
+    "source_id": "S121",
+    "locator": "06:40",
+    "quote": "this level of dopamine was measured in the plasma, in their blood, and dopamine doesn't cross the blood brain barrier",
+    "point": "Plasma dopamine measurements cannot be read as brain dopamine levels.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K118",
+    "source_id": "S121",
+    "locator": "09:21",
+    "quote": "These are obviously false and misleading statements. Plasma dopamine, so blood dopamine, cannot be used to infer central dopamine levels.",
+    "point": "A quoted expert critic says plasma dopamine cannot show central levels. This is a contested reading of the original claim.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K119",
+    "source_id": "S121",
+    "locator": "14:20",
+    "quote": "But the reality is this is completely speculative and it's never been shown in humans to work this way.",
+    "point": "The caffeine-delay claim is speculative and untested in humans.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K120",
+    "source_id": "S121",
+    "locator": "17:06",
+    "quote": "Now, I've never heard him cite any evidence that it works, that it does anything, but he makes all kinds of anecdotal",
+    "point": "The speaker gives personal anecdote in place of cited evidence for the supplement.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K121",
+    "source_id": "S121",
+    "locator": "19:15",
+    "quote": "There were no significant changes to any of the metrics they measured.",
+    "point": "The video reports a trial with no significant changes on any metric.",
+    "stance": "supports",
+    "text_sha": "697d146e5e87af5b"
+  },
+  {
+    "id": "K122",
+    "source_id": "S137",
+    "locator": "¶22",
+    "quote": "Framing study results in the most positive light, often using relative, not absolute, risk reduction figures.",
+    "point": "A common flaw is presenting relative rather than absolute risk reduction.",
+    "stance": "supports",
+    "text_sha": "74c76d6d3d79cde9"
+  },
+  {
+    "id": "K123",
+    "source_id": "S137",
+    "locator": "¶24",
+    "quote": "Writing about observational study results while inappropriately using causal language and without explaining the limitations of such results.",
+    "point": "Causal language about observational results, without noting their limits, is a common flaw.",
+    "stance": "supports",
+    "text_sha": "74c76d6d3d79cde9"
+  },
+  {
+    "id": "K124",
+    "source_id": "S137",
+    "locator": "¶8",
+    "quote": "Overall, our grading showed a clear tendency for health news to emphasize or exaggerate the potential benefits of an intervention while minimizing or ignoring potential harms.",
+    "point": "Across 2,600 reviewed stories, health news tended to exaggerate benefits and downplay harms.",
+    "stance": "supports",
+    "text_sha": "74c76d6d3d79cde9"
+  },
+  {
+    "id": "K125",
+    "source_id": "S137",
+    "locator": "¶25",
+    "quote": "Reporting based on input from a single source, often someone with a conflict of interest that is not disclosed.",
+    "point": "Reporting from a single, undisclosed-conflict source is a common flaw.",
+    "stance": "supports",
+    "text_sha": "74c76d6d3d79cde9"
+  },
+  {
+    "id": "K126",
+    "source_id": "S137",
+    "locator": "¶26",
+    "quote": "The tyranny of the anecdote: Beware of single-anecdote stories in which the patient quoted may be used as a public relations tool.",
+    "point": "Single-anecdote stories can serve as public relations rather than evidence.",
+    "stance": "supports",
+    "text_sha": "74c76d6d3d79cde9"
+  },
+  {
+    "id": "K127",
+    "source_id": "S137",
+    "locator": "¶23",
+    "quote": "Writing about study results on surrogate endpoints or surrogate markers, without explaining the limitations of such results.",
+    "point": "Reporting surrogate endpoints without their limits is a common flaw.",
+    "stance": "supports",
+    "text_sha": "74c76d6d3d79cde9"
+  },
+  {
+    "id": "K128",
+    "source_id": "S139",
+    "locator": "¶1 (§INTRODUCTION)",
+    "quote": "Randomized controlled trials (RCTs) are the most reliable form of evidence for evaluating drug safety and efficacy.",
+    "point": "The authors frame RCTs as the most reliable evidence for drug safety and efficacy.",
+    "stance": "supports",
+    "text_sha": "e3b3516e9bc4769a"
+  },
+  {
+    "id": "K129",
+    "source_id": "S139",
+    "locator": "¶171 (§RESULTS)",
+    "quote": "Of the 190 RCTs identified, 59 had a negative primary outcome in the results.",
+    "point": "Only 59 of 190 trials with a negative primary outcome were checked for spin, a narrow base.",
+    "stance": "qualifies",
+    "text_sha": "e3b3516e9bc4769a"
+  },
+  {
+    "id": "K130",
+    "source_id": "S139",
+    "locator": "¶172 (§DISCUSSION)",
+    "quote": "Many clinicians do not read beyond the abstract",
+    "point": "Many clinicians read only the abstract, which is why abstract spin matters.",
+    "stance": "supports",
+    "text_sha": "e3b3516e9bc4769a"
+  },
+  {
+    "id": "K131",
+    "source_id": "S139",
+    "locator": "¶169 (§Outcome Measure)",
+    "quote": "We considered spin present if the abstract outcome was positive or mixed and the study reported a negative primary efficacy outcome in the results section of the manuscript.",
+    "point": "Spin was defined as a positive or mixed abstract conclusion where the results section reported a negative primary outcome.",
+    "stance": "supports",
+    "text_sha": "e3b3516e9bc4769a"
+  },
+  {
+    "id": "K132",
+    "source_id": "S139",
+    "locator": "¶168 (§Identification of RCT Outcome)",
+    "quote": "Trained abstractors used the results section of each study to determine whether the study reported positive or negative primary efficacy outcome.",
+    "point": "Abstractors judged the outcome from the results section, not from the abstract.",
+    "stance": "supports",
+    "text_sha": "e3b3516e9bc4769a"
+  },
+  {
+    "id": "K133",
+    "source_id": "S139",
+    "locator": "¶172 (§DISCUSSION)",
+    "quote": "We did not find an association between spin and financial ties to industry, but our study may be underpowered to detect this association.",
+    "point": "No association with industry ties was found, but the study may have been underpowered.",
+    "stance": "qualifies",
+    "text_sha": "e3b3516e9bc4769a"
+  },
+  {
+    "id": "K134",
+    "source_id": "S142",
+    "locator": "p.1",
+    "quote": "The claims are classified as S UPPORTED, R E FUTED or N OT E NOUGH I NFO by annotators achieving 0.6841 in Fleiss κ.",
+    "point": "FEVER labels a claim as supported, refuted, or not enough info, against text evidence.",
+    "stance": "supports",
+    "text_sha": "a5c3e6ac23e422bf"
+  },
+  {
+    "id": "K135",
+    "source_id": "S142",
+    "locator": "p.1",
+    "quote": "For the first two classes, systems and annotators need to also return the combination of sentences forming the necessary evidence supporting or refuting the claim",
+    "point": "For supported or refuted labels, the evidence sentences must also be given.",
+    "stance": "supports",
+    "text_sha": "a5c3e6ac23e422bf"
+  },
+  {
+    "id": "K136",
+    "source_id": "S142",
+    "locator": "p.4",
+    "quote": "The label N OT E NOUGH I NFO was used if the claim could not be supported or refuted by any amount of information in Wikipedia",
+    "point": "Not-enough-info is used when no amount of text supports or refutes the claim.",
+    "stance": "supports",
+    "text_sha": "a5c3e6ac23e422bf"
+  },
+  {
+    "id": "K137",
+    "source_id": "S142",
+    "locator": "p.5",
+    "quote": "We tried to resolve this issue by asking our annotators to err on the side of caution.",
+    "point": "Annotators were asked to choose not-enough-info when the evidence was not explicit.",
+    "stance": "supports",
+    "text_sha": "a5c3e6ac23e422bf"
+  },
+  {
+    "id": "K138",
+    "source_id": "S142",
+    "locator": "p.8",
+    "quote": "Of these, 28.51% (n = 274) had the correct predicted label but did not satisfy the requirements for evidence.",
+    "point": "In the error analysis, 28.51% had the right label without adequate evidence, so a correct label alone does not prove support.",
+    "stance": "supports",
+    "text_sha": "a5c3e6ac23e422bf"
+  },
+  {
+    "id": "K139",
+    "source_id": "S142",
+    "locator": "p.8",
+    "quote": "This was caused either by entity resolution errors or by inconsistent information present in Wikipedia pages",
+    "point": "Found evidence sometimes conflicted with the gold evidence, due to entity errors or inconsistent source pages.",
+    "stance": "supports",
+    "text_sha": "a5c3e6ac23e422bf"
+  },
+  {
+    "id": "K140",
+    "source_id": "S143",
+    "locator": "p.1",
+    "quote": "annotators with extensive domain knowledge are required to generate and verify scientific claims",
+    "point": "Scientific claims need domain-expert annotators, unlike political claims that crowd workers can check.",
+    "stance": "supports",
+    "text_sha": "c89dd983946eb5e9"
+  },
+  {
+    "id": "K141",
+    "source_id": "S143",
+    "locator": "p.2",
+    "quote": "system must have the ability to access scientific background knowledge, reason over increases and decreases in quantities or measurements, and make sense of specialized statistical language",
+    "point": "Checking a scientific claim needs background knowledge, direction reasoning, and statistical literacy.",
+    "stance": "supports",
+    "text_sha": "c89dd983946eb5e9"
+  },
+  {
+    "id": "K142",
+    "source_id": "S143",
+    "locator": "p.3",
+    "quote": "For instance, \"The R0 of the novel coronavirus is 2.5\" is valid, but opinion-based statements like \"The government should require people to stand six feet apart to stop coronavirus\" are not.",
+    "point": "Opinion statements are not checkable claims; a verifiable factual statement is.",
+    "stance": "supports",
+    "text_sha": "c89dd983946eb5e9"
+  },
+  {
+    "id": "K143",
+    "source_id": "S143",
+    "locator": "p.3",
+    "quote": "Compound claims like \"Aerosolized coronavirus droplets can travel at least 6 feet and can remain in the air for 3 hours\" should be split into two atomic claims.",
+    "point": "Compound claims should be split into atomic claims before checking.",
+    "stance": "supports",
+    "text_sha": "c89dd983946eb5e9"
+  },
+  {
+    "id": "K144",
+    "source_id": "S143",
+    "locator": "p.9",
+    "quote": "Directionality requires understanding increases or decreases in scientific quantities.",
+    "point": "A common failure is misreading the direction of an effect, so a checker must read direction carefully.",
+    "stance": "supports",
+    "text_sha": "c89dd983946eb5e9"
+  },
+  {
+    "id": "K145",
+    "source_id": "S143",
+    "locator": "p.4",
+    "quote": "evidence is found in the abstract in more than 60% of cases",
+    "point": "In this dataset, most evidence was in abstracts, though the abstract-only rule is a design choice.",
+    "stance": "qualifies",
+    "text_sha": "c89dd983946eb5e9"
+  },
+  {
+    "id": "K146",
+    "source_id": "S125",
+    "locator": "02:32",
+    "quote": "seeking to verify claims or arguments across multiple sources ideally multiple sources that come from different perspectives",
+    "point": "Verify claims across several sources, ideally from different perspectives.",
+    "stance": "supports",
+    "text_sha": "c2e451e2ce3e2d3c"
+  },
+  {
+    "id": "K147",
+    "source_id": "S125",
+    "locator": "05:38",
+    "quote": "this is through a strategy that we identified again in our research with fact checkers and we call it lateral reading",
+    "point": "Lateral reading was identified from professional fact-checkers' practice.",
+    "stance": "supports",
+    "text_sha": "c2e451e2ce3e2d3c"
+  },
+  {
+    "id": "K148",
+    "source_id": "S125",
+    "locator": "06:10",
+    "quote": "leaving this the tweet itself or leaving a website that you're on and actually checking what other sources have to say about it",
+    "point": "Lateral reading means leaving the page and checking what others say about it.",
+    "stance": "supports",
+    "text_sha": "c2e451e2ce3e2d3c"
+  },
+  {
+    "id": "K149",
+    "source_id": "S125",
+    "locator": "09:14 to 09:46",
+    "quote": "if you spend just a few more seconds on search results and spend a little bit more time reading down the page you can make a more informed decision about where to click first",
+    "point": "Click restraint: reading down the results before clicking gives a better first choice.",
+    "stance": "supports",
+    "text_sha": "c2e451e2ce3e2d3c"
+  },
+  {
+    "id": "K150",
+    "source_id": "S138",
+    "locator": "¶1",
+    "quote": "This study compares how professional fact checkers, historians, and first year college students evaluated online information and identifies the strategies fact checkers used to efficiently and effectively find trustworthy information.",
+    "point": "Summary only: compares fact-checkers, historians and students, and identifies the strategies fact-checkers used. The full text is not stored.",
+    "stance": "supports",
+    "text_sha": "848a0ca99c6f2e66"
+  },
+  {
+    "id": "K151",
+    "source_id": "S148",
+    "locator": "¶18 (§15.2.1 The role of the review author)",
+    "quote": "A leap of faith is always required when applying any study findings to the population at large",
+    "point": "Applying study findings to any population requires a judgement about generalisation.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K152",
+    "source_id": "S148",
+    "locator": "¶28 (§15.2.3 Variation in context)",
+    "quote": "Review authors should be cautious when making generalizations from one context to another.",
+    "point": "Authors should be cautious about generalising findings across contexts.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K153",
+    "source_id": "S148",
+    "locator": "¶31 (§15.3.1 Confidence intervals)",
+    "quote": "Intervals that are very wide (e.g. 0.50 to 1.10) indicate that we have little knowledge about the effect and this imprecision affects our certainty in the evidence",
+    "point": "Very wide intervals mean little knowledge of the effect, which lowers certainty.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K154",
+    "source_id": "S148",
+    "locator": "¶33 (§15.3.1 Confidence intervals)",
+    "quote": "The width of the confidence interval for an individual study depends to a large extent on the sample size.",
+    "point": "Smaller samples give wider confidence intervals, so the precision of a figure depends on study size.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K155",
+    "source_id": "S148",
+    "locator": "¶37 (§15.3.1 Confidence intervals)",
+    "quote": "If the confidence interval was wider still, and included the null value of a difference of 0%, we would still consider the possibility that the intervention has no effect on the outcome whatsoever, and would need to be even more sceptical in our conclusions.",
+    "point": "When the interval includes no effect, conclusions should be hedged more.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K156",
+    "source_id": "S148",
+    "locator": "¶42 (§15.3.2 P values and statistical significance)",
+    "quote": "First, a moderate or large P value (e.g. greater than 0.05) may be misinterpreted as evidence that the intervention has no effect on the outcome.",
+    "point": "A large P value does not show no effect, so such a claim is an overreach.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K157",
+    "source_id": "S148",
+    "locator": "¶43 (§15.3.2 P values and statistical significance)",
+    "quote": "The second misinterpretation is to assume that a result with a small P value for the summary effect estimate implies that an experimental intervention has an important benefit.",
+    "point": "A small P value shows that an effect is unlikely to be exactly nil, not that the effect is important.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K158",
+    "source_id": "S148",
+    "locator": "¶47 (§15.3.2 P values and statistical significance)",
+    "quote": "Authors commonly mistake a lack of evidence of effect as evidence of a lack of effect.",
+    "point": "Lack of evidence of an effect is not evidence of no effect, so such a claim is overstated.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K159",
+    "source_id": "S148",
+    "locator": "¶21 (§15.2.1 The role of the review author)",
+    "quote": "Differences between subgroups, particularly those that correspond to differences between studies, should be interpreted cautiously.",
+    "point": "Subgroup differences should be interpreted with caution; a subgroup figure is not the overall result.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K160",
+    "source_id": "S148",
+    "locator": "¶22 (§15.2.1 The role of the review author)",
+    "quote": "For example, even if relative effects are similar across subgroups, absolute effects will differ according to baseline risk.",
+    "point": "Relative effects may match across groups while absolute effects differ with baseline risk.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K161",
+    "source_id": "S148",
+    "locator": "¶40 (§15.3.2 P values and statistical significance)",
+    "quote": "they should report a precise P value (as calculated by most statistical software), together with the 95% confidence interval",
+    "point": "Report the exact P value together with the confidence interval.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K162",
+    "source_id": "S148",
+    "locator": "¶50 (§15.4.1 Relative and absolute risk reductions)",
+    "quote": "Clinicians may be more inclined to prescribe an intervention that reduces the relative risk of death by 25% than one that reduces the risk of death by 1 percentage point",
+    "point": "A relative reduction can sound larger than the same benefit stated as an absolute reduction.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K163",
+    "source_id": "S148",
+    "locator": "¶61 (§15.4.3 Expressing risk differences)",
+    "quote": "relative effects tend to be substantially more stable across risk groups than absolute effects",
+    "point": "Relative effects are usually more stable across risk groups than absolute effects.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  },
+  {
+    "id": "K164",
+    "source_id": "S148",
+    "locator": "¶7",
+    "quote": "Review authors should not make recommendations about healthcare decisions",
+    "point": "Review authors should not make healthcare recommendations; the review informs and does not advise.",
+    "stance": "supports",
+    "text_sha": "4115a70a1b8d9470"
+  }
+]
