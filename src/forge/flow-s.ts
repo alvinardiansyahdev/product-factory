@@ -213,7 +213,9 @@ export function forgeScripts(env: ForgeEnv): Record<string, ScriptFn> {
       // this Skill, so a redone discovery adds to a pack instead of replacing it.
       const request = (inputs["skill-request.json"] ?? {}) as { carry_sources_from?: string[] };
       let carried = 0;
-      for (const name of request.carry_sources_from ?? []) {
+      // Sources the owner drops into forge-runs/<skill>/owner-additions are always carried.
+      const ownerAdds = existsSync(join(env.workspace, "forge-runs", scope.skill, "owner-additions")) ? ["owner-additions"] : [];
+      for (const name of new Set([...(request.carry_sources_from ?? []), ...ownerAdds])) {
         const dir = join(env.workspace, "forge-runs", scope.skill, name);
         // A forge run keeps source-pack.json; a pack built with `pf sources --into` keeps sources.json.
         const old = existsSync(join(dir, "source-pack.json")) ? registryAt(dir) : existsSync(join(dir, "sources.json")) ? new SourceRegistry(dir) : undefined;
