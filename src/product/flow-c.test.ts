@@ -122,8 +122,15 @@ describe("render", () => {
   };
   it("writes Sections, assets and references in order", () => {
     const m = productMarkdown(input);
-    expect(m.indexOf("## Send it today")).toBeLessThan(m.indexOf("## Ledger"));
+    expect(m.indexOf("## Part 1. Send it today")).toBeGreaterThan(-1);
+    expect(m.indexOf("## Part 1. Send it today")).toBeLessThan(m.indexOf("## Ledger"));
     expect(m).toContain("- [S001] Late payment study (2024). paper, tier T3. https://doi.org/10.1/x");
+  });
+  it("drops the repeated title, names Parts instead of Section ids, and prints task boxes", () => {
+    const h = productHtml({ ...input, sections: [{ section_id: "SEC01", title: "Send it today", markdown: "### Send it today\n\nSee SEC01.\n\n- [ ] Send it" }] });
+    expect(h.match(/Send it today/g)).toHaveLength(2); // contents and the Part heading only
+    expect(h).toContain("See Part 1.");
+    expect(h).toContain('<li class="task"><span class="box"></span>Send it');
   });
   it("renders citations small and escapes text", () => {
     const h = productHtml({ ...input, title: "A <b> title" });
