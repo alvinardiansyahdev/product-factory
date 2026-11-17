@@ -32,68 +32,88 @@ let fontCss: string | null = null;
 const fonts = () =>
   (fontCss ??= FACES.map(([family, pkg, file, weight, style]) => `@font-face { font-family: "PF ${family}"; src: url(data:font/woff2;base64,${font(pkg, file)}) format("woff2"); font-weight: ${weight}; font-style: ${style}; }`).join("\n"));
 
-// Print design: a calm ledger. Ink and paper for reading, one green accent for what the buyer
-// does (step labels, checkboxes, script cards), amber only for the tier badges.
+// Print design: docs/design/product-pdf.md (airmail ledger). The airmail band is the motif,
+// postmark red the one accent, Source Serif for letters and Inter for form-like parts.
 const CSS = `
-@page { size: A4; margin: 20mm 20mm 22mm;
-  @bottom-left { content: __TITLE__; font-family: "PF Sans", Arial, sans-serif; font-size: 7pt; color: #8a929c; }
-  @bottom-right { content: counter(page); font-family: "PF Sans", Arial, sans-serif; font-size: 7pt; color: #8a929c; } }
+@page { size: A4; margin: 20mm 20mm 22mm; background: #f7f2e8;
+  @bottom-left { content: __TITLE__; font-family: "PF Sans", Arial, sans-serif; font-size: 7pt; color: #5a6070; }
+  @bottom-right { content: counter(page); font-family: "PF Sans", Arial, sans-serif; font-size: 7pt; color: #5a6070; } }
 @page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
-:root { --ink: #1c2633; --muted: #5d6673; --rule: #d9dde3; --paper: #f7f5f0; --accent: #1f6b52; --accent-soft: #e6f0eb; --amber: #9a6412; }
-html { font-family: "PF Serif", Georgia, serif; font-size: 10.5pt; line-height: 1.6; color: var(--ink); background: #fff; }
+:root { --paper: #f7f2e8; --card: #fffdf8; --ink: #1f2a44; --muted: #5a6070; --rule: #d8cfbd; --red: #b42a22; --blue: #28467f;
+  --band: repeating-linear-gradient(135deg, var(--red) 0 5mm, var(--paper) 5mm 7.5mm, var(--blue) 7.5mm 12.5mm, var(--paper) 12.5mm 15mm); }
+html { font-family: "PF Serif", Georgia, serif; font-size: 10.5pt; line-height: 1.6; color: var(--ink); background: var(--paper); }
 body { margin: 0; }
-h1, h2, h3, h4, .label, table, .cite, .meta, ol.toc, ol.refs { font-family: "PF Sans", Arial, sans-serif; }
-h2 { font-size: 21pt; line-height: 1.2; font-weight: 700; margin: 4pt 0 14pt; letter-spacing: -0.01em; }
-h3 { font-size: 12pt; font-weight: 600; margin: 18pt 0 6pt; break-after: avoid; }
-h4 { font-size: 10.5pt; font-weight: 600; margin: 12pt 0 4pt; break-after: avoid; }
+h1, h2, h3 { font-family: "PF Serif", Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+h4, .label, table, .cite, .note, ol.toc, ol.refs, .pm, .stamp { font-family: "PF Sans", Arial, sans-serif; }
+h2 { font-size: 24pt; line-height: 1.15; margin: 0; }
+h3 { font-size: 13pt; margin: 20pt 0 6pt; break-after: avoid; }
+h4 { font-size: 10pt; font-weight: 600; margin: 12pt 0 4pt; break-after: avoid; }
 p { margin: 0 0 8pt; orphans: 3; widows: 3; }
 strong { font-weight: 600; }
-a { color: var(--accent); text-decoration: none; word-break: break-all; }
-.label { font-size: 8pt; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule); word-break: break-all; }
+.label { font-size: 7.5pt; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.band { height: 4mm; background: var(--band); }
 
-.cover { height: 297mm; box-sizing: border-box; padding: 38mm 24mm 26mm; background: var(--ink); color: #fff; display: flex; flex-direction: column; break-after: page; }
-.cover .label { color: #9fd3bd; }
-.cover h1 { font-size: 34pt; line-height: 1.1; font-weight: 700; margin: 10pt 0 18pt; max-width: 150mm; letter-spacing: -0.015em; }
-.cover .promise { font-size: 12.5pt; line-height: 1.55; color: #d5dae1; max-width: 145mm; margin: 0; }
-.cover .ledger { margin-top: auto; height: 34mm; background: repeating-linear-gradient(to bottom, transparent 0 7.5mm, rgba(255,255,255,0.18) 7.5mm 7.8mm); border-left: 1.5pt solid #9fd3bd; }
-.cover .meta { margin-top: 10pt; font-size: 9pt; color: #aab3bf; }
+.cover { height: 297mm; box-sizing: border-box; display: flex; flex-direction: column; break-after: page; }
+.cover .band { height: 9mm; }
+.cover .body { flex: 1; padding: 34mm 24mm 22mm; display: flex; flex-direction: column; }
+.cover h1 { font-size: 40pt; line-height: 1.06; margin: 8pt 0 16pt; max-width: 150mm; }
+.cover .promise { font-size: 12pt; line-height: 1.6; color: var(--muted); max-width: 132mm; margin: 0; }
+.cover .post { margin-top: auto; display: flex; align-items: center; gap: 8mm; }
+.stamp { width: 36mm; height: 36mm; border-radius: 50%; border: 1.6pt solid var(--red); box-shadow: inset 0 0 0 2.2mm var(--paper), inset 0 0 0 2.6mm var(--red); color: var(--red);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(-7deg); text-align: center; line-height: 1.25; }
+.stamp b { font-size: 9pt; letter-spacing: 0.06em; text-transform: uppercase; }
+.stamp span { font-size: 7.5pt; }
+.cover .waves { width: 60mm; height: 18mm; }
+.cover .to { font-family: "PF Sans", Arial, sans-serif; font-size: 8.5pt; color: var(--muted); border-top: 0.75pt solid var(--rule); padding-top: 6pt; margin-top: 10mm; }
 
 section.toc { break-after: page; }
-ol.toc { list-style: none; padding: 0; margin: 14pt 0 0; }
-ol.toc li { display: flex; gap: 10pt; align-items: baseline; padding: 7pt 0; border-bottom: 0.75pt solid var(--rule); font-size: 10.5pt; }
-ol.toc .n { flex: 0 0 52pt; font-size: 8pt; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
-ol.toc .group { margin-top: 14pt; border-bottom: none; font-size: 8pt; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+ol.toc { list-style: none; padding: 0; margin: 12pt 0 0; }
+ol.toc li { display: grid; grid-template-columns: 22mm 1fr; align-items: baseline; padding: 7pt 0; border-bottom: 0.75pt solid var(--rule); font-family: "PF Serif", Georgia, serif; font-size: 11.5pt; }
+ol.toc .n { font-family: "PF Sans", Arial, sans-serif; font-size: 18pt; font-weight: 600; color: var(--red); font-variant-numeric: tabular-nums; }
+ol.toc li.group { display: block; margin-top: 16pt; border-bottom: 1.2pt solid var(--ink); padding-bottom: 4pt; }
 
-section.chapter, section.asset, section.refs { break-before: page; }
-.opener { border-top: 3pt solid var(--accent); padding-top: 10pt; margin-bottom: 6pt; }
-section.asset .opener { border-top: 1.5pt dashed var(--accent); }
-.note { font-family: "PF Sans", Arial, sans-serif; font-size: 8.5pt; color: var(--muted); margin: -6pt 0 12pt; }
+section.chapter, section.asset, section.refs, section.toc { break-before: page; }
+.opener { margin-bottom: 16pt; }
+.opener .head { display: grid; grid-template-columns: 24mm 1fr; gap: 6mm; align-items: center; margin-top: 10mm; }
+.pm { width: 22mm; height: 22mm; border-radius: 50%; border: 1.4pt solid var(--red); color: var(--red); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; transform: rotate(-7deg); }
+.pm span { font-size: 6.5pt; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.pm b { font-size: 20pt; font-weight: 700; margin: 1.5pt 0; }
+section.asset .opener .band { height: 0; border-top: 1.2pt dashed var(--ink); background: none; }
+.note { font-size: 8.5pt; color: var(--muted); margin: 6pt 0 0; }
 
-.cite { font-size: 7pt; color: var(--muted); white-space: nowrap; }
+.cite { font-family: "PF Sans", Arial, sans-serif; font-size: 6.8pt; color: var(--muted); white-space: nowrap; }
 ul, ol { padding-left: 16pt; margin: 0 0 8pt; }
 li { margin-bottom: 3pt; }
+li::marker { color: var(--muted); font-family: "PF Sans", Arial, sans-serif; font-size: 0.9em; }
 li.task { list-style: none; margin-left: -16pt; padding-left: 18pt; text-indent: -18pt; }
-.box { display: inline-block; width: 9pt; height: 9pt; border: 1pt solid var(--accent); border-radius: 1.5pt; margin-right: 8pt; vertical-align: -1pt; text-indent: 0; }
+.box { display: inline-block; width: 9pt; height: 9pt; border: 1.1pt solid var(--red); margin-right: 8pt; vertical-align: -1pt; text-indent: 0; }
 
-table { border-collapse: collapse; width: 100%; font-size: 8.8pt; line-height: 1.4; margin: 8pt 0 12pt; break-inside: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; line-height: 1.4; margin: 10pt 0 14pt; }
 thead { display: table-header-group; }
 tr { break-inside: avoid; }
-th { text-align: left; font-weight: 600; border-bottom: 1.5pt solid var(--ink); padding: 5pt 6pt; }
+th { text-align: left; font-weight: 600; border-bottom: 1.2pt solid var(--ink); padding: 5pt 6pt; }
 td { border-bottom: 0.75pt solid var(--rule); padding: 5pt 6pt; vertical-align: top; }
-tbody tr:nth-child(even) td { background: #fafaf8; }
 
-pre { background: var(--paper); border-left: 3pt solid var(--accent); padding: 10pt 12pt; margin: 8pt 0 12pt; white-space: pre-wrap; break-inside: avoid; font-family: "PF Sans", Arial, sans-serif; font-size: 9pt; line-height: 1.5; }
+pre { position: relative; background: var(--card); border: 0.75pt solid var(--rule); padding: 16pt 14pt 12pt; margin: 14pt 0 14pt; white-space: pre-wrap; break-inside: avoid;
+  font-family: "PF Serif", Georgia, serif; font-size: 9.8pt; line-height: 1.55; }
+pre::before { content: "Copy this"; position: absolute; top: -6pt; left: 10pt; background: var(--red); color: #fff; font-family: "PF Sans", Arial, sans-serif; font-size: 6.8pt; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 1.5pt 5pt; }
 pre code { font: inherit; }
-code { font-family: "PF Sans", Arial, sans-serif; font-size: 0.92em; background: var(--paper); padding: 0 2pt; }
-blockquote { margin: 8pt 0 12pt; padding: 8pt 12pt; background: var(--accent-soft); border-radius: 2pt; }
+code { font-family: "PF Sans", Arial, sans-serif; font-size: 0.9em; background: var(--card); padding: 0 2pt; }
+blockquote { margin: 10pt 0 12pt; padding: 8pt 12pt; background: var(--card); border: 0.75pt solid var(--rule); }
 blockquote p:last-child { margin: 0; }
 hr { border: none; border-top: 0.75pt solid var(--rule); margin: 14pt 0; }
 
-ol.refs { list-style: none; padding: 0; font-size: 8.5pt; line-height: 1.45; }
-ol.refs li { display: grid; grid-template-columns: 34pt 1fr; gap: 6pt; padding: 5pt 0; border-bottom: 0.75pt solid var(--rule); break-inside: avoid; }
+ol.refs { list-style: none; padding: 0; font-size: 8.3pt; line-height: 1.45; }
+ol.refs li { display: grid; grid-template-columns: 12mm 1fr 9mm; gap: 6pt; padding: 5pt 0; border-bottom: 0.75pt solid var(--rule); break-inside: avoid; }
 ol.refs .id { font-weight: 600; }
-.tier { display: inline-block; font-size: 7pt; font-weight: 600; color: var(--amber); border: 0.75pt solid currentColor; border-radius: 2pt; padding: 0 3pt; margin-left: 4pt; }
+.tier { justify-self: end; align-self: start; font-size: 6.8pt; font-weight: 600; color: var(--red); border: 0.9pt solid currentColor; border-radius: 50%; width: 6.5mm; height: 6.5mm; display: flex; align-items: center; justify-content: center; }
 `;
+
+// Postmark cancellation lines beside the cover stamp.
+const WAVES = `<svg class="waves" viewBox="0 0 120 36" fill="none" stroke="#b42a22" stroke-width="1.4" aria-hidden="true">${[6, 14, 22, 30]
+  .map((y) => `<path d="M0 ${y} q7.5 -5 15 0 t15 0 t15 0 t15 0 t15 0 t15 0 t15 0 t15 0"/>`)
+  .join("")}</svg>`;
 
 const md = new MarkdownIt({ html: false, linkify: true, typographer: true });
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
@@ -103,14 +123,14 @@ const cites = (html: string) => html.replace(/\[(S\d{3,}(?:, S\d{3,})*)\]/g, '<s
 const boxes = (html: string) => html.replace(/<li>\[ \]\s*/g, '<li class="task"><span class="box"></span>').replace(/\[ \]/g, '<span class="box"></span>');
 // The writer and the asset designer open with the title the page already prints.
 const dropTitle = (m: string) => m.replace(/^\s*#{1,3} .*\n+/, "");
-// Buyers never see internal Section ids: "SEC02" reads "Part 2".
-function partNames(sections: RenderInput["sections"]) {
-  const n = new Map(sections.map((s, i) => [s.section_id, i + 1]));
-  return (m: string) => m.replace(/\bSEC\d{2,}\b/g, (id) => (n.has(id) ? `Part ${n.get(id)}` : id));
+// Buyers never see internal ids: "SEC02" reads "Part 2" and "A02" reads "Tool 2".
+function partNames(sections: RenderInput["sections"], assets: RenderInput["assets"]) {
+  const n = new Map([...sections.map((s, i) => [s.section_id, `Part ${i + 1}`] as const), ...assets.map((a, i) => [a.id, `Tool ${i + 1}`] as const)]);
+  return (m: string) => m.replace(/\b(SEC|A)\d{2,}\b/g, (id) => n.get(id) ?? id);
 }
 
 export function productMarkdown(i: RenderInput): string {
-  const parts = partNames(i.sections);
+  const parts = partNames(i.sections, i.assets);
   return [
     `# ${i.title}`,
     "",
@@ -126,24 +146,24 @@ export function productMarkdown(i: RenderInput): string {
 }
 
 export function productHtml(i: RenderInput): string {
-  const parts = partNames(i.sections);
+  const parts = partNames(i.sections, i.assets);
   const render = (m: string) => boxes(cites(md.render(parts(dropTitle(m)))));
   const toc = [
-    `<li class="group">Parts</li>`,
-    ...i.sections.map((s, n) => `<li><span class="n">Part ${n + 1}</span><span>${esc(s.title)}</span></li>`),
-    ...(i.assets.length ? [`<li class="group">Tools</li>`, ...i.assets.map((a, n) => `<li><span class="n">Tool ${n + 1}</span><span>${esc(a.title)}</span></li>`)] : []),
-    `<li><span class="n"></span><span>References</span></li>`,
+    `<li class="group label">Parts</li>`,
+    ...i.sections.map((s, n) => `<li><span class="n">${String(n + 1).padStart(2, "0")}</span><span>${esc(s.title)}</span></li>`),
+    ...(i.assets.length ? [`<li class="group label">Tools</li>`, ...i.assets.map((a, n) => `<li><span class="n">T${n + 1}</span><span>${esc(a.title)}</span></li>`)] : []),
   ].join("");
+  const opener = (kind: string, n: number, of: number, title: string) =>
+    `<div class="opener"><div class="band"></div><div class="head"><div class="pm"><span>${kind}</span><b>${n}</b><span>of ${of}</span></div><h2>${esc(title)}</h2></div></div>`;
   const body = [
-    `<section class="cover"><div class="label">Follow-up kit</div><h1>${esc(i.title)}</h1><p class="promise">${esc(i.promise)}</p><div class="ledger"></div><div class="meta">${i.sections.length} parts · ${i.assets.length} tools · ${i.references.length} cited sources</div></section>`,
-    `<section class="toc"><div class="opener"><div class="label">Inside</div></div><h2>What you will do</h2><ol class="toc">${toc}</ol></section>`,
-    ...i.sections.map((s, n) => `<section class="chapter"><div class="opener"><div class="label">Part ${n + 1} of ${i.sections.length}</div></div><h2>${esc(s.title)}</h2>${render(s.markdown)}</section>`),
+    `<section class="cover"><div class="band"></div><div class="body"><div class="label">Follow-up kit</div><h1>${esc(i.title)}</h1><p class="promise">${esc(i.promise)}</p><div class="post"><div class="stamp"><b>${i.sections.length} parts</b><span>${i.assets.length} tools</span><span>${i.references.length} sources</span></div>${WAVES}</div></div><div class="band"></div></section>`,
+    `<section class="toc"><div class="opener"><div class="band"></div></div><div class="label">Inside</div><h2>What you will do</h2><ol class="toc">${toc}</ol></section>`,
+    ...i.sections.map((s, n) => `<section class="chapter">${opener("Part", n + 1, i.sections.length, s.title)}${render(s.markdown)}</section>`),
     ...i.assets.map(
-      (a, n) =>
-        `<section class="asset"><div class="opener"><div class="label">Tool ${n + 1} · print or copy</div></div><h2>${esc(a.title)}</h2>${a.csv ? `<p class="note">Spreadsheet version: assets/${esc(a.id)}.csv</p>` : ""}${render(a.markdown)}</section>`,
+      (a, n) => `<section class="asset">${opener("Tool", n + 1, i.assets.length, a.title)}<p class="note">Print it, or copy it into your notes.${a.csv ? ` Spreadsheet version: assets/${esc(a.id)}.csv` : ""}</p>${render(a.markdown)}</section>`,
     ),
-    `<section class="refs"><div class="opener"><div class="label">Sources</div></div><h2>References</h2><ol class="refs">${i.references
-      .map((r) => `<li id="${r.id}"><span class="id">${r.id}</span><span>${esc(r.title)}${r.year ? ` (${r.year})` : ""}. ${esc(r.kind.replace(/_/g, " "))}<span class="tier">${r.tier}</span>${r.url ? `<br><a href="${esc(r.url)}">${esc(r.url)}</a>` : ""}</span></li>`)
+    `<section class="refs"><div class="opener"><div class="band"></div></div><div class="label">Sources</div><h2>References</h2><ol class="refs">${i.references
+      .map((r) => `<li id="${r.id}"><span class="id">${r.id}</span><span>${esc(r.title)}${r.year ? ` (${r.year})` : ""}. ${esc(r.kind.replace(/_/g, " "))}.${r.url ? `<br><a href="${esc(r.url)}">${esc(r.url)}</a>` : ""}</span><span class="tier">${r.tier}</span></li>`)
       .join("")}</ol></section>`,
   ].join("\n");
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(i.title)}</title><style>${fonts()}\n${CSS.replace("__TITLE__", JSON.stringify(i.title).replace(/</g, "\\3c "))}</style></head><body>${body}</body></html>`;

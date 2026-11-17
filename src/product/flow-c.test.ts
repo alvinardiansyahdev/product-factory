@@ -127,9 +127,9 @@ describe("render", () => {
     expect(m).toContain("- [S001] Late payment study (2024). paper, tier T3. https://doi.org/10.1/x");
   });
   it("drops the repeated title, names Parts instead of Section ids, and prints task boxes", () => {
-    const h = productHtml({ ...input, sections: [{ section_id: "SEC01", title: "Send it today", markdown: "### Send it today\n\nSee SEC01.\n\n- [ ] Send it" }] });
+    const h = productHtml({ ...input, sections: [{ section_id: "SEC01", title: "Send it today", markdown: "### Send it today\n\nSee SEC01 and A01.\n\n- [ ] Send it" }] });
     expect(h.match(/Send it today/g)).toHaveLength(2); // contents and the Part heading only
-    expect(h).toContain("See Part 1.");
+    expect(h).toContain("See Part 1 and Tool 1.");
     expect(h).toContain('<li class="task"><span class="box"></span>Send it');
   });
   it("renders citations small and escapes text", () => {
